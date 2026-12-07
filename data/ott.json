@@ -1,0 +1,15 @@
+{
+    "type": "pages",
+    "pages": [
+        {
+            "items": [
+                {
+                    "type": "default", "layout": "0,0,3,4", "color": "msx-glass",
+                    "image": "http://widget.ottplayer.tv/msx/OTTPlayer-logo.jpg",
+                    "title": "OTTPlayer",
+                    "action": "link:http://widget.ottplayer.tv/test/"
+                }
+            ]
+        }
+    ]
+}
