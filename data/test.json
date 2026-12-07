@@ -1,0 +1,25 @@
+{
+    "pages": [
+        {
+            "items": [
+                {
+                    "type": "default", "layout": "0,0,12,2", "color": "msx-glass",
+                    "headline": "Проверка: откроется ли seasonvar",
+                    "text": "Нажмите плитку 1. Если не открылось — плитку 2. Сообщите, что произошло."
+                },
+                {
+                    "type": "button", "layout": "0,2,6,4", "color": "msx-red",
+                    "icon": "open-in-browser", "headline": "1 · Открыть seasonvar",
+                    "text": "Способ link:",
+                    "action": "link:https://seasonvar.ru"
+                },
+                {
+                    "type": "button", "layout": "6,2,6,4", "color": "msx-blue",
+                    "icon": "open-in-new", "headline": "2 · Открыть в браузере",
+                    "text": "Способ link:window:",
+                    "action": "link:window:https://seasonvar.ru"
+                }
+            ]
+        }
+    ]
+}

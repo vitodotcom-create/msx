@@ -1,0 +1,6 @@
+{
+    "headline": "Мои сериалы · тест",
+    "menu": [
+        { "icon": "science", "label": "Тест seasonvar", "data": "https://vitodotcom-create.github.io/msx/data/test.json" }
+    ]
+}

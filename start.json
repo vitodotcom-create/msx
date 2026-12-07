@@ -1,0 +1,6 @@
+{
+    "name": "Мои сериалы",
+    "version": "0.0.1",
+    "parameter": "menu:https://vitodotcom-create.github.io/msx/data/menu.json",
+    "launcher": { "icon": "tv" }
+}
