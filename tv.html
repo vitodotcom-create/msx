@@ -89,7 +89,7 @@ function dzDirect(i){i=i||0;var el=document.getElementById('dz');var x=new XMLHt
  }catch(e){note('Dzri TV: ошибка чтения');}};
  x.onerror=function(){note('Dzri TV не разрешил загрузку — откройте «Все матчи»');};x.ontimeout=function(){note('Dzri TV не ответил');};x.send();}
 
-function all(){load('series.json',series);lbLoad();load('sport.json',function(d){dz(d);dzDirect();});}
+function all(){load('series.json',series);lbLoad();load('sport.json',dz);}
 function tick(){var d=new Date();document.getElementById('clock').textContent=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);}
 all();tick();route();setInterval(tick,10000);setInterval(lbLoad,120000);
 </script></body></html>
