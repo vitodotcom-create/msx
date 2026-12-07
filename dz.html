@@ -1,0 +1,14 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Проверка Dzri TV</title>
+<style>body{background:#111;color:#fff;font:40px Arial;padding:60px}b{color:#6f6}i{color:#f66}</style></head>
+<body><h1>Проверка Dzri TV с телевизора</h1><div id="r">Проверяю…</div>
+<script>
+var r=document.getElementById('r');
+function show(t){r.innerHTML+= '<br>'+t;}
+var x=new XMLHttpRequest();
+x.open('GET','https://dzritv.com/',true);
+x.timeout=15000;
+x.onload=function(){var n=(x.responseText.match(/\/match\//g)||[]).length;show(x.status==200?'<b>ПОЛУЧИЛОСЬ</b>: статус 200, ссылок на матчи: '+n:'<i>Статус '+x.status+'</i>');};
+x.onerror=function(){show('<i>НЕ ПОЛУЧИЛОСЬ</i>: браузер не разрешил чтение (CORS) или сайт не ответил');};
+x.ontimeout=function(){show('<i>НЕ ПОЛУЧИЛОСЬ</i>: нет ответа 15 с');};
+x.send();
+</script></body></html>

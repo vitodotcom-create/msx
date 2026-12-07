@@ -7,9 +7,14 @@
       "data": "https://vitodotcom-create.github.io/msx/data/series.json"
     },
     {
-      "icon": "sports-soccer",
-      "label": "Спорт",
+      "icon": "sports-basketball",
+      "label": "Dzri TV",
       "data": "https://vitodotcom-create.github.io/msx/data/sport.json"
+    },
+    {
+      "icon": "sports-soccer",
+      "label": "LiveBall",
+      "data": "https://vitodotcom-create.github.io/msx/data/liveball.json"
     },
     {
       "icon": "tv",
