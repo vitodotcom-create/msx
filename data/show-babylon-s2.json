@@ -8,6 +8,13 @@
  },
  "items": [
   {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
    "title": "Серия 1",
    "titleFooter": "10.11.2017",
    "action": "link:https://seasonvar.ru/serial-17149--Vavilon-Berlin_psmpzfn-2-sezon.html#rewind=1_seriya"

@@ -8,6 +8,13 @@
  },
  "items": [
   {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
    "title": "Серия 1",
    "titleFooter": "16.09.2021",
    "action": "link:https://seasonvar.ru/serial-29944-Utrachennyj_simvol_psiurxg.html#rewind=1_seriya"

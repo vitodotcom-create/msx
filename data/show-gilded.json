@@ -8,6 +8,13 @@
  },
  "items": [
   {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
    "title": "1 сезон",
    "image": "https://cdn.svstat.net/oblojka/31636.jpg",
    "imageFiller": "cover",

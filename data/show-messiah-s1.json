@@ -8,6 +8,13 @@
  },
  "items": [
   {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
    "title": "Серия 1",
    "titleFooter": "01.01.2020",
    "action": "link:https://seasonvar.ru/serial-24390-Messiya_2020_psjgiet.html#rewind=1_seriya"

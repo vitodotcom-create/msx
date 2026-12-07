@@ -8,6 +8,13 @@
  },
  "items": [
   {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
    "title": "Серия 1",
    "titleFooter": "29.10.2023",
    "action": "link:https://seasonvar.ru/serial-37499-Pozolochennyj_vek_pspbkxi-2-season.html#rewind=1_seriya"

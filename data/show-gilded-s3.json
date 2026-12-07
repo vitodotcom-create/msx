@@ -8,6 +8,13 @@
  },
  "items": [
   {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
    "title": "Серия 1",
    "titleFooter": "22.06.2025",
    "action": "link:https://seasonvar.ru/serial-44168-Pozolochennyj_vek_psruztq-3-season.html#rewind=1_seriya"

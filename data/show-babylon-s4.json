@@ -8,6 +8,13 @@
  },
  "items": [
   {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
    "title": "Серия 1",
    "titleFooter": "08.10.2022",
    "action": "link:https://seasonvar.ru/serial-33660-Vavilon-Berlin_psriweu-4-season.html#rewind=1_seriya"
