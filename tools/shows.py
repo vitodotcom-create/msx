@@ -76,7 +76,7 @@ def main():
             item = {"title": f"{n} сезон", "image": f"https://cdn.svstat.net/oblojka/{s['id']}.jpg", "imageFiller": "cover"}
             if eps:
                 ep_items = [{"title": f"Серия {e['number']}", "titleFooter": e["airdate"][8:10] + "." + e["airdate"][5:7] + "." + e["airdate"][:4],
-                             "action": f"link:{s['url']}#rewind={e['number']}_seriya"} for e in eps]
+                             "action": f"link:{s['url']}#rewind={e['number'] - 1}_seriya"} for e in eps]
                 ep_items.append({"title": "Весь сезон", "titleFooter": "страница на seasonvar", "color": "msx-glass", "action": "link:" + s["url"]})
                 dump(f"show-{sh['slug']}-s{n}.json", {"type": "list", "headline": f"{sh['title']} · {n} сезон",
                      "template": {"type": "separate", "layout": "0,0,2,2", "color": "msx-blue"}, "items": [BACK] + ep_items})
