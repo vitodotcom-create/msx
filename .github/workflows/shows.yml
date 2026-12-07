@@ -1,0 +1,20 @@
+name: shows
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/focused-ritchie-npbods
+      - run: python3 tools/shows.py data
+      - run: |
+          git config user.name "msx-bot"
+          git config user.email "msx-bot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || (git commit -m "shows: update" && git push)
