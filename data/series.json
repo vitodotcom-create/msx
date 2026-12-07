@@ -9,6 +9,12 @@
   },
   "items": [
     {
+      "title": "ТЕСТ · Вавилон-Берлин",
+      "titleFooter": "должна включиться 7 серия",
+      "image": "https://cdn.svstat.net/oblojka/50124.jpg",
+      "action": "link:https://seasonvar.ru/serial-50124-Vavilon-Berlin-5-season.html#rewind=7_seriya"
+    },
+    {
       "title": "Вавилон-Берлин",
       "titleFooter": "5 сезон · с 7 серии",
       "image": "https://cdn.svstat.net/oblojka/50124.jpg",
