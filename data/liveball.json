@@ -15,31 +15,22 @@
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Аль-Кадисия — Эш-Шамаль",
-   "titleHeader": "Лига чемпионов Азии",
-   "titleFooter": "● LIVE 90′ · 3 : 2",
-   "image": "https://cdn.lbs.pw/football/leagues/17.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1630000"
-  },
-  {
    "title": "Испания (U-17) — Аргентина (U-17)",
    "titleHeader": "Чемпионат мира (U-17)",
    "titleFooter": "● LIVE Пенальти · 2 : 2",
    "image": "https://cdn.lbs.pw/football/leagues/587.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1654256"
+   "action": "link:/match/1654256"
   },
   {
    "title": "Полония — Нецеча",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 65′ · 0 : 0",
+   "titleFooter": "● LIVE 67′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/107.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1558296"
+   "action": "link:/match/1558296"
   },
   {
    "title": "Панетоликос — Атромитос",
@@ -48,7 +39,7 @@
    "image": "https://cdn.lbs.pw/football/leagues/197.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1593378"
+   "action": "link:/match/1593378"
   },
   {
    "title": "Касымпаша — Гёзтепе",
@@ -57,7 +48,7 @@
    "image": "https://cdn.lbs.pw/football/leagues/203.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1584490"
+   "action": "link:/match/1584490"
   },
   {
    "title": "Эрокспор — Пендикспор",
@@ -66,7 +57,7 @@
    "image": "https://cdn.lbs.pw/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1585851"
+   "action": "link:/match/1585851"
   },
   {
    "title": "Карагюмрюк — Ванспор",
@@ -75,7 +66,7 @@
    "image": "https://cdn.lbs.pw/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1585854"
+   "action": "link:/match/1585854"
   },
   {
    "title": "Риека — Локомотива Загреб",
@@ -84,7 +75,7 @@
    "image": "https://cdn.lbs.pw/football/leagues/210.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1548573"
+   "action": "link:/match/1548573"
   },
   {
    "title": "Омония Арадипу — Арис",
@@ -93,7 +84,7 @@
    "image": "https://cdn.lbs.pw/football/leagues/318.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1603632"
+   "action": "link:/match/1603632"
   },
   {
    "title": "Бней Иегуда — Маккаби Кабилио Яффа",
@@ -102,7 +93,7 @@
    "image": "https://img.balllive.icu/football/leagues/382.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1555219"
+   "action": "link:/match/1555219"
   },
   {
    "title": "Кирьят Гат — Хапоэль Кфар-Шалем",
@@ -111,7 +102,7 @@
    "image": "https://img.balllive.icu/football/leagues/382.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1555222"
+   "action": "link:/match/1555222"
   },
   {
    "title": "Маккаби Герцлия — Хапоэль Ришон-Ле-Цион",
@@ -120,7 +111,7 @@
    "image": "https://img.balllive.icu/football/leagues/382.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1555224"
+   "action": "link:/match/1555224"
   },
   {
    "title": "Кафр-Касем — Маккаби Бней-Рейне",
@@ -129,34 +120,34 @@
    "image": "https://img.balllive.icu/football/leagues/382.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1555225"
+   "action": "link:/match/1555225"
   },
   {
    "title": "Венеция — Сассуоло",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 24′ · 0 : 1",
+   "titleFooter": "● LIVE 26′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1550226"
+   "action": "link:/match/1550226"
   },
   {
    "title": "Кордоба — Лас-Пальмас",
    "titleHeader": "Сегунда",
-   "titleFooter": "● LIVE 24′ · 0 : 0",
+   "titleFooter": "● LIVE 26′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/141.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1570052"
+   "action": "link:/match/1570052"
   },
   {
    "title": "Маккаби Нетания — Маккаби Петах-Тиква",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 9′ · 0 : 0",
+   "titleFooter": "● LIVE 11′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1555568"
+   "action": "link:/match/1555568"
   },
   {
    "title": "Висла Плоцк — Шленск",
@@ -165,7 +156,7 @@
    "image": "https://cdn.lbs.pw/football/leagues/106.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1553252"
+   "action": "link:/match/1553252"
   },
   {
    "title": "Униан Лейрия — Шавеш",
@@ -174,7 +165,7 @@
    "image": "https://cdn.lbs.pw/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1576551"
+   "action": "link:/match/1576551"
   },
   {
    "title": "Виборг — Сендерюске",
@@ -183,7 +174,7 @@
    "image": "https://cdn.lbs.pw/football/leagues/119.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1549075"
+   "action": "link:/match/1549075"
   },
   {
    "title": "Динамо Бухарест — Оцелул",
@@ -192,7 +183,7 @@
    "image": "https://img.balllive.icu/football/leagues/283.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1565321"
+   "action": "link:/match/1565321"
   },
   {
    "title": "Анортосис — АЕК Ларнака",
@@ -201,7 +192,7 @@
    "image": "https://cdn.lbs.pw/football/leagues/318.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1603628"
+   "action": "link:/match/1603628"
   },
   {
    "title": "Омония 29 Мая — Омония",
@@ -210,7 +201,7 @@
    "image": "https://cdn.lbs.pw/football/leagues/318.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1603631"
+   "action": "link:/match/1603631"
   },
   {
    "title": "Бней-Сахнин — Хапоэль Тель-Авив",
@@ -219,7 +210,7 @@
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1555569"
+   "action": "link:/match/1555569"
   },
   {
    "title": "Эстегляль — Нефтчи",
@@ -228,7 +219,7 @@
    "image": "https://cdn.lbs.pw/football/leagues/17.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1630002"
+   "action": "link:/match/1630002"
   },
   {
    "title": "Аль-Хиляль — Аль-Айн",
@@ -237,7 +228,7 @@
    "image": "https://cdn.lbs.pw/football/leagues/17.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1630003"
+   "action": "link:/match/1630003"
   },
   {
    "title": "Аль-Садд — Аль-Кува",
@@ -246,7 +237,7 @@
    "image": "https://cdn.lbs.pw/football/leagues/17.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1630004"
+   "action": "link:/match/1630004"
   },
   {
    "title": "Гайзли — Ноттс Каунти",
@@ -255,7 +246,7 @@
    "image": "https://cdn.lbs.pw/football/leagues/45.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1649680"
+   "action": "link:/match/1649680"
   },
   {
    "title": "Фиорентина — Кальяри",
@@ -264,7 +255,7 @@
    "image": "https://cdn.lbs.pw/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1550219"
+   "action": "link:/match/1550219"
   },
   {
    "title": "Родез — Реймс",
@@ -273,7 +264,7 @@
    "image": "https://cdn.lbs.pw/football/leagues/62.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1552547"
+   "action": "link:/match/1552547"
   },
   {
    "title": "Монополи — Джульяно",
@@ -282,7 +273,7 @@
    "image": "https://media.api-sports.io/football/leagues/943.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1609157"
+   "action": "link:/match/1609157"
   },
   {
    "title": "Севилья — Малага",
@@ -291,7 +282,7 @@
    "image": "https://cdn.lbs.pw/football/leagues/140.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1570481"
+   "action": "link:/match/1570481"
   },
   {
    "title": "Хиберниан — Рейнджерс",
@@ -300,7 +291,7 @@
    "image": "https://cdn.lbs.pw/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1556727"
+   "action": "link:/match/1556727"
   },
   {
    "title": "Алверка — Морейренсе",
@@ -309,7 +300,7 @@
    "image": "https://cdn.lbs.pw/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1575554"
+   "action": "link:/match/1575554"
   }
  ]
 }
