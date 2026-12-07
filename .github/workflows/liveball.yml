@@ -3,8 +3,6 @@ on:
   schedule:
     - cron: "*/30 * * * *"
   workflow_dispatch:
-  push:
-    paths: ["tools/liveball.py", ".github/workflows/liveball.yml"]
 permissions:
   contents: write
 jobs:
@@ -12,6 +10,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: claude/focused-ritchie-npbods
       - run: python3 tools/liveball.py data/liveball.json
       - run: |
           git config user.name "msx-bot"
