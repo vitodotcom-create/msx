@@ -27,6 +27,7 @@ a.big.red{background:#7a1f26}
 </style></head><body>
 <div class="top"><h1>Мои <span>сериалы</span></h1><div id="clock"></div></div>
 <div id="series" class="row"></div>
+<div id="view" style="display:none"><h2 id="vh"></h2><div id="vi" class="row"></div></div>
 <h2>LiveBall · футбол <small id="lbtime"></small></h2>
 <div id="lb" class="row"></div>
 <h2>Dzri TV</h2>
@@ -35,7 +36,18 @@ a.big.red{background:#7a1f26}
 function url(a){return (a||'').replace(/^link:(window:)?/,'');}
 function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function load(f,cb){var x=new XMLHttpRequest();x.open('GET','data/'+f+'?t='+Date.now(),true);x.onload=function(){try{cb(JSON.parse(x.responseText));}catch(e){}};x.send();}
-function series(d){var h='';d.items.forEach(function(i){h+='<a class="card" href="'+esc(url(i.action))+'"><div class="poster" style="background-image:url(\''+esc(i.image)+'\')"></div><div class="info"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';});document.getElementById('series').innerHTML=h;}
+
+function href(a){a=a||'';if(a=='back')return 'javascript:history.back()';if(a.indexOf('content:')==0)return '#v='+encodeURIComponent(a.slice(8));return url(a);}
+function tile(i){var img=i.image?'<div class="poster" style="height:'+(i.title.indexOf('Серия')==0?0:290)+'px;background-image:url(\''+esc(i.image)+'\')"></div>':'';
+ return '<a class="card'+(i.image?'':' big')+'" href="'+esc(href(i.action))+'">'+img+'<div class="info"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';}
+function route(){var m=location.hash.match(/^#v=(.+)$/);var main=document.querySelectorAll('h2,.row:not(#vi)');
+ if(!m){document.getElementById('view').style.display='none';for(var k=0;k<main.length;k++)main[k].style.display='';return;}
+ for(var k=0;k<main.length;k++)main[k].style.display='none';document.getElementById('view').style.display='';document.getElementById('vh').style.display='';
+ var x=new XMLHttpRequest();x.open('GET',decodeURIComponent(m[1])+'?t='+Date.now(),true);x.onload=function(){var d=JSON.parse(x.responseText);
+ document.getElementById('vh').textContent=d.headline||'';var h='';d.items.forEach(function(i){h+=tile(i);});document.getElementById('vi').innerHTML=h;window.scrollTo(0,0);};x.send();}
+window.onhashchange=route;
+
+function series(d){var h='';d.items.forEach(function(i){h+='<a class="card" href="'+esc(href(i.action))+'"><div class="poster" style="background-image:url(\''+esc(i.image)+'\')"></div><div class="info"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';});document.getElementById('series').innerHTML=h;}
 function matches(d,el){var h='';d.items.forEach(function(i,n){
  if(!i.image){h+='<a class="card big" href="'+esc(url(i.action))+'"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></a>';if(el=='lb')document.getElementById('lbtime').textContent=i.titleFooter.replace('Все матчи · ','');return;}
  var live=(i.titleFooter||'').indexOf('LIVE')>=0;
@@ -44,5 +56,5 @@ function matches(d,el){var h='';d.items.forEach(function(i,n){
 function dz(d){var h='';d.items.forEach(function(i){if(/dz\.html/.test(i.action))return;h+='<a class="card big red" href="'+esc(url(i.action))+'"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></a>';});document.getElementById('dz').innerHTML=h;}
 function all(){load('series.json',series);load('liveball.json',function(d){matches(d,'lb');});load('sport.json',dz);}
 function tick(){var d=new Date();document.getElementById('clock').textContent=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);}
-all();tick();setInterval(tick,10000);setInterval(function(){load('liveball.json',function(d){matches(d,'lb');});},300000);
+all();tick();route();setInterval(tick,10000);setInterval(function(){load('liveball.json',function(d){matches(d,'lb');});},300000);
 </script></body></html>
