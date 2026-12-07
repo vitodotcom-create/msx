@@ -30,7 +30,7 @@ a.big.red{background:#7a1f26}
 <div id="view" style="display:none"><h2 id="vh"></h2><div id="vi" class="row"></div></div>
 <h2>LiveBall · футбол <small id="lbtime"></small></h2>
 <div id="lb" class="row"></div>
-<h2>Dzri TV</h2>
+<h2>Dzri TV · футбол</h2>
 <div id="dz" class="row"></div>
 <script>
 function url(a){return (a||'').replace(/^link:(window:)?/,'');}
@@ -71,9 +71,10 @@ function lbDirect(ok,fail){var x=new XMLHttpRequest();x.open('GET','https://live
 function lbLoad(){lbDirect(function(d){matches(d,'lb');},function(){load('liveball.json',function(d){matches(d,'lb');});});}
 
 
-function dzDirect(){var el=document.getElementById('dz');var x=new XMLHttpRequest();x.open('GET','https://dzritv.com/',true);x.timeout=12000;
+var DZ=['https://dzritv.com/sport/football','https://dzritv.com/sport/soccer','https://dzritv.com/tournament/football/'];
+function dzDirect(i){i=i||0;var el=document.getElementById('dz');var x=new XMLHttpRequest();x.open('GET',DZ[i],true);x.timeout=12000;
  function note(t){el.insertAdjacentHTML('beforeend','<div class="f" style="align-self:center;margin-left:10px">'+t+'</div>');}
- x.onload=function(){try{if(x.status!=200)return note('Dzri TV: статус '+x.status);var doc=new DOMParser().parseFromString(x.responseText,'text/html');
+ x.onload=function(){try{if(x.status!=200)return i+1<DZ.length?dzDirect(i+1):note('Dzri TV: статус '+x.status);var doc=new DOMParser().parseFromString(x.responseText,'text/html');
   var a=doc.querySelectorAll('a[href*="/match/"]'),seen={},h='',n=0;
   for(var k=0;k<a.length&&n<60;k++){var u=new URL(a[k].getAttribute('href'),'https://dzritv.com/').href;if(seen[u])continue;seen[u]=1;
    var m=u.match(/\/match\/([a-z0-9-]+?)-\d+\/?$/i);var slug=m?m[1]:'';var parts=slug.split('-');
@@ -81,7 +82,7 @@ function dzDirect(){var el=document.getElementById('dz');var x=new XMLHttpReques
    title=title.replace(/\b\w/g,function(c){return c.toUpperCase();});
    var txt=(a[k].textContent||'').replace(/\s+/g,' ').trim();var img=a[k].querySelector('img');
    h+='<a class="card match" href="'+esc(u)+'">'+(img?'<img src="'+esc(new URL(img.getAttribute('src')||'','https://dzritv.com/').href)+'">':'')+'<div><div class="t">'+esc(title)+'</div><div class="f">'+esc(txt.slice(0,60))+'</div></div></a>';n++;}
-  if(n)el.insertAdjacentHTML('beforeend',h);else note('Dzri TV: матчи не найдены');
+  if(n)el.insertAdjacentHTML('beforeend',h);else if(i+1<DZ.length)dzDirect(i+1);else note('Dzri TV: футбольные матчи не найдены');
  }catch(e){note('Dzri TV: ошибка чтения');}};
  x.onerror=function(){note('Dzri TV не разрешил загрузку — откройте «Все матчи»');};x.ontimeout=function(){note('Dzri TV не ответил');};x.send();}
 

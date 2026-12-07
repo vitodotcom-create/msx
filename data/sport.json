@@ -9,10 +9,10 @@
   "items": [
     {
       "title": "Dzri TV",
-      "titleFooter": "Все матчи",
+      "titleFooter": "Весь футбол",
       "icon": "sports",
       "color": "msx-red",
-      "action": "link:https://dzritv.com/"
+      "action": "link:https://dzritv.com/sport/football"
     }
   ]
 }
