@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Собирает data/liveball.json (плитки матчей для Media Station X) с главной liveball.sx."""
-import html, json, re, sys, urllib.request
+import html, json, re, sys, urllib.parse, urllib.request
 from datetime import datetime, timezone, timedelta
 
 URL = "https://liveball.sx/"
@@ -41,7 +41,7 @@ def parse(h):
                 "image": logo.group(1) if logo else None,
                 "imageFiller": "smart",
                 "color": "msx-red" if live else "msx-glass",
-                "action": "link:" + url,
+                "action": "link:" + urllib.parse.urljoin(URL, url),
             }))
     items.sort(key=lambda x: (x[0], x[1]))
     return [i[2] for i in items][:60]
