@@ -1,7 +1,15 @@
 {
-    "headline": "Мои сериалы · тест",
-    "menu": [
-        { "icon": "science", "label": "Тест seasonvar", "data": "https://vitodotcom-create.github.io/msx/data/test.json" },
-        { "icon": "live-tv", "label": "OTTPlayer", "data": "https://vitodotcom-create.github.io/msx/data/ott.json" }
-    ]
+  "headline": "Мои сериалы",
+  "menu": [
+    {
+      "icon": "live-tv",
+      "label": "Мои сериалы",
+      "data": "https://vitodotcom-create.github.io/msx/data/series.json"
+    },
+    {
+      "icon": "tv",
+      "label": "OTTPlayer",
+      "data": "https://vitodotcom-create.github.io/msx/data/ott.json"
+    }
+  ]
 }
