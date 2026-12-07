@@ -1,0 +1,18 @@
+{
+ "type": "list",
+ "headline": "Ученица Мессинга",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,4",
+  "color": "msx-glass"
+ },
+ "items": [
+  {
+   "title": "1 сезон",
+   "image": "https://cdn.svstat.net/oblojka/24695.jpg",
+   "imageFiller": "cover",
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-24695-Uchenitca_Messinga_psdotcp.html"
+  }
+ ]
+}

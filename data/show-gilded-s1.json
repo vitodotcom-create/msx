@@ -1,0 +1,62 @@
+{
+ "type": "list",
+ "headline": "Позолоченный век · 1 сезон",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,2",
+  "color": "msx-blue"
+ },
+ "items": [
+  {
+   "title": "Серия 1",
+   "titleFooter": "24.01.2022",
+   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=1_seriya"
+  },
+  {
+   "title": "Серия 2",
+   "titleFooter": "31.01.2022",
+   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=2_seriya"
+  },
+  {
+   "title": "Серия 3",
+   "titleFooter": "07.02.2022",
+   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=3_seriya"
+  },
+  {
+   "title": "Серия 4",
+   "titleFooter": "14.02.2022",
+   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=4_seriya"
+  },
+  {
+   "title": "Серия 5",
+   "titleFooter": "21.02.2022",
+   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=5_seriya"
+  },
+  {
+   "title": "Серия 6",
+   "titleFooter": "28.02.2022",
+   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=6_seriya"
+  },
+  {
+   "title": "Серия 7",
+   "titleFooter": "07.03.2022",
+   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=7_seriya"
+  },
+  {
+   "title": "Серия 8",
+   "titleFooter": "14.03.2022",
+   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=8_seriya"
+  },
+  {
+   "title": "Серия 9",
+   "titleFooter": "21.03.2022",
+   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=9_seriya"
+  },
+  {
+   "title": "Весь сезон",
+   "titleFooter": "страница на seasonvar",
+   "color": "msx-glass",
+   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html"
+  }
+ ]
+}

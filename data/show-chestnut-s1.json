@@ -1,0 +1,47 @@
+{
+ "type": "list",
+ "headline": "Каштановый человечек · 1 сезон",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,2",
+  "color": "msx-blue"
+ },
+ "items": [
+  {
+   "title": "Серия 1",
+   "titleFooter": "29.09.2021",
+   "action": "link:https://seasonvar.ru/serial-30273-Kashtanovyj_chelovechek_psskdzh.html#rewind=1_seriya"
+  },
+  {
+   "title": "Серия 2",
+   "titleFooter": "29.09.2021",
+   "action": "link:https://seasonvar.ru/serial-30273-Kashtanovyj_chelovechek_psskdzh.html#rewind=2_seriya"
+  },
+  {
+   "title": "Серия 3",
+   "titleFooter": "29.09.2021",
+   "action": "link:https://seasonvar.ru/serial-30273-Kashtanovyj_chelovechek_psskdzh.html#rewind=3_seriya"
+  },
+  {
+   "title": "Серия 4",
+   "titleFooter": "29.09.2021",
+   "action": "link:https://seasonvar.ru/serial-30273-Kashtanovyj_chelovechek_psskdzh.html#rewind=4_seriya"
+  },
+  {
+   "title": "Серия 5",
+   "titleFooter": "29.09.2021",
+   "action": "link:https://seasonvar.ru/serial-30273-Kashtanovyj_chelovechek_psskdzh.html#rewind=5_seriya"
+  },
+  {
+   "title": "Серия 6",
+   "titleFooter": "29.09.2021",
+   "action": "link:https://seasonvar.ru/serial-30273-Kashtanovyj_chelovechek_psskdzh.html#rewind=6_seriya"
+  },
+  {
+   "title": "Весь сезон",
+   "titleFooter": "страница на seasonvar",
+   "color": "msx-glass",
+   "action": "link:https://seasonvar.ru/serial-30273-Kashtanovyj_chelovechek_psskdzh.html"
+  }
+ ]
+}

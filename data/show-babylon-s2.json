@@ -1,0 +1,57 @@
+{
+ "type": "list",
+ "headline": "Вавилон-Берлин · 2 сезон",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,2",
+  "color": "msx-blue"
+ },
+ "items": [
+  {
+   "title": "Серия 1",
+   "titleFooter": "10.11.2017",
+   "action": "link:https://seasonvar.ru/serial-17149--Vavilon-Berlin_psmpzfn-2-sezon.html#rewind=1_seriya"
+  },
+  {
+   "title": "Серия 2",
+   "titleFooter": "10.11.2017",
+   "action": "link:https://seasonvar.ru/serial-17149--Vavilon-Berlin_psmpzfn-2-sezon.html#rewind=2_seriya"
+  },
+  {
+   "title": "Серия 3",
+   "titleFooter": "17.11.2017",
+   "action": "link:https://seasonvar.ru/serial-17149--Vavilon-Berlin_psmpzfn-2-sezon.html#rewind=3_seriya"
+  },
+  {
+   "title": "Серия 4",
+   "titleFooter": "17.11.2017",
+   "action": "link:https://seasonvar.ru/serial-17149--Vavilon-Berlin_psmpzfn-2-sezon.html#rewind=4_seriya"
+  },
+  {
+   "title": "Серия 5",
+   "titleFooter": "24.11.2017",
+   "action": "link:https://seasonvar.ru/serial-17149--Vavilon-Berlin_psmpzfn-2-sezon.html#rewind=5_seriya"
+  },
+  {
+   "title": "Серия 6",
+   "titleFooter": "24.11.2017",
+   "action": "link:https://seasonvar.ru/serial-17149--Vavilon-Berlin_psmpzfn-2-sezon.html#rewind=6_seriya"
+  },
+  {
+   "title": "Серия 7",
+   "titleFooter": "01.12.2017",
+   "action": "link:https://seasonvar.ru/serial-17149--Vavilon-Berlin_psmpzfn-2-sezon.html#rewind=7_seriya"
+  },
+  {
+   "title": "Серия 8",
+   "titleFooter": "01.12.2017",
+   "action": "link:https://seasonvar.ru/serial-17149--Vavilon-Berlin_psmpzfn-2-sezon.html#rewind=8_seriya"
+  },
+  {
+   "title": "Весь сезон",
+   "titleFooter": "страница на seasonvar",
+   "color": "msx-glass",
+   "action": "link:https://seasonvar.ru/serial-17149--Vavilon-Berlin_psmpzfn-2-sezon.html"
+  }
+ ]
+}

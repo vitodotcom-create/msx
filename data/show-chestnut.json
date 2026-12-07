@@ -1,0 +1,25 @@
+{
+ "type": "list",
+ "headline": "Каштановый человечек",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,4",
+  "color": "msx-glass"
+ },
+ "items": [
+  {
+   "title": "1 сезон",
+   "image": "https://cdn.svstat.net/oblojka/30273.jpg",
+   "imageFiller": "cover",
+   "titleFooter": "6 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-chestnut-s1.json"
+  },
+  {
+   "title": "2 сезон",
+   "image": "https://cdn.svstat.net/oblojka/48907.jpg",
+   "imageFiller": "cover",
+   "titleFooter": "6 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-chestnut-s2.json"
+  }
+ ]
+}

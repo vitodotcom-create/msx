@@ -1,0 +1,18 @@
+{
+ "type": "list",
+ "headline": "Утраченный символ",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,4",
+  "color": "msx-glass"
+ },
+ "items": [
+  {
+   "title": "1 сезон",
+   "image": "https://cdn.svstat.net/oblojka/29944.jpg",
+   "imageFiller": "cover",
+   "titleFooter": "10 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-lostsymbol-s1.json"
+  }
+ ]
+}
