@@ -54,7 +54,23 @@ function matches(d,el){var h='';d.items.forEach(function(i,n){
  h+='<a class="card match'+(live?' live':'')+'" href="'+esc(url(i.action))+'"><img src="'+esc(i.image)+'"><div><div class="h">'+esc(i.titleHeader)+'</div><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';});
  document.getElementById(el).innerHTML=h;}
 function dz(d){var h='';d.items.forEach(function(i){if(/dz\.html/.test(i.action))return;h+='<a class="card big red" href="'+esc(url(i.action))+'"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></a>';});document.getElementById('dz').innerHTML=h;}
-function all(){load('series.json',series);load('liveball.json',function(d){matches(d,'lb');});load('sport.json',dz);}
+
+function lbDirect(ok,fail){var x=new XMLHttpRequest();x.open('GET','https://liveball.sx/',true);x.timeout=12000;
+ x.onload=function(){try{if(x.status!=200)return fail();var doc=new DOMParser().parseFromString(x.responseText,'text/html');var live=[],up=[];
+  var gs=doc.querySelectorAll('.home-group');for(var g=0;g<gs.length;g++){var lg=gs[g].querySelector('.home-group__name a');var lo=gs[g].querySelector('.home-group__logo');
+   var fx=gs[g].querySelectorAll('a.lb-fixture');for(var k=0;k<fx.length;k++){var f=fx[k],st=f.getAttribute('data-st');if(st=='fin')continue;
+    var h=f.querySelector('.lb-fixture__home span'),a=f.querySelector('.lb-fixture__away span');if(!h||!a)continue;
+    var sc=f.querySelector('.lb-fixture__score'),mi=f.querySelector('.lb-fixture__time');var ts=+f.getAttribute('data-ts')*1000,d=new Date(ts);
+    var it={title:h.textContent.trim()+' — '+a.textContent.trim(),titleHeader:lg?lg.textContent.trim():'',image:lo?lo.getAttribute('src'):'',
+     action:'link:'+new URL(f.getAttribute('href'),'https://liveball.sx/').href,ts:ts,
+     titleFooter:st=='live'?'● LIVE '+(mi?mi.textContent.trim()+' · ':'')+(sc?sc.textContent.trim():''):('0'+d.getDate()).slice(-2)+'.'+('0'+(d.getMonth()+1)).slice(-2)+' · '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2)};
+    (st=='live'?live:up).push(it);}}
+  up.sort(function(p,q){return p.ts-q.ts;});var n=new Date();
+  ok({items:[{title:'LiveBall',titleFooter:'Все матчи · обновлено '+('0'+n.getHours()).slice(-2)+':'+('0'+n.getMinutes()).slice(-2)+' (прямо с сайта)',action:'link:https://liveball.sx/'}].concat(live,up).slice(0,61)});
+ }catch(e){fail();}};x.onerror=fail;x.ontimeout=fail;x.send();}
+function lbLoad(){lbDirect(function(d){matches(d,'lb');},function(){load('liveball.json',function(d){matches(d,'lb');});});}
+
+function all(){load('series.json',series);lbLoad();load('sport.json',dz);}
 function tick(){var d=new Date();document.getElementById('clock').textContent=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);}
-all();tick();route();setInterval(tick,10000);setInterval(function(){load('liveball.json',function(d){matches(d,'lb');});},300000);
+all();tick();route();setInterval(tick,10000);setInterval(lbLoad,120000);
 </script></body></html>
