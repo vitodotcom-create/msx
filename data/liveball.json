@@ -9,288 +9,63 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:59",
+   "titleFooter": "Все матчи · обновлено 00:16",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Испания (U-17) — Аргентина (U-17)",
-   "titleHeader": "Чемпионат мира (U-17)",
-   "titleFooter": "● LIVE Пенальти · 2 : 2",
-   "image": "https://cdn.lbs.pw/football/leagues/587.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:/match/1654256"
-  },
-  {
-   "title": "Полония — Нецеча",
-   "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 69′ · 0 : 0",
-   "image": "https://img.balllive.icu/football/leagues/107.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:/match/1558296"
-  },
-  {
-   "title": "Панетоликос — Атромитос",
-   "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE Перерыв · 2 : 1",
-   "image": "https://cdn.lbs.pw/football/leagues/197.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:/match/1593378"
-  },
-  {
-   "title": "Касымпаша — Гёзтепе",
-   "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE Перерыв · 0 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/203.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:/match/1584490"
-  },
-  {
-   "title": "Эрокспор — Пендикспор",
-   "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE Перерыв · 1 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/204.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:/match/1585851"
-  },
-  {
-   "title": "Карагюмрюк — Ванспор",
-   "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE Перерыв · 1 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/204.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:/match/1585854"
-  },
-  {
-   "title": "Риека — Локомотива Загреб",
-   "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE Перерыв · 0 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/210.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:/match/1548573"
-  },
-  {
-   "title": "Омония Арадипу — Арис",
-   "titleHeader": "Первый дивизион",
-   "titleFooter": "● LIVE Перерыв · 0 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/318.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:/match/1603632"
-  },
-  {
-   "title": "Бней Иегуда — Маккаби Кабилио Яффа",
-   "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE Перерыв · 1 : 0",
-   "image": "https://img.balllive.icu/football/leagues/382.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:/match/1555219"
-  },
-  {
-   "title": "Кирьят Гат — Хапоэль Кфар-Шалем",
-   "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE Перерыв · 0 : 0",
-   "image": "https://img.balllive.icu/football/leagues/382.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:/match/1555222"
-  },
-  {
-   "title": "Маккаби Герцлия — Хапоэль Ришон-Ле-Цион",
-   "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE Перерыв · 0 : 1",
-   "image": "https://img.balllive.icu/football/leagues/382.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:/match/1555224"
-  },
-  {
-   "title": "Кафр-Касем — Маккаби Бней-Рейне",
-   "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE Перерыв · 1 : 1",
-   "image": "https://img.balllive.icu/football/leagues/382.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:/match/1555225"
-  },
-  {
-   "title": "Венеция — Сассуоло",
-   "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 28′ · 0 : 1",
-   "image": "https://cdn.lbs.pw/football/leagues/135.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:/match/1550226"
-  },
-  {
-   "title": "Кордоба — Лас-Пальмас",
-   "titleHeader": "Сегунда",
-   "titleFooter": "● LIVE 28′ · 0 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/141.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:/match/1570052"
-  },
-  {
-   "title": "Маккаби Нетания — Маккаби Петах-Тиква",
-   "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 13′ · 0 : 0",
-   "image": "https://img.balllive.icu/football/leagues/383.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:/match/1555568"
-  },
-  {
-   "title": "Висла Плоцк — Шленск",
-   "titleHeader": "Экстракласса",
-   "titleFooter": "07.12 · 22:00",
-   "image": "https://cdn.lbs.pw/football/leagues/106.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:/match/1553252"
-  },
-  {
-   "title": "Униан Лейрия — Шавеш",
-   "titleHeader": "Сегунда лига",
-   "titleFooter": "07.12 · 22:00",
-   "image": "https://cdn.lbs.pw/football/leagues/95.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:/match/1576551"
-  },
-  {
-   "title": "Виборг — Сендерюске",
-   "titleHeader": "Суперлига",
-   "titleFooter": "07.12 · 22:00",
-   "image": "https://cdn.lbs.pw/football/leagues/119.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:/match/1549075"
-  },
-  {
-   "title": "Динамо Бухарест — Оцелул",
-   "titleHeader": "Лига I",
-   "titleFooter": "07.12 · 22:00",
-   "image": "https://img.balllive.icu/football/leagues/283.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:/match/1565321"
-  },
-  {
-   "title": "Анортосис — АЕК Ларнака",
-   "titleHeader": "Первый дивизион",
-   "titleFooter": "07.12 · 22:00",
-   "image": "https://cdn.lbs.pw/football/leagues/318.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:/match/1603628"
-  },
-  {
-   "title": "Омония 29 Мая — Омония",
-   "titleHeader": "Первый дивизион",
-   "titleFooter": "07.12 · 22:00",
-   "image": "https://cdn.lbs.pw/football/leagues/318.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:/match/1603631"
-  },
-  {
-   "title": "Бней-Сахнин — Хапоэль Тель-Авив",
-   "titleHeader": "Премьер-лига",
-   "titleFooter": "07.12 · 22:00",
-   "image": "https://img.balllive.icu/football/leagues/383.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:/match/1555569"
-  },
-  {
-   "title": "Эстегляль — Нефтчи",
-   "titleHeader": "Лига чемпионов Азии",
-   "titleFooter": "07.12 · 22:15",
-   "image": "https://cdn.lbs.pw/football/leagues/17.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:/match/1630002"
-  },
-  {
-   "title": "Аль-Хиляль — Аль-Айн",
-   "titleHeader": "Лига чемпионов Азии",
-   "titleFooter": "07.12 · 22:15",
-   "image": "https://cdn.lbs.pw/football/leagues/17.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:/match/1630003"
-  },
-  {
-   "title": "Аль-Садд — Аль-Кува",
-   "titleHeader": "Лига чемпионов Азии",
-   "titleFooter": "07.12 · 22:15",
-   "image": "https://cdn.lbs.pw/football/leagues/17.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:/match/1630004"
-  },
-  {
    "title": "Гайзли — Ноттс Каунти",
    "titleHeader": "Кубок Англии",
-   "titleFooter": "07.12 · 23:30",
+   "titleFooter": "● LIVE 45′ · 0 : 3",
    "image": "https://cdn.lbs.pw/football/leagues/45.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:/match/1649680"
   },
   {
    "title": "Фиорентина — Кальяри",
    "titleHeader": "Серия А",
-   "titleFooter": "07.12 · 23:45",
+   "titleFooter": "● LIVE 27′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/135.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:/match/1550219"
   },
   {
    "title": "Родез — Реймс",
    "titleHeader": "Лига 2",
-   "titleFooter": "07.12 · 23:45",
+   "titleFooter": "● LIVE 30′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/62.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:/match/1552547"
   },
   {
    "title": "Монополи — Джульяно",
    "titleHeader": "Серия C - Группа C",
-   "titleFooter": "07.12 · 23:45",
+   "titleFooter": "● LIVE 26′ · 1 : 0",
    "image": "https://media.api-sports.io/football/leagues/943.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:/match/1609157"
   },
   {
    "title": "Севилья — Малага",
    "titleHeader": "Ла Лига",
-   "titleFooter": "08.12 · 00:00",
+   "titleFooter": "● LIVE 12′ · 1 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/140.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:/match/1570481"
   },
   {
    "title": "Хиберниан — Рейнджерс",
    "titleHeader": "Премьершип",
-   "titleFooter": "08.12 · 00:00",
+   "titleFooter": "● LIVE 13′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/179.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:/match/1556727"
   },
   {
