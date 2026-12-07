@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 00:16",
+   "titleFooter": "Все матчи · обновлено 00:18",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,56 +17,56 @@
   {
    "title": "Гайзли — Ноттс Каунти",
    "titleHeader": "Кубок Англии",
-   "titleFooter": "● LIVE 45′ · 0 : 3",
+   "titleFooter": "● LIVE Перерыв · 0 : 3",
    "image": "https://cdn.lbs.pw/football/leagues/45.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:/match/1649680"
+   "action": "link:https://liveball.sx/match/1649680"
   },
   {
    "title": "Фиорентина — Кальяри",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 27′ · 0 : 1",
+   "titleFooter": "● LIVE 29′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:/match/1550219"
+   "action": "link:https://liveball.sx/match/1550219"
   },
   {
    "title": "Родез — Реймс",
    "titleHeader": "Лига 2",
-   "titleFooter": "● LIVE 30′ · 0 : 0",
+   "titleFooter": "● LIVE 32′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/62.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:/match/1552547"
+   "action": "link:https://liveball.sx/match/1552547"
   },
   {
    "title": "Монополи — Джульяно",
    "titleHeader": "Серия C - Группа C",
-   "titleFooter": "● LIVE 26′ · 1 : 0",
+   "titleFooter": "● LIVE 28′ · 1 : 0",
    "image": "https://media.api-sports.io/football/leagues/943.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:/match/1609157"
+   "action": "link:https://liveball.sx/match/1609157"
   },
   {
    "title": "Севилья — Малага",
    "titleHeader": "Ла Лига",
-   "titleFooter": "● LIVE 12′ · 1 : 0",
+   "titleFooter": "● LIVE 14′ · 1 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/140.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:/match/1570481"
+   "action": "link:https://liveball.sx/match/1570481"
   },
   {
    "title": "Хиберниан — Рейнджерс",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 13′ · 0 : 0",
+   "titleFooter": "● LIVE 15′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:/match/1556727"
+   "action": "link:https://liveball.sx/match/1556727"
   },
   {
    "title": "Алверка — Морейренсе",
@@ -75,7 +75,7 @@
    "image": "https://cdn.lbs.pw/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:/match/1575554"
+   "action": "link:https://liveball.sx/match/1575554"
   }
  ]
 }
