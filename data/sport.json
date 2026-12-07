@@ -1,0 +1,25 @@
+{
+  "type": "list",
+  "headline": "Спорт",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,4,3",
+    "color": "msx-glass"
+  },
+  "items": [
+    {
+      "title": "Dzri TV",
+      "titleFooter": "Все матчи",
+      "icon": "sports",
+      "color": "msx-red",
+      "action": "link:https://dzritv.com/"
+    },
+    {
+      "title": "Пеликанс — Уизардс",
+      "titleFooter": "NBA",
+      "icon": "sports-basketball",
+      "color": "msx-blue",
+      "action": "link:https://dzritv.com/match/pelicans-wizards-25689123"
+    }
+  ]
+}
