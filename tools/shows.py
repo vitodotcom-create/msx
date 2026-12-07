@@ -5,6 +5,7 @@ import json, re, sys, time, urllib.parse, urllib.request
 from datetime import date
 
 BASE = "https://vitodotcom-create.github.io/msx/data/"
+BACK = {"title": "← Назад", "titleFooter": "к предыдущему экрану", "icon": "arrow-back", "color": "msx-gray", "action": "back"}
 SV = "https://seasonvar.ru/"
 UA = {"User-Agent": "Mozilla/5.0 (SMART-TV; Linux) AppleWebKit/537.36 Chrome/112 Safari/537.36"}
 OUT = sys.argv[1] if len(sys.argv) > 1 else "data"
@@ -78,7 +79,7 @@ def main():
                              "action": f"link:{s['url']}#rewind={e['number']}_seriya"} for e in eps]
                 ep_items.append({"title": "Весь сезон", "titleFooter": "страница на seasonvar", "color": "msx-glass", "action": "link:" + s["url"]})
                 dump(f"show-{sh['slug']}-s{n}.json", {"type": "list", "headline": f"{sh['title']} · {n} сезон",
-                     "template": {"type": "separate", "layout": "0,0,2,2", "color": "msx-blue"}, "items": ep_items})
+                     "template": {"type": "separate", "layout": "0,0,2,2", "color": "msx-blue"}, "items": [BACK] + ep_items})
                 item["titleFooter"] = f"{len(eps)} серий"
                 item["action"] = f"content:{BASE}show-{sh['slug']}-s{n}.json"
             else:
@@ -87,7 +88,7 @@ def main():
             season_items.append(item)
         if season_items:
             dump(f"show-{sh['slug']}.json", {"type": "list", "headline": sh["title"],
-                 "template": {"type": "separate", "layout": "0,0,2,4", "color": "msx-glass"}, "items": season_items})
+                 "template": {"type": "separate", "layout": "0,0,2,4", "color": "msx-glass"}, "items": [BACK] + season_items})
             action = f"content:{BASE}show-{sh['slug']}.json"
         else:
             action = "link:" + SV
