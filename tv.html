@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=1920">
+<title>Мои сериалы</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(1400px 800px at 15% 0%,#1d2a4a,#0a0d16 70%);color:#fff;font-family:Arial,sans-serif;padding:40px 70px 60px;min-height:100vh}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+h1{font-size:60px;font-weight:800}h1 span{color:#ff5a5f}
+#clock{font-size:44px;color:#aab}
+h2{font-size:32px;color:#9aa6c8;margin:34px 0 18px;text-transform:uppercase;letter-spacing:3px}
+h2 small{font-size:22px;letter-spacing:0;text-transform:none;color:#6f7896;margin-left:14px}
+.row{display:flex;flex-wrap:wrap;gap:22px}
+a.card{display:block;width:200px;border-radius:18px;overflow:hidden;background:#151b2c;color:#fff;text-decoration:none;box-shadow:0 8px 24px #0008;border:5px solid transparent}
+a.card:hover,a.card:focus{border-color:#fff;transform:scale(1.04)}
+.poster{height:290px;background:#222 center/cover no-repeat}
+.info{padding:12px 14px 16px}
+.t{font-size:24px;font-weight:700;line-height:1.15}
+.f{font-size:21px;color:#8a93ad;margin-top:6px}
+a.match{width:360px;padding:16px 18px;display:flex;gap:14px;align-items:center}
+a.match img{width:56px;height:56px;object-fit:contain;flex:none}
+a.match .h{font-size:18px;color:#8a93ad}
+a.live{background:#5a1a20}
+a.live .f{color:#ff8a8f;font-weight:700}
+a.big{width:360px;padding:26px 22px;background:#1f3b78}
+a.big.red{background:#7a1f26}
+</style></head><body>
+<div class="top"><h1>Мои <span>сериалы</span></h1><div id="clock"></div></div>
+<div id="series" class="row"></div>
+<h2>LiveBall · футбол <small id="lbtime"></small></h2>
+<div id="lb" class="row"></div>
+<h2>Dzri TV</h2>
+<div id="dz" class="row"></div>
+<script>
+function url(a){return (a||'').replace(/^link:(window:)?/,'');}
+function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function load(f,cb){var x=new XMLHttpRequest();x.open('GET','data/'+f+'?t='+Date.now(),true);x.onload=function(){try{cb(JSON.parse(x.responseText));}catch(e){}};x.send();}
+function series(d){var h='';d.items.forEach(function(i){h+='<a class="card" href="'+esc(url(i.action))+'"><div class="poster" style="background-image:url(\''+esc(i.image)+'\')"></div><div class="info"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';});document.getElementById('series').innerHTML=h;}
+function matches(d,el){var h='';d.items.forEach(function(i,n){
+ if(!i.image){h+='<a class="card big" href="'+esc(url(i.action))+'"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></a>';if(el=='lb')document.getElementById('lbtime').textContent=i.titleFooter.replace('Все матчи · ','');return;}
+ var live=(i.titleFooter||'').indexOf('LIVE')>=0;
+ h+='<a class="card match'+(live?' live':'')+'" href="'+esc(url(i.action))+'"><img src="'+esc(i.image)+'"><div><div class="h">'+esc(i.titleHeader)+'</div><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';});
+ document.getElementById(el).innerHTML=h;}
+function dz(d){var h='';d.items.forEach(function(i){if(/dz\.html/.test(i.action))return;h+='<a class="card big red" href="'+esc(url(i.action))+'"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></a>';});document.getElementById('dz').innerHTML=h;}
+function all(){load('series.json',series);load('liveball.json',function(d){matches(d,'lb');});load('sport.json',dz);}
+function tick(){var d=new Date();document.getElementById('clock').textContent=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);}
+all();tick();setInterval(tick,10000);setInterval(function(){load('liveball.json',function(d){matches(d,'lb');});},300000);
+</script></body></html>
