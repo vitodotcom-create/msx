@@ -70,7 +70,22 @@ function lbDirect(ok,fail){var x=new XMLHttpRequest();x.open('GET','https://live
  }catch(e){fail();}};x.onerror=fail;x.ontimeout=fail;x.send();}
 function lbLoad(){lbDirect(function(d){matches(d,'lb');},function(){load('liveball.json',function(d){matches(d,'lb');});});}
 
-function all(){load('series.json',series);lbLoad();load('sport.json',dz);}
+
+function dzDirect(){var el=document.getElementById('dz');var x=new XMLHttpRequest();x.open('GET','https://dzritv.com/',true);x.timeout=12000;
+ function note(t){el.insertAdjacentHTML('beforeend','<div class="f" style="align-self:center;margin-left:10px">'+t+'</div>');}
+ x.onload=function(){try{if(x.status!=200)return note('Dzri TV: статус '+x.status);var doc=new DOMParser().parseFromString(x.responseText,'text/html');
+  var a=doc.querySelectorAll('a[href*="/match/"]'),seen={},h='',n=0;
+  for(var k=0;k<a.length&&n<60;k++){var u=new URL(a[k].getAttribute('href'),'https://dzritv.com/').href;if(seen[u])continue;seen[u]=1;
+   var m=u.match(/\/match\/([a-z0-9-]+?)-\d+\/?$/i);var slug=m?m[1]:'';var parts=slug.split('-');
+   var title=slug?(parts.length>1?parts.slice(0,Math.ceil(parts.length/2)).join(' ')+' — '+parts.slice(Math.ceil(parts.length/2)).join(' '):slug):'Матч';
+   title=title.replace(/\b\w/g,function(c){return c.toUpperCase();});
+   var txt=(a[k].textContent||'').replace(/\s+/g,' ').trim();var img=a[k].querySelector('img');
+   h+='<a class="card match" href="'+esc(u)+'">'+(img?'<img src="'+esc(new URL(img.getAttribute('src')||'','https://dzritv.com/').href)+'">':'')+'<div><div class="t">'+esc(title)+'</div><div class="f">'+esc(txt.slice(0,60))+'</div></div></a>';n++;}
+  if(n)el.insertAdjacentHTML('beforeend',h);else note('Dzri TV: матчи не найдены');
+ }catch(e){note('Dzri TV: ошибка чтения');}};
+ x.onerror=function(){note('Dzri TV не разрешил загрузку — откройте «Все матчи»');};x.ontimeout=function(){note('Dzri TV не ответил');};x.send();}
+
+function all(){load('series.json',series);lbLoad();load('sport.json',function(d){dz(d);dzDirect();});}
 function tick(){var d=new Date();document.getElementById('clock').textContent=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);}
 all();tick();route();setInterval(tick,10000);setInterval(lbLoad,120000);
 </script></body></html>

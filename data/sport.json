@@ -13,20 +13,6 @@
       "icon": "sports",
       "color": "msx-red",
       "action": "link:https://dzritv.com/"
-    },
-    {
-      "title": "Пеликанс — Уизардс",
-      "titleFooter": "NBA",
-      "icon": "sports-basketball",
-      "color": "msx-blue",
-      "action": "link:https://dzritv.com/match/pelicans-wizards-25689123"
-    },
-    {
-      "title": "Проверка Dzri TV",
-      "titleFooter": "нажмите и сфотографируйте",
-      "icon": "science",
-      "color": "msx-glass",
-      "action": "link:https://vitodotcom-create.github.io/msx/dz.html"
     }
   ]
 }
