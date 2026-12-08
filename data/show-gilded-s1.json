@@ -15,49 +15,58 @@
    "action": "back"
   },
   {
-   "title": "Серия 1",
-   "titleFooter": "24.01.2022",
-   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=0_seriya"
+   "title": "✓ Серия 1",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=0_seriya",
+   "color": "msx-gray"
   },
   {
-   "title": "Серия 2",
-   "titleFooter": "31.01.2022",
-   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=1_seriya"
+   "title": "✓ Серия 2",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=1_seriya",
+   "color": "msx-gray"
   },
   {
-   "title": "Серия 3",
-   "titleFooter": "07.02.2022",
-   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=2_seriya"
+   "title": "✓ Серия 3",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=2_seriya",
+   "color": "msx-gray"
   },
   {
-   "title": "Серия 4",
-   "titleFooter": "14.02.2022",
-   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=3_seriya"
+   "title": "✓ Серия 4",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=3_seriya",
+   "color": "msx-gray"
   },
   {
-   "title": "Серия 5",
-   "titleFooter": "21.02.2022",
-   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=4_seriya"
+   "title": "✓ Серия 5",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=4_seriya",
+   "color": "msx-gray"
   },
   {
-   "title": "Серия 6",
-   "titleFooter": "28.02.2022",
-   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=5_seriya"
+   "title": "✓ Серия 6",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=5_seriya",
+   "color": "msx-gray"
   },
   {
-   "title": "Серия 7",
-   "titleFooter": "07.03.2022",
-   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=6_seriya"
+   "title": "✓ Серия 7",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=6_seriya",
+   "color": "msx-gray"
   },
   {
-   "title": "Серия 8",
-   "titleFooter": "14.03.2022",
-   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=7_seriya"
+   "title": "✓ Серия 8",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=7_seriya",
+   "color": "msx-gray"
   },
   {
-   "title": "Серия 9",
-   "titleFooter": "21.03.2022",
-   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=8_seriya"
+   "title": "✓ Серия 9",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-31636-Pozolochennyj_vek_pszison.html#rewind=8_seriya",
+   "color": "msx-gray"
   },
   {
    "title": "Весь сезон",

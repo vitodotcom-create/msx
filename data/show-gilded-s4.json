@@ -15,9 +15,10 @@
    "action": "back"
   },
   {
-   "title": "Серия 1",
-   "titleFooter": "01.11.2026",
-   "action": "link:https://seasonvar.ru/serial-50214-Pozolochennyj_vek-4-season.html#rewind=0_seriya"
+   "title": "▶ Серия 1",
+   "titleFooter": "Следующая",
+   "action": "link:https://seasonvar.ru/serial-50214-Pozolochennyj_vek-4-season.html#rewind=0_seriya",
+   "color": "msx-green"
   },
   {
    "title": "Серия 2",

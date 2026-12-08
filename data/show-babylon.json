@@ -18,35 +18,40 @@
    "title": "1 сезон",
    "image": "https://cdn.svstat.net/oblojka/16826.jpg",
    "imageFiller": "cover",
-   "titleFooter": "8 серий",
+   "titleFooter": "✓ просмотрен",
+   "color": "msx-gray",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-babylon-s1.json"
   },
   {
    "title": "2 сезон",
    "image": "https://cdn.svstat.net/oblojka/17149.jpg",
    "imageFiller": "cover",
-   "titleFooter": "8 серий",
+   "titleFooter": "✓ просмотрен",
+   "color": "msx-gray",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-babylon-s2.json"
   },
   {
    "title": "3 сезон",
    "image": "https://cdn.svstat.net/oblojka/23803.jpg",
    "imageFiller": "cover",
-   "titleFooter": "12 серий",
+   "titleFooter": "✓ просмотрен",
+   "color": "msx-gray",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-babylon-s3.json"
   },
   {
    "title": "4 сезон",
    "image": "https://cdn.svstat.net/oblojka/33660.jpg",
    "imageFiller": "cover",
-   "titleFooter": "12 серий",
+   "titleFooter": "✓ просмотрен",
+   "color": "msx-gray",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-babylon-s4.json"
   },
   {
    "title": "5 сезон",
    "image": "https://cdn.svstat.net/oblojka/50124.jpg",
    "imageFiller": "cover",
-   "titleFooter": "8 серий",
+   "titleFooter": "✓ просмотрен",
+   "color": "msx-gray",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-babylon-s5.json"
   }
  ]

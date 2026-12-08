@@ -18,28 +18,31 @@
    "title": "1 сезон",
    "image": "https://cdn.svstat.net/oblojka/31636.jpg",
    "imageFiller": "cover",
-   "titleFooter": "9 серий",
+   "titleFooter": "✓ просмотрен",
+   "color": "msx-gray",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-gilded-s1.json"
   },
   {
    "title": "2 сезон",
    "image": "https://cdn.svstat.net/oblojka/37499.jpg",
    "imageFiller": "cover",
-   "titleFooter": "8 серий",
+   "titleFooter": "✓ просмотрен",
+   "color": "msx-gray",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-gilded-s2.json"
   },
   {
    "title": "3 сезон",
    "image": "https://cdn.svstat.net/oblojka/44168.jpg",
    "imageFiller": "cover",
-   "titleFooter": "8 серий",
+   "titleFooter": "✓ просмотрен",
+   "color": "msx-gray",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-gilded-s3.json"
   },
   {
    "title": "4 сезон",
    "image": "https://cdn.svstat.net/oblojka/50214.jpg",
    "imageFiller": "cover",
-   "titleFooter": "6 серий",
+   "titleFooter": "осталось 6 из 6",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-gilded-s4.json"
   }
  ]
