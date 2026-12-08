@@ -101,8 +101,8 @@ def main():
     manual = {s.get("myshows") for s in shows}
     for sid, (w, total, show, status) in watched.items():
         if status == "watching" and total > w and sid not in manual:
-            shows.append({"slug": f"ms{sid}", "title": show["title"], "footer": "", "query": show["title"],
-                          "match": "^" + re.escape(show["title"]) + r"( /| \(|$)", "myshows": sid,
+            shows.append({"slug": f"ms{sid}", "title": show["title"].strip(), "footer": "", "query": show["title"].strip(),
+                          "match": "^" + re.escape(show["title"].strip()) + r"( /| \(|$)", "myshows": sid,
                           "alt": show.get("titleOriginal"), "auto": True})
     for sh in shows:
         pr = myshows_progress(sh, watched)
