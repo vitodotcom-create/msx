@@ -3,7 +3,7 @@
 const REPO = "vitodotcom-create/msx";
 const JOBS = [
   { name: "liveball", wf: "liveball.yml", gap: 120 }, // LiveBall: не чаще раза в 2 минуты
-  { name: "shows", wf: "shows.yml", gap: 600 },       // сериалы и отметки MyShows: не чаще раза в 10 минут
+  { name: "shows", wf: "shows.yml", gap: 3600 },      // сериалы и отметки MyShows: не чаще раза в час
 ];
 
 export default {
