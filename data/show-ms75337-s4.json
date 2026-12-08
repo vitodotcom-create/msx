@@ -15,20 +15,22 @@
    "action": "back"
   },
   {
-   "title": "▶ Серия 1",
-   "titleFooter": "Следующая",
+   "title": "✓ Серия 1",
+   "titleFooter": "просмотрено",
    "action": "link:https://seasonvar.ru/serial-48047-Izvne-4-season.html#rewind=1_seriya_na_0_minute_1_sekunde",
+   "color": "msx-gray"
+  },
+  {
+   "title": "✓ Серия 2",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-48047-Izvne-4-season.html#rewind=2_seriya_na_0_minute_1_sekunde",
+   "color": "msx-gray"
+  },
+  {
+   "title": "▶ Серия 3",
+   "titleFooter": "Следующая",
+   "action": "link:https://seasonvar.ru/serial-48047-Izvne-4-season.html#rewind=3_seriya_na_0_minute_1_sekunde",
    "color": "msx-green"
-  },
-  {
-   "title": "Серия 2",
-   "titleFooter": "26.04.2026",
-   "action": "link:https://seasonvar.ru/serial-48047-Izvne-4-season.html#rewind=2_seriya_na_0_minute_1_sekunde"
-  },
-  {
-   "title": "Серия 3",
-   "titleFooter": "03.05.2026",
-   "action": "link:https://seasonvar.ru/serial-48047-Izvne-4-season.html#rewind=3_seriya_na_0_minute_1_sekunde"
   },
   {
    "title": "Серия 4",
