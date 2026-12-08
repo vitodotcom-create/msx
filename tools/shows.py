@@ -61,7 +61,8 @@ def rpc(method, params):
 def myshows_watched():
     """{id показа: сколько серий отмечено} из открытого профиля MyShows."""
     try:
-        return {s["show"]["id"]: (s["watchedEpisodes"], s["totalEpisodes"]) for s in rpc("profile.Shows", {"login": MYSHOWS_LOGIN}) or []}
+        return {s["show"]["id"]: (s["watchedEpisodes"], s["totalEpisodes"], s["show"], s["watchStatus"])
+                for s in rpc("profile.Shows", {"login": MYSHOWS_LOGIN}) or []}
     except Exception as e:
         print("myshows profile error", e); return {}
 
@@ -78,12 +79,16 @@ def myshows_progress(show, watched):
     order = sorted(set((e["seasonNumber"], e["episodeNumber"]) for e in eps
                    if not e.get("isSpecial") and (e.get("episodeNumber") or 0) > 0 and (e.get("seasonNumber") or 0) > 0
                    and (e.get("airDateUTC") or e.get("airDate") or "") <= now))
-    w, total = watched[sid]
+    w, total = watched[sid][:2]
     print(show["slug"], "myshows watched", w, "of", total, "episodes listed", len(eps), "aired", len(order))
     if not order:
         return None
     n = min(w, len(order))
-    return {"seen": set(order[:n]), "next": order[n] if n < len(order) else None, "left": max(total - w, len(order) - n)}
+    by_season = {}
+    for e in sorted(eps, key=lambda e: (e["seasonNumber"], e["episodeNumber"])):
+        if (e["seasonNumber"], e["episodeNumber"]) in order and not any(x["number"] == e["episodeNumber"] for x in by_season.get(e["seasonNumber"], [])):
+            by_season.setdefault(e["seasonNumber"], []).append({"number": e["episodeNumber"], "airdate": (e.get("airDate") or "")[:10] or "0000-00-00"})
+    return {"eps": by_season, "seen": set(order[:n]), "next": order[n] if n < len(order) else None, "left": max(total - w, len(order) - n)}
 
 def dump(name, data):
     with open(f"{OUT}/{name}", "w", encoding="utf-8") as f:
@@ -93,16 +98,30 @@ def main():
     shows = json.load(open("tools/shows.json", encoding="utf-8"))
     series_items = []
     watched = myshows_watched()
+    manual = {s.get("myshows") for s in shows}
+    for sid, (w, total, show, status) in watched.items():
+        if status == "watching" and total > w and sid not in manual:
+            shows.append({"slug": f"ms{sid}", "title": show["title"], "footer": "", "query": show["title"],
+                          "match": "^" + re.escape(show["title"]) + r"( /| \(|$)", "myshows": sid,
+                          "alt": show.get("titleOriginal"), "auto": True})
     for sh in shows:
         pr = myshows_progress(sh, watched)
+        if sh.get("auto") and not (pr and pr["next"]):
+            continue
         try:
             sv = seasons_sv(sh)
+            if not sv and sh.get("alt"):
+                sv = seasons_sv({"query": sh["alt"], "match": re.escape("/ " + sh["alt"])})
         except Exception as e:
             print(sh["slug"], "seasonvar error", e); sv = {}
+        if sh.get("auto") and not sv:
+            print(sh["slug"], sh["title"], "not found on seasonvar, skipped"); continue
         try:
             tm = episodes_tvmaze(sh)
         except Exception as e:
             print(sh["slug"], "tvmaze error", e); tm = {}
+        if not tm and pr:
+            tm = pr["eps"]
         last = max(sv) if sv else None
         poster = f"https://cdn.svstat.net/oblojka/{sv[last]['id']}.jpg" if last else None
         season_items = []
