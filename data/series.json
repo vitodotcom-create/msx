@@ -16,10 +16,31 @@
    "color": "msx-green"
   },
   {
+   "title": "Шершни",
+   "titleFooter": "Осталось 3 · след. 4×1",
+   "image": "https://cdn.svstat.net/oblojka/50132.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-yellowjackets.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Утраченный символ",
+   "titleFooter": "Осталось 10 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/29944.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-lostsymbol.json",
+   "color": "msx-green"
+  },
+  {
    "title": "Ученица Мессинга",
    "titleFooter": "Осталось 16 · след. 1×1",
    "image": "https://cdn.svstat.net/oblojka/24695.jpg",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-messing.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Мессия",
+   "titleFooter": "Осталось 10 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/24390.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-messiah.json",
    "color": "msx-green"
   },
   {
@@ -39,27 +60,6 @@
    "titleFooter": "Всё просмотрено · ждём новые",
    "image": "https://cdn.svstat.net/oblojka/50124.jpg",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-babylon.json",
-   "color": "msx-gray"
-  },
-  {
-   "title": "Шершни",
-   "titleFooter": "Всё просмотрено · ждём новые",
-   "image": "https://cdn.svstat.net/oblojka/50132.jpg",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-yellowjackets.json",
-   "color": "msx-gray"
-  },
-  {
-   "title": "Утраченный символ",
-   "titleFooter": "Всё просмотрено · ждём новые",
-   "image": "https://cdn.svstat.net/oblojka/29944.jpg",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-lostsymbol.json",
-   "color": "msx-gray"
-  },
-  {
-   "title": "Мессия",
-   "titleFooter": "Всё просмотрено · ждём новые",
-   "image": "https://cdn.svstat.net/oblojka/24390.jpg",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-messiah.json",
    "color": "msx-gray"
   }
  ]

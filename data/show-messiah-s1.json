@@ -15,9 +15,10 @@
    "action": "back"
   },
   {
-   "title": "Серия 1",
-   "titleFooter": "01.01.2020",
-   "action": "link:https://seasonvar.ru/serial-24390-Messiya_2020_psjgiet.html#rewind=0_seriya"
+   "title": "▶ Серия 1",
+   "titleFooter": "Следующая",
+   "action": "link:https://seasonvar.ru/serial-24390-Messiya_2020_psjgiet.html#rewind=0_seriya",
+   "color": "msx-green"
   },
   {
    "title": "Серия 2",

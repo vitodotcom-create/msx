@@ -15,9 +15,10 @@
    "action": "back"
   },
   {
-   "title": "Серия 1",
-   "titleFooter": "20.11.2026",
-   "action": "link:https://seasonvar.ru/serial-50132-SHershni-4-season.html#rewind=0_seriya"
+   "title": "▶ Серия 1",
+   "titleFooter": "Следующая",
+   "action": "link:https://seasonvar.ru/serial-50132-SHershni-4-season.html#rewind=0_seriya",
+   "color": "msx-green"
   },
   {
    "title": "Серия 2",

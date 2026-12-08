@@ -26,14 +26,16 @@
    "title": "2 сезон",
    "image": "https://cdn.svstat.net/oblojka/34670.jpg",
    "imageFiller": "cover",
-   "titleFooter": "осталось 9 из 9",
+   "titleFooter": "✓ просмотрен",
+   "color": "msx-gray",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-yellowjackets-s2.json"
   },
   {
    "title": "3 сезон",
    "image": "https://cdn.svstat.net/oblojka/42358.jpg",
    "imageFiller": "cover",
-   "titleFooter": "осталось 10 из 10",
+   "titleFooter": "✓ просмотрен",
+   "color": "msx-gray",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-yellowjackets-s3.json"
   },
   {

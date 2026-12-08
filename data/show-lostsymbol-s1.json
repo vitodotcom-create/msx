@@ -15,9 +15,10 @@
    "action": "back"
   },
   {
-   "title": "Серия 1",
-   "titleFooter": "16.09.2021",
-   "action": "link:https://seasonvar.ru/serial-29944-Utrachennyj_simvol_psiurxg.html#rewind=0_seriya"
+   "title": "▶ Серия 1",
+   "titleFooter": "Следующая",
+   "action": "link:https://seasonvar.ru/serial-29944-Utrachennyj_simvol_psiurxg.html#rewind=0_seriya",
+   "color": "msx-green"
   },
   {
    "title": "Серия 2",
