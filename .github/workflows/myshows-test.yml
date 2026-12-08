@@ -11,10 +11,10 @@ jobs:
       - env:
           LOGIN: ${{ inputs.login }}
         run: |
-          for m in profile.Get profile.Shows; do
+          for m in profile.Get profile.Shows profile.Episodes; do
             echo "== $m"
             jq -n --arg m "$m" --arg l "$LOGIN" '{jsonrpc:"2.0",method:$m,params:{login:$l},id:1}' \
               | curl -s -m 30 https://myshows.me/v2/rpc/ -H 'Content-Type: application/json' -d @- \
-              | jq -c '.error // (.result | if type=="array" then {count:length, first:(.[0:2])} else {keys:keys} end)' | head -c 1500
+              | head -c 1500
             echo
           done
