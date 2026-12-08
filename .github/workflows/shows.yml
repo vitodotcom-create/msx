@@ -1,7 +1,7 @@
 name: shows
 on:
   schedule:
-    - cron: "17 3 * * *"
+    - cron: "41 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
