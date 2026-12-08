@@ -1,10 +1,10 @@
 [
- {"slug":"babylon","title":"Вавилон-Берлин","footer":"5 сезон · с 7 серии","query":"Вавилон-Берлин","match":"Вавилон-Берлин","tvmaze":"Babylon Berlin"},
- {"slug":"gilded","title":"Позолоченный век","footer":"4 сезон · 6 новых серий","query":"Позолоченный век","match":"Позолоченный век","tvmaze":"The Gilded Age"},
- {"slug":"yellowjackets","title":"Шершни","footer":"4 сезон · 3 новые серии","query":"Шершни","match":"Yellowjackets","tvmaze":"Yellowjackets"},
- {"slug":"chestnut","title":"Каштановый человечек","footer":"2 сезон · 6 серий","query":"Каштановый человечек","match":"Chestnut Man","tvmaze":"The Chestnut Man"},
- {"slug":"lostsymbol","title":"Утраченный символ","footer":"10 серий","query":"Утраченный символ","match":"Lost Symbol","tvmaze":"Dan Brown's The Lost Symbol"},
- {"slug":"messing","title":"Ученица Мессинга","footer":"16 серий","query":"Ученица Мессинга","match":"^Ученица Мессинга$","tvmaze":null},
- {"slug":"messiah","title":"Мессия","footer":"10 серий","query":"Мессия","match":"^Мессия \\(2020\\)","tvmaze":"Messiah","tvmaze_year":"2020"},
- {"slug":"reshala","title":"Решала","footer":"13 сезон · 26 серий","query":"Решала","match":"^Решала \\(\\d+ сезон\\)$","tvmaze":null}
+ {"slug": "babylon", "title": "Вавилон-Берлин", "footer": "5 сезон · с 7 серии", "query": "Вавилон-Берлин", "match": "Вавилон-Берлин", "tvmaze": "Babylon Berlin", "myshows": 53108},
+ {"slug": "gilded", "title": "Позолоченный век", "footer": "4 сезон · 6 новых серий", "query": "Позолоченный век", "match": "Позолоченный век", "tvmaze": "The Gilded Age", "myshows": 71072},
+ {"slug": "yellowjackets", "title": "Шершни", "footer": "4 сезон · 3 новые серии", "query": "Шершни", "match": "Yellowjackets", "tvmaze": "Yellowjackets", "myshows": 72350},
+ {"slug": "chestnut", "title": "Каштановый человечек", "footer": "2 сезон · 6 серий", "query": "Каштановый человечек", "match": "Chestnut Man", "tvmaze": "The Chestnut Man"},
+ {"slug": "lostsymbol", "title": "Утраченный символ", "footer": "10 серий", "query": "Утраченный символ", "match": "Lost Symbol", "tvmaze": "Dan Brown's The Lost Symbol", "myshows": 72831},
+ {"slug": "messing", "title": "Ученица Мессинга", "footer": "16 серий", "query": "Ученица Мессинга", "match": "^Ученица Мессинга$", "tvmaze": null, "myshows": 65204},
+ {"slug": "messiah", "title": "Мессия", "footer": "10 серий", "query": "Мессия", "match": "^Мессия \\(2020\\)", "tvmaze": "Messiah", "tvmaze_year": "2020", "myshows": 64559},
+ {"slug": "reshala", "title": "Решала", "footer": "13 сезон · 26 серий", "query": "Решала", "match": "^Решала \\(\\d+ сезон\\)$", "tvmaze": null}
 ]

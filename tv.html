@@ -24,6 +24,10 @@ a.live{background:#5a1a20}
 a.live .f{color:#ff8a8f;font-weight:700}
 a.big{width:360px;padding:26px 22px;background:#1f3b78}
 a.big.red{background:#7a1f26}
+a.card.seen{opacity:.45;filter:grayscale(1)}
+a.card.next{background:#1f7a3a;border-color:#3ddc84}
+a.card.next .f{color:#c8ffd9;font-weight:700}
+a.card.next:focus,a.card.next:hover{border-color:#fff}
 </style></head><body>
 <div class="top"><h1>Мои <span>сериалы</span></h1><div id="clock"></div></div>
 <div id="series" class="row"></div>
@@ -38,16 +42,17 @@ function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&
 function load(f,cb){var x=new XMLHttpRequest();x.open('GET','data/'+f+'?t='+Date.now(),true);x.onload=function(){try{cb(JSON.parse(x.responseText));}catch(e){}};x.send();}
 
 function href(a){a=a||'';if(a=='back')return 'javascript:history.back()';if(a.indexOf('content:')==0)return '#v='+encodeURIComponent(a.slice(8));return url(a);}
+function mark(i){return i.color=='msx-gray'?' seen':i.color=='msx-green'?' next':'';}
 function tile(i){var img=i.image?'<div class="poster" style="height:'+(i.title.indexOf('Серия')==0?0:290)+'px;background-image:url(\''+esc(i.image)+'\')"></div>':'';
- return '<a class="card'+(i.image?'':' big')+'" href="'+esc(href(i.action))+'">'+img+'<div class="info"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';}
+ return '<a class="card'+(i.image?'':' big')+mark(i)+'" href="'+esc(href(i.action))+'">'+img+'<div class="info"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';}
 function route(){var m=location.hash.match(/^#v=(.+)$/);var main=document.querySelectorAll('h2,.row:not(#vi)');
  if(!m){document.getElementById('view').style.display='none';for(var k=0;k<main.length;k++)main[k].style.display='';return;}
  for(var k=0;k<main.length;k++)main[k].style.display='none';document.getElementById('view').style.display='';document.getElementById('vh').style.display='';
  var x=new XMLHttpRequest();x.open('GET',decodeURIComponent(m[1])+'?t='+Date.now(),true);x.onload=function(){var d=JSON.parse(x.responseText);
- document.getElementById('vh').textContent=d.headline||'';var h='';d.items.forEach(function(i){h+=tile(i);});document.getElementById('vi').innerHTML=h;window.scrollTo(0,0);};x.send();}
+ document.getElementById('vh').textContent=d.headline||'';var h='';d.items.forEach(function(i){h+=tile(i);});document.getElementById('vi').innerHTML=h;window.scrollTo(0,0);var nx=document.querySelector('#vi .next');if(nx&&nx.getBoundingClientRect().top>innerHeight-200)nx.scrollIntoView();};x.send();}
 window.onhashchange=route;
 
-function series(d){var h='';d.items.forEach(function(i){h+='<a class="card" href="'+esc(href(i.action))+'"><div class="poster" style="background-image:url(\''+esc(i.image)+'\')"></div><div class="info"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';});document.getElementById('series').innerHTML=h;}
+function series(d){var h='';d.items.forEach(function(i){h+='<a class="card'+mark(i)+'" href="'+esc(href(i.action))+'"><div class="poster" style="background-image:url(\''+esc(i.image)+'\')"></div><div class="info"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';});document.getElementById('series').innerHTML=h;}
 function matches(d,el){var h='';d.items.forEach(function(i,n){
  if(!i.image){h+='<a class="card big" href="'+esc(url(i.action))+'"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></a>';if(el=='lb')document.getElementById('lbtime').textContent=i.titleFooter.replace('Все матчи · ','');return;}
  var live=(i.titleFooter||'').indexOf('LIVE')>=0;
