@@ -77,7 +77,9 @@ var LBW='https://msx-liveball.vitodotcom.workers.dev/';
 function lbPoll(n){if(n<=0)return;setTimeout(function(){load('liveball.json',function(d){matches(d,'lb');});lbPoll(n-1);},20000);}
 function lbKick(){if(!LBW)return;var x=new XMLHttpRequest();x.open('GET',LBW+'?t='+Date.now(),true);x.timeout=15000;
  x.onload=function(){var s='';try{s=JSON.parse(x.responseText).status;}catch(e){}
-  if(s=='started'||s=='recent'){var el=document.getElementById('lbtime');if(el&&el.textContent.indexOf('обновляю')<0)el.textContent+=' · обновляю…';lbPoll(9);}};x.send();}
+  if(s=='started'||s=='recent'){var el=document.getElementById('lbtime');if(el&&el.textContent.indexOf('обновляю')<0)el.textContent+=' · обновляю…';lbPoll(9);}
+  var sh='';try{sh=JSON.parse(x.responseText).shows;}catch(e){}if(sh=='started'||sh=='recent')shPoll(12);};x.send();}
+function shPoll(n){if(n<=0)return;setTimeout(function(){if(!/^#v=/.test(location.hash))load('series.json',series);shPoll(n-1);},30000);}
 function lbLoad(){lbDirect(function(d){matches(d,'lb');},function(){load('liveball.json',function(d){matches(d,'lb');});});}
 
 
