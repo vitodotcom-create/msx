@@ -73,7 +73,7 @@ function lbDirect(ok,fail){var x=new XMLHttpRequest();x.open('GET','https://live
   up.sort(function(p,q){return p.ts-q.ts;});var n=new Date();
   ok({items:[{title:'LiveBall',titleFooter:'Все матчи · обновлено '+('0'+n.getHours()).slice(-2)+':'+('0'+n.getMinutes()).slice(-2)+' (прямо с сайта)',action:'link:https://liveball.sx/'}].concat(live,up).slice(0,61)});
  }catch(e){fail();}};x.onerror=fail;x.ontimeout=fail;x.send();}
-var LBW='';
+var LBW='https://msx-liveball.vitodotcom.workers.dev/';
 function lbPoll(n){if(n<=0)return;setTimeout(function(){load('liveball.json',function(d){matches(d,'lb');});lbPoll(n-1);},20000);}
 function lbKick(){if(!LBW)return;var x=new XMLHttpRequest();x.open('GET',LBW+'?t='+Date.now(),true);x.timeout=15000;
  x.onload=function(){var s='';try{s=JSON.parse(x.responseText).status;}catch(e){}
