@@ -73,6 +73,11 @@ function lbDirect(ok,fail){var x=new XMLHttpRequest();x.open('GET','https://live
   up.sort(function(p,q){return p.ts-q.ts;});var n=new Date();
   ok({items:[{title:'LiveBall',titleFooter:'Все матчи · обновлено '+('0'+n.getHours()).slice(-2)+':'+('0'+n.getMinutes()).slice(-2)+' (прямо с сайта)',action:'link:https://liveball.sx/'}].concat(live,up).slice(0,61)});
  }catch(e){fail();}};x.onerror=fail;x.ontimeout=fail;x.send();}
+var LBW='';
+function lbPoll(n){if(n<=0)return;setTimeout(function(){load('liveball.json',function(d){matches(d,'lb');});lbPoll(n-1);},20000);}
+function lbKick(){if(!LBW)return;var x=new XMLHttpRequest();x.open('GET',LBW+'?t='+Date.now(),true);x.timeout=15000;
+ x.onload=function(){var s='';try{s=JSON.parse(x.responseText).status;}catch(e){}
+  if(s=='started'||s=='recent'){var el=document.getElementById('lbtime');if(el&&el.textContent.indexOf('обновляю')<0)el.textContent+=' · обновляю…';lbPoll(9);}};x.send();}
 function lbLoad(){lbDirect(function(d){matches(d,'lb');},function(){load('liveball.json',function(d){matches(d,'lb');});});}
 
 
@@ -94,7 +99,7 @@ function dzDirect(i){i=i||0;var el=document.getElementById('dz');var x=new XMLHt
  }catch(e){note('Dzri TV: ошибка чтения');}};
  x.onerror=function(){note('Dzri TV не разрешил загрузку — откройте «Все матчи»');};x.ontimeout=function(){note('Dzri TV не ответил');};x.send();}
 
-function all(){load('series.json',series);lbLoad();load('sport.json',dz);}
+function all(){load('series.json',series);lbLoad();lbKick();load('sport.json',dz);}
 function tick(){var d=new Date();document.getElementById('clock').textContent=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);}
-all();tick();route();setInterval(tick,10000);setInterval(lbLoad,120000);
+all();tick();route();setInterval(tick,10000);setInterval(lbLoad,120000);setInterval(lbKick,300000);
 </script></body></html>
