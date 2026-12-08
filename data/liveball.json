@@ -9,154 +9,28 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:17",
+   "titleFooter": "Все матчи · обновлено 01:54",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Брэдфорд — Ноттингем Форест (U-21)",
-   "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "● LIVE 90′ · 4 : 2",
-   "image": "https://img.balllive.icu/football/leagues/46.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1652070"
-  },
-  {
-   "title": "Блэкберн Роверс — Норвич",
-   "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 75′ · 2 : 2",
-   "image": "https://cdn.lbs.pw/football/leagues/40.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1563312"
-  },
-  {
-   "title": "Суонси — Болтон",
-   "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 75′ · 0 : 1",
-   "image": "https://cdn.lbs.pw/football/leagues/40.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1563315"
-  },
-  {
-   "title": "Рексем — Чарльтон",
-   "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 75′ · 1 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/40.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1563318"
-  },
-  {
-   "title": "КПР — Вулверхэмптон",
-   "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 74′ · 0 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/40.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1563314"
-  },
-  {
-   "title": "Вест Бромвич — Кардифф",
-   "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 74′ · 1 : 1",
-   "image": "https://cdn.lbs.pw/football/leagues/40.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1563316"
-  },
-  {
-   "title": "Миллуолл — Шеффилд Юнайтед",
-   "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 73′ · 2 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/40.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1563313"
-  },
-  {
-   "title": "Астон Вилла — ПСЖ",
-   "titleHeader": "Лига Чемпионов",
-   "titleFooter": "● LIVE 61′ · 1 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/2.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1635618"
-  },
-  {
-   "title": "Барселона — Манчестер Сити",
-   "titleHeader": "Лига Чемпионов",
-   "titleFooter": "● LIVE 60′ · 1 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/2.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1635626"
-  },
-  {
-   "title": "Бавария — Славия Прага",
-   "titleHeader": "Лига Чемпионов",
-   "titleFooter": "● LIVE 59′ · 2 : 3",
-   "image": "https://cdn.lbs.pw/football/leagues/2.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1635633"
-  },
-  {
-   "title": "Манчестер Юнайтед — РБ Лейпциг",
-   "titleHeader": "Лига Чемпионов",
-   "titleFooter": "● LIVE 59′ · 1 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/2.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1635696"
-  },
-  {
-   "title": "Наполи — Брюгге",
-   "titleHeader": "Лига Чемпионов",
-   "titleFooter": "● LIVE 59′ · 1 : 1",
-   "image": "https://cdn.lbs.pw/football/leagues/2.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1635699"
-  },
-  {
-   "title": "Рома — Спортинг",
-   "titleHeader": "Лига Чемпионов",
-   "titleFooter": "● LIVE 57′ · 0 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/2.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1635615"
-  },
-  {
    "title": "АЕК Афины — Галатасарай",
    "titleHeader": "Лига Чемпионов",
-   "titleFooter": "● LIVE 55′ · 1 : 2",
+   "titleFooter": "● LIVE 90′ · 2 : 3",
    "image": "https://cdn.lbs.pw/football/leagues/2.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1635608"
   },
   {
-   "title": "Бирмингем Сити — Уотфорд",
-   "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 60′ · 2 : 1",
-   "image": "https://cdn.lbs.pw/football/leagues/40.png",
+   "title": "Рома — Спортинг",
+   "titleHeader": "Лига Чемпионов",
+   "titleFooter": "● LIVE 90′ · 0 : 0",
+   "image": "https://cdn.lbs.pw/football/leagues/2.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1563311"
-  },
-  {
-   "title": "Вест Хэм — Мидлсбро",
-   "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 60′ · 0 : 1",
-   "image": "https://cdn.lbs.pw/football/leagues/40.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1563317"
+   "action": "link:https://liveball.sx/match/1635615"
   },
   {
    "title": "Америка — Букараманга",
