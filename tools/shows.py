@@ -61,7 +61,7 @@ def rpc(method, params):
 def myshows_watched():
     """{id показа: сколько серий отмечено} из открытого профиля MyShows."""
     try:
-        return {s["show"]["id"]: s["watchedEpisodes"] for s in rpc("profile.Shows", {"login": MYSHOWS_LOGIN}) or []}
+        return {s["show"]["id"]: (s["watchedEpisodes"], s["totalEpisodes"]) for s in rpc("profile.Shows", {"login": MYSHOWS_LOGIN}) or []}
     except Exception as e:
         print("myshows profile error", e); return {}
 
@@ -75,11 +75,15 @@ def myshows_progress(show, watched):
     except Exception as e:
         print(show["slug"], "myshows episodes error", e); return None
     now = time.strftime("%Y-%m-%dT%H:%M:%S", time.gmtime())
-    order = sorted((e["seasonNumber"], e["episodeNumber"]) for e in eps
-                   if not e.get("isSpecial") and e.get("episodeNumber", 0) > 0 and e.get("seasonNumber", 0) > 0
-                   and (e.get("airDateUTC") or "9999") <= now)
-    n = min(watched[sid], len(order))
-    return {"seen": set(order[:n]), "next": order[n] if n < len(order) else None, "left": len(order) - n}
+    order = sorted(set((e["seasonNumber"], e["episodeNumber"]) for e in eps
+                   if not e.get("isSpecial") and (e.get("episodeNumber") or 0) > 0 and (e.get("seasonNumber") or 0) > 0
+                   and (e.get("airDateUTC") or e.get("airDate") or "") <= now))
+    w, total = watched[sid]
+    print(show["slug"], "myshows watched", w, "of", total, "episodes listed", len(eps), "aired", len(order))
+    if not order:
+        return None
+    n = min(w, len(order))
+    return {"seen": set(order[:n]), "next": order[n] if n < len(order) else None, "left": max(total - w, len(order) - n)}
 
 def dump(name, data):
     with open(f"{OUT}/{name}", "w", encoding="utf-8") as f:
