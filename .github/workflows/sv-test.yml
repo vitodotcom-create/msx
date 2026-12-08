@@ -1,7 +1,0 @@
-name: sv-test
-on: workflow_dispatch
-jobs:
-  test:
-    runs-on: ubuntu-latest
-    steps:
-      - run: curl -sS -D - -o /dev/null -A "Mozilla/5.0 (SMART-TV; Linux) Chrome/112" https://seasonvar.ru/serial-50124-Vavilon-Berlin-5-season.html
