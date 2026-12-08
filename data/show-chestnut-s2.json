@@ -15,9 +15,10 @@
    "action": "back"
   },
   {
-   "title": "Серия 1",
-   "titleFooter": "07.05.2026",
-   "action": "link:https://seasonvar.ru/serial-48907-Kashtanovyj_chelovechek-2-season.html#rewind=0_seriya"
+   "title": "▶ Серия 1",
+   "titleFooter": "Следующая",
+   "action": "link:https://seasonvar.ru/serial-48907-Kashtanovyj_chelovechek-2-season.html#rewind=0_seriya",
+   "color": "msx-green"
   },
   {
    "title": "Серия 2",

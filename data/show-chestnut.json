@@ -18,14 +18,15 @@
    "title": "1 сезон",
    "image": "https://cdn.svstat.net/oblojka/30273.jpg",
    "imageFiller": "cover",
-   "titleFooter": "6 серий",
+   "titleFooter": "✓ просмотрен",
+   "color": "msx-gray",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-chestnut-s1.json"
   },
   {
    "title": "2 сезон",
    "image": "https://cdn.svstat.net/oblojka/48907.jpg",
    "imageFiller": "cover",
-   "titleFooter": "6 серий",
+   "titleFooter": "осталось 6 из 6",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-chestnut-s2.json"
   }
  ]

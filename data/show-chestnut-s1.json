@@ -15,34 +15,40 @@
    "action": "back"
   },
   {
-   "title": "Серия 1",
-   "titleFooter": "29.09.2021",
-   "action": "link:https://seasonvar.ru/serial-30273-Kashtanovyj_chelovechek_psskdzh.html#rewind=0_seriya"
+   "title": "✓ Серия 1",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-30273-Kashtanovyj_chelovechek_psskdzh.html#rewind=0_seriya",
+   "color": "msx-gray"
   },
   {
-   "title": "Серия 2",
-   "titleFooter": "29.09.2021",
-   "action": "link:https://seasonvar.ru/serial-30273-Kashtanovyj_chelovechek_psskdzh.html#rewind=1_seriya"
+   "title": "✓ Серия 2",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-30273-Kashtanovyj_chelovechek_psskdzh.html#rewind=1_seriya",
+   "color": "msx-gray"
   },
   {
-   "title": "Серия 3",
-   "titleFooter": "29.09.2021",
-   "action": "link:https://seasonvar.ru/serial-30273-Kashtanovyj_chelovechek_psskdzh.html#rewind=2_seriya"
+   "title": "✓ Серия 3",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-30273-Kashtanovyj_chelovechek_psskdzh.html#rewind=2_seriya",
+   "color": "msx-gray"
   },
   {
-   "title": "Серия 4",
-   "titleFooter": "29.09.2021",
-   "action": "link:https://seasonvar.ru/serial-30273-Kashtanovyj_chelovechek_psskdzh.html#rewind=3_seriya"
+   "title": "✓ Серия 4",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-30273-Kashtanovyj_chelovechek_psskdzh.html#rewind=3_seriya",
+   "color": "msx-gray"
   },
   {
-   "title": "Серия 5",
-   "titleFooter": "29.09.2021",
-   "action": "link:https://seasonvar.ru/serial-30273-Kashtanovyj_chelovechek_psskdzh.html#rewind=4_seriya"
+   "title": "✓ Серия 5",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-30273-Kashtanovyj_chelovechek_psskdzh.html#rewind=4_seriya",
+   "color": "msx-gray"
   },
   {
-   "title": "Серия 6",
-   "titleFooter": "29.09.2021",
-   "action": "link:https://seasonvar.ru/serial-30273-Kashtanovyj_chelovechek_psskdzh.html#rewind=5_seriya"
+   "title": "✓ Серия 6",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-30273-Kashtanovyj_chelovechek_psskdzh.html#rewind=5_seriya",
+   "color": "msx-gray"
   },
   {
    "title": "Весь сезон",
