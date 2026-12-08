@@ -106,7 +106,9 @@ def main():
                           "alt": show.get("titleOriginal"), "auto": True})
     for sh in shows:
         pr = myshows_progress(sh, watched)
-        if sh.get("auto") and not (pr and pr["next"]):
+        if pr and not pr["next"]:
+            print(sh["slug"], "all watched, hidden"); continue
+        if sh.get("auto") and not pr:
             continue
         try:
             sv = seasons_sv(sh)
