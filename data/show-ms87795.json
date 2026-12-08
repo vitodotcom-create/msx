@@ -1,0 +1,33 @@
+{
+ "type": "list",
+ "headline": "Магазин для киллеров",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,4",
+  "color": "msx-glass"
+ },
+ "items": [
+  {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
+   "title": "1 сезон",
+   "image": "https://cdn.svstat.net/oblojka/39197.jpg",
+   "imageFiller": "cover",
+   "titleFooter": "✓ просмотрен",
+   "color": "msx-gray",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms87795-s1.json"
+  },
+  {
+   "title": "2 сезон",
+   "image": "https://cdn.svstat.net/oblojka/49404.jpg",
+   "imageFiller": "cover",
+   "titleFooter": "осталось 6 из 8",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms87795-s2.json"
+  }
+ ]
+}

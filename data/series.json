@@ -58,6 +58,132 @@
    "color": "msx-green"
   },
   {
+   "title": "Интервью с вампиром",
+   "titleFooter": "Осталось 15 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/41165.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms74266.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Магазин для киллеров",
+   "titleFooter": "Осталось 6 · след. 2×3",
+   "image": "https://cdn.svstat.net/oblojka/49404.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms87795.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Сто лет одиночества",
+   "titleFooter": "Осталось 8 · след. 2×1",
+   "image": "https://cdn.svstat.net/oblojka/49304.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms74859.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Цитадель",
+   "titleFooter": "Осталось 7 · след. 2×1",
+   "image": "https://cdn.svstat.net/oblojka/48896.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms74866.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Извне",
+   "titleFooter": "Осталось 10 · след. 4×1",
+   "image": "https://cdn.svstat.net/oblojka/48047.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms75337.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Дом дракона",
+   "titleFooter": "Осталось 16 · след. 2×1",
+   "image": "https://cdn.svstat.net/oblojka/48070.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms64915.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Невидимый — Похищение Маттео Мессины Денаро",
+   "titleFooter": "Осталось 4 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/47784.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms98456.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Укрытие",
+   "titleFooter": "Осталось 10 · след. 3×1",
+   "image": "https://cdn.svstat.net/oblojka/39952.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms73604.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Медленные лошади",
+   "titleFooter": "Осталось 17 · след. 4×2",
+   "image": "https://cdn.svstat.net/oblojka/50047.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms73977.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Паук-Нуар",
+   "titleFooter": "Осталось 8 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/44335.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms89037.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Бороуз",
+   "titleFooter": "Осталось 8 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/49053.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms91266.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Властелин колец: Кольца власти",
+   "titleFooter": "Осталось 8 · след. 3×1",
+   "image": "https://cdn.svstat.net/oblojka/49897.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms60904.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Этот город — наш\t",
+   "titleFooter": "Осталось 8 · след. 2×1",
+   "image": "https://cdn.svstat.net/oblojka/50995.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms93639.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Король Талсы",
+   "titleFooter": "Осталось 8 · след. 4×1",
+   "image": "https://cdn.svstat.net/oblojka/50241.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms76891.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Дети перемен",
+   "titleFooter": "Осталось 16 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/46526.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms90374.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Лихие",
+   "titleFooter": "Осталось 16 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/45675.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms90732.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Черный двор",
+   "titleFooter": "Осталось 10 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/49152.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms84772.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "ЮЗЗЗ",
+   "titleFooter": "Осталось 8 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/32986.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms78800.json",
+   "color": "msx-green"
+  },
+  {
    "title": "Вавилон-Берлин",
    "titleFooter": "Всё просмотрено · ждём новые",
    "image": "https://cdn.svstat.net/oblojka/50124.jpg",

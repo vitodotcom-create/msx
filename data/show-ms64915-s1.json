@@ -1,0 +1,84 @@
+{
+ "type": "list",
+ "headline": "Дом дракона · 1 сезон",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,2",
+  "color": "msx-blue"
+ },
+ "items": [
+  {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
+   "title": "✓ Серия 1",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-31288-Dom_drakona_psibclu.html#rewind=0_seriya",
+   "color": "msx-gray"
+  },
+  {
+   "title": "✓ Серия 2",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-31288-Dom_drakona_psibclu.html#rewind=1_seriya",
+   "color": "msx-gray"
+  },
+  {
+   "title": "✓ Серия 3",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-31288-Dom_drakona_psibclu.html#rewind=2_seriya",
+   "color": "msx-gray"
+  },
+  {
+   "title": "✓ Серия 4",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-31288-Dom_drakona_psibclu.html#rewind=3_seriya",
+   "color": "msx-gray"
+  },
+  {
+   "title": "✓ Серия 5",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-31288-Dom_drakona_psibclu.html#rewind=4_seriya",
+   "color": "msx-gray"
+  },
+  {
+   "title": "✓ Серия 6",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-31288-Dom_drakona_psibclu.html#rewind=5_seriya",
+   "color": "msx-gray"
+  },
+  {
+   "title": "✓ Серия 7",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-31288-Dom_drakona_psibclu.html#rewind=6_seriya",
+   "color": "msx-gray"
+  },
+  {
+   "title": "✓ Серия 8",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-31288-Dom_drakona_psibclu.html#rewind=7_seriya",
+   "color": "msx-gray"
+  },
+  {
+   "title": "✓ Серия 9",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-31288-Dom_drakona_psibclu.html#rewind=8_seriya",
+   "color": "msx-gray"
+  },
+  {
+   "title": "✓ Серия 10",
+   "titleFooter": "просмотрено",
+   "action": "link:https://seasonvar.ru/serial-31288-Dom_drakona_psibclu.html#rewind=9_seriya",
+   "color": "msx-gray"
+  },
+  {
+   "title": "Весь сезон",
+   "titleFooter": "страница на seasonvar",
+   "color": "msx-glass",
+   "action": "link:https://seasonvar.ru/serial-31288-Dom_drakona_psibclu.html"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "type": "list",
+ "headline": "Интервью с вампиром · 2 сезон",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,2",
+  "color": "msx-blue"
+ },
+ "items": [
+  {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
+   "title": "Серия 1",
+   "titleFooter": "12.05.2024",
+   "action": "link:https://seasonvar.ru/serial-37188-Interv_yu_s_vampirom_psocgmt-2-season.html#rewind=0_seriya"
+  },
+  {
+   "title": "Серия 2",
+   "titleFooter": "19.05.2024",
+   "action": "link:https://seasonvar.ru/serial-37188-Interv_yu_s_vampirom_psocgmt-2-season.html#rewind=1_seriya"
+  },
+  {
+   "title": "Серия 3",
+   "titleFooter": "26.05.2024",
+   "action": "link:https://seasonvar.ru/serial-37188-Interv_yu_s_vampirom_psocgmt-2-season.html#rewind=2_seriya"
+  },
+  {
+   "title": "Серия 4",
+   "titleFooter": "02.06.2024",
+   "action": "link:https://seasonvar.ru/serial-37188-Interv_yu_s_vampirom_psocgmt-2-season.html#rewind=3_seriya"
+  },
+  {
+   "title": "Серия 5",
+   "titleFooter": "09.06.2024",
+   "action": "link:https://seasonvar.ru/serial-37188-Interv_yu_s_vampirom_psocgmt-2-season.html#rewind=4_seriya"
+  },
+  {
+   "title": "Серия 6",
+   "titleFooter": "16.06.2024",
+   "action": "link:https://seasonvar.ru/serial-37188-Interv_yu_s_vampirom_psocgmt-2-season.html#rewind=5_seriya"
+  },
+  {
+   "title": "Серия 7",
+   "titleFooter": "23.06.2024",
+   "action": "link:https://seasonvar.ru/serial-37188-Interv_yu_s_vampirom_psocgmt-2-season.html#rewind=6_seriya"
+  },
+  {
+   "title": "Серия 8",
+   "titleFooter": "30.06.2024",
+   "action": "link:https://seasonvar.ru/serial-37188-Interv_yu_s_vampirom_psocgmt-2-season.html#rewind=7_seriya"
+  },
+  {
+   "title": "Весь сезон",
+   "titleFooter": "страница на seasonvar",
+   "color": "msx-glass",
+   "action": "link:https://seasonvar.ru/serial-37188-Interv_yu_s_vampirom_psocgmt-2-season.html"
+  }
+ ]
+}

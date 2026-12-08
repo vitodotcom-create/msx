@@ -1,0 +1,63 @@
+{
+ "type": "list",
+ "headline": "Медленные лошади",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,4",
+  "color": "msx-glass"
+ },
+ "items": [
+  {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
+   "title": "1 сезон",
+   "image": "https://cdn.svstat.net/oblojka/32427.jpg",
+   "imageFiller": "cover",
+   "titleFooter": "✓ просмотрен",
+   "color": "msx-gray",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms73977-s1.json"
+  },
+  {
+   "title": "2 сезон",
+   "image": "https://cdn.svstat.net/oblojka/34164.jpg",
+   "imageFiller": "cover",
+   "titleFooter": "✓ просмотрен",
+   "color": "msx-gray",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms73977-s2.json"
+  },
+  {
+   "title": "3 сезон",
+   "image": "https://cdn.svstat.net/oblojka/34992.jpg",
+   "imageFiller": "cover",
+   "titleFooter": "✓ просмотрен",
+   "color": "msx-gray",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms73977-s3.json"
+  },
+  {
+   "title": "4 сезон",
+   "image": "https://cdn.svstat.net/oblojka/39116.jpg",
+   "imageFiller": "cover",
+   "titleFooter": "осталось 5 из 6",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms73977-s4.json"
+  },
+  {
+   "title": "5 сезон",
+   "image": "https://cdn.svstat.net/oblojka/42066.jpg",
+   "imageFiller": "cover",
+   "titleFooter": "осталось 6 из 6",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms73977-s5.json"
+  },
+  {
+   "title": "6 сезон",
+   "image": "https://cdn.svstat.net/oblojka/50047.jpg",
+   "imageFiller": "cover",
+   "titleFooter": "осталось 6 из 6",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms73977-s6.json"
+  }
+ ]
+}

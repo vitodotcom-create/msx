@@ -18,8 +18,8 @@
    "title": "1 сезон",
    "image": "https://cdn.svstat.net/oblojka/24695.jpg",
    "imageFiller": "cover",
-   "titleFooter": "открыть на seasonvar",
-   "action": "link:https://seasonvar.ru/serial-24695-Uchenitca_Messinga_psdotcp.html"
+   "titleFooter": "осталось 16 из 16",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-messing-s1.json"
   }
  ]
 }

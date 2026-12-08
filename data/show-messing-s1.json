@@ -1,0 +1,105 @@
+{
+ "type": "list",
+ "headline": "Ученица Мессинга · 1 сезон",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,2",
+  "color": "msx-blue"
+ },
+ "items": [
+  {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
+   "title": "▶ Серия 1",
+   "titleFooter": "Следующая",
+   "action": "link:https://seasonvar.ru/serial-24695-Uchenitca_Messinga_psdotcp.html#rewind=0_seriya",
+   "color": "msx-green"
+  },
+  {
+   "title": "Серия 2",
+   "titleFooter": "20.01.2020",
+   "action": "link:https://seasonvar.ru/serial-24695-Uchenitca_Messinga_psdotcp.html#rewind=1_seriya"
+  },
+  {
+   "title": "Серия 3",
+   "titleFooter": "21.01.2020",
+   "action": "link:https://seasonvar.ru/serial-24695-Uchenitca_Messinga_psdotcp.html#rewind=2_seriya"
+  },
+  {
+   "title": "Серия 4",
+   "titleFooter": "21.01.2020",
+   "action": "link:https://seasonvar.ru/serial-24695-Uchenitca_Messinga_psdotcp.html#rewind=3_seriya"
+  },
+  {
+   "title": "Серия 5",
+   "titleFooter": "22.01.2020",
+   "action": "link:https://seasonvar.ru/serial-24695-Uchenitca_Messinga_psdotcp.html#rewind=4_seriya"
+  },
+  {
+   "title": "Серия 6",
+   "titleFooter": "22.01.2020",
+   "action": "link:https://seasonvar.ru/serial-24695-Uchenitca_Messinga_psdotcp.html#rewind=5_seriya"
+  },
+  {
+   "title": "Серия 7",
+   "titleFooter": "23.01.2020",
+   "action": "link:https://seasonvar.ru/serial-24695-Uchenitca_Messinga_psdotcp.html#rewind=6_seriya"
+  },
+  {
+   "title": "Серия 8",
+   "titleFooter": "23.01.2020",
+   "action": "link:https://seasonvar.ru/serial-24695-Uchenitca_Messinga_psdotcp.html#rewind=7_seriya"
+  },
+  {
+   "title": "Серия 9",
+   "titleFooter": "27.01.2020",
+   "action": "link:https://seasonvar.ru/serial-24695-Uchenitca_Messinga_psdotcp.html#rewind=8_seriya"
+  },
+  {
+   "title": "Серия 10",
+   "titleFooter": "27.01.2020",
+   "action": "link:https://seasonvar.ru/serial-24695-Uchenitca_Messinga_psdotcp.html#rewind=9_seriya"
+  },
+  {
+   "title": "Серия 11",
+   "titleFooter": "28.01.2020",
+   "action": "link:https://seasonvar.ru/serial-24695-Uchenitca_Messinga_psdotcp.html#rewind=10_seriya"
+  },
+  {
+   "title": "Серия 12",
+   "titleFooter": "28.01.2020",
+   "action": "link:https://seasonvar.ru/serial-24695-Uchenitca_Messinga_psdotcp.html#rewind=11_seriya"
+  },
+  {
+   "title": "Серия 13",
+   "titleFooter": "29.01.2020",
+   "action": "link:https://seasonvar.ru/serial-24695-Uchenitca_Messinga_psdotcp.html#rewind=12_seriya"
+  },
+  {
+   "title": "Серия 14",
+   "titleFooter": "29.01.2020",
+   "action": "link:https://seasonvar.ru/serial-24695-Uchenitca_Messinga_psdotcp.html#rewind=13_seriya"
+  },
+  {
+   "title": "Серия 15",
+   "titleFooter": "30.01.2020",
+   "action": "link:https://seasonvar.ru/serial-24695-Uchenitca_Messinga_psdotcp.html#rewind=14_seriya"
+  },
+  {
+   "title": "Серия 16",
+   "titleFooter": "30.01.2020",
+   "action": "link:https://seasonvar.ru/serial-24695-Uchenitca_Messinga_psdotcp.html#rewind=15_seriya"
+  },
+  {
+   "title": "Весь сезон",
+   "titleFooter": "страница на seasonvar",
+   "color": "msx-glass",
+   "action": "link:https://seasonvar.ru/serial-24695-Uchenitca_Messinga_psdotcp.html"
+  }
+ ]
+}

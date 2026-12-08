@@ -1,0 +1,45 @@
+{
+ "type": "list",
+ "headline": "Невидимый — Похищение Маттео Мессины Денаро · 1 сезон",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,2",
+  "color": "msx-blue"
+ },
+ "items": [
+  {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
+   "title": "▶ Серия 1",
+   "titleFooter": "Следующая",
+   "action": "link:https://seasonvar.ru/serial-47784-Nevidimyj__Pohishenie_Matteo_Messiny_Denaro.html#rewind=0_seriya",
+   "color": "msx-green"
+  },
+  {
+   "title": "Серия 2",
+   "titleFooter": "03.02.2026",
+   "action": "link:https://seasonvar.ru/serial-47784-Nevidimyj__Pohishenie_Matteo_Messiny_Denaro.html#rewind=1_seriya"
+  },
+  {
+   "title": "Серия 3",
+   "titleFooter": "04.02.2026",
+   "action": "link:https://seasonvar.ru/serial-47784-Nevidimyj__Pohishenie_Matteo_Messiny_Denaro.html#rewind=2_seriya"
+  },
+  {
+   "title": "Серия 4",
+   "titleFooter": "04.02.2026",
+   "action": "link:https://seasonvar.ru/serial-47784-Nevidimyj__Pohishenie_Matteo_Messiny_Denaro.html#rewind=3_seriya"
+  },
+  {
+   "title": "Весь сезон",
+   "titleFooter": "страница на seasonvar",
+   "color": "msx-glass",
+   "action": "link:https://seasonvar.ru/serial-47784-Nevidimyj__Pohishenie_Matteo_Messiny_Denaro.html"
+  }
+ ]
+}

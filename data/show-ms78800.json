@@ -1,0 +1,25 @@
+{
+ "type": "list",
+ "headline": "ЮЗЗЗ",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,4",
+  "color": "msx-glass"
+ },
+ "items": [
+  {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
+   "title": "1 сезон",
+   "image": "https://cdn.svstat.net/oblojka/32986.jpg",
+   "imageFiller": "cover",
+   "titleFooter": "осталось 8 из 8",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms78800-s1.json"
+  }
+ ]
+}
