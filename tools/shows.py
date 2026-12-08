@@ -135,7 +135,7 @@ def main():
                 ep_items = []
                 for e in eps:
                     it = {"title": f"Серия {e['number']}", "titleFooter": e["airdate"][8:10] + "." + e["airdate"][5:7] + "." + e["airdate"][:4],
-                          "action": f"link:{s['url']}#rewind={e['number'] - 1}_seriya"}
+                          "action": f"link:{s['url']}#rewind={e['number']}_seriya_na_0_minute_1_sekunde"}
                     if pr and (n, e["number"]) in pr["seen"]:
                         it.update(title=f"✓ Серия {e['number']}", titleFooter="просмотрено", color="msx-gray")
                     elif pr and pr["next"] == (n, e["number"]):
