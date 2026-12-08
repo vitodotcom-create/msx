@@ -9,370 +9,163 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 10:51",
+   "titleFooter": "Все матчи · обновлено 23:14",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "AEK Athens U19 — Галатасарай (U-19)",
-   "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "08.12 · 15:00",
-   "image": "https://img.balllive.icu/football/leagues/14.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1637397"
-  },
-  {
-   "title": "Барселона (U-19) — Манчестер Сити (U-19)",
-   "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "08.12 · 15:00",
-   "image": "https://img.balllive.icu/football/leagues/14.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1637400"
-  },
-  {
-   "title": "Викинг (U-19) — Фейеноорд (U-19)",
-   "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "08.12 · 15:00",
-   "image": "https://img.balllive.icu/football/leagues/14.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1637404"
-  },
-  {
-   "title": "Вильярреал (U-19) — Sabah U19",
-   "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "08.12 · 15:00",
-   "image": "https://img.balllive.icu/football/leagues/14.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1637405"
-  },
-  {
-   "title": "Атлетик (жен) — Алавес (жен)",
-   "titleHeader": "Лига Ф",
-   "titleFooter": "08.12 · 15:00",
-   "image": "https://cdn.lbs.pw/football/leagues/142.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1573656"
-  },
-  {
-   "title": "Беневенто — Падова",
-   "titleHeader": "Серия В",
-   "titleFooter": "08.12 · 15:30",
-   "image": "https://cdn.lbs.pw/football/leagues/136.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1601645"
-  },
-  {
-   "title": "Лас-Планас (жен) — Валенсия (жен)",
-   "titleHeader": "Лига Ф",
-   "titleFooter": "08.12 · 16:00",
-   "image": "https://cdn.lbs.pw/football/leagues/142.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1573658"
-  },
-  {
-   "title": "Рома (U-19) — Спортинг (U-19)",
-   "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "08.12 · 17:00",
-   "image": "https://img.balllive.icu/football/leagues/14.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1637398"
-  },
-  {
-   "title": "Наполи (U-19) — Брюгге (U-19)",
-   "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "08.12 · 17:00",
-   "image": "https://img.balllive.icu/football/leagues/14.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1637403"
-  },
-  {
-   "title": "Каррарезе — Пиза",
-   "titleHeader": "Серия В",
-   "titleFooter": "08.12 · 18:00",
-   "image": "https://cdn.lbs.pw/football/leagues/136.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1601646"
-  },
-  {
-   "title": "Виченца — Мантова",
-   "titleHeader": "Серия В",
-   "titleFooter": "08.12 · 18:00",
-   "image": "https://cdn.lbs.pw/football/leagues/136.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1601649"
-  },
-  {
-   "title": "Астон Вилла (U-19) — ПСЖ (U-19)",
-   "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "08.12 · 18:00",
-   "image": "https://img.balllive.icu/football/leagues/14.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1637399"
-  },
-  {
-   "title": "Манчестер Юнайтед (U-19) — РБ Лейпциг (U-19)",
-   "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "08.12 · 18:00",
-   "image": "https://img.balllive.icu/football/leagues/14.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1637402"
-  },
-  {
-   "title": "Амаранте — АВС",
-   "titleHeader": "Сегунда лига",
-   "titleFooter": "08.12 · 18:00",
-   "image": "https://cdn.lbs.pw/football/leagues/95.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1576548"
-  },
-  {
-   "title": "Бавария (U-19) — Славия Прага (U-19)",
-   "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "08.12 · 19:00",
-   "image": "https://img.balllive.icu/football/leagues/14.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1637401"
-  },
-  {
-   "title": "Атлетико Мадрид (жен) — Коста-Адехе Тенерифе (жен)",
-   "titleHeader": "Лига Ф",
-   "titleFooter": "08.12 · 19:00",
-   "image": "https://cdn.lbs.pw/football/leagues/142.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1573657"
-  },
-  {
-   "title": "Аль-Гарафа — Аль-Наср",
-   "titleHeader": "Лига чемпионов Азии",
-   "titleFooter": "08.12 · 20:00",
-   "image": "https://cdn.lbs.pw/football/leagues/17.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1630005"
-  },
-  {
-   "title": "Аль-Хуссейн — Аль-Сиб",
-   "titleHeader": "Кубок АФК",
-   "titleFooter": "08.12 · 20:00",
-   "image": "https://cdn.lbs.pw/football/leagues/18.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1630427"
-  },
-  {
-   "title": "Аль-Шорта — East Bengal",
-   "titleHeader": "Кубок АФК",
-   "titleFooter": "08.12 · 20:00",
-   "image": "https://cdn.lbs.pw/football/leagues/18.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1630428"
-  },
-  {
-   "title": "Асколи — Юве Стабия",
-   "titleHeader": "Серия В",
-   "titleFooter": "08.12 · 20:15",
-   "image": "https://cdn.lbs.pw/football/leagues/136.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1601644"
-  },
-  {
-   "title": "АЗ (U-19) — Рейнджерс (U-19)",
-   "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "08.12 · 21:00",
-   "image": "https://img.balllive.icu/football/leagues/14.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1649074"
-  },
-  {
-   "title": "Барселона (жен) — Эспаньол (жен)",
-   "titleHeader": "Лига Ф",
-   "titleFooter": "08.12 · 21:00",
-   "image": "https://cdn.lbs.pw/football/leagues/142.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1573659"
-  },
-  {
-   "title": "Неа Саламина — Кармиотисса",
-   "titleHeader": "Первый дивизион",
-   "titleFooter": "08.12 · 21:00",
-   "image": "https://cdn.lbs.pw/football/leagues/318.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1603630"
-  },
-  {
    "title": "Викинг — Фейеноорд",
    "titleHeader": "Лига Чемпионов",
-   "titleFooter": "08.12 · 21:45",
+   "titleFooter": "● LIVE 72′ · 2 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/2.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1635744"
   },
   {
    "title": "Вильярреал — Сабах",
    "titleHeader": "Лига Чемпионов",
-   "titleFooter": "08.12 · 21:45",
+   "titleFooter": "● LIVE 70′ · 2 : 2",
    "image": "https://cdn.lbs.pw/football/leagues/2.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1635749"
   },
   {
    "title": "Реал Мадрид (жен) — Мадрид (жен)",
    "titleHeader": "Лига Ф",
-   "titleFooter": "08.12 · 22:00",
+   "titleFooter": "● LIVE 52′ · 3 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/142.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1573662"
   },
   {
    "title": "Аль-Ахли Джидда — Шабаб Аль-Ахли",
    "titleHeader": "Лига чемпионов Азии",
-   "titleFooter": "08.12 · 22:15",
+   "titleFooter": "● LIVE Перерыв · 1 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/17.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1630006"
   },
   {
    "title": "Сампдория — Модена",
    "titleHeader": "Серия В",
-   "titleFooter": "08.12 · 22:30",
+   "titleFooter": "● LIVE 41′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/136.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1601651"
-  },
-  {
-   "title": "Аккрингтон Стэнли — Транмир Роверс",
-   "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "08.12 · 23:00",
-   "image": "https://img.balllive.icu/football/leagues/46.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1652068"
   },
   {
    "title": "Кембридж Юнайтед — Эксетер Сити",
    "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "08.12 · 23:00",
+   "titleFooter": "● LIVE 14′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1652071"
   },
   {
    "title": "Честерфилд — Олдем Атлетик",
    "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "08.12 · 23:00",
+   "titleFooter": "● LIVE 14′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1652072"
   },
   {
    "title": "Хаддерсфилд — Newcastle United U21",
    "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "08.12 · 23:00",
+   "titleFooter": "● LIVE 14′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1652074"
-  },
-  {
-   "title": "Милтон Кинс Донс — Chelsea U21",
-   "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "08.12 · 23:00",
-   "image": "https://img.balllive.icu/football/leagues/46.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1652076"
   },
   {
    "title": "Оксфорд Юнайтед — Brentford U21",
    "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "08.12 · 23:00",
+   "titleFooter": "● LIVE 14′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1652078"
   },
   {
    "title": "Стивенидж — Джиллингем",
    "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "08.12 · 23:00",
+   "titleFooter": "● LIVE 14′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1652080"
   },
   {
    "title": "Стокпорт Каунти — Порт Вейл",
    "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "08.12 · 23:00",
+   "titleFooter": "● LIVE 14′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1652081"
   },
   {
    "title": "Уиган Атлетик — Донкастер Роверс",
    "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "08.12 · 23:00",
+   "titleFooter": "● LIVE 14′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1652082"
   },
   {
-   "title": "Everton U21 — Nordsjælland U21",
-   "titleHeader": "Международный кубок Премьер-лиги",
-   "titleFooter": "08.12 · 23:00",
-   "image": "https://cdn.lbs.pw/football/leagues/1039.png",
+   "title": "Аккрингтон Стэнли — Транмир Роверс",
+   "titleHeader": "Трофей футбольной лиги",
+   "titleFooter": "● LIVE 13′ · 0 : 1",
+   "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1623293"
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1652068"
+  },
+  {
+   "title": "Милтон Кинс Донс — Chelsea U21",
+   "titleHeader": "Трофей футбольной лиги",
+   "titleFooter": "● LIVE 13′ · 1 : 0",
+   "image": "https://img.balllive.icu/football/leagues/46.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1652076"
   },
   {
    "title": "Fulham U21 — Brondby U21",
    "titleHeader": "Международный кубок Премьер-лиги",
-   "titleFooter": "08.12 · 23:00",
+   "titleFooter": "● LIVE 14′ · 1 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/1039.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1623294"
   },
   {
    "title": "Southampton U21 — Valencia U21",
    "titleHeader": "Международный кубок Премьер-лиги",
-   "titleFooter": "08.12 · 23:00",
+   "titleFooter": "● LIVE 14′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/1039.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1623295"
+  },
+  {
+   "title": "Everton U21 — Nordsjælland U21",
+   "titleHeader": "Международный кубок Премьер-лиги",
+   "titleFooter": "● LIVE 13′ · 1 : 0",
+   "image": "https://cdn.lbs.pw/football/leagues/1039.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1623293"
   },
   {
    "title": "Брэдфорд — Ноттингем Форест (U-21)",
