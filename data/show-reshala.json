@@ -16,94 +16,24 @@
   },
   {
    "title": "1 сезон",
-   "image": "https://cdn.svstat.net/oblojka/16580.jpg",
+   "image": "https://cdn.svstat.net/oblojka/19862.jpg",
    "imageFiller": "cover",
-   "titleFooter": "открыть на seasonvar",
-   "action": "link:https://seasonvar.ru/serial-16580-Reshala_psyjoec.html"
+   "titleFooter": "осталось 6 из 6",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-reshala-s1.json"
   },
   {
    "title": "2 сезон",
-   "image": "https://cdn.svstat.net/oblojka/17278.jpg",
+   "image": "https://cdn.svstat.net/oblojka/23006.jpg",
    "imageFiller": "cover",
-   "titleFooter": "открыть на seasonvar",
-   "action": "link:https://seasonvar.ru/serial-17278-Reshala_psbzlrq-2-season.html"
+   "titleFooter": "осталось 11 из 11",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-reshala-s2.json"
   },
   {
    "title": "3 сезон",
-   "image": "https://cdn.svstat.net/oblojka/19125.jpg",
+   "image": "https://cdn.svstat.net/oblojka/29769.jpg",
    "imageFiller": "cover",
-   "titleFooter": "открыть на seasonvar",
-   "action": "link:https://seasonvar.ru/serial-19125-Reshala_psrvysg-3-season.html"
-  },
-  {
-   "title": "4 сезон",
-   "image": "https://cdn.svstat.net/oblojka/22146.jpg",
-   "imageFiller": "cover",
-   "titleFooter": "открыть на seasonvar",
-   "action": "link:https://seasonvar.ru/serial-22146-Reshala_pszunbw-4-season.html"
-  },
-  {
-   "title": "5 сезон",
-   "image": "https://cdn.svstat.net/oblojka/23191.jpg",
-   "imageFiller": "cover",
-   "titleFooter": "открыть на seasonvar",
-   "action": "link:https://seasonvar.ru/serial-23191-Reshala_psktosa-5-season.html"
-  },
-  {
-   "title": "6 сезон",
-   "image": "https://cdn.svstat.net/oblojka/23798.jpg",
-   "imageFiller": "cover",
-   "titleFooter": "открыть на seasonvar",
-   "action": "link:https://seasonvar.ru/serial-23798-Reshala_psszhmb-6-season.html"
-  },
-  {
-   "title": "7 сезон",
-   "image": "https://cdn.svstat.net/oblojka/24979.jpg",
-   "imageFiller": "cover",
-   "titleFooter": "открыть на seasonvar",
-   "action": "link:https://seasonvar.ru/serial-24979-Reshala_psfukwj-7-season.html"
-  },
-  {
-   "title": "8 сезон",
-   "image": "https://cdn.svstat.net/oblojka/27198.jpg",
-   "imageFiller": "cover",
-   "titleFooter": "открыть на seasonvar",
-   "action": "link:https://seasonvar.ru/serial-27198-Reshala_psvyeok-8-season.html"
-  },
-  {
-   "title": "9 сезон",
-   "image": "https://cdn.svstat.net/oblojka/31130.jpg",
-   "imageFiller": "cover",
-   "titleFooter": "открыть на seasonvar",
-   "action": "link:https://seasonvar.ru/serial-31130-Reshala_psmvfpu-9-season.html"
-  },
-  {
-   "title": "10 сезон",
-   "image": "https://cdn.svstat.net/oblojka/32606.jpg",
-   "imageFiller": "cover",
-   "titleFooter": "открыть на seasonvar",
-   "action": "link:https://seasonvar.ru/serial-32606-Reshala_pstpigw-10-season.html"
-  },
-  {
-   "title": "11 сезон",
-   "image": "https://cdn.svstat.net/oblojka/39025.jpg",
-   "imageFiller": "cover",
-   "titleFooter": "открыть на seasonvar",
-   "action": "link:https://seasonvar.ru/serial-39025-Reshala_psabdqx-11-season.html"
-  },
-  {
-   "title": "12 сезон",
-   "image": "https://cdn.svstat.net/oblojka/39030.jpg",
-   "imageFiller": "cover",
-   "titleFooter": "открыть на seasonvar",
-   "action": "link:https://seasonvar.ru/serial-39030-Reshala_pslvxbf-12-season.html"
-  },
-  {
-   "title": "13 сезон",
-   "image": "https://cdn.svstat.net/oblojka/39042.jpg",
-   "imageFiller": "cover",
-   "titleFooter": "открыть на seasonvar",
-   "action": "link:https://seasonvar.ru/serial-39042-Reshala_psgqmli-13-season.html"
+   "titleFooter": "осталось 9 из 9",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-reshala-s3.json"
   }
  ]
 }

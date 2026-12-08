@@ -1,0 +1,79 @@
+{
+ "type": "list",
+ "headline": "Решала · 2 сезон",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,2",
+  "color": "msx-blue"
+ },
+ "items": [
+  {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
+   "title": "Серия 1",
+   "titleFooter": "12.09.2019",
+   "action": "link:https://seasonvar.ru/serial-23006-Gospodin_posrednik_psxnrmg-000002-sezon.html#rewind=0_seriya"
+  },
+  {
+   "title": "Серия 2",
+   "titleFooter": "19.09.2019",
+   "action": "link:https://seasonvar.ru/serial-23006-Gospodin_posrednik_psxnrmg-000002-sezon.html#rewind=1_seriya"
+  },
+  {
+   "title": "Серия 3",
+   "titleFooter": "26.09.2019",
+   "action": "link:https://seasonvar.ru/serial-23006-Gospodin_posrednik_psxnrmg-000002-sezon.html#rewind=2_seriya"
+  },
+  {
+   "title": "Серия 4",
+   "titleFooter": "03.10.2019",
+   "action": "link:https://seasonvar.ru/serial-23006-Gospodin_posrednik_psxnrmg-000002-sezon.html#rewind=3_seriya"
+  },
+  {
+   "title": "Серия 5",
+   "titleFooter": "10.10.2019",
+   "action": "link:https://seasonvar.ru/serial-23006-Gospodin_posrednik_psxnrmg-000002-sezon.html#rewind=4_seriya"
+  },
+  {
+   "title": "Серия 6",
+   "titleFooter": "17.10.2019",
+   "action": "link:https://seasonvar.ru/serial-23006-Gospodin_posrednik_psxnrmg-000002-sezon.html#rewind=5_seriya"
+  },
+  {
+   "title": "Серия 7",
+   "titleFooter": "24.10.2019",
+   "action": "link:https://seasonvar.ru/serial-23006-Gospodin_posrednik_psxnrmg-000002-sezon.html#rewind=6_seriya"
+  },
+  {
+   "title": "Серия 8",
+   "titleFooter": "31.10.2019",
+   "action": "link:https://seasonvar.ru/serial-23006-Gospodin_posrednik_psxnrmg-000002-sezon.html#rewind=7_seriya"
+  },
+  {
+   "title": "Серия 9",
+   "titleFooter": "07.11.2019",
+   "action": "link:https://seasonvar.ru/serial-23006-Gospodin_posrednik_psxnrmg-000002-sezon.html#rewind=8_seriya"
+  },
+  {
+   "title": "Серия 10",
+   "titleFooter": "14.11.2019",
+   "action": "link:https://seasonvar.ru/serial-23006-Gospodin_posrednik_psxnrmg-000002-sezon.html#rewind=9_seriya"
+  },
+  {
+   "title": "Серия 11",
+   "titleFooter": "21.11.2019",
+   "action": "link:https://seasonvar.ru/serial-23006-Gospodin_posrednik_psxnrmg-000002-sezon.html#rewind=10_seriya"
+  },
+  {
+   "title": "Весь сезон",
+   "titleFooter": "страница на seasonvar",
+   "color": "msx-glass",
+   "action": "link:https://seasonvar.ru/serial-23006-Gospodin_posrednik_psxnrmg-000002-sezon.html"
+  }
+ ]
+}

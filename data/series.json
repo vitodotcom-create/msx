@@ -44,16 +44,17 @@
    "color": "msx-green"
   },
   {
+   "title": "Решала",
+   "titleFooter": "Осталось 26 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/29769.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-reshala.json",
+   "color": "msx-green"
+  },
+  {
    "title": "Каштановый человечек",
    "titleFooter": "2 сезон · 6 серий",
    "image": "https://cdn.svstat.net/oblojka/48907.jpg",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-chestnut.json"
-  },
-  {
-   "title": "Решала",
-   "titleFooter": "13 сезон · 26 серий",
-   "image": "https://cdn.svstat.net/oblojka/39042.jpg",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-reshala.json"
   },
   {
    "title": "Вавилон-Берлин",
