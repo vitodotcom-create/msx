@@ -6,5 +6,5 @@
  {"slug": "lostsymbol", "title": "Утраченный символ", "footer": "10 серий", "query": "Утраченный символ", "match": "Lost Symbol", "tvmaze": "Dan Brown's The Lost Symbol", "myshows": 72831},
  {"slug": "messing", "title": "Ученица Мессинга", "footer": "16 серий", "query": "Ученица Мессинга", "match": "^Ученица Мессинга$", "tvmaze": null, "myshows": 65204},
  {"slug": "messiah", "title": "Мессия", "footer": "10 серий", "query": "Мессия", "match": "^Мессия \\(2020\\)", "tvmaze": "Messiah", "tvmaze_year": "2020", "myshows": 64559},
- {"slug": "reshala", "title": "Решала", "footer": "13 сезон · 26 серий", "query": "Решала", "match": "^Решала \\(\\d+ сезон\\)$", "tvmaze": null}
+ {"slug": "reshala", "title": "Решала", "footer": "3 сезона · 26 серий", "query": "Mr Inbetween", "match": "Mr Inbetween", "tvmaze": "Mr Inbetween", "myshows": 58298}
 ]
