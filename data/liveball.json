@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:55",
+   "titleFooter": "Все матчи · обновлено 20:59",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -24,18 +24,9 @@
    "action": "link:https://liveball.sx/match/1637411"
   },
   {
-   "title": "ПСВ (U-19) — Атлетико Мадрид (U-19)",
-   "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "● LIVE 90′ · 2 : 4",
-   "image": "https://img.balllive.icu/football/leagues/14.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1637412"
-  },
-  {
    "title": "ПАОК (U-19) — Хоффенхайм (U-19)",
    "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "● LIVE 68′ · 1 : 0",
+   "titleFooter": "● LIVE 73′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/14.png",
    "imageFiller": "smart",
    "color": "msx-red",
