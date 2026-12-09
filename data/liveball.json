@@ -9,69 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:09",
+   "titleFooter": "Все матчи · обновлено 21:56",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "ПАОК (U-19) — Хоффенхайм (U-19)",
-   "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "● LIVE 83′ · 3 : 0",
-   "image": "https://img.balllive.icu/football/leagues/14.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1649080"
-  },
-  {
-   "title": "Бенфика (U-19) — Динамо Загреб (U-19)",
-   "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "● LIVE 51′ · 2 : 1",
-   "image": "https://img.balllive.icu/football/leagues/14.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1648779"
-  },
-  {
-   "title": "Maccabi Tel Aviv U19 — Sheriff U19",
-   "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "● LIVE 51′ · 1 : 0",
-   "image": "https://img.balllive.icu/football/leagues/14.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1649079"
-  },
-  {
-   "title": "Аль-Вахда — Насаф",
-   "titleHeader": "Кубок АФК",
-   "titleFooter": "● LIVE 52′ · 2 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/18.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1630434"
-  },
-  {
-   "title": "Эр-Райян — Аль-Таавун",
-   "titleHeader": "Кубок АФК",
-   "titleFooter": "● LIVE 51′ · 0 : 2",
-   "image": "https://cdn.lbs.pw/football/leagues/18.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1630433"
-  },
-  {
-   "title": "Аль-Нахда — Аль-Файсали",
-   "titleHeader": "Кубок АФК",
-   "titleFooter": "● LIVE 50′ · 1 : 2",
-   "image": "https://cdn.lbs.pw/football/leagues/18.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1630432"
-  },
-  {
    "title": "Аль-Халидия — Аль-Кувейт",
    "titleHeader": "Кубок АФК",
-   "titleFooter": "● LIVE Перерыв · 0 : 0",
+   "titleFooter": "● LIVE 90′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/18.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +26,7 @@
   {
    "title": "Палмейрас — Толука",
    "titleHeader": "Межконтинентальный кубок ФИФА",
-   "titleFooter": "● LIVE 9′ · 0 : 0",
+   "titleFooter": "● LIVE Перерыв · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/1168.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +35,7 @@
   {
    "title": "Stabæk U19 — ХИК (U-19)",
    "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "● LIVE 8′ · 0 : 2",
+   "titleFooter": "● LIVE Перерыв · 1 : 2",
    "image": "https://img.balllive.icu/football/leagues/14.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +44,7 @@
   {
    "title": "Депортиво (жен) — Реал Сосьедад (жен)",
    "titleHeader": "Лига Ф",
-   "titleFooter": "● LIVE 9′ · 0 : 0",
+   "titleFooter": "● LIVE Перерыв · 2 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/142.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,7 +53,7 @@
   {
    "title": "АЕЛ — Эносис",
    "titleHeader": "Кубок Кипра",
-   "titleFooter": "● LIVE 6′ · 1 : 0",
+   "titleFooter": "● LIVE Перерыв · 2 : 1",
    "image": "https://img.balllive.icu/football/leagues/321.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -116,19 +62,19 @@
   {
    "title": "Реал Бетис — Кальчо Комо",
    "titleHeader": "Лига Чемпионов",
-   "titleFooter": "09.12 · 21:45",
+   "titleFooter": "● LIVE 11′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/2.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1635637"
   },
   {
    "title": "Слован — Шахтер",
    "titleHeader": "Лига Чемпионов",
-   "titleFooter": "09.12 · 21:45",
+   "titleFooter": "● LIVE 11′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/2.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1635732"
   },
   {
