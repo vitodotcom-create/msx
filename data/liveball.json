@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:01",
+   "titleFooter": "Все матчи · обновлено 22:31",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Палмейрас — Толука",
    "titleHeader": "Межконтинентальный кубок ФИФА",
-   "titleFooter": "● LIVE Перерыв · 1 : 1",
+   "titleFooter": "● LIVE 72′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/1168.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Stabæk U19 — ХИК (U-19)",
    "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "● LIVE Перерыв · 1 : 2",
+   "titleFooter": "● LIVE 72′ · 2 : 2",
    "image": "https://img.balllive.icu/football/leagues/14.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Депортиво (жен) — Реал Сосьедад (жен)",
    "titleHeader": "Лига Ф",
-   "titleFooter": "● LIVE Перерыв · 2 : 0",
+   "titleFooter": "● LIVE 72′ · 2 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/142.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,46 +44,46 @@
   {
    "title": "АЕЛ — Эносис",
    "titleHeader": "Кубок Кипра",
-   "titleFooter": "● LIVE Перерыв · 2 : 1",
+   "titleFooter": "● LIVE 69′ · 2 : 1",
    "image": "https://img.balllive.icu/football/leagues/321.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1650180"
   },
   {
-   "title": "Слован — Шахтер",
-   "titleHeader": "Лига Чемпионов",
-   "titleFooter": "● LIVE 16′ · 0 : 1",
-   "image": "https://cdn.lbs.pw/football/leagues/2.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1635732"
-  },
-  {
    "title": "Реал Бетис — Кальчо Комо",
    "titleHeader": "Лига Чемпионов",
-   "titleFooter": "● LIVE 15′ · 0 : 0",
+   "titleFooter": "● LIVE 45′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/2.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1635637"
   },
   {
+   "title": "Слован — Шахтер",
+   "titleHeader": "Лига Чемпионов",
+   "titleFooter": "● LIVE 45′ · 0 : 1",
+   "image": "https://cdn.lbs.pw/football/leagues/2.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1635732"
+  },
+  {
    "title": "Верона — Авеллино",
    "titleHeader": "Серия В",
-   "titleFooter": "09.12 · 22:00",
+   "titleFooter": "● LIVE 29′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/136.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1601652"
   },
   {
    "title": "Эйбар (жен) — ДУКС Логроньо (жен)",
    "titleHeader": "Лига Ф",
-   "titleFooter": "09.12 · 22:00",
+   "titleFooter": "● LIVE 31′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/142.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1573661"
   },
   {
