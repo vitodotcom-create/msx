@@ -9,69 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:31",
+   "titleFooter": "Все матчи · обновлено 23:51",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Палмейрас — Толука",
-   "titleHeader": "Межконтинентальный кубок ФИФА",
-   "titleFooter": "● LIVE 72′ · 1 : 1",
-   "image": "https://img.balllive.icu/football/leagues/1168.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1653412"
-  },
-  {
-   "title": "Stabæk U19 — ХИК (U-19)",
-   "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "● LIVE 72′ · 2 : 2",
-   "image": "https://img.balllive.icu/football/leagues/14.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1649081"
-  },
-  {
-   "title": "Депортиво (жен) — Реал Сосьедад (жен)",
-   "titleHeader": "Лига Ф",
-   "titleFooter": "● LIVE 72′ · 2 : 1",
-   "image": "https://cdn.lbs.pw/football/leagues/142.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1573660"
-  },
-  {
-   "title": "АЕЛ — Эносис",
-   "titleHeader": "Кубок Кипра",
-   "titleFooter": "● LIVE 69′ · 2 : 1",
-   "image": "https://img.balllive.icu/football/leagues/321.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1650180"
-  },
-  {
-   "title": "Реал Бетис — Кальчо Комо",
-   "titleHeader": "Лига Чемпионов",
-   "titleFooter": "● LIVE 45′ · 0 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/2.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1635637"
-  },
-  {
-   "title": "Слован — Шахтер",
-   "titleHeader": "Лига Чемпионов",
-   "titleFooter": "● LIVE 45′ · 0 : 1",
-   "image": "https://cdn.lbs.pw/football/leagues/2.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1635732"
-  },
-  {
    "title": "Верона — Авеллино",
    "titleHeader": "Серия В",
-   "titleFooter": "● LIVE 29′ · 0 : 0",
+   "titleFooter": "● LIVE 90′ · 1 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/136.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +26,7 @@
   {
    "title": "Эйбар (жен) — ДУКС Логроньо (жен)",
    "titleHeader": "Лига Ф",
-   "titleFooter": "● LIVE 31′ · 0 : 0",
+   "titleFooter": "● LIVE 90′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/142.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,109 +35,109 @@
   {
    "title": "Райо Вальекано — Атлетик",
    "titleHeader": "Ла Лига",
-   "titleFooter": "09.12 · 23:00",
+   "titleFooter": "● LIVE 55′ · 0 : 2",
    "image": "https://cdn.lbs.pw/football/leagues/140.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1570410"
   },
   {
    "title": "Ареццо — Чезена",
    "titleHeader": "Серия В",
-   "titleFooter": "09.12 · 23:00",
+   "titleFooter": "● LIVE Перерыв · 1 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/136.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1601643"
   },
   {
    "title": "Катандзаро — Виртус Энтелла",
    "titleHeader": "Серия В",
-   "titleFooter": "09.12 · 23:00",
+   "titleFooter": "● LIVE Перерыв · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/136.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1601647"
   },
   {
    "title": "Эмполи — Зюйдтироль",
    "titleHeader": "Серия В",
-   "titleFooter": "09.12 · 23:00",
+   "titleFooter": "● LIVE Перерыв · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/136.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1601648"
   },
   {
    "title": "Палермо — Кремонезе",
    "titleHeader": "Серия В",
-   "titleFooter": "09.12 · 23:00",
+   "titleFooter": "● LIVE Перерыв · 1 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/136.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1601650"
   },
   {
    "title": "Плимут Аргайл — Питерборо Юнайтед",
    "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "09.12 · 23:00",
+   "titleFooter": "● LIVE Перерыв · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1652079"
   },
   {
    "title": "Севилья (жен) — Гранада (жен)",
    "titleHeader": "Лига Ф",
-   "titleFooter": "09.12 · 23:00",
+   "titleFooter": "● LIVE Перерыв · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/142.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1573663"
   },
   {
    "title": "West Ham United U21 — Genk U21",
    "titleHeader": "Международный кубок Премьер-лиги",
-   "titleFooter": "09.12 · 23:00",
+   "titleFooter": "● LIVE 35′ · 2 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/1039.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1623297"
   },
   {
    "title": "St Patrick's U19 — Flora U19",
    "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "09.12 · 23:30",
+   "titleFooter": "● LIVE 20′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/14.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1649082"
   },
   {
    "title": "Дерби Каунти — Бристоль Сити",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "09.12 · 23:45",
+   "titleFooter": "● LIVE 6′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/40.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1563319"
   },
   {
    "title": "Линкольн Сити — Сток Сити",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "09.12 · 23:45",
+   "titleFooter": "● LIVE 6′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/40.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1563320"
   },
   {
    "title": "Престон — Портсмут",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "09.12 · 23:45",
+   "titleFooter": "● LIVE 6′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/40.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1563321"
   },
   {
