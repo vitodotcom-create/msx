@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:59",
+   "titleFooter": "Все матчи · обновлено 22:01",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -51,22 +51,22 @@
    "action": "link:https://liveball.sx/match/1650180"
   },
   {
-   "title": "Реал Бетис — Кальчо Комо",
-   "titleHeader": "Лига Чемпионов",
-   "titleFooter": "● LIVE 13′ · 0 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/2.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1635637"
-  },
-  {
    "title": "Слован — Шахтер",
    "titleHeader": "Лига Чемпионов",
-   "titleFooter": "● LIVE 13′ · 0 : 1",
+   "titleFooter": "● LIVE 16′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/2.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1635732"
+  },
+  {
+   "title": "Реал Бетис — Кальчо Комо",
+   "titleHeader": "Лига Чемпионов",
+   "titleFooter": "● LIVE 15′ · 0 : 0",
+   "image": "https://cdn.lbs.pw/football/leagues/2.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1635637"
   },
   {
    "title": "Верона — Авеллино",
