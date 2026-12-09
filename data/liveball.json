@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:02",
+   "titleFooter": "Все матчи · обновлено 21:09",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "ПАОК (U-19) — Хоффенхайм (U-19)",
    "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "● LIVE 76′ · 3 : 0",
+   "titleFooter": "● LIVE 83′ · 3 : 0",
    "image": "https://img.balllive.icu/football/leagues/14.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Бенфика (U-19) — Динамо Загреб (U-19)",
    "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "● LIVE Перерыв · 1 : 1",
+   "titleFooter": "● LIVE 51′ · 2 : 1",
    "image": "https://img.balllive.icu/football/leagues/14.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,11 +35,38 @@
   {
    "title": "Maccabi Tel Aviv U19 — Sheriff U19",
    "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "● LIVE Перерыв · 1 : 0",
+   "titleFooter": "● LIVE 51′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/14.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1649079"
+  },
+  {
+   "title": "Аль-Вахда — Насаф",
+   "titleHeader": "Кубок АФК",
+   "titleFooter": "● LIVE 52′ · 2 : 0",
+   "image": "https://cdn.lbs.pw/football/leagues/18.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1630434"
+  },
+  {
+   "title": "Эр-Райян — Аль-Таавун",
+   "titleHeader": "Кубок АФК",
+   "titleFooter": "● LIVE 51′ · 0 : 2",
+   "image": "https://cdn.lbs.pw/football/leagues/18.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1630433"
+  },
+  {
+   "title": "Аль-Нахда — Аль-Файсали",
+   "titleHeader": "Кубок АФК",
+   "titleFooter": "● LIVE 50′ · 1 : 2",
+   "image": "https://cdn.lbs.pw/football/leagues/18.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1630432"
   },
   {
    "title": "Аль-Халидия — Аль-Кувейт",
@@ -51,36 +78,9 @@
    "action": "link:https://liveball.sx/match/1630431"
   },
   {
-   "title": "Аль-Нахда — Аль-Файсали",
-   "titleHeader": "Кубок АФК",
-   "titleFooter": "● LIVE Перерыв · 1 : 2",
-   "image": "https://cdn.lbs.pw/football/leagues/18.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1630432"
-  },
-  {
-   "title": "Эр-Райян — Аль-Таавун",
-   "titleHeader": "Кубок АФК",
-   "titleFooter": "● LIVE Перерыв · 0 : 2",
-   "image": "https://cdn.lbs.pw/football/leagues/18.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1630433"
-  },
-  {
-   "title": "Аль-Вахда — Насаф",
-   "titleHeader": "Кубок АФК",
-   "titleFooter": "● LIVE Перерыв · 1 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/18.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1630434"
-  },
-  {
    "title": "Палмейрас — Толука",
    "titleHeader": "Межконтинентальный кубок ФИФА",
-   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "titleFooter": "● LIVE 9′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/1168.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +89,7 @@
   {
    "title": "Stabæk U19 — ХИК (U-19)",
    "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "titleFooter": "● LIVE 8′ · 0 : 2",
    "image": "https://img.balllive.icu/football/leagues/14.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +98,7 @@
   {
    "title": "Депортиво (жен) — Реал Сосьедад (жен)",
    "titleHeader": "Лига Ф",
-   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "titleFooter": "● LIVE 9′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/142.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,10 +107,10 @@
   {
    "title": "АЕЛ — Эносис",
    "titleHeader": "Кубок Кипра",
-   "titleFooter": "09.12 · 21:00",
+   "titleFooter": "● LIVE 6′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/321.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1650180"
   },
   {
