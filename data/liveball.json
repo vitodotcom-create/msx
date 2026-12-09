@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:51",
+   "titleFooter": "Все матчи · обновлено 23:54",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -35,7 +35,7 @@
   {
    "title": "Райо Вальекано — Атлетик",
    "titleHeader": "Ла Лига",
-   "titleFooter": "● LIVE 55′ · 0 : 2",
+   "titleFooter": "● LIVE 58′ · 0 : 2",
    "image": "https://cdn.lbs.pw/football/leagues/140.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +98,7 @@
   {
    "title": "West Ham United U21 — Genk U21",
    "titleHeader": "Международный кубок Премьер-лиги",
-   "titleFooter": "● LIVE 35′ · 2 : 0",
+   "titleFooter": "● LIVE 38′ · 2 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/1039.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,7 +107,7 @@
   {
    "title": "St Patrick's U19 — Flora U19",
    "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "● LIVE 20′ · 0 : 0",
+   "titleFooter": "● LIVE 23′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/14.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -116,7 +116,7 @@
   {
    "title": "Дерби Каунти — Бристоль Сити",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 6′ · 0 : 0",
+   "titleFooter": "● LIVE 9′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -125,7 +125,7 @@
   {
    "title": "Линкольн Сити — Сток Сити",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 6′ · 0 : 0",
+   "titleFooter": "● LIVE 9′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -134,7 +134,7 @@
   {
    "title": "Престон — Портсмут",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 6′ · 0 : 0",
+   "titleFooter": "● LIVE 9′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
