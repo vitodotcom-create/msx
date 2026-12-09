@@ -9,46 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:54",
+   "titleFooter": "Все матчи · обновлено 08:09",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "АЕК Афины — Галатасарай",
-   "titleHeader": "Лига Чемпионов",
-   "titleFooter": "● LIVE 90′ · 2 : 3",
-   "image": "https://cdn.lbs.pw/football/leagues/2.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1635608"
-  },
-  {
-   "title": "Рома — Спортинг",
-   "titleHeader": "Лига Чемпионов",
-   "titleFooter": "● LIVE 90′ · 0 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/2.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1635615"
-  },
-  {
-   "title": "Америка — Букараманга",
-   "titleHeader": "Примера А",
-   "titleFooter": "09.12 · 05:15",
-   "image": "https://media.api-sports.io/football/leagues/239.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1653977"
-  },
-  {
-   "title": "Мильонариос — Депортиво Кали",
-   "titleHeader": "Примера А",
-   "titleFooter": "09.12 · 05:15",
-   "image": "https://media.api-sports.io/football/leagues/239.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1653978"
   }
  ]
 }
