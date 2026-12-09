@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:56",
+   "titleFooter": "Все матчи · обновлено 21:59",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Аль-Халидия — Аль-Кувейт",
-   "titleHeader": "Кубок АФК",
-   "titleFooter": "● LIVE 90′ · 0 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/18.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1630431"
   },
   {
    "title": "Палмейрас — Толука",
@@ -62,7 +53,7 @@
   {
    "title": "Реал Бетис — Кальчо Комо",
    "titleHeader": "Лига Чемпионов",
-   "titleFooter": "● LIVE 11′ · 0 : 0",
+   "titleFooter": "● LIVE 13′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/2.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +62,7 @@
   {
    "title": "Слован — Шахтер",
    "titleHeader": "Лига Чемпионов",
-   "titleFooter": "● LIVE 11′ · 0 : 1",
+   "titleFooter": "● LIVE 13′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/2.png",
    "imageFiller": "smart",
    "color": "msx-red",
