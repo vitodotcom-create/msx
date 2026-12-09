@@ -9,24 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:59",
+   "titleFooter": "Все матчи · обновлено 21:02",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Ливерпуль (U-19) — Порту (U-19)",
-   "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "● LIVE 90′ · 2 : 3",
-   "image": "https://img.balllive.icu/football/leagues/14.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1637411"
-  },
-  {
    "title": "ПАОК (U-19) — Хоффенхайм (U-19)",
    "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "● LIVE 73′ · 1 : 0",
+   "titleFooter": "● LIVE 76′ · 3 : 0",
    "image": "https://img.balllive.icu/football/leagues/14.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,28 +80,28 @@
   {
    "title": "Палмейрас — Толука",
    "titleHeader": "Межконтинентальный кубок ФИФА",
-   "titleFooter": "09.12 · 21:00",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/1168.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1653412"
   },
   {
    "title": "Stabæk U19 — ХИК (U-19)",
    "titleHeader": "Юношеская лига УЕФА",
-   "titleFooter": "09.12 · 21:00",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/14.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1649081"
   },
   {
    "title": "Депортиво (жен) — Реал Сосьедад (жен)",
    "titleHeader": "Лига Ф",
-   "titleFooter": "09.12 · 21:00",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/142.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1573660"
   },
   {
