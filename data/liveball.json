@@ -9,33 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 19:46",
+   "titleFooter": "Все матчи · обновлено 20:40",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Навбахор — Локомотив Ташкент",
-   "titleHeader": "Кубок Узбекистана",
-   "titleFooter": "● LIVE Пенальти · 0 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/802.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1651876"
-  },
-  {
-   "title": "Аль-Фейсали — Аль-Халидж",
-   "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE Перерыв · 2 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/307.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1603101"
-  },
-  {
    "title": "Франция (U-17) — Италия (U-17)",
    "titleHeader": "Чемпионат мира (U-17)",
-   "titleFooter": "● LIVE 45′ · 0 : 1",
+   "titleFooter": "● LIVE 83′ · 0 : 3",
    "image": "https://cdn.lbs.pw/football/leagues/587.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +26,7 @@
   {
    "title": "Кайрат — Университатя Крайова",
    "titleHeader": "Лига конференций",
-   "titleFooter": "● LIVE 15′ · 0 : 2",
+   "titleFooter": "● LIVE 53′ · 0 : 2",
    "image": "https://cdn.lbs.pw/football/leagues/848.png",
    "imageFiller": "smart",
    "color": "msx-red",
