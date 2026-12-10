@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:43",
+   "titleFooter": "Все матчи · обновлено 23:09",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Аль-Дирия — Аль-Фейха",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 55′ · 1 : 1",
+   "titleFooter": "● LIVE 81′ · 1 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,61 +26,43 @@
   {
    "title": "Андерлехт — Хоффенхайм",
    "titleHeader": "Лига Европы",
-   "titleFooter": "● LIVE Перерыв · 0 : 3",
+   "titleFooter": "● LIVE 68′ · 0 : 4",
    "image": "https://cdn.lbs.pw/football/leagues/3.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1636214"
   },
   {
-   "title": "Арарат-Армения — НЕК",
-   "titleHeader": "Лига Европы",
-   "titleFooter": "● LIVE Перерыв · 2 : 1",
-   "image": "https://cdn.lbs.pw/football/leagues/3.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1636216"
-  },
-  {
-   "title": "АЗ — Штурм",
-   "titleHeader": "Лига Европы",
-   "titleFooter": "● LIVE Перерыв · 0 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/3.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1636221"
-  },
-  {
    "title": "Целе — Олимпиакос",
    "titleHeader": "Лига Европы",
-   "titleFooter": "● LIVE Перерыв · 1 : 0",
+   "titleFooter": "● LIVE 68′ · 1 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/3.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1636240"
   },
   {
-   "title": "Хапоэль Беэр-Шева — Ювентус",
+   "title": "АЗ — Штурм",
    "titleHeader": "Лига Европы",
-   "titleFooter": "● LIVE Перерыв · 0 : 3",
+   "titleFooter": "● LIVE 67′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/3.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1636263"
+   "action": "link:https://liveball.sx/match/1636221"
   },
   {
-   "title": "Ягеллония — Кристал Пэлас",
+   "title": "Арарат-Армения — НЕК",
    "titleHeader": "Лига Европы",
-   "titleFooter": "● LIVE Перерыв · 2 : 1",
+   "titleFooter": "● LIVE 66′ · 2 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/3.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1636271"
+   "action": "link:https://liveball.sx/match/1636216"
   },
   {
    "title": "Марсель — Сельта",
    "titleHeader": "Лига Европы",
-   "titleFooter": "● LIVE Перерыв · 0 : 0",
+   "titleFooter": "● LIVE 66′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/3.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +71,7 @@
   {
    "title": "Омония — Селтик",
    "titleHeader": "Лига Европы",
-   "titleFooter": "● LIVE Перерыв · 2 : 1",
+   "titleFooter": "● LIVE 66′ · 2 : 2",
    "image": "https://cdn.lbs.pw/football/leagues/3.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,88 +80,106 @@
   {
    "title": "Ренн — Динамо Загреб",
    "titleHeader": "Лига Европы",
-   "titleFooter": "● LIVE Перерыв · 0 : 1",
+   "titleFooter": "● LIVE 66′ · 2 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/3.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1636323"
   },
   {
-   "title": "Бранн — Брага",
-   "titleHeader": "Лига конференций",
-   "titleFooter": "● LIVE Перерыв · 0 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/848.png",
+   "title": "Хапоэль Беэр-Шева — Ювентус",
+   "titleHeader": "Лига Европы",
+   "titleFooter": "● LIVE 65′ · 0 : 4",
+   "image": "https://cdn.lbs.pw/football/leagues/3.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1636391"
+   "action": "link:https://liveball.sx/match/1636263"
   },
   {
-   "title": "Копенгаген — Лугано",
-   "titleHeader": "Лига конференций",
-   "titleFooter": "● LIVE Перерыв · 1 : 1",
-   "image": "https://cdn.lbs.pw/football/leagues/848.png",
+   "title": "Ягеллония — Кристал Пэлас",
+   "titleHeader": "Лига Европы",
+   "titleFooter": "● LIVE 62′ · 2 : 1",
+   "image": "https://cdn.lbs.pw/football/leagues/3.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1636407"
-  },
-  {
-   "title": "Фрайбург — Панатинаикос",
-   "titleHeader": "Лига конференций",
-   "titleFooter": "● LIVE Перерыв · 0 : 1",
-   "image": "https://cdn.lbs.pw/football/leagues/848.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1636409"
-  },
-  {
-   "title": "Хетафе — Интер",
-   "titleHeader": "Лига конференций",
-   "titleFooter": "● LIVE Перерыв · 0 : 1",
-   "image": "https://cdn.lbs.pw/football/leagues/848.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1636417"
-  },
-  {
-   "title": "Иберия — Црвена Звезда",
-   "titleHeader": "Лига конференций",
-   "titleFooter": "● LIVE Перерыв · 0 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/848.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1636425"
+   "action": "link:https://liveball.sx/match/1636271"
   },
   {
    "title": "КуПС — ЦСКА София",
    "titleHeader": "Лига конференций",
-   "titleFooter": "● LIVE Перерыв · 0 : 1",
+   "titleFooter": "● LIVE 68′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/848.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1636441"
   },
   {
-   "title": "Линкольн Ред Импс — Митьюлланд",
+   "title": "Бранн — Брага",
    "titleHeader": "Лига конференций",
-   "titleFooter": "● LIVE Перерыв · 0 : 1",
+   "titleFooter": "● LIVE 67′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/848.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1636443"
+   "action": "link:https://liveball.sx/match/1636391"
+  },
+  {
+   "title": "Фрайбург — Панатинаикос",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "● LIVE 67′ · 2 : 1",
+   "image": "https://cdn.lbs.pw/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1636409"
+  },
+  {
+   "title": "Копенгаген — Лугано",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "● LIVE 66′ · 1 : 1",
+   "image": "https://cdn.lbs.pw/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1636407"
+  },
+  {
+   "title": "Иберия — Црвена Звезда",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "● LIVE 66′ · 0 : 1",
+   "image": "https://cdn.lbs.pw/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1636425"
   },
   {
    "title": "Рига — Аталанта",
    "titleHeader": "Лига конференций",
-   "titleFooter": "● LIVE Перерыв · 0 : 2",
+   "titleFooter": "● LIVE 66′ · 0 : 4",
    "image": "https://cdn.lbs.pw/football/leagues/848.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1636467"
   },
   {
+   "title": "Хетафе — Интер",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "● LIVE 65′ · 3 : 1",
+   "image": "https://cdn.lbs.pw/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1636417"
+  },
+  {
+   "title": "Линкольн Ред Импс — Митьюлланд",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "● LIVE 64′ · 0 : 2",
+   "image": "https://cdn.lbs.pw/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1636443"
+  },
+  {
    "title": "Трабзонспор — Яблонец",
    "titleHeader": "Лига конференций",
-   "titleFooter": "● LIVE Перерыв · 1 : 0",
+   "titleFooter": "● LIVE 64′ · 1 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/848.png",
    "imageFiller": "smart",
    "color": "msx-red",
