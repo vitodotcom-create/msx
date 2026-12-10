@@ -9,24 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:51",
+   "titleFooter": "Все матчи · обновлено 20:56",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Франция (U-17) — Италия (U-17)",
-   "titleHeader": "Чемпионат мира (U-17)",
-   "titleFooter": "● LIVE 90′ · 0 : 3",
-   "image": "https://cdn.lbs.pw/football/leagues/587.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1654579"
-  },
-  {
    "title": "Кайрат — Университатя Крайова",
    "titleHeader": "Лига конференций",
-   "titleFooter": "● LIVE 63′ · 0 : 2",
+   "titleFooter": "● LIVE 68′ · 0 : 2",
    "image": "https://cdn.lbs.pw/football/leagues/848.png",
    "imageFiller": "smart",
    "color": "msx-red",
