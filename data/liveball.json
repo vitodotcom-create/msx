@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:58",
+   "titleFooter": "Все матчи · обновлено 21:01",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Кайрат — Университатя Крайова",
    "titleHeader": "Лига конференций",
-   "titleFooter": "● LIVE 71′ · 0 : 2",
+   "titleFooter": "● LIVE 74′ · 0 : 2",
    "image": "https://cdn.lbs.pw/football/leagues/848.png",
    "imageFiller": "smart",
    "color": "msx-red",
