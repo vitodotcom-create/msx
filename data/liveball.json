@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:51",
+   "titleFooter": "Все матчи · обновлено 22:25",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Аль-Дирия — Аль-Фейха",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 20′ · 0 : 0",
+   "titleFooter": "● LIVE Перерыв · 1 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Андерлехт — Хоффенхайм",
    "titleHeader": "Лига Европы",
-   "titleFooter": "● LIVE 5′ · 0 : 0",
+   "titleFooter": "● LIVE 39′ · 0 : 2",
    "image": "https://cdn.lbs.pw/football/leagues/3.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Арарат-Армения — НЕК",
    "titleHeader": "Лига Европы",
-   "titleFooter": "● LIVE 5′ · 0 : 0",
+   "titleFooter": "● LIVE 39′ · 2 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/3.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "АЗ — Штурм",
    "titleHeader": "Лига Европы",
-   "titleFooter": "● LIVE 5′ · 0 : 0",
+   "titleFooter": "● LIVE 39′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/3.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "Целе — Олимпиакос",
    "titleHeader": "Лига Европы",
-   "titleFooter": "● LIVE 5′ · 0 : 0",
+   "titleFooter": "● LIVE 39′ · 1 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/3.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Ягеллония — Кристал Пэлас",
    "titleHeader": "Лига Европы",
-   "titleFooter": "● LIVE 5′ · 0 : 0",
+   "titleFooter": "● LIVE 39′ · 1 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/3.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +71,7 @@
   {
    "title": "Омония — Селтик",
    "titleHeader": "Лига Европы",
-   "titleFooter": "● LIVE 5′ · 0 : 0",
+   "titleFooter": "● LIVE 39′ · 2 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/3.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +80,7 @@
   {
    "title": "Марсель — Сельта",
    "titleHeader": "Лига Европы",
-   "titleFooter": "● LIVE 4′ · 0 : 0",
+   "titleFooter": "● LIVE 38′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/3.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +89,7 @@
   {
    "title": "Ренн — Динамо Загреб",
    "titleHeader": "Лига Европы",
-   "titleFooter": "● LIVE 4′ · 0 : 0",
+   "titleFooter": "● LIVE 38′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/3.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,34 +98,34 @@
   {
    "title": "Хапоэль Беэр-Шева — Ювентус",
    "titleHeader": "Лига Европы",
-   "titleFooter": "● LIVE 3′ · 0 : 1",
+   "titleFooter": "● LIVE 37′ · 0 : 3",
    "image": "https://cdn.lbs.pw/football/leagues/3.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1636263"
   },
   {
-   "title": "Линкольн Ред Импс — Митьюлланд",
-   "titleHeader": "Лига конференций",
-   "titleFooter": "● LIVE 5′ · 0 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/848.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1636443"
-  },
-  {
    "title": "Бранн — Брага",
    "titleHeader": "Лига конференций",
-   "titleFooter": "● LIVE 4′ · 0 : 0",
+   "titleFooter": "● LIVE 39′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/848.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1636391"
   },
   {
+   "title": "Линкольн Ред Импс — Митьюлланд",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "● LIVE 39′ · 0 : 1",
+   "image": "https://cdn.lbs.pw/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1636443"
+  },
+  {
    "title": "Копенгаген — Лугано",
    "titleHeader": "Лига конференций",
-   "titleFooter": "● LIVE 4′ · 0 : 0",
+   "titleFooter": "● LIVE 38′ · 1 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/848.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -134,7 +134,7 @@
   {
    "title": "Фрайбург — Панатинаикос",
    "titleHeader": "Лига конференций",
-   "titleFooter": "● LIVE 4′ · 0 : 0",
+   "titleFooter": "● LIVE 38′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/848.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -143,7 +143,7 @@
   {
    "title": "Хетафе — Интер",
    "titleHeader": "Лига конференций",
-   "titleFooter": "● LIVE 4′ · 0 : 0",
+   "titleFooter": "● LIVE 38′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/848.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -152,7 +152,7 @@
   {
    "title": "Иберия — Црвена Звезда",
    "titleHeader": "Лига конференций",
-   "titleFooter": "● LIVE 4′ · 0 : 0",
+   "titleFooter": "● LIVE 38′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/848.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -161,7 +161,7 @@
   {
    "title": "КуПС — ЦСКА София",
    "titleHeader": "Лига конференций",
-   "titleFooter": "● LIVE 4′ · 0 : 0",
+   "titleFooter": "● LIVE 38′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/848.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -170,7 +170,7 @@
   {
    "title": "Трабзонспор — Яблонец",
    "titleHeader": "Лига конференций",
-   "titleFooter": "● LIVE 4′ · 0 : 0",
+   "titleFooter": "● LIVE 38′ · 1 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/848.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -179,7 +179,7 @@
   {
    "title": "Рига — Аталанта",
    "titleHeader": "Лига конференций",
-   "titleFooter": "● LIVE 3′ · 0 : 0",
+   "titleFooter": "● LIVE 37′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/848.png",
    "imageFiller": "smart",
    "color": "msx-red",
