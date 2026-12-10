@@ -13,6 +13,7 @@ h2 small{font-size:22px;letter-spacing:0;text-transform:none;color:#6f7896;margi
 .row{display:flex;flex-wrap:wrap;gap:22px}
 a.card{display:block;width:200px;border-radius:18px;overflow:hidden;background:#151b2c;color:#fff;text-decoration:none;box-shadow:0 8px 24px #0008;border:5px solid transparent}
 a.card:hover,a.card:focus{border-color:#fff;transform:scale(1.04)}
+a.card:focus{outline:none;box-shadow:0 0 0 4px #ffcc00,0 8px 24px #0008}
 .poster{height:290px;background:#222 center/cover no-repeat}
 .info{padding:12px 14px 16px}
 .t{font-size:24px;font-weight:700;line-height:1.15}
@@ -104,5 +105,16 @@ function dzDirect(i){i=i||0;var el=document.getElementById('dz');var x=new XMLHt
 
 function all(){load('series.json',series);lbLoad();lbKick();load('sport.json',dz);}
 function tick(){var d=new Date();document.getElementById('clock').textContent=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);}
+
+// Стрелки пульта: рамка переходит на ближайшую плитку в нужную сторону, OK открывает её.
+function navTiles(){var a=document.querySelectorAll('a.card'),r=[];for(var i=0;i<a.length;i++){var b=a[i].getBoundingClientRect();if(b.width&&b.height)r.push({el:a[i],x:b.left+b.width/2,y:b.top+b.height/2});}return r;}
+document.addEventListener('keydown',function(e){var k=e.keyCode,d={37:'l',38:'u',39:'r',40:'d'}[k];if(!d)return;
+ var t=navTiles();if(!t.length)return;e.preventDefault();var cur=document.activeElement,c=null;
+ for(var i=0;i<t.length;i++)if(t[i].el===cur)c=t[i];
+ if(!c){var nx=document.querySelector('#vi .next')||t[0].el;nx.focus();nx.scrollIntoView({block:'center'});return;}
+ var best=null,bs=1e9;for(var i=0;i<t.length;i++){var o=t[i];if(o===c)continue;var dx=o.x-c.x,dy=o.y-c.y;
+  var ok=d=='l'?dx<-5:d=='r'?dx>5:d=='u'?dy<-5:dy>5;if(!ok)continue;
+  var main=(d=='l'||d=='r')?Math.abs(dx):Math.abs(dy),side=(d=='l'||d=='r')?Math.abs(dy):Math.abs(dx);var s=main+side*3;if(s<bs){bs=s;best=o;}}
+ if(best){best.el.focus();best.el.scrollIntoView({block:'center'});}});
 all();tick();route();setInterval(tick,10000);setInterval(lbLoad,120000);setInterval(lbKick,300000);
 </script></body></html>
