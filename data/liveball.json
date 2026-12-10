@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:41",
+   "titleFooter": "Все матчи · обновлено 22:43",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Аль-Дирия — Аль-Фейха",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 53′ · 1 : 1",
+   "titleFooter": "● LIVE 55′ · 1 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
