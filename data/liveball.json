@@ -9,27 +9,18 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:01",
+   "titleFooter": "Все матчи · обновлено 21:31",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Кайрат — Университатя Крайова",
-   "titleHeader": "Лига конференций",
-   "titleFooter": "● LIVE 74′ · 0 : 2",
-   "image": "https://cdn.lbs.pw/football/leagues/848.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1636433"
-  },
-  {
    "title": "Аль-Дирия — Аль-Фейха",
    "titleHeader": "Про-лига",
-   "titleFooter": "10.12 · 21:30",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/307.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1603099"
   },
   {
