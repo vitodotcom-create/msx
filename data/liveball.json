@@ -9,90 +9,45 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 11:31",
+   "titleFooter": "Все матчи · обновлено 19:46",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Умраниеспор — Болуспор",
-   "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE Матч прерван · 0 : 1",
-   "image": "https://cdn.lbs.pw/football/leagues/204.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1585788"
-  },
-  {
-   "title": "Северная Македония (U-18) — Turkey U18",
-   "titleHeader": "Товарищеский матч",
-   "titleFooter": "10.12 · 16:00",
-   "image": "https://cdn.lbs.pw/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1654582"
-  },
-  {
-   "title": "Раднички — Партизан",
-   "titleHeader": "Суперлига",
-   "titleFooter": "10.12 · 16:00",
-   "image": "https://cdn.lbs.pw/football/leagues/286.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1553931"
-  },
-  {
-   "title": "Абха — Аль-Рияд",
-   "titleHeader": "Про-лига",
-   "titleFooter": "10.12 · 16:30",
-   "image": "https://cdn.lbs.pw/football/leagues/307.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1603098"
-  },
-  {
-   "title": "Испания (U-17) — Сенегал (U-17)",
-   "titleHeader": "Чемпионат мира (U-17)",
-   "titleFooter": "10.12 · 17:00",
-   "image": "https://cdn.lbs.pw/football/leagues/587.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1654578"
-  },
-  {
    "title": "Навбахор — Локомотив Ташкент",
    "titleHeader": "Кубок Узбекистана",
-   "titleFooter": "10.12 · 17:00",
+   "titleFooter": "● LIVE Пенальти · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/802.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1651876"
   },
   {
    "title": "Аль-Фейсали — Аль-Халидж",
    "titleHeader": "Про-лига",
-   "titleFooter": "10.12 · 18:45",
+   "titleFooter": "● LIVE Перерыв · 2 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/307.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1603101"
   },
   {
    "title": "Франция (U-17) — Италия (U-17)",
    "titleHeader": "Чемпионат мира (U-17)",
-   "titleFooter": "10.12 · 19:00",
+   "titleFooter": "● LIVE 45′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/587.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1654579"
   },
   {
    "title": "Кайрат — Университатя Крайова",
    "titleHeader": "Лига конференций",
-   "titleFooter": "10.12 · 19:30",
+   "titleFooter": "● LIVE 15′ · 0 : 2",
    "image": "https://cdn.lbs.pw/football/leagues/848.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1636433"
   },
   {
