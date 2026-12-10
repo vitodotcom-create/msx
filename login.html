@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=1920">
+<title>Вход в seasonvar</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(1400px 800px at 15% 0%,#1d2a4a,#0a0d16 70%);color:#fff;font-family:Arial,sans-serif;padding:60px 90px;min-height:100vh}
+h1{font-size:60px;font-weight:800;margin-bottom:16px}h1 span{color:#ff5a5f}
+p{font-size:28px;color:#9aa6c8;margin-bottom:40px;max-width:1300px;line-height:1.4}
+label{display:block;font-size:32px;color:#9aa6c8;margin:0 0 12px}
+input{display:block;width:1100px;height:110px;font-size:48px;padding:0 30px;border-radius:20px;border:6px solid #33405f;background:#151b2c;color:#fff;margin-bottom:36px;outline:none}
+input:focus,input:hover{border-color:#fff}
+.row{display:flex;gap:30px;align-items:center}
+button,a.back{display:inline-block;height:120px;padding:0 70px;font-size:44px;font-weight:700;border-radius:22px;border:6px solid transparent;cursor:pointer;text-decoration:none;line-height:108px}
+button{background:#1f7a3a;color:#fff}
+a.back{background:#2a3350;color:#fff}
+button:focus,button:hover,a.back:focus,a.back:hover{border-color:#fff}
+</style></head><body>
+<h1>Вход в <span>seasonvar</span></h1>
+<p>Введите почту и пароль от seasonvar и нажмите «Войти». Данные уходят прямо на seasonvar.ru, эта страница их не сохраняет. После входа откроется seasonvar — вернитесь назад к сериалам.</p>
+<form method="post" action="https://seasonvar.ru/?mod=login">
+ <label for="l">Почта (E-mail)</label>
+ <input id="l" type="email" name="login" autocomplete="username" autofocus>
+ <label for="p">Пароль</label>
+ <input id="p" type="password" name="password" autocomplete="current-password">
+ <div class="row"><button type="submit">Войти</button><a class="back" href="tv.html">← Назад</a></div>
+</form>
+</body></html>
