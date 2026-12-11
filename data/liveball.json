@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 02:01",
+   "titleFooter": "Все матчи · обновлено 02:06",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,8 +17,8 @@
   {
    "title": "Академико Визеу — Арока",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 83′ · 1 : 1",
-   "image": "https://cdn.lbs.pw/football/leagues/94.png",
+   "titleFooter": "● LIVE 88′ · 1 : 1",
+   "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1575563"
@@ -27,7 +27,7 @@
    "title": "Окленд — Сидней",
    "titleHeader": "A-Лига",
    "titleFooter": "12.12 · 08:00",
-   "image": "https://cdn.lbs.pw/football/leagues/188.png",
+   "image": "https://cdn.lbnet.top/football/leagues/188.png",
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1593716"
