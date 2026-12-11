@@ -9,28 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 00:51",
+   "titleFooter": "Все матчи · обновлено 00:56",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Булонь — Родез",
-   "titleHeader": "Лига 2",
-   "titleFooter": "● LIVE 90′ · 3 : 2",
-   "image": "https://cdn.lbs.pw/football/leagues/62.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1552549"
-  },
-  {
-   "title": "Генгам — Дижон",
-   "titleHeader": "Лига 2",
-   "titleFooter": "● LIVE 90′ · 0 : 1",
-   "image": "https://cdn.lbs.pw/football/leagues/62.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1552550"
   },
   {
    "title": "Лаваль — Дюнкерк",
@@ -53,7 +35,7 @@
   {
    "title": "Нант — Аннеси",
    "titleHeader": "Лига 2",
-   "titleFooter": "● LIVE 89′ · 2 : 2",
+   "titleFooter": "● LIVE 90′ · 2 : 2",
    "image": "https://cdn.lbs.pw/football/leagues/62.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -69,18 +51,9 @@
    "action": "link:https://liveball.sx/match/1607740"
   },
   {
-   "title": "Тоттенхэм (жен) — Чарльтон Атлетик (жен)",
-   "titleHeader": "Женская Суперлига",
-   "titleFooter": "● LIVE 90′ · 1 : 0",
-   "image": "https://img.balllive.icu/football/leagues/44.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1607745"
-  },
-  {
    "title": "Гамбург — Шальке 04",
    "titleHeader": "Бундеслига",
-   "titleFooter": "● LIVE 60′ · 0 : 3",
+   "titleFooter": "● LIVE 65′ · 0 : 3",
    "image": "https://cdn.lbs.pw/football/leagues/78.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +62,7 @@
   {
    "title": "Легия — Погонь",
    "titleHeader": "Экстракласса",
-   "titleFooter": "● LIVE 58′ · 0 : 1",
+   "titleFooter": "● LIVE 63′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/106.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +71,7 @@
   {
    "title": "Альмерия — Альбасете",
    "titleHeader": "Сегунда",
-   "titleFooter": "● LIVE 57′ · 2 : 1",
+   "titleFooter": "● LIVE 62′ · 2 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/141.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,7 +80,7 @@
   {
    "title": "Арка — Одра",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 59′ · 1 : 1",
+   "titleFooter": "● LIVE 64′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/107.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -116,7 +89,7 @@
   {
    "title": "Арброт — Партик Тисл",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 63′ · 1 : 3",
+   "titleFooter": "● LIVE 68′ · 1 : 3",
    "image": "https://img.balllive.icu/football/leagues/180.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -125,7 +98,7 @@
   {
    "title": "Кротоне — Скафатезе",
    "titleHeader": "Серия C - Группа C",
-   "titleFooter": "● LIVE 62′ · 1 : 0",
+   "titleFooter": "● LIVE 67′ · 2 : 0",
    "image": "https://media.api-sports.io/football/leagues/943.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -134,7 +107,7 @@
   {
    "title": "Салернитана — Аудаче Чериньола",
    "titleHeader": "Серия C - Группа C",
-   "titleFooter": "● LIVE 62′ · 1 : 1",
+   "titleFooter": "● LIVE 67′ · 1 : 1",
    "image": "https://media.api-sports.io/football/leagues/943.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -143,7 +116,7 @@
   {
    "title": "Удинезе — Фрозиноне",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE Перерыв · 1 : 2",
+   "titleFooter": "● LIVE 51′ · 1 : 2",
    "image": "https://cdn.lbs.pw/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -152,7 +125,7 @@
   {
    "title": "Осер — Тулуза",
    "titleHeader": "Лига 1",
-   "titleFooter": "● LIVE 49′ · 0 : 1",
+   "titleFooter": "● LIVE 54′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/61.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -161,7 +134,7 @@
   {
    "title": "Генк — Ауд-Хеверле Лёвен",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 47′ · 0 : 0",
+   "titleFooter": "● LIVE 52′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -188,7 +161,7 @@
   {
    "title": "Академико Визеу — Арока",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 32′ · 0 : 1",
+   "titleFooter": "● LIVE 37′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
