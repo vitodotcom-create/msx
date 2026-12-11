@@ -9,19 +9,424 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 04:37",
+   "titleFooter": "Все матчи · обновлено 11:13",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Крус Асуль — Гвадалахара",
-   "titleHeader": "Лига МХ",
-   "titleFooter": "11.12 · 06:00",
-   "image": "https://cdn.lbs.pw/football/leagues/262.png",
+   "title": "Аделаида Юнайтед — Макартур",
+   "titleHeader": "A-Лига",
+   "titleFooter": "11.12 · 12:40",
+   "image": "https://cdn.lbs.pw/football/leagues/188.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1654580"
+   "action": "link:https://liveball.sx/match/1593714"
+  },
+  {
+   "title": "Влашим — Дукла Прага",
+   "titleHeader": "Товарищеский матч",
+   "titleFooter": "11.12 · 14:00",
+   "image": "https://cdn.lbs.pw/liveball/img/ball.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654233"
+  },
+  {
+   "title": "Шамахы — Сумгаит",
+   "titleHeader": "Премьер-лига",
+   "titleFooter": "11.12 · 14:00",
+   "image": "https://cdn.lbs.pw/football/leagues/419.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1601955"
+  },
+  {
+   "title": "Перт Глори — Мельбурн Сити",
+   "titleHeader": "A-Лига",
+   "titleFooter": "11.12 · 14:45",
+   "image": "https://cdn.lbs.pw/football/leagues/188.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1593715"
+  },
+  {
+   "title": "Аль-Кадисия — Аль-Фатех",
+   "titleHeader": "Про-лига",
+   "titleFooter": "11.12 · 15:40",
+   "image": "https://cdn.lbs.pw/football/leagues/307.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1603105"
+  },
+  {
+   "title": "Хапоэль Петах-Тиква — Ирони Тверия",
+   "titleHeader": "Премьер-лига",
+   "titleFooter": "11.12 · 16:00",
+   "image": "https://img.balllive.icu/football/leagues/383.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1555572"
+  },
+  {
+   "title": "Габала — Кяпаз",
+   "titleHeader": "Премьер-лига",
+   "titleFooter": "11.12 · 16:30",
+   "image": "https://cdn.lbs.pw/football/leagues/419.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1601951"
+  },
+  {
+   "title": "Хапоэль Кфар-Саба — Хапоэль Ришон-Ле-Цион",
+   "titleHeader": "Лига Леумит",
+   "titleFooter": "11.12 · 17:00",
+   "image": "https://img.balllive.icu/football/leagues/382.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1555228"
+  },
+  {
+   "title": "Кирьят Гат — Хапоэль Акко",
+   "titleHeader": "Лига Леумит",
+   "titleFooter": "11.12 · 17:00",
+   "image": "https://img.balllive.icu/football/leagues/382.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1555229"
+  },
+  {
+   "title": "Кирьят-Ям — Маккаби Кабилио Яффа",
+   "titleHeader": "Лига Леумит",
+   "titleFooter": "11.12 · 17:00",
+   "image": "https://img.balllive.icu/football/leagues/382.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1555230"
+  },
+  {
+   "title": "Кафр-Касем — Хапоэль Кфар-Шалем",
+   "titleHeader": "Лига Леумит",
+   "titleFooter": "11.12 · 17:00",
+   "image": "https://img.balllive.icu/football/leagues/382.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1555233"
+  },
+  {
+   "title": "Ашдод — Хапоэль Афула",
+   "titleHeader": "Лига Леумит",
+   "titleFooter": "11.12 · 17:00",
+   "image": "https://img.balllive.icu/football/leagues/382.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1555234"
+  },
+  {
+   "title": "Арда — Хебыр",
+   "titleHeader": "Кубок Болгарии",
+   "titleFooter": "11.12 · 18:00",
+   "image": "https://img.balllive.icu/football/leagues/174.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1648210"
+  },
+  {
+   "title": "Аль-Холуд — Аль-Хиляль",
+   "titleHeader": "Про-лига",
+   "titleFooter": "11.12 · 18:50",
+   "image": "https://cdn.lbs.pw/football/leagues/307.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1603103"
+  },
+  {
+   "title": "Висла Плоцк — Ракув",
+   "titleHeader": "Экстракласса",
+   "titleFooter": "11.12 · 21:00",
+   "image": "https://cdn.lbs.pw/football/leagues/106.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1553262"
+  },
+  {
+   "title": "Чорум — Амедспор",
+   "titleHeader": "Суперлига",
+   "titleFooter": "11.12 · 21:00",
+   "image": "https://cdn.lbs.pw/football/leagues/203.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1584494"
+  },
+  {
+   "title": "Подбескидзе — Медзь",
+   "titleHeader": "Первая лига",
+   "titleFooter": "11.12 · 21:00",
+   "image": "https://img.balllive.icu/football/leagues/107.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1558306"
+  },
+  {
+   "title": "Антальяспор — Маниса ББ",
+   "titleHeader": "Первая лига",
+   "titleFooter": "11.12 · 21:00",
+   "image": "https://cdn.lbs.pw/football/leagues/204.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1585859"
+  },
+  {
+   "title": "Аль-Иттихад — Аль-Ахли Джидда",
+   "titleHeader": "Про-лига",
+   "titleFooter": "11.12 · 21:30",
+   "image": "https://cdn.lbs.pw/football/leagues/307.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1603102"
+  },
+  {
+   "title": "Арминия — Кайзерслаутерн",
+   "titleHeader": "Вторая Бундеслига",
+   "titleFooter": "11.12 · 21:30",
+   "image": "https://cdn.lbs.pw/football/leagues/79.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1576260"
+  },
+  {
+   "title": "Магдебург — Нюрнберг",
+   "titleHeader": "Вторая Бундеслига",
+   "titleFooter": "11.12 · 21:30",
+   "image": "https://cdn.lbs.pw/football/leagues/79.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1576266"
+  },
+  {
+   "title": "Бавария (жен) — Нюрнберг (жен)",
+   "titleHeader": "Женская Бундеслига",
+   "titleFooter": "11.12 · 21:30",
+   "image": "https://cdn.lbs.pw/football/leagues/82.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1593185"
+  },
+  {
+   "title": "Виктория — Фортуна Дюссельдорф",
+   "titleHeader": "Третья лига",
+   "titleFooter": "11.12 · 22:00",
+   "image": "https://img.balllive.icu/football/leagues/80.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1584112"
+  },
+  {
+   "title": "Университатя Клуж — ЧФР Клуж",
+   "titleHeader": "Лига I",
+   "titleFooter": "11.12 · 22:00",
+   "image": "https://img.balllive.icu/football/leagues/283.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1565334"
+  },
+  {
+   "title": "Аустрия Лустенау — Хартберг",
+   "titleHeader": "Бундеслига",
+   "titleFooter": "11.12 · 22:30",
+   "image": "https://cdn.lbs.pw/football/leagues/218.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1561984"
+  },
+  {
+   "title": "Булонь — Родез",
+   "titleHeader": "Лига 2",
+   "titleFooter": "11.12 · 23:00",
+   "image": "https://cdn.lbs.pw/football/leagues/62.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1552549"
+  },
+  {
+   "title": "Генгам — Дижон",
+   "titleHeader": "Лига 2",
+   "titleFooter": "11.12 · 23:00",
+   "image": "https://cdn.lbs.pw/football/leagues/62.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1552550"
+  },
+  {
+   "title": "Лаваль — Дюнкерк",
+   "titleHeader": "Лига 2",
+   "titleFooter": "11.12 · 23:00",
+   "image": "https://cdn.lbs.pw/football/leagues/62.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1552551"
+  },
+  {
+   "title": "Нанси — Клермон",
+   "titleHeader": "Лига 2",
+   "titleFooter": "11.12 · 23:00",
+   "image": "https://cdn.lbs.pw/football/leagues/62.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1552553"
+  },
+  {
+   "title": "Нант — Аннеси",
+   "titleHeader": "Лига 2",
+   "titleFooter": "11.12 · 23:00",
+   "image": "https://cdn.lbs.pw/football/leagues/62.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1552554"
+  },
+  {
+   "title": "Эвертон (жен) — Арсенал (жен)",
+   "titleHeader": "Женская Суперлига",
+   "titleFooter": "11.12 · 23:00",
+   "image": "https://img.balllive.icu/football/leagues/44.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1607740"
+  },
+  {
+   "title": "Тоттенхэм (жен) — Чарльтон Атлетик (жен)",
+   "titleHeader": "Женская Суперлига",
+   "titleFooter": "11.12 · 23:00",
+   "image": "https://img.balllive.icu/football/leagues/44.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1607745"
+  },
+  {
+   "title": "Гамбург — Шальке 04",
+   "titleHeader": "Бундеслига",
+   "titleFooter": "11.12 · 23:30",
+   "image": "https://cdn.lbs.pw/football/leagues/78.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1575253"
+  },
+  {
+   "title": "Легия — Погонь",
+   "titleHeader": "Экстракласса",
+   "titleFooter": "11.12 · 23:30",
+   "image": "https://cdn.lbs.pw/football/leagues/106.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1553257"
+  },
+  {
+   "title": "Альмерия — Альбасете",
+   "titleHeader": "Сегунда",
+   "titleFooter": "11.12 · 23:30",
+   "image": "https://cdn.lbs.pw/football/leagues/141.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1570058"
+  },
+  {
+   "title": "Арка — Одра",
+   "titleHeader": "Первая лига",
+   "titleFooter": "11.12 · 23:30",
+   "image": "https://img.balllive.icu/football/leagues/107.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1558302"
+  },
+  {
+   "title": "Арброт — Партик Тисл",
+   "titleHeader": "Чемпионшип",
+   "titleFooter": "11.12 · 23:30",
+   "image": "https://img.balllive.icu/football/leagues/180.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1556911"
+  },
+  {
+   "title": "Кротоне — Скафатезе",
+   "titleHeader": "Серия C - Группа C",
+   "titleFooter": "11.12 · 23:30",
+   "image": "https://media.api-sports.io/football/leagues/943.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1609165"
+  },
+  {
+   "title": "Салернитана — Аудаче Чериньола",
+   "titleHeader": "Серия C - Группа C",
+   "titleFooter": "11.12 · 23:30",
+   "image": "https://media.api-sports.io/football/leagues/943.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1609169"
+  },
+  {
+   "title": "Удинезе — Фрозиноне",
+   "titleHeader": "Серия А",
+   "titleFooter": "11.12 · 23:45",
+   "image": "https://cdn.lbs.pw/football/leagues/135.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1550236"
+  },
+  {
+   "title": "Осер — Тулуза",
+   "titleHeader": "Лига 1",
+   "titleFooter": "11.12 · 23:45",
+   "image": "https://cdn.lbs.pw/football/leagues/61.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1552847"
+  },
+  {
+   "title": "Генк — Ауд-Хеверле Лёвен",
+   "titleHeader": "Жюпилер Про-Лига",
+   "titleFooter": "11.12 · 23:45",
+   "image": "https://cdn.lbs.pw/football/leagues/144.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1558701"
+  },
+  {
+   "title": "Эльче — Севилья",
+   "titleHeader": "Ла Лига",
+   "titleFooter": "12.12 · 00:00",
+   "image": "https://cdn.lbs.pw/football/leagues/140.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1570486"
+  },
+  {
+   "title": "Болтон — Рексем",
+   "titleHeader": "Чемпионшип",
+   "titleFooter": "12.12 · 00:00",
+   "image": "https://cdn.lbs.pw/football/leagues/40.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1563324"
+  },
+  {
+   "title": "Академико Визеу — Арока",
+   "titleHeader": "Примейра Лига",
+   "titleFooter": "12.12 · 00:15",
+   "image": "https://cdn.lbs.pw/football/leagues/94.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1575563"
+  },
+  {
+   "title": "Окленд — Сидней",
+   "titleHeader": "A-Лига",
+   "titleFooter": "12.12 · 08:00",
+   "image": "https://cdn.lbs.pw/football/leagues/188.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1593716"
   }
  ]
 }
