@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:20",
+   "titleFooter": "Все матчи · обновлено 23:25",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,43 +17,34 @@
   {
    "title": "Аль-Иттихад — Аль-Ахли Джидда",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 86′ · 1 : 1",
+   "titleFooter": "● LIVE 90′ · 1 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1603102"
   },
   {
-   "title": "Магдебург — Нюрнберг",
-   "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE 90′ · 1 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/79.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1576266"
-  },
-  {
    "title": "Арминия — Кайзерслаутерн",
    "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE 88′ · 2 : 1",
+   "titleFooter": "● LIVE 90′ · 2 : 2",
    "image": "https://cdn.lbs.pw/football/leagues/79.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1576260"
   },
   {
-   "title": "Бавария (жен) — Нюрнберг (жен)",
-   "titleHeader": "Женская Бундеслига",
-   "titleFooter": "● LIVE 90′ · 5 : 0",
-   "image": "https://cdn.lbs.pw/football/leagues/82.png",
+   "title": "Магдебург — Нюрнберг",
+   "titleHeader": "Вторая Бундеслига",
+   "titleFooter": "● LIVE 90′ · 1 : 1",
+   "image": "https://cdn.lbs.pw/football/leagues/79.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1593185"
+   "action": "link:https://liveball.sx/match/1576266"
   },
   {
    "title": "Виктория — Фортуна Дюссельдорф",
    "titleHeader": "Третья лига",
-   "titleFooter": "● LIVE 64′ · 1 : 0",
+   "titleFooter": "● LIVE 69′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/80.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +53,7 @@
   {
    "title": "Университатя Клуж — ЧФР Клуж",
    "titleHeader": "Лига I",
-   "titleFooter": "● LIVE 57′ · 1 : 0",
+   "titleFooter": "● LIVE 62′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/283.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +71,7 @@
   {
    "title": "Булонь — Родез",
    "titleHeader": "Лига 2",
-   "titleFooter": "● LIVE 19′ · 1 : 0",
+   "titleFooter": "● LIVE 24′ · 1 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/62.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +80,7 @@
   {
    "title": "Генгам — Дижон",
    "titleHeader": "Лига 2",
-   "titleFooter": "● LIVE 19′ · 0 : 0",
+   "titleFooter": "● LIVE 24′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/62.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +89,7 @@
   {
    "title": "Лаваль — Дюнкерк",
    "titleHeader": "Лига 2",
-   "titleFooter": "● LIVE 19′ · 2 : 0",
+   "titleFooter": "● LIVE 24′ · 2 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/62.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,7 +98,7 @@
   {
    "title": "Нанси — Клермон",
    "titleHeader": "Лига 2",
-   "titleFooter": "● LIVE 19′ · 0 : 0",
+   "titleFooter": "● LIVE 24′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/62.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -116,7 +107,7 @@
   {
    "title": "Нант — Аннеси",
    "titleHeader": "Лига 2",
-   "titleFooter": "● LIVE 19′ · 0 : 0",
+   "titleFooter": "● LIVE 24′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/62.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -125,7 +116,7 @@
   {
    "title": "Эвертон (жен) — Арсенал (жен)",
    "titleHeader": "Женская Суперлига",
-   "titleFooter": "● LIVE 19′ · 0 : 1",
+   "titleFooter": "● LIVE 24′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/44.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -134,7 +125,7 @@
   {
    "title": "Тоттенхэм (жен) — Чарльтон Атлетик (жен)",
    "titleHeader": "Женская Суперлига",
-   "titleFooter": "● LIVE 19′ · 1 : 0",
+   "titleFooter": "● LIVE 24′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/44.png",
    "imageFiller": "smart",
    "color": "msx-red",
