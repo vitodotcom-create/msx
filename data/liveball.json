@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:09",
+   "titleFooter": "Все матчи · обновлено 20:14",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Аль-Холуд — Аль-Хиляль",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 54′ · 1 : 0",
+   "titleFooter": "● LIVE 59′ · 1 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
