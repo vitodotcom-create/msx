@@ -4,7 +4,7 @@ on:
     - cron: "17 3 * * *"
   workflow_dispatch:
   push:
-    paths: [links.txt]
+    paths: [links.txt, tools/shows.py]
 permissions:
   contents: write
 jobs:

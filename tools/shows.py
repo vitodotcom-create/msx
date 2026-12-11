@@ -124,7 +124,6 @@ def dump(name, data):
 
 def main():
     shows = json.load(open("tools/shows.json", encoding="utf-8"))
-    videos = load_links(shows)
     series_items = []
     watched = myshows_watched()
     manual = {s.get("myshows") for s in shows}
@@ -133,6 +132,7 @@ def main():
             shows.append({"slug": f"ms{sid}", "title": show["title"].strip(), "footer": "", "query": show["title"].strip(),
                           "match": "^" + re.escape(show["title"].strip()) + r"( /| \(|$)", "myshows": sid,
                           "alt": show.get("titleOriginal"), "auto": True})
+    videos = load_links(shows)
     for sh in shows:
         pr = myshows_progress(sh, watched)
         if pr and not pr["next"]:
