@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:30",
+   "titleFooter": "Все матчи · обновлено 22:33",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Висла Плоцк — Ракув",
    "titleHeader": "Экстракласса",
-   "titleFooter": "● LIVE 70′ · 0 : 1",
+   "titleFooter": "● LIVE 73′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/106.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Чорум — Амедспор",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 67′ · 0 : 4",
+   "titleFooter": "● LIVE 70′ · 0 : 4",
    "image": "https://cdn.lbs.pw/football/leagues/203.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Подбескидзе — Медзь",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 72′ · 0 : 1",
+   "titleFooter": "● LIVE 75′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/107.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Антальяспор — Маниса ББ",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 68′ · 2 : 1",
+   "titleFooter": "● LIVE 71′ · 2 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +89,7 @@
   {
    "title": "Виктория — Фортуна Дюссельдорф",
    "titleHeader": "Третья лига",
-   "titleFooter": "● LIVE 29′ · 0 : 0",
+   "titleFooter": "● LIVE 32′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/80.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +98,7 @@
   {
    "title": "Университатя Клуж — ЧФР Клуж",
    "titleHeader": "Лига I",
-   "titleFooter": "● LIVE 27′ · 0 : 0",
+   "titleFooter": "● LIVE 30′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/283.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,10 +107,10 @@
   {
    "title": "Аустрия Лустенау — Хартберг",
    "titleHeader": "Бундеслига",
-   "titleFooter": "11.12 · 22:30",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/218.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1561984"
   },
   {
