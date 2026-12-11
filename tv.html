@@ -148,4 +148,41 @@ document.addEventListener('keydown',function(e){var k=e.keyCode,d={37:'l',38:'u'
   var main=(d=='l'||d=='r')?Math.abs(dx):Math.abs(dy),side=(d=='l'||d=='r')?Math.abs(dy):Math.abs(dx);var s=main+side*3;if(s<bs){bs=s;best=o;}}
  if(best){best.el.focus();best.el.scrollIntoView({block:'center'});}});
 all();tick();onHash();setInterval(tick,10000);setInterval(lbLoad,120000);setInterval(lbKick,300000);
-</script></body></html>
+</script>
+<!-- Панель управления плеером. Вставить в tv.html прямо перед </body> -->
+<style>
+#pbar{position:absolute;left:0;right:0;bottom:0;padding:30px 50px 40px;background:linear-gradient(transparent,rgba(0,0,0,.85));display:flex;align-items:center;gap:24px;transition:opacity .3s;z-index:2}
+#pbar.hide{opacity:0;pointer-events:none}
+#pbar button{background:rgba(255,255,255,.15);color:#fff;border:0;border-radius:50%;width:96px;height:96px;font-size:40px;flex:none;cursor:pointer}
+#pbar button:active{background:rgba(255,255,255,.4)}
+#ptrack{flex:1;height:16px;background:rgba(255,255,255,.25);border-radius:8px;position:relative;cursor:pointer}
+#pfill{position:absolute;left:0;top:0;bottom:0;background:#e50914;border-radius:8px;width:0}
+#ptime{color:#fff;font-size:30px;flex:none;min-width:260px;text-align:right}
+#pmsg{bottom:190px}
+</style>
+<script>
+(function(){
+var p=document.getElementById('player'),v=document.getElementById('pv'),t=null;
+var bar=document.createElement('div');bar.id='pbar';bar.className='hide';
+bar.innerHTML='<button data-a="back" title="−10 c">⏪</button><button data-a="play" id="pplay">❚❚</button><button data-a="fwd" title="+10 c">⏩</button>'+
+ '<div id="ptrack"><div id="pfill"></div></div><div id="ptime">0:00 / 0:00</div><button data-a="close" title="Закрыть">✕</button>';
+p.appendChild(bar);
+var fill=bar.querySelector('#pfill'),time=bar.querySelector('#ptime'),play=bar.querySelector('#pplay'),track=bar.querySelector('#ptrack');
+bar.querySelectorAll('button').forEach(function(b){b.tabIndex=-1;});
+function fmt(s){s=Math.floor(s||0);var h=Math.floor(s/3600),m=Math.floor(s%3600/60),c=('0'+s%60).slice(-2);return h?h+':'+('0'+m).slice(-2)+':'+c:m+':'+c;}
+function upd(){var d=v.duration||0;fill.style.width=(d?v.currentTime/d*100:0)+'%';time.textContent=fmt(v.currentTime)+' / '+fmt(d);play.textContent=v.paused?'▶':'❚❚';}
+function show(){bar.classList.remove('hide');p.style.cursor='';clearTimeout(t);t=setTimeout(function(){if(!v.paused){bar.classList.add('hide');p.style.cursor='none';}},4000);}
+['timeupdate','play','pause','loadedmetadata','durationchange'].forEach(function(e){v.addEventListener(e,upd);});
+v.addEventListener('pause',show);upd();
+bar.addEventListener('click',function(e){e.stopPropagation();var b=e.target.closest('button');show();if(!b)return;var a=b.getAttribute('data-a');
+ if(a=='play'){if(v.paused){v.play();pmsg('');}else v.pause();}
+ else if(a=='back')v.currentTime=Math.max(0,v.currentTime-10);
+ else if(a=='fwd')v.currentTime=v.currentTime+10;
+ else if(a=='close')history.back();});
+track.addEventListener('click',function(e){var r=track.getBoundingClientRect();if(v.duration)v.currentTime=(e.clientX-r.left)/r.width*v.duration;});
+v.addEventListener('click',function(){if(bar.classList.contains('hide'))show();else{if(v.paused){v.play();pmsg('');}else v.pause();show();}});
+p.addEventListener('mousemove',show);p.addEventListener('touchstart',show,{passive:true});
+document.addEventListener('keydown',function(){if(playerOpen())show();});
+})();
+</script>
+</body></html>
