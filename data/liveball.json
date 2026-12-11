@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:33",
+   "titleFooter": "Все матчи · обновлено 22:40",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Висла Плоцк — Ракув",
    "titleHeader": "Экстракласса",
-   "titleFooter": "● LIVE 73′ · 0 : 1",
+   "titleFooter": "● LIVE 80′ · 1 : 2",
    "image": "https://cdn.lbs.pw/football/leagues/106.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Чорум — Амедспор",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 70′ · 0 : 4",
+   "titleFooter": "● LIVE 77′ · 0 : 4",
    "image": "https://cdn.lbs.pw/football/leagues/203.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Подбескидзе — Медзь",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 75′ · 1 : 1",
+   "titleFooter": "● LIVE 82′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/107.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Антальяспор — Маниса ББ",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 71′ · 2 : 1",
+   "titleFooter": "● LIVE 78′ · 2 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,34 +53,34 @@
   {
    "title": "Аль-Иттихад — Аль-Ахли Джидда",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE Перерыв · 0 : 1",
+   "titleFooter": "● LIVE 46′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1603102"
   },
   {
-   "title": "Арминия — Кайзерслаутерн",
-   "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE Перерыв · 1 : 1",
-   "image": "https://cdn.lbs.pw/football/leagues/79.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1576260"
-  },
-  {
    "title": "Магдебург — Нюрнберг",
    "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE Перерыв · 0 : 0",
+   "titleFooter": "● LIVE 50′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/79.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1576266"
   },
   {
+   "title": "Арминия — Кайзерслаутерн",
+   "titleHeader": "Вторая Бундеслига",
+   "titleFooter": "● LIVE 48′ · 1 : 1",
+   "image": "https://cdn.lbs.pw/football/leagues/79.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1576260"
+  },
+  {
    "title": "Бавария (жен) — Нюрнберг (жен)",
    "titleHeader": "Женская Бундеслига",
-   "titleFooter": "● LIVE Перерыв · 2 : 0",
+   "titleFooter": "● LIVE 50′ · 3 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/82.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +89,7 @@
   {
    "title": "Виктория — Фортуна Дюссельдорф",
    "titleHeader": "Третья лига",
-   "titleFooter": "● LIVE 32′ · 0 : 0",
+   "titleFooter": "● LIVE 39′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/80.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +98,7 @@
   {
    "title": "Университатя Клуж — ЧФР Клуж",
    "titleHeader": "Лига I",
-   "titleFooter": "● LIVE 30′ · 0 : 0",
+   "titleFooter": "● LIVE 37′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/283.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,7 +107,7 @@
   {
    "title": "Аустрия Лустенау — Хартберг",
    "titleHeader": "Бундеслига",
-   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "titleFooter": "● LIVE 8′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/218.png",
    "imageFiller": "smart",
    "color": "msx-red",
