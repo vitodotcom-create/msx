@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 19:49",
+   "titleFooter": "Все матчи · обновлено 19:53",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Арда — Хебыр",
-   "titleHeader": "Кубок Болгарии",
-   "titleFooter": "● LIVE 90′ · 1 : 0",
-   "image": "https://img.balllive.icu/football/leagues/174.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1648210"
   },
   {
    "title": "Аль-Холуд — Аль-Хиляль",
