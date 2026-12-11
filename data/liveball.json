@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:59",
+   "titleFooter": "Все матчи · обновлено 21:04",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,37 +17,37 @@
   {
    "title": "Висла Плоцк — Ракув",
    "titleHeader": "Экстракласса",
-   "titleFooter": "11.12 · 21:00",
+   "titleFooter": "● LIVE 3′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/106.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1553262"
   },
   {
    "title": "Чорум — Амедспор",
    "titleHeader": "Суперлига",
-   "titleFooter": "11.12 · 21:00",
+   "titleFooter": "● LIVE 4′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/203.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1584494"
   },
   {
    "title": "Подбескидзе — Медзь",
    "titleHeader": "Первая лига",
-   "titleFooter": "11.12 · 21:00",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/107.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1558306"
   },
   {
    "title": "Антальяспор — Маниса ББ",
    "titleHeader": "Первая лига",
-   "titleFooter": "11.12 · 21:00",
+   "titleFooter": "● LIVE 3′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/204.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1585859"
   },
   {
