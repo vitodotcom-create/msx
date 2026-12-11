@@ -96,6 +96,10 @@ def dump(name, data):
 
 def main():
     shows = json.load(open("tools/shows.json", encoding="utf-8"))
+    try:
+        videos = json.load(open("tools/videos.json", encoding="utf-8"))
+    except FileNotFoundError:
+        videos = {}
     series_items = []
     watched = myshows_watched()
     manual = {s.get("myshows") for s in shows}
@@ -136,6 +140,9 @@ def main():
                 for e in eps:
                     it = {"title": f"Серия {e['number']}", "titleFooter": e["airdate"][8:10] + "." + e["airdate"][5:7] + "." + e["airdate"][:4],
                           "action": f"link:{s['url']}#rewind={e['number']}_seriya_na_0_minute_1_sekunde"}
+                    vid = videos.get(sh["slug"], {}).get(f"{n}x{e['number']}")
+                    if vid:
+                        it["action"] = "video:" + vid
                     if pr and (n, e["number"]) in pr["seen"]:
                         it.update(title=f"✓ Серия {e['number']}", titleFooter="просмотрено", color="msx-gray")
                     elif pr and pr["next"] == (n, e["number"]):

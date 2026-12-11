@@ -43,7 +43,7 @@ function url(a){return (a||'').replace(/^link:(window:)?/,'');}
 function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function load(f,cb){var x=new XMLHttpRequest();x.open('GET','data/'+f+'?t='+Date.now(),true);x.onload=function(){try{cb(JSON.parse(x.responseText));}catch(e){}};x.send();}
 
-function href(a){a=a||'';if(a=='back')return 'javascript:history.back()';if(a.indexOf('content:')==0)return '#v='+encodeURIComponent(a.slice(8));return url(a);}
+function href(a){a=a||'';if(a=='back')return 'javascript:history.back()';if(a.indexOf('video:')==0)return a.slice(6);if(a.indexOf('content:')==0)return '#v='+encodeURIComponent(a.slice(8));return url(a);}
 function mark(i){return i.action=='back'?'':i.color=='msx-gray'?' seen':i.color=='msx-green'?' next':'';}
 function tile(i){var img=i.image?'<div class="poster" style="height:'+(i.title.indexOf('Серия')==0?0:290)+'px;background-image:url(\''+esc(i.image)+'\')"></div>':'';
  return '<a class="card'+(i.image?'':' big')+mark(i)+'" href="'+esc(href(i.action))+'">'+img+'<div class="info"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';}
