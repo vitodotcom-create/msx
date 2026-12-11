@@ -9,135 +9,27 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 11:13",
+   "titleFooter": "Все матчи · обновлено 19:19",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Аделаида Юнайтед — Макартур",
-   "titleHeader": "A-Лига",
-   "titleFooter": "11.12 · 12:40",
-   "image": "https://cdn.lbs.pw/football/leagues/188.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1593714"
-  },
-  {
-   "title": "Влашим — Дукла Прага",
-   "titleHeader": "Товарищеский матч",
-   "titleFooter": "11.12 · 14:00",
-   "image": "https://cdn.lbs.pw/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1654233"
-  },
-  {
-   "title": "Шамахы — Сумгаит",
-   "titleHeader": "Премьер-лига",
-   "titleFooter": "11.12 · 14:00",
-   "image": "https://cdn.lbs.pw/football/leagues/419.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1601955"
-  },
-  {
-   "title": "Перт Глори — Мельбурн Сити",
-   "titleHeader": "A-Лига",
-   "titleFooter": "11.12 · 14:45",
-   "image": "https://cdn.lbs.pw/football/leagues/188.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1593715"
-  },
-  {
-   "title": "Аль-Кадисия — Аль-Фатех",
-   "titleHeader": "Про-лига",
-   "titleFooter": "11.12 · 15:40",
-   "image": "https://cdn.lbs.pw/football/leagues/307.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1603105"
-  },
-  {
-   "title": "Хапоэль Петах-Тиква — Ирони Тверия",
-   "titleHeader": "Премьер-лига",
-   "titleFooter": "11.12 · 16:00",
-   "image": "https://img.balllive.icu/football/leagues/383.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1555572"
-  },
-  {
-   "title": "Габала — Кяпаз",
-   "titleHeader": "Премьер-лига",
-   "titleFooter": "11.12 · 16:30",
-   "image": "https://cdn.lbs.pw/football/leagues/419.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1601951"
-  },
-  {
-   "title": "Хапоэль Кфар-Саба — Хапоэль Ришон-Ле-Цион",
-   "titleHeader": "Лига Леумит",
-   "titleFooter": "11.12 · 17:00",
-   "image": "https://img.balllive.icu/football/leagues/382.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1555228"
-  },
-  {
-   "title": "Кирьят Гат — Хапоэль Акко",
-   "titleHeader": "Лига Леумит",
-   "titleFooter": "11.12 · 17:00",
-   "image": "https://img.balllive.icu/football/leagues/382.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1555229"
-  },
-  {
-   "title": "Кирьят-Ям — Маккаби Кабилио Яффа",
-   "titleHeader": "Лига Леумит",
-   "titleFooter": "11.12 · 17:00",
-   "image": "https://img.balllive.icu/football/leagues/382.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1555230"
-  },
-  {
-   "title": "Кафр-Касем — Хапоэль Кфар-Шалем",
-   "titleHeader": "Лига Леумит",
-   "titleFooter": "11.12 · 17:00",
-   "image": "https://img.balllive.icu/football/leagues/382.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1555233"
-  },
-  {
-   "title": "Ашдод — Хапоэль Афула",
-   "titleHeader": "Лига Леумит",
-   "titleFooter": "11.12 · 17:00",
-   "image": "https://img.balllive.icu/football/leagues/382.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1555234"
-  },
-  {
    "title": "Арда — Хебыр",
    "titleHeader": "Кубок Болгарии",
-   "titleFooter": "11.12 · 18:00",
+   "titleFooter": "● LIVE 63′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/174.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1648210"
   },
   {
    "title": "Аль-Холуд — Аль-Хиляль",
    "titleHeader": "Про-лига",
-   "titleFooter": "11.12 · 18:50",
+   "titleFooter": "● LIVE 26′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/307.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1603103"
   },
   {
