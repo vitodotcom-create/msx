@@ -61,9 +61,14 @@ var lastRoute=null;
 function pmsg(t){document.getElementById('pmsg').textContent=t;}
 function goFull(){var el=document.getElementById('player');var f=el.requestFullscreen||el.webkitRequestFullscreen;if(f&&!(document.fullscreenElement||document.webkitFullscreenElement)){try{var r=f.call(el);if(r&&r.catch)r.catch(function(){});}catch(e){}}}
 function playerOpen(){return document.getElementById('player').style.display=='block';}
+// Если файла нет на сервере из ссылки — пробуем соседние серверы dataNN-cdn.
+function mirrors(u){var m=u.match(/\/\/data(\d\d)-cdn\./);if(!m)return [u];var r=[u];
+ for(var n=1;n<=12;n++){var s=('0'+n).slice(-2);if(s!=m[1])r.push(u.replace('//data'+m[1]+'-cdn.','//data'+s+'-cdn.'));}return r;}
 function playerShow(u){var p=document.getElementById('player'),v=document.getElementById('pv');p.style.display='block';pmsg('Загрузка…');
- if(v.getAttribute('src')!=u){v.src=u;}v.onplaying=function(){pmsg('');};v.onwaiting=function(){pmsg('Загрузка…');};
- v.onerror=function(){pmsg('Видео не загрузилось — возможно, ссылка устарела');};var r=v.play();if(r&&r.catch)r.catch(function(){pmsg('Нажмите ОК, чтобы начать');});goFull();}
+ var list=mirrors(u),k=0;v.onplaying=function(){pmsg('');};v.onwaiting=function(){pmsg('Загрузка…');};
+ function start(){var r=v.play();if(r&&r.catch)r.catch(function(){if(!v.error&&playerOpen())pmsg('Нажмите ОК, чтобы начать');});}
+ v.onerror=function(){if(!playerOpen())return;k++;if(k<list.length){pmsg('Ищу видео… '+k+'/'+(list.length-1));v.src=list[k];start();}else pmsg('Видео не найдено — ссылка неверная или устарела');};
+ v.src=list[0];start();goFull();}
 function playerHide(){var v=document.getElementById('pv');v.pause();v.removeAttribute('src');v.load();document.getElementById('player').style.display='none';
  if(document.fullscreenElement||document.webkitFullscreenElement){var x=document.exitFullscreen||document.webkitExitFullscreen;try{var r=x.call(document);if(r&&r.catch)r.catch(function(){});}catch(e){}}}
 function onHash(){var m=location.hash.match(/^#play=(.+)$/);if(m){playerShow(decodeURIComponent(m[1]));return;}
