@@ -29,7 +29,11 @@ a.card.seen{opacity:.45;filter:grayscale(1)}
 a.card.next{background:#1f7a3a;border-color:#3ddc84}
 a.card.next .f{color:#c8ffd9;font-weight:700}
 a.card.next:focus,a.card.next:hover{border-color:#fff}
+#player{display:none;position:fixed;inset:0;background:#000;z-index:99}
+#player video{width:100%;height:100%;object-fit:contain;background:#000}
+#pmsg{position:absolute;left:0;right:0;bottom:60px;text-align:center;font-size:34px;color:#fff;text-shadow:0 2px 8px #000}
 </style></head><body>
+<div id="player"><video id="pv" playsinline></video><div id="pmsg"></div></div>
 <div class="top"><h1>Мои <span>сериалы</span></h1><div id="clock"></div></div>
 <div id="series" class="row"></div>
 <div class="row" style="margin-top:22px"><a class="card big" href="https://seasonvar.ru/serial-48047-Izvne-4-season.html"><div class="t">Извне · 4 сезон</div><div class="f">открыть на seasonvar</div></a><a class="card big" href="login.html"><div class="t">Вход в seasonvar</div><div class="f">крупная форма для пульта</div></a></div>
@@ -43,7 +47,7 @@ function url(a){return (a||'').replace(/^link:(window:)?/,'');}
 function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function load(f,cb){var x=new XMLHttpRequest();x.open('GET','data/'+f+'?t='+Date.now(),true);x.onload=function(){try{cb(JSON.parse(x.responseText));}catch(e){}};x.send();}
 
-function href(a){a=a||'';if(a=='back')return 'javascript:history.back()';if(a.indexOf('video:')==0)return a.slice(6);if(a.indexOf('content:')==0)return '#v='+encodeURIComponent(a.slice(8));return url(a);}
+function href(a){a=a||'';if(a=='back')return 'javascript:history.back()';if(a.indexOf('video:')==0)return '#play='+encodeURIComponent(a.slice(6));if(a.indexOf('content:')==0)return '#v='+encodeURIComponent(a.slice(8));return url(a);}
 function mark(i){return i.action=='back'?'':i.color=='msx-gray'?' seen':i.color=='msx-green'?' next':'';}
 function tile(i){var img=i.image?'<div class="poster" style="height:'+(i.title.indexOf('Серия')==0?0:290)+'px;background-image:url(\''+esc(i.image)+'\')"></div>':'';
  return '<a class="card'+(i.image?'':' big')+mark(i)+'" href="'+esc(href(i.action))+'">'+img+'<div class="info"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';}
@@ -52,7 +56,29 @@ function route(){var m=location.hash.match(/^#v=(.+)$/);var main=document.queryS
  for(var k=0;k<main.length;k++)main[k].style.display='none';document.getElementById('view').style.display='';document.getElementById('vh').style.display='';
  var x=new XMLHttpRequest();x.open('GET',decodeURIComponent(m[1])+'?t='+Date.now(),true);x.onload=function(){var d=JSON.parse(x.responseText);
  document.getElementById('vh').textContent=d.headline||'';var h='';d.items.forEach(function(i){h+=tile(i);});document.getElementById('vi').innerHTML=h;window.scrollTo(0,0);var nx=document.querySelector('#vi .next');if(nx&&nx.getBoundingClientRect().top>innerHeight-200)nx.scrollIntoView();};x.send();}
-window.onhashchange=route;
+// Плеер: плитка video: → #play=ссылка, видео на весь экран; «Назад» закрывает.
+var lastRoute=null;
+function pmsg(t){document.getElementById('pmsg').textContent=t;}
+function goFull(){var el=document.getElementById('player');var f=el.requestFullscreen||el.webkitRequestFullscreen;if(f&&!(document.fullscreenElement||document.webkitFullscreenElement)){try{var r=f.call(el);if(r&&r.catch)r.catch(function(){});}catch(e){}}}
+function playerOpen(){return document.getElementById('player').style.display=='block';}
+function playerShow(u){var p=document.getElementById('player'),v=document.getElementById('pv');p.style.display='block';pmsg('Загрузка…');
+ if(v.getAttribute('src')!=u){v.src=u;}v.onplaying=function(){pmsg('');};v.onwaiting=function(){pmsg('Загрузка…');};
+ v.onerror=function(){pmsg('Видео не загрузилось — возможно, ссылка устарела');};var r=v.play();if(r&&r.catch)r.catch(function(){pmsg('Нажмите ОК, чтобы начать');});goFull();}
+function playerHide(){var v=document.getElementById('pv');v.pause();v.removeAttribute('src');v.load();document.getElementById('player').style.display='none';
+ if(document.fullscreenElement||document.webkitFullscreenElement){var x=document.exitFullscreen||document.webkitExitFullscreen;try{var r=x.call(document);if(r&&r.catch)r.catch(function(){});}catch(e){}}}
+function onHash(){var m=location.hash.match(/^#play=(.+)$/);if(m){playerShow(decodeURIComponent(m[1]));return;}
+ if(playerOpen())playerHide();if(location.hash!==lastRoute){lastRoute=location.hash;route();}}
+window.onhashchange=onHash;
+// Полный экран можно включить только сразу после нажатия — поэтому ещё и здесь.
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#play="]');if(a)goFull();},true);
+function fsChange(){if(playerOpen()&&!(document.fullscreenElement||document.webkitFullscreenElement)&&/^#play=/.test(location.hash))history.back();}
+document.addEventListener('fullscreenchange',fsChange);document.addEventListener('webkitfullscreenchange',fsChange);
+document.addEventListener('keydown',function(e){if(!playerOpen())return;var k=e.keyCode,v=document.getElementById('pv');
+ if(k==8||k==27||k==461||k==10009){history.back();}
+ else if(k==13||k==32||k==179||k==415||k==19){if(v.paused){v.play();pmsg('');}else{v.pause();pmsg('Пауза');}}
+ else if(k==37||k==412){v.currentTime=Math.max(0,v.currentTime-10);}
+ else if(k==39||k==417){v.currentTime=v.currentTime+10;}
+ else return;e.preventDefault();e.stopImmediatePropagation();},true);
 
 function series(d){var h='';d.items.forEach(function(i){h+='<a class="card'+mark(i)+'" href="'+esc(href(i.action))+'"><div class="poster" style="background-image:url(\''+esc(i.image)+'\')"></div><div class="info"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';});document.getElementById('series').innerHTML=h;}
 function matches(d,el){var h='';d.items.forEach(function(i,n){
@@ -116,5 +142,5 @@ document.addEventListener('keydown',function(e){var k=e.keyCode,d={37:'l',38:'u'
   var ok=d=='l'?dx<-5:d=='r'?dx>5:d=='u'?dy<-5:dy>5;if(!ok)continue;
   var main=(d=='l'||d=='r')?Math.abs(dx):Math.abs(dy),side=(d=='l'||d=='r')?Math.abs(dy):Math.abs(dx);var s=main+side*3;if(s<bs){bs=s;best=o;}}
  if(best){best.el.focus();best.el.scrollIntoView({block:'center'});}});
-all();tick();route();setInterval(tick,10000);setInterval(lbLoad,120000);setInterval(lbKick,300000);
+all();tick();onHash();setInterval(tick,10000);setInterval(lbLoad,120000);setInterval(lbKick,300000);
 </script></body></html>
