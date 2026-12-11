@@ -1,0 +1,14 @@
+# Ссылки на серии — по одной на строку, в любом порядке.
+# Сериал, сезон и серия берутся из имени файла: From.S04E05 → «Извне», 4 сезон, 5 серия.
+# Строки с # — комментарии. После сохранения плитки обновятся сами за 2–3 минуты.
+
+https://data05-cdn.11cdn.org/fi2lm/828a7c849d81e0417a99ddfde1d4958f/7f_From.S04E01.1080p.rus.LostFilm.TV.v2a1.22.04.26.mp4
+https://data05-cdn.11cdn.org/fi2lm/828a7c849d81e0417a99ddfde1d4958f/7f_From.S04E02.1080p.rus.LostFilm.TV.v2a1.29.04.26.mp4
+https://data05-cdn.11cdn.org/fi2lm/828a7c849d81e0417a99ddfde1d4958f/7f_From.S04E03.1080p.rus.LostFilm.TV.v2a1.06.05.26.mp4
+https://data08-cdn.11cdn.org/fi2lm/828a7c849d81e0417a99ddfde1d4958f/7f_From.S04E04.1080p.rus.LostFilm.TV.v2a1.13.05.26.mp4
+https://data11-cdn.11cdn.org/fi2lm/828a7c849d81e0417a99ddfde1d4958f/7f_From.S04E05.1080p.rus.LostFilm.TV.v2a1.20.05.26.mp4
+https://data11-cdn.11cdn.org/fi2lm/828a7c849d81e0417a99ddfde1d4958f/7f_From.S04E06.1080p.rus.LostFilm.TV.v2a1.03.06.26.mp4
+https://data08-cdn.11cdn.org/fi2lm/828a7c849d81e0417a99ddfde1d4958f/7f_From.S04E07.1080p.rus.LostFilm.TV.v2a1.10.06.26.mp4
+https://data01-cdn.11cdn.org/fi2lm/828a7c849d81e0417a99ddfde1d4958f/7f_From.S04E08.1080p.rus.LostFilm.TV.v2a1.16.06.26.mp4
+https://data08-cdn.11cdn.org/fi2lm/828a7c849d81e0417a99ddfde1d4958f/7f_From.S04E09.1080p.rus.LostFilm.TV.v2a1.24.06.26.mp4
+https://data04-cdn.11cdn.org/fi2lm/828a7c849d81e0417a99ddfde1d4958f/7f_From.S04E10.1080p.rus.LostFilm.TV.v2a1.01.07.26.mp4

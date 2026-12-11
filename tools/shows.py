@@ -90,16 +90,41 @@ def myshows_progress(show, watched):
             by_season.setdefault(e["seasonNumber"], []).append({"number": e["episodeNumber"], "airdate": (e.get("airDate") or "")[:10] or "0000-00-00"})
     return {"eps": by_season, "seen": set(order[:n]), "next": order[n] if n < len(order) else None, "left": max(total - w, len(order) - n)}
 
+def norm(t):
+    return re.sub(r"[^a-z0-9а-яё]", "", (t or "").lower())
+
+def load_links(shows, path="links.txt"):
+    """links.txt: прямые ссылки на серии. Name.S04E05 в имени файла → {slug: {"4x5": url}}."""
+    try:
+        lines = open(path, encoding="utf-8").read().splitlines()
+    except FileNotFoundError:
+        return {}
+    keys = {}
+    for sh in shows:
+        for k in (sh.get("alt"), sh.get("tvmaze"), sh.get("title"), sh["slug"]):
+            if norm(k):
+                keys.setdefault(norm(k), sh["slug"])
+    res = {}
+    for ln in lines:
+        ln = ln.strip()
+        if not ln.startswith("http"):
+            continue
+        m = re.search(r"/(?:[0-9a-z]{1,3}_)?([^/]+?)[. _-]S(\d{1,2})E(\d{1,3})\b", ln, re.I)
+        slug = m and keys.get(norm(m.group(1)))
+        if not slug:
+            print("link: show not found", ln); continue
+        res.setdefault(slug, {})[f"{int(m.group(2))}x{int(m.group(3))}"] = ln
+    for slug, v in res.items():
+        print(slug, "links", len(v))
+    return res
+
 def dump(name, data):
     with open(f"{OUT}/{name}", "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
 
 def main():
     shows = json.load(open("tools/shows.json", encoding="utf-8"))
-    try:
-        videos = json.load(open("tools/videos.json", encoding="utf-8"))
-    except FileNotFoundError:
-        videos = {}
+    videos = load_links(shows)
     series_items = []
     watched = myshows_watched()
     manual = {s.get("myshows") for s in shows}
