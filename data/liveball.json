@@ -9,42 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:55",
+   "titleFooter": "Все матчи · обновлено 23:00",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Висла Плоцк — Ракув",
-   "titleHeader": "Экстракласса",
-   "titleFooter": "● LIVE 90′ · 1 : 2",
-   "image": "https://cdn.lbs.pw/football/leagues/106.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1553262"
-  },
-  {
-   "title": "Чорум — Амедспор",
-   "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 90′ · 0 : 4",
-   "image": "https://cdn.lbs.pw/football/leagues/203.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1584494"
-  },
-  {
-   "title": "Антальяспор — Маниса ББ",
-   "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 90′ · 2 : 1",
-   "image": "https://cdn.lbs.pw/football/leagues/204.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1585859"
-  },
-  {
    "title": "Аль-Иттихад — Аль-Ахли Джидда",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 61′ · 0 : 1",
+   "titleFooter": "● LIVE 66′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +26,7 @@
   {
    "title": "Магдебург — Нюрнберг",
    "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE 65′ · 0 : 0",
+   "titleFooter": "● LIVE 70′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/79.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +35,7 @@
   {
    "title": "Арминия — Кайзерслаутерн",
    "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE 63′ · 2 : 1",
+   "titleFooter": "● LIVE 68′ · 3 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/79.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +44,7 @@
   {
    "title": "Бавария (жен) — Нюрнберг (жен)",
    "titleHeader": "Женская Бундеслига",
-   "titleFooter": "● LIVE 65′ · 3 : 0",
+   "titleFooter": "● LIVE 70′ · 3 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/82.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +71,7 @@
   {
    "title": "Аустрия Лустенау — Хартберг",
    "titleHeader": "Бундеслига",
-   "titleFooter": "● LIVE 23′ · 0 : 1",
+   "titleFooter": "● LIVE 28′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/218.png",
    "imageFiller": "smart",
    "color": "msx-red",
