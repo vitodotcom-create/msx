@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:54",
+   "titleFooter": "Все матчи · обновлено 22:00",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -53,34 +53,34 @@
   {
    "title": "Аль-Иттихад — Аль-Ахли Джидда",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 22′ · 0 : 1",
+   "titleFooter": "● LIVE 30′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1603102"
   },
   {
-   "title": "Арминия — Кайзерслаутерн",
-   "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE 23′ · 0 : 1",
-   "image": "https://cdn.lbs.pw/football/leagues/79.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1576260"
-  },
-  {
    "title": "Магдебург — Нюрнберг",
    "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE 23′ · 0 : 0",
+   "titleFooter": "● LIVE 31′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/79.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1576266"
   },
   {
+   "title": "Арминия — Кайзерслаутерн",
+   "titleHeader": "Вторая Бундеслига",
+   "titleFooter": "● LIVE 30′ · 0 : 1",
+   "image": "https://cdn.lbs.pw/football/leagues/79.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1576260"
+  },
+  {
    "title": "Бавария (жен) — Нюрнберг (жен)",
    "titleHeader": "Женская Бундеслига",
-   "titleFooter": "● LIVE 23′ · 1 : 0",
+   "titleFooter": "● LIVE 30′ · 1 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/82.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,10 +89,10 @@
   {
    "title": "Виктория — Фортуна Дюссельдорф",
    "titleHeader": "Третья лига",
-   "titleFooter": "11.12 · 22:00",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/80.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1584112"
   },
   {
