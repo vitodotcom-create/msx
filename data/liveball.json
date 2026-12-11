@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:46",
+   "titleFooter": "Все матчи · обновлено 01:51",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Эльче — Севилья",
    "titleHeader": "Ла Лига",
-   "titleFooter": "● LIVE 85′ · 0 : 0",
+   "titleFooter": "● LIVE 90′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/140.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Болтон — Рексем",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 87′ · 1 : 0",
+   "titleFooter": "● LIVE 90′ · 1 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Академико Визеу — Арока",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 68′ · 0 : 1",
+   "titleFooter": "● LIVE 73′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
