@@ -9,33 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:31",
+   "titleFooter": "Все матчи · обновлено 01:36",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Альмерия — Альбасете",
-   "titleHeader": "Сегунда",
-   "titleFooter": "● LIVE 90′ · 3 : 3",
-   "image": "https://cdn.lbs.pw/football/leagues/141.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1570058"
-  },
-  {
-   "title": "Арка — Одра",
-   "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 90′ · 1 : 2",
-   "image": "https://img.balllive.icu/football/leagues/107.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1558302"
-  },
-  {
    "title": "Удинезе — Фрозиноне",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 86′ · 2 : 2",
+   "titleFooter": "● LIVE 90′ · 2 : 2",
    "image": "https://cdn.lbs.pw/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +26,7 @@
   {
    "title": "Осер — Тулуза",
    "titleHeader": "Лига 1",
-   "titleFooter": "● LIVE 89′ · 1 : 1",
+   "titleFooter": "● LIVE 90′ · 1 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/61.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +35,7 @@
   {
    "title": "Генк — Ауд-Хеверле Лёвен",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 87′ · 0 : 1",
+   "titleFooter": "● LIVE 90′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +44,7 @@
   {
    "title": "Эльче — Севилья",
    "titleHeader": "Ла Лига",
-   "titleFooter": "● LIVE 70′ · 0 : 0",
+   "titleFooter": "● LIVE 75′ · 0 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/140.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +53,7 @@
   {
    "title": "Болтон — Рексем",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 72′ · 1 : 0",
+   "titleFooter": "● LIVE 77′ · 1 : 0",
    "image": "https://cdn.lbs.pw/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +62,7 @@
   {
    "title": "Академико Визеу — Арока",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 53′ · 0 : 1",
+   "titleFooter": "● LIVE 58′ · 0 : 1",
    "image": "https://cdn.lbs.pw/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
