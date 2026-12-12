@@ -45,14 +45,12 @@ def find_seasonvar_page(title: str) -> Optional[str]:
         r = requests.get(search_url, headers=HEADERS, timeout=15)
         r.raise_for_status()
         
-        # Ищем все ссылки на сериалы
         matches = re.findall(r'href="(/serial-\d+-[^"]+\.html)"', r.text)
         if not matches:
             print(f"  Не найдено страниц для «{title}»")
             _page_cache[title] = None
             return None
         
-        # Берём первую (обычно самая релевантная)
         page_path = matches[0]
         page_url = "https://seasonvar.ru" + page_path
         print(f"  Найдена страница: {page_url}")
@@ -73,7 +71,7 @@ def decode_seasonvar_file(encoded: str) -> Optional[str]:
     clean = clean.replace("\\/", "/")
     clean = clean.replace("//b2xvbG8=", "").replace("b2xvbG8=", "")
     clean = re.sub(r"//+", "", clean)
-    # Исправленная регулярка — закрытый класс символов
+    # Исправлено: закрытый класс символов
     clean = re.sub(r"[^A-Za-z0-9+/=", "", clean)
     
     pad = (4 - len(clean) % 4) % 4
