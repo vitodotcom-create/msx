@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 03:00",
+   "titleFooter": "Все матчи · обновлено 03:13",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,20 +17,11 @@
   {
    "title": "Росарио Сентраль — Ривер Плейт",
    "titleHeader": "Примера А",
-   "titleFooter": "● LIVE Перерыв · 0 : 0",
+   "titleFooter": "● LIVE 51′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/128.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1654478#player_block"
-  },
-  {
-   "title": "АСА — Фалкон",
-   "titleHeader": "Товарищеский матч",
-   "titleFooter": "13.12 · 00:00",
-   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1655909#player_block"
   },
   {
    "title": "Нью-Инглэнд Революшн — Шарлотт",
