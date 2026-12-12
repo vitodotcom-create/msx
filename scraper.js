@@ -1,3 +1,75 @@
+js
+const axios = require('axios');
+const { HttpsProxyAgent } = require('https-proxy-agent');
+
+/**
+ * ФУНКЦИЯ АВТОМАТИЧЕСКОГО ПОИСКА ПРОКСИ
+ * Находит бесплатные рабочие IP России
+ */
+async function getRussianProxyList() {
+    console.log("--- Поиск бесплатных прокси РФ... ---");
+    try {
+        // Запрос к бесплатному API списков прокси (регион RU, протокол HTTP/HTTPS)
+        const url = 'https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=ru&ssl=all&anonymity=all';
+        const res = await axios.get(url);
+        const list = res.data.trim().split('\r\n');
+        console.log(`Найдено потенциальных прокси: ${list.length}`);
+        return list;
+    } catch (err) {
+        console.error("Ошибка при получении списка прокси:", err.message);
+        return [];
+    }
+}
+
+/**
+ * ГЛАВНАЯ ФУНКЦИЯ ЗАПУСКА (ОБЕРТКА)
+ */
+async function runWithProxy() {
+    const proxies = await getRussianProxyList();
+    const cookies = process.env.SITE_COOKIES || ''; // Считываем куки из настроек GitHub
+
+    if (proxies.length === 0) {
+        console.error("Список прокси пуст. Попробуйте запустить позже.");
+        return;
+    }
+
+    for (let proxy of proxies) {
+        console.log(`\nПробую зайти через: ${proxy}...`);
+        const agent = new HttpsProxyAgent(`http://${proxy}`);
+
+        try {
+            const response = await axios.get('https://liveball.sx', {
+                httpsAgent: agent,
+                timeout: 12000, // Таймаут 12 секунд для медленных прокси
+                headers: {
+                    'Cookie': cookies,
+                    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
+                    'Accept-Language': 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7',
+                    'Referer': 'https://liveball.sx/'
+                }
+            });
+
+            // Проверяем, есть ли на странице ссылки на матчи (значит прокси пропустил нас)
+            if (response.data.includes('/match/')) {
+                console.log("УСПЕХ! Ссылки на матчи видны.");
+                
+                // --- ЗДЕСЬ НАЧИНАЕТСЯ ВАШ СТАРЫЙ КОД СКРЕЙПЕРА ---
+                // Вы можете передать response.data в вашу функцию парсинга
+                // parseMyData(response.data); 
+                
+                return; // Завершаем работу, так как данные получены
+            } else {
+                console.log("Сайт открылся, но ссылок нет (возможно, прокси не РФ или куки устарели).");
+            }
+        } catch (error) {
+            console.log(`Прокси ${proxy} не ответил или заблокирован.`);
+        }
+    }
+    console.error("\n--- Не удалось найти рабочий прокси в этом запуске. ---");
+}
+
+// Запускаем всё
+runWithProxy();
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
