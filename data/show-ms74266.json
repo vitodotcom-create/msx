@@ -32,8 +32,8 @@
    "title": "3 сезон",
    "image": "https://cdn.svstat.net/oblojka/41165.jpg",
    "imageFiller": "cover",
-   "titleFooter": "открыть на seasonvar",
-   "action": "link:https://seasonvar.ru/serial-41165-Interv_yu_s_vampirom_psxwrfv-3-season.html"
+   "titleFooter": "осталось 7 из 7",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms74266-s3.json"
   }
  ]
 }

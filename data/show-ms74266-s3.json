@@ -1,0 +1,59 @@
+{
+ "type": "list",
+ "headline": "Интервью с вампиром · 3 сезон",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,2",
+  "color": "msx-blue"
+ },
+ "items": [
+  {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
+   "title": "Серия 1",
+   "titleFooter": "08.09.2026",
+   "action": "video:https://data08-cdn.11cdn.org/fi2lm/873223c1760534d0ed242888b0b13ca8/7f_Interview.with.the.Vampire.S03E01.1080p.AMZN.WEB-DL.3xRus.Eng.Subs-alekartem.v2a1.08.09.26.mp4"
+  },
+  {
+   "title": "Серия 2",
+   "titleFooter": "08.09.2026",
+   "action": "video:https://data11-cdn.11cdn.org/fi2lm/873223c1760534d0ed242888b0b13ca8/7f_Interview.with.the.Vampire.S03E02.1080p.AMZN.WEB-DL.3xRus.Eng.Subs-alekartem.v2a1.08.09.26.mp4"
+  },
+  {
+   "title": "Серия 3",
+   "titleFooter": "08.09.2026",
+   "action": "video:https://data05-cdn.11cdn.org/fi2lm/873223c1760534d0ed242888b0b13ca8/7f_Interview.with.the.Vampire.S03E03.1080p.AMZN.WEB-DL.3xRus.Eng.Subs-alekartem.v2a1.08.09.26.mp4"
+  },
+  {
+   "title": "Серия 4",
+   "titleFooter": "08.09.2026",
+   "action": "video:https://data11-cdn.11cdn.org/fi2lm/873223c1760534d0ed242888b0b13ca8/7f_Interview.with.the.Vampire.S03E04.1080p.AMZN.WEB-DL.3xRus.Eng.Subs-alekartem.v2a1.08.09.26.mp4"
+  },
+  {
+   "title": "Серия 5",
+   "titleFooter": "08.09.2026",
+   "action": "video:https://data01-cdn.11cdn.org/fi2lm/873223c1760534d0ed242888b0b13ca8/7f_Interview.with.the.Vampire.S03E05.1080p.AMZN.WEB-DL.3xRus.Eng.Subs-alekartem.v2a1.08.09.26.mp4"
+  },
+  {
+   "title": "Серия 6",
+   "titleFooter": "08.09.2026",
+   "action": "video:https://data11-cdn.11cdn.org/fi2lm/873223c1760534d0ed242888b0b13ca8/7f_Interview.with.the.Vampire.S03E06.1080p.AMZN.WEB-DL.3xRus.Eng.Subs-alekartem.v2a1.08.09.26.mp4"
+  },
+  {
+   "title": "Серия 7",
+   "titleFooter": "08.09.2026",
+   "action": "video:https://data01-cdn.11cdn.org/fi2lm/873223c1760534d0ed242888b0b13ca8/7f_Interview.with.the.Vampire.S03E07.1080p.AMZN.WEB-DL.3xRus.Eng.Subs-alekartem.v2a1.08.09.26.mp4"
+  },
+  {
+   "title": "Весь сезон",
+   "titleFooter": "страница на seasonvar",
+   "color": "msx-glass",
+   "action": "link:https://seasonvar.ru/serial-41165-Interv_yu_s_vampirom_psxwrfv-3-season.html"
+  }
+ ]
+}

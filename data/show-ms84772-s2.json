@@ -1,0 +1,39 @@
+{
+ "type": "list",
+ "headline": "Черный двор · 2 сезон",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,2",
+  "color": "msx-blue"
+ },
+ "items": [
+  {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
+   "title": "Серия 3",
+   "titleFooter": "04.06.2026",
+   "action": "video:https://data11-cdn.11cdn.org/fi2lm/873223c1760534d0ed242888b0b13ca8/7f_Cherniy.dvor.S02E03.1080p.x264.v2a1.04.06.26.mp4"
+  },
+  {
+   "title": "Серия 4",
+   "titleFooter": "12.06.2026",
+   "action": "video:https://data01-cdn.11cdn.org/fi2lm/873223c1760534d0ed242888b0b13ca8/7f_Cherniy.dvor.S02E04.1080p.x264.v2a1.12.06.26.mp4"
+  },
+  {
+   "title": "Серия 5",
+   "titleFooter": "12.06.2026",
+   "action": "video:https://data08-cdn.11cdn.org/fi2lm/873223c1760534d0ed242888b0b13ca8/7f_Cherniy.dvor.S02E05.1080p.x264.v2a1.12.06.26.mp4"
+  },
+  {
+   "title": "Весь сезон",
+   "titleFooter": "страница на seasonvar",
+   "color": "msx-glass",
+   "action": "link:https://seasonvar.ru/serial-49152-CHernyj_dvor-2-season.html"
+  }
+ ]
+}

@@ -25,8 +25,8 @@
    "title": "2 сезон",
    "image": "https://cdn.svstat.net/oblojka/49152.jpg",
    "imageFiller": "cover",
-   "titleFooter": "открыть на seasonvar",
-   "action": "link:https://seasonvar.ru/serial-49152-CHernyj_dvor-2-season.html"
+   "titleFooter": "осталось 3 из 3",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms84772-s2.json"
   }
  ]
 }

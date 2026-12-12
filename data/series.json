@@ -175,12 +175,6 @@
    "image": "https://cdn.svstat.net/oblojka/32986.jpg",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms78800.json",
    "color": "msx-green"
-  },
-  {
-   "title": "Вавилон-Берлин",
-   "titleFooter": "5 сезон · с 7 серии",
-   "image": "https://cdn.svstat.net/oblojka/50124.jpg",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-babylon.json"
   }
  ]
 }
