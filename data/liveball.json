@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 14:45",
+   "titleFooter": "Все матчи · обновлено 16:27",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,155 +17,128 @@
   {
    "title": "Сурхан — Олимпик-Мобиуз",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 45′ · 0 : 0",
+   "titleFooter": "● LIVE 114′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/369.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1655913"
   },
   {
-   "title": "Эрзурумспор — Касымпаша",
-   "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 13′ · 0 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/203.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1584495"
-  },
-  {
-   "title": "Кечиоренгюджю — Мардин",
-   "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 13′ · 0 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/204.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1585863"
-  },
-  {
    "title": "Сивасспор — Карагюмрюк",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 13′ · 0 : 0",
+   "titleFooter": "● LIVE 90′ · 1 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1585866"
   },
   {
-   "title": "Сардарапат — Ширак",
-   "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 13′ · 0 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/342_1793986794172.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1581584"
-  },
-  {
    "title": "FC Lahti — Reipas",
    "titleHeader": "Товарищеский матч",
-   "titleFooter": "12.12 · 15:00",
+   "titleFooter": "● LIVE 81′ · 3 : 0",
    "image": "https://cdn.lbnet.top/liveball/img/ball.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1655907"
   },
   {
    "title": "Динамо Киев — Левый берег",
    "titleHeader": "УПЛ",
-   "titleFooter": "12.12 · 15:00",
+   "titleFooter": "● LIVE 87′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/333.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1565435"
   },
   {
    "title": "ЛНЗ — Буковина",
    "titleHeader": "УПЛ",
-   "titleFooter": "12.12 · 15:00",
+   "titleFooter": "● LIVE 66′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/333.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1565556"
   },
   {
    "title": "Вердер (жен) — Айнтрахт (жен)",
    "titleHeader": "Женская Бундеслига",
-   "titleFooter": "12.12 · 15:00",
+   "titleFooter": "● LIVE 64′ · 1 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/82.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1593190"
   },
   {
    "title": "Фейренсе — Униан Лейрия",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "12.12 · 15:00",
+   "titleFooter": "● LIVE 67′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1576560"
   },
   {
    "title": "Урарту — ЦСКА Ереван",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "12.12 · 15:00",
+   "titleFooter": "● LIVE 66′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/342_1793986794172.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1581585"
   },
   {
    "title": "Милан (жен) — Фиорентина (жен)",
    "titleHeader": "Серия A (жен)",
-   "titleFooter": "12.12 · 15:30",
+   "titleFooter": "● LIVE Перерыв · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/139.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1601296"
   },
   {
    "title": "Дунав Русе — Локомотив София",
    "titleHeader": "Кубок Болгарии",
-   "titleFooter": "12.12 · 15:30",
+   "titleFooter": "● LIVE Перерыв · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/174.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1648213"
   },
   {
    "title": "Славен — Рудеш",
    "titleHeader": "Первая лига",
-   "titleFooter": "12.12 · 15:30",
+   "titleFooter": "● LIVE Перерыв · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/210.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1548581"
   },
   {
    "title": "Айнтрахт Брауншвейг — Карлсруэ",
    "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "12.12 · 16:00",
+   "titleFooter": "● LIVE 27′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/79.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1576262"
-  },
-  {
-   "title": "Герта — Дармштадт 98",
-   "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "12.12 · 16:00",
-   "image": "https://cdn.lbnet.top/football/leagues/79.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1576264"
   },
   {
    "title": "Хольштайн — Ганновер 96",
    "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "12.12 · 16:00",
+   "titleFooter": "● LIVE 27′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/79.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1576265"
+  },
+  {
+   "title": "Герта — Дармштадт 98",
+   "titleHeader": "Вторая Бундеслига",
+   "titleFooter": "● LIVE 26′ · 1 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/79.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1576264"
   },
   {
    "title": "Ноттингем Форест (жен) — Сандерленд (жен)",
@@ -553,6 +526,33 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1575250"
+  },
+  {
+   "title": "Штутгарт — Унион",
+   "titleHeader": "Бундеслига",
+   "titleFooter": "12.12 · 18:30",
+   "image": "https://cdn.lbnet.top/football/leagues/78.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1575251"
+  },
+  {
+   "title": "Кёльн — РБ Лейпциг",
+   "titleHeader": "Бундеслига",
+   "titleFooter": "12.12 · 18:30",
+   "image": "https://cdn.lbnet.top/football/leagues/78.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1575254"
+  },
+  {
+   "title": "Падерборн 07 — Эльверсберг",
+   "titleHeader": "Бундеслига",
+   "titleFooter": "12.12 · 18:30",
+   "image": "https://cdn.lbnet.top/football/leagues/78.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1575256"
   }
  ]
 }
