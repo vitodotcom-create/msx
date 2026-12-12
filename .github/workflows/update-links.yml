@@ -1,0 +1,32 @@
+name: Update episode links
+
+on:
+  schedule:
+    # Каждый день в 06:00 UTC (примерно 10:00 по Еревану)
+    - cron: '0 6 * * *'
+  workflow_dispatch:  # запуск вручную по кнопке
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: claude/focused-ritchie-npbods
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Run updater
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/seasonvar_updater.py
