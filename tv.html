@@ -195,6 +195,15 @@ document.addEventListener('keydown',function(e){if(playerOpen()||watchOpen())ret
   var ok=d=='l'?dx<-5:d=='r'?dx>5:d=='u'?dy<-5:dy>5;if(!ok)continue;
   var main=(d=='l'||d=='r')?Math.abs(dx):Math.abs(dy),side=(d=='l'||d=='r')?Math.abs(dy):Math.abs(dx);var s=main+side*3;if(s<bs){bs=s;best=o;}}
  if(best){best.el.focus();best.el.scrollIntoView({block:'center'});}});
+// Браузер Titan OS двигает стрелками курсор-мышку, а не рамку. Поэтому:
+// плитка под курсором получает жёлтую рамку (как при выборе стрелками),
+// а у верхнего и нижнего края экрана страница сама плавно прокручивается.
+var edgeY=-1,edgeT=null;
+document.addEventListener('mouseover',function(e){if(playerOpen()||watchOpen())return;var a=e.target.closest&&e.target.closest('a.card');if(a&&document.activeElement!==a)a.focus({preventScroll:true});});
+document.addEventListener('mousemove',function(e){edgeY=e.clientY;if(!edgeT)edgeT=setInterval(edgeScroll,30);});
+document.addEventListener('mouseleave',function(){edgeY=-1;});
+function edgeScroll(){if(playerOpen()||watchOpen()||edgeY<0)return;var z=Math.round(innerHeight*0.12),v=0;
+ if(edgeY>innerHeight-z)v=Math.ceil((edgeY-(innerHeight-z))/z*28);else if(edgeY<z)v=-Math.ceil((z-edgeY)/z*28);if(v)window.scrollBy(0,v);}
 all();tick();onHash();setInterval(tick,10000);setInterval(lbLoad,120000);setInterval(lbKick,300000);
 </script>
 <!-- Панель управления плеером. Вставить в tv.html прямо перед </body> -->
