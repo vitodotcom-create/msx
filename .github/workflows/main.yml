@@ -17,46 +17,49 @@ concurrency:
   group: stream-update # своя очередь, чтобы не отменять запуски liveball
   cancel-in-progress: false
 
+# Работает на компьютере в Ереване (self-hosted runner).
+# Готовые actions (checkout, setup-node, upload-artifact) не используются:
+# runner не успевает их скачивать. Node.js и Git уже установлены на компьютере.
 jobs:
   build:
-    runs-on: self-hosted # компьютер в Ереване
+    runs-on: self-hosted
     timeout-minutes: 15
     defaults:
       run:
-        shell: bash # на Windows нужен Git Bash
+        shell: bash # на Windows это Git Bash
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v5
+      - name: Get code
+        run: |
+          auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          [ -d .git ] || { git init -q; git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"; }
+          git -c http.extraheader="$auth" fetch -q --depth 1 origin main
+          git reset -q --hard FETCH_HEAD
+          git clean -qfdx -e node_modules
+          git log --oneline -1
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v5
-        with:
-          node-version: '22'
       - name: Install dependencies
-        run: npm install playwright
-
-      - name: Install Playwright Browser
-        run: npx playwright install chromium --with-deps
+        run: |
+          node -v
+          npm install --no-audit --no-fund playwright
+          npx playwright install chromium
 
       - name: Run Scraper
         run: node scraper.js
         env:
           MATCH_ID: ${{ github.event.inputs.match_id }}
 
-      - name: Upload Debug Screenshot
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: debug-screenshot
-          path: debug_screen.png
-          if-no-files-found: ignore
-          retention-days: 3
-
       - name: Commit and Push changes
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
           [ -f index.m3u8 ] || exit 0  # ссылок не найдено — коммитить нечего
+          auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A index.m3u8 streams
-          git commit -m "Update stream links" || exit 0
-          for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 3; done
+          git commit -q -m "Update stream links" || exit 0
+          for i in 1 2 3; do
+            git -c http.extraheader="$auth" pull -q --rebase origin main &&
+            git -c http.extraheader="$auth" push -q origin HEAD:main && break
+            sleep 3
+          done
