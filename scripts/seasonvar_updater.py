@@ -72,7 +72,7 @@ def decode_seasonvar_file(encoded: str) -> Optional[str]:
     clean = clean.replace("//b2xvbG8=", "").replace("b2xvbG8=", "")
     clean = re.sub(r"//+", "", clean)
     # Исправлено: закрытый класс символов
-    clean = re.sub(r"[^A-Za-z0-9+/=", "", clean)
+    clean = re.sub(r"[^A-Za-z0-9+/="], "", clean)
     
     pad = (4 - len(clean) % 4) % 4
     try:
