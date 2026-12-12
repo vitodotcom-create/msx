@@ -186,7 +186,8 @@ function tick(){var d=new Date();document.getElementById('clock').textContent=('
 
 // Стрелки пульта: рамка переходит на ближайшую плитку в нужную сторону, OK открывает её.
 function navTiles(){var a=document.querySelectorAll('a.card'),r=[];for(var i=0;i<a.length;i++){var b=a[i].getBoundingClientRect();if(b.width&&b.height)r.push({el:a[i],x:b.left+b.width/2,y:b.top+b.height/2});}return r;}
-document.addEventListener('keydown',function(e){var k=e.keyCode,d={37:'l',38:'u',39:'r',40:'d'}[k];if(!d)return;
+// Разные ТВ шлют стрелки по-разному: обычные коды 37–40, коды Android D-pad 19–22 или только e.key.
+document.addEventListener('keydown',function(e){if(playerOpen()||watchOpen())return;var k=e.keyCode,d={37:'l',38:'u',39:'r',40:'d',21:'l',19:'u',22:'r',20:'d'}[k]||{ArrowLeft:'l',ArrowUp:'u',ArrowRight:'r',ArrowDown:'d',Left:'l',Up:'u',Right:'r',Down:'d'}[e.key];if(!d)return;
  var t=navTiles();if(!t.length)return;e.preventDefault();var cur=document.activeElement,c=null;
  for(var i=0;i<t.length;i++)if(t[i].el===cur)c=t[i];
  if(!c){var nx=document.querySelector('#vi .next')||t[0].el;nx.focus();nx.scrollIntoView({block:'center'});return;}
