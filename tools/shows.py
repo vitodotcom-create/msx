@@ -253,13 +253,36 @@ def main():
     rank = {"msx-green": 0, None: 1, "msx-gray": 2}
     series_items.sort(key=lambda i: rank.get(i.get("color"), 1))
     # Просмотренные полностью (по отметкам MyShows) — отдельный список для папки «Сериалы».
+    # Как у текущих сериалов: плитка → сезоны → страница сезона на seasonvar.
     done = []
     for sid, (w, total, show, status) in watched.items():
-        if total and w >= total:
-            img = show.get("image") or show.get("imageUrl") or ""
-            done.append({"title": (show.get("title") or show.get("titleOriginal") or "").strip(),
-                         "titleFooter": f"✓ просмотрено · {total} серий", "image": img,
-                         "action": f"link:https://myshows.me/view/{sid}/"})
+        if not (total and w >= total):
+            continue
+        title = (show.get("title") or show.get("titleOriginal") or "").strip()
+        item = {"title": title, "titleFooter": f"✓ просмотрено · {total} серий",
+                "image": show.get("image") or "", "action": f"link:https://myshows.me/view/{sid}/"}
+        sv = {}
+        for q in [title, (show.get("titleOriginal") or "").strip()]:
+            if not q:
+                continue
+            try:
+                sv = seasons_sv({"query": q, "match": "^" + re.escape(q) + r"( /| \(|$)" if q == title else re.escape("/ " + q)})
+            except Exception as e:
+                print("watched", sid, "seasonvar error", e)
+            time.sleep(0.3)
+            if sv:
+                break
+        if sv:
+            last = max(sv)
+            item["image"] = f"https://cdn.svstat.net/oblojka/{sv[last]['id']}.jpg"
+            seasons = [{"title": f"{n} сезон", "titleFooter": "открыть на seasonvar", "image": f"https://cdn.svstat.net/oblojka/{sv[n]['id']}.jpg",
+                        "imageFiller": "cover", "color": "msx-gray", "action": "link:" + sv[n]["url"]} for n in sorted(sv)]
+            dump(f"show-w{sid}.json", {"type": "list", "headline": title,
+                 "template": {"type": "separate", "layout": "0,0,2,4", "color": "msx-glass"}, "items": [BACK] + seasons})
+            item["action"] = f"content:{BASE}show-w{sid}.json"
+        else:
+            print("watched", sid, title, "not found on seasonvar")
+        done.append(item)
     done.sort(key=lambda i: i["title"])
     dump("watched.json", {"type": "list", "headline": "Просмотренные", "items": done})
     print("watched:", len(done))

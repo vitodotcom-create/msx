@@ -187,7 +187,7 @@ function lbLoad(){slLoad(lbLoad2);}
 function lbLoad2(){lbDirect(function(d){matches(d,'lb');},function(){load('liveball.json',function(d){matches(d,'lb');});});}
 
 
-function watchedList(d){var h='';d.items.forEach(function(i){h+='<a class="card" href="'+esc(url(i.action))+'"><div class="poster" style="background-image:url(\''+esc(i.image)+'\')"></div><div class="info"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';});
+function watchedList(d){var h='';d.items.forEach(function(i){h+='<a class="card" href="'+esc(href(i.action))+'"><div class="poster" style="background-image:url(\''+esc(i.image)+'\')"></div><div class="info"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';});
  document.getElementById('watched').innerHTML=h;document.getElementById('wcount').textContent=d.items.length||'';}
 function all(){load('series.json',series);load('watched.json',watchedList);lbLoad();lbKick();}
 function tick(){var d=new Date();document.getElementById('clock').textContent=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);}
