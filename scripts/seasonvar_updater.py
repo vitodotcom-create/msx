@@ -39,7 +39,7 @@ def find_seasonvar_page(title: str) -> Optional[str]:
     
     search_title = title.split("—")[0].split("-")[0].strip()
     query = quote(search_title)
-    https://seasonvar.ru/search?q={query}
+    search_url = f"https://seasonvar.ru/search?q={query}"
     
     try:
         r = requests.get(search_url, headers=HEADERS, timeout=15)
