@@ -31,8 +31,12 @@ a.card.next .f{color:#c8ffd9;font-weight:700}
 a.card.next:focus,a.card.next:hover{border-color:#fff}
 #player{display:none;position:fixed;inset:0;background:#000;z-index:99}
 #player video{width:100%;height:100%;object-fit:contain;background:#000}
+#watch{display:none;position:fixed;inset:0;background:#000;z-index:98;overflow:hidden}
+#wf{position:absolute;left:0;top:0;border:0;transform-origin:0 0;background:#000}
+#wmsg{position:absolute;left:0;right:0;top:20px;text-align:center;font-size:28px;color:#fff;text-shadow:0 2px 8px #000;pointer-events:none;transition:opacity .5s}
 #pmsg{position:absolute;left:0;right:0;bottom:60px;text-align:center;font-size:34px;color:#fff;text-shadow:0 2px 8px #000}
 </style></head><body>
+<div id="watch"><iframe id="wf" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe><div id="wmsg"></div></div>
 <div id="player"><video id="pv" playsinline></video><div id="pmsg"></div></div>
 <div class="top"><h1>Мои <span>сериалы</span></h1><div id="clock"></div></div>
 <div id="series" class="row"></div>
@@ -79,10 +83,30 @@ function playerShow(u){var p=document.getElementById('player'),v=document.getEle
 function playerHide(){var v=document.getElementById('pv');v.pause();v.removeAttribute('src');v.load();document.getElementById('player').style.display='none';
  if(document.fullscreenElement||document.webkitFullscreenElement){var x=document.exitFullscreen||document.webkitExitFullscreen;try{var r=x.call(document);if(r&&r.catch)r.catch(function(){});}catch(e){}}}
 function onHash(){var m=location.hash.match(/^#play=(.+)$/);if(m){playerShow(decodeURIComponent(m[1]));return;}
- if(playerOpen())playerHide();if(location.hash!==lastRoute){lastRoute=location.hash;route();}}
+ if(playerOpen())playerHide();
+ var w=location.hash.match(/^#watch=(.+)$/);if(w){watchShow(decodeURIComponent(w[1]));return;}if(watchOpen())watchHide();if(location.hash!==lastRoute){lastRoute=location.hash;route();}}
+// Матч LiveBall: страница матча открывается внутри, сразу на плеере (#player_block) и увеличена на весь экран.
+// Узкая ширина страницы → плеер во всю её ширину; затем увеличиваем до ширины экрана.
+var WZ=[560,640,720,800,900,1000,1200],wz=3;try{var _s=localStorage.getItem('lbZoom'),_z=+_s;if(_s!==null&&_z>=0&&_z<WZ.length)wz=_z;}catch(e){}
+function watchHref(u){return /liveball\.sx\/(\w+\/)?match\//.test(u)?'#watch='+encodeURIComponent(u):u;}
+function watchOpen(){return document.getElementById('watch').style.display=='block';}
+function wmsg(t,ms){var m=document.getElementById('wmsg');m.textContent=t;m.style.opacity=1;clearTimeout(wmsg.t);if(ms)wmsg.t=setTimeout(function(){m.style.opacity=0;},ms);}
+function watchFit(){var f=document.getElementById('wf'),w=WZ[wz],k=innerWidth/w;f.style.width=w+'px';f.style.height=Math.ceil(innerHeight/k)+'px';f.style.transform='scale('+k+')';}
+function watchShow(u){var el=document.getElementById('watch'),f=document.getElementById('wf');el.style.display='block';watchFit();
+ f.src=u.split('#')[0]+'#player_block';wmsg('▲▼ — масштаб · ОК — открыть страницу целиком · Назад — к матчам',6000);
+ var r=el.requestFullscreen||el.webkitRequestFullscreen;if(r){try{var q=r.call(el);if(q&&q.catch)q.catch(function(){});}catch(e){}}}
+function watchHide(){var f=document.getElementById('wf');f.src='about:blank';document.getElementById('watch').style.display='none';
+ if(document.fullscreenElement||document.webkitFullscreenElement){var x=document.exitFullscreen||document.webkitExitFullscreen;try{var r=x.call(document);if(r&&r.catch)r.catch(function(){});}catch(e){}}}
+window.addEventListener('resize',function(){if(watchOpen())watchFit();});
+document.addEventListener('keydown',function(e){if(!watchOpen())return;var k=e.keyCode;
+ if(k==8||k==27||k==461||k==10009)history.back();
+ else if(k==38||k==40){wz=Math.max(0,Math.min(WZ.length-1,wz+(k==38?-1:1)));try{localStorage.setItem('lbZoom',wz);}catch(e){}watchFit();wmsg('Масштаб '+(WZ.length-wz)+' из '+WZ.length,1500);}
+ else if(k==13){var u=decodeURIComponent((location.hash.match(/^#watch=(.+)$/)||[])[1]||'');if(u)location.href=u.split('#')[0]+'#player_block';}
+ else return;e.preventDefault();e.stopImmediatePropagation();},true);
 window.onhashchange=onHash;
 // Полный экран можно включить только сразу после нажатия — поэтому ещё и здесь.
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#play="]');if(a)goFull();},true);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#watch="]');if(a){var el=document.getElementById('watch'),r=el.requestFullscreen||el.webkitRequestFullscreen;if(r){try{var q=r.call(el);if(q&&q.catch)q.catch(function(){});}catch(x){}}}},true);
 function fsChange(){if(playerOpen()&&!(document.fullscreenElement||document.webkitFullscreenElement)&&/^#play=/.test(location.hash))history.back();}
 document.addEventListener('fullscreenchange',fsChange);document.addEventListener('webkitfullscreenchange',fsChange);
 document.addEventListener('keydown',function(e){if(!playerOpen())return;var k=e.keyCode,v=document.getElementById('pv');
@@ -99,7 +123,7 @@ function series(d){var h='';d.items.forEach(function(i){h+='<a class="card'+mark
 function matches(d,el){var h='';d.items.forEach(function(i,n){
  if(!i.image){h+='<a class="card big" href="'+esc(url(i.action))+'"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></a>';if(el=='lb')document.getElementById('lbtime').textContent=i.titleFooter.replace('Все матчи · ','');return;}
  var live=(i.titleFooter||'').indexOf('LIVE')>=0;
- h+='<a class="card match'+(live?' live':'')+'" href="'+esc(url(i.action))+'"><img src="'+esc(i.image)+'"><div><div class="h">'+esc(i.titleHeader)+'</div><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';});
+ h+='<a class="card match'+(live?' live':'')+'" href="'+esc(watchHref(url(i.action)))+'"><img src="'+esc(i.image)+'"><div><div class="h">'+esc(i.titleHeader)+'</div><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';});
  document.getElementById(el).innerHTML=h;}
 function dz(d){var h='';d.items.forEach(function(i){if(/dz\.html/.test(i.action))return;h+='<a class="card big red" href="'+esc(url(i.action))+'"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></a>';});document.getElementById('dz').innerHTML=h;}
 

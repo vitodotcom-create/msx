@@ -41,7 +41,7 @@ def parse(h):
                 "image": logo.group(1) if logo else None,
                 "imageFiller": "smart",
                 "color": "msx-red" if live else "msx-glass",
-                "action": "link:" + urllib.parse.urljoin(URL, url),
+                "action": "link:" + urllib.parse.urljoin(URL, url) + "#player_block",
             }))
     items.sort(key=lambda x: (x[0], x[1]))
     return [i[2] for i in items][:60]
