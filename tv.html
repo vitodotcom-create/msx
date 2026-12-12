@@ -91,7 +91,8 @@ var WZ=[560,640,720,800,900,1000,1200],wz=3;try{var _s=localStorage.getItem('lbZ
 function watchHref(u){return /liveball\.sx\/(\w+\/)?match\//.test(u)?'#watch='+encodeURIComponent(u):u;}
 function watchOpen(){return document.getElementById('watch').style.display=='block';}
 function wmsg(t,ms){var m=document.getElementById('wmsg');m.textContent=t;m.style.opacity=1;clearTimeout(wmsg.t);if(ms)wmsg.t=setTimeout(function(){m.style.opacity=0;},ms);}
-function watchFit(){var f=document.getElementById('wf'),w=WZ[wz],k=innerWidth/w;f.style.width=w+'px';f.style.height=Math.ceil(innerHeight/k)+'px';f.style.transform='scale('+k+')';}
+var WK=0.9; // увеличение на 10% меньше ширины экрана, плеер по центру
+function watchFit(){var f=document.getElementById('wf'),w=WZ[wz],k=innerWidth/w*WK;f.style.width=w+'px';f.style.height=Math.ceil(innerHeight/k)+'px';f.style.left=Math.round((innerWidth-w*k)/2)+'px';f.style.transform='scale('+k+')';}
 function watchShow(u){var el=document.getElementById('watch'),f=document.getElementById('wf');el.style.display='block';watchFit();
  f.src=u.split('#')[0]+'#player_block';wmsg('▲▼ — масштаб · ОК — открыть страницу целиком · Назад — к матчам',6000);
  var r=el.requestFullscreen||el.webkitRequestFullscreen;if(r){try{var q=r.call(el);if(q&&q.catch)q.catch(function(){});}catch(e){}}}
