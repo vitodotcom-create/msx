@@ -22,6 +22,8 @@ a.match{width:360px;padding:16px 18px;display:flex;gap:14px;align-items:center}
 a.match img{width:56px;height:56px;object-fit:contain;flex:none}
 a.match .h{font-size:18px;color:#8a93ad}
 a.live{background:#5a1a20}
+#watched a.card{opacity:.8}
+#watched a.card .f{color:#7fd69a}
 .folders{gap:40px;margin-top:20px}
 a.folder{width:460px;border-radius:22px}
 a.folder .fimg{height:230px;background:#222 center/cover no-repeat;position:relative}
@@ -53,6 +55,7 @@ a.card.next:focus,a.card.next:hover{border-color:#fff}
 <a class="card folder" href="#f=series"><div class="fimg coll" id="fcoll"></div><div class="info"><div class="t">Сериалы</div><div class="f" id="fs-sub">загрузка…</div></div></a>
 </div>
 <div id="sec-series" style="display:none"><h2>Сериалы</h2><div id="series" class="row"></div>
+<h2>Просмотренные <small id="wcount"></small></h2><div id="watched" class="row"></div>
 <div class="row" style="margin-top:22px"><a class="card big" href="login.html"><div class="t">Вход в seasonvar</div><div class="f">крупная форма для пульта</div></a></div></div>
 <div id="sec-foot" style="display:none"><h2>LiveBall · футбол <small id="lbtime"></small></h2><div id="lb" class="row"></div></div>
 <div id="view" style="display:none"><h2 id="vh"></h2><div id="vi" class="row"></div></div>
@@ -181,7 +184,9 @@ function lbLoad(){slLoad(lbLoad2);}
 function lbLoad2(){lbDirect(function(d){matches(d,'lb');},function(){load('liveball.json',function(d){matches(d,'lb');});});}
 
 
-function all(){load('series.json',series);lbLoad();lbKick();}
+function watchedList(d){var h='';d.items.forEach(function(i){h+='<a class="card" href="'+esc(url(i.action))+'"><div class="poster" style="background-image:url(\''+esc(i.image)+'\')"></div><div class="info"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';});
+ document.getElementById('watched').innerHTML=h;document.getElementById('wcount').textContent=d.items.length||'';}
+function all(){load('series.json',series);load('watched.json',watchedList);lbLoad();lbKick();}
 function tick(){var d=new Date();document.getElementById('clock').textContent=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);}
 
 // Стрелки пульта: рамка переходит на ближайшую плитку в нужную сторону, OK открывает её.

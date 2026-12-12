@@ -252,6 +252,17 @@ def main():
         print(sh["slug"], "seasons", sorted(sv), "tvmaze seasons", sorted(tm))
     rank = {"msx-green": 0, None: 1, "msx-gray": 2}
     series_items.sort(key=lambda i: rank.get(i.get("color"), 1))
+    # Просмотренные полностью (по отметкам MyShows) — отдельный список для папки «Сериалы».
+    done = []
+    for sid, (w, total, show, status) in watched.items():
+        if total and w >= total:
+            img = show.get("image") or show.get("imageUrl") or ""
+            done.append({"title": (show.get("title") or show.get("titleOriginal") or "").strip(),
+                         "titleFooter": f"✓ просмотрено · {total} серий", "image": img,
+                         "action": f"link:https://myshows.me/view/{sid}/"})
+    done.sort(key=lambda i: i["title"])
+    dump("watched.json", {"type": "list", "headline": "Просмотренные", "items": done})
+    print("watched:", len(done))
     dump("series.json", {"type": "list", "headline": "Мои сериалы",
          "template": {"type": "separate", "layout": "0,0,3,5", "imageFiller": "cover", "color": "msx-glass"}, "items": series_items})
 
