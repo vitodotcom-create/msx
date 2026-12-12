@@ -27,12 +27,15 @@ a.match .h{font-size:18px;color:#8a93ad}
 a.live{background:#5a1a20}
 a.folder .fimg.fastimg{background:linear-gradient(135deg,#c8102e,#1a0b2e 70%);display:flex;align-items:center;justify-content:center}
 a.folder .fastimg span{font-size:64px;font-weight:900;font-style:italic;letter-spacing:4px;line-height:.95;text-align:center;color:#fff;text-shadow:0 4px 18px #000a;position:relative;z-index:1}
+a.folder .fimg.matchimg{background:linear-gradient(135deg,#ff6a00,#c4002b 55%,#2a0a3a);display:flex;align-items:center;justify-content:center}
+a.folder .fimg.matchimg span{font-size:84px;font-weight:900;font-style:italic;color:#fff;text-shadow:0 4px 18px #000a;position:relative;z-index:1}
+a.card.big.matchch{background:linear-gradient(135deg,#c2410c,#3a0f2e);padding:30px 24px}
 a.card.big.fastch{background:linear-gradient(135deg,#8e0f24,#24112f);padding:30px 24px}
 #watched a.card{opacity:.8}
 #watched a.card .f{color:#7fd69a}
 .folders{gap:40px;margin-top:20px}
-a.folder{width:460px;border-radius:22px}
-a.folder .fimg{height:230px;background:#222 center/cover no-repeat;position:relative}
+a.folder{width:400px;border-radius:22px}
+a.folder .fimg{height:210px;background:#222 center/cover no-repeat;position:relative}
 a.folder .fimg:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 55%,#0009)}
 a.folder .coll{display:grid;grid-template-columns:repeat(4,1fr);gap:2px}
 a.folder .coll div{background:#222 center/cover no-repeat}
@@ -61,12 +64,14 @@ a.card.next:focus,a.card.next:hover{border-color:#fff}
 <div id="home" class="row folders">
 <a class="card folder" href="#f=series"><div class="fimg coll" id="fcoll"></div><div class="info"><div class="t">Сериалы</div><div class="f" id="fs-sub">загрузка…</div></div></a>
 <a class="card folder" href="#f=fast"><div class="fimg fastimg"><span>FAST<br>SPORTS</span></div><div class="info"><div class="t">Fast TV</div><div class="f">4 канала · прямой эфир</div></div></a>
+<a class="card folder" href="#f=match"><div class="fimg matchimg"><span>МАТЧ!</span></div><div class="info"><div class="t">Матч ТВ</div><div class="f">10 каналов · прямой эфир</div></div></a>
 <a class="card folder" id="ytt" href="#" style="display:none"><div class="fimg" id="ytimg"><span class="badge">● LIVE</span></div><div class="info"><div class="t">Парламент Армении</div><div class="f" id="ytsub">прямая трансляция</div></div></a>
 </div>
 <div id="sec-series" style="display:none"><h2>Сериалы</h2><div id="series" class="row"></div>
 <h2>Просмотренные <small id="wcount"></small></h2><div id="watched" class="row"></div>
 <div class="row" style="margin-top:22px"><a class="card big" href="login.html"><div class="t">Вход в seasonvar</div><div class="f">крупная форма для пульта</div></a></div></div>
 <div id="sec-fast" style="display:none"><h2>Fast TV</h2><div class="row"><a class="card big fastch" href="#play=https%3A%2F%2Fgmjfe8g0.nexeraso.top%2Fiptv%2FR3QU4VS75GHKL5%2F30199%2Findex.m3u8"><div class="t">Fast Sports FHD</div><div class="f">Full HD</div></a><a class="card big fastch" href="#play=https%3A%2F%2Fgmjfe8g0.nexeraso.top%2Fiptv%2FR3QU4VS75GHKL5%2F30200%2Findex.m3u8"><div class="t">Fast Sports 1</div><div class="f">HD</div></a><a class="card big fastch" href="#play=https%3A%2F%2Fgmjfe8g0.nexeraso.top%2Fiptv%2FR3QU4VS75GHKL5%2F30201%2Findex.m3u8"><div class="t">Fast Sports 2</div><div class="f">HD</div></a><a class="card big fastch" href="#play=https%3A%2F%2Fgmjfe8g0.nexeraso.top%2Fiptv%2FR3QU4VS75GHKL5%2F15507%2Findex.m3u8"><div class="t">Fast Sports</div><div class="f">HD · Հայկական</div></a></div></div>
+<div id="sec-match" style="display:none"><h2>Матч ТВ</h2><div class="row"><a class="card big matchch" href="#play=https%3A%2F%2Fgmjfe8g0.nexeraso.top%2Fiptv%2FR3QU4VS75GHKL5%2F10020%2Findex.m3u8"><div class="t">Матч ТВ</div><div class="f">HD · 50 кадров/с</div></a><a class="card big matchch" href="#play=https%3A%2F%2Fgmjfe8g0.nexeraso.top%2Fiptv%2FR3QU4VS75GHKL5%2F10015%2Findex.m3u8"><div class="t">Матч! Футбол 1</div><div class="f">HD · 50 кадров/с</div></a><a class="card big matchch" href="#play=https%3A%2F%2Fgmjfe8g0.nexeraso.top%2Fiptv%2FR3QU4VS75GHKL5%2F10027%2Findex.m3u8"><div class="t">Матч! Футбол 2</div><div class="f">HD · 50 кадров/с</div></a><a class="card big matchch" href="#play=https%3A%2F%2Fgmjfe8g0.nexeraso.top%2Fiptv%2FR3QU4VS75GHKL5%2F10016%2Findex.m3u8"><div class="t">Матч! Футбол 3</div><div class="f">HD · 50 кадров/с</div></a><a class="card big matchch" href="#play=https%3A%2F%2Fgmjfe8g0.nexeraso.top%2Fiptv%2FR3QU4VS75GHKL5%2F10021%2Findex.m3u8"><div class="t">Матч! Премьер</div><div class="f">HD · 50 кадров/с</div></a><a class="card big matchch" href="#play=https%3A%2F%2Fgmjfe8g0.nexeraso.top%2Fiptv%2FR3QU4VS75GHKL5%2F207%2Findex.m3u8"><div class="t">Матч! Арена</div><div class="f">HD</div></a><a class="card big matchch" href="#play=https%3A%2F%2Fgmjfe8g0.nexeraso.top%2Fiptv%2FR3QU4VS75GHKL5%2F10014%2Findex.m3u8"><div class="t">Матч! Игра</div><div class="f">HD · 50 кадров/с</div></a><a class="card big matchch" href="#play=https%3A%2F%2Fgmjfe8g0.nexeraso.top%2Fiptv%2FR3QU4VS75GHKL5%2F19221%2Findex.m3u8"><div class="t">Матч! Боец</div><div class="f">HD</div></a><a class="card big matchch" href="#play=https%3A%2F%2Fgmjfe8g0.nexeraso.top%2Fiptv%2FR3QU4VS75GHKL5%2F19219%2Findex.m3u8"><div class="t">Матч! Страна</div><div class="f">HD</div></a><a class="card big matchch" href="#play=https%3A%2F%2Fgmjfe8g0.nexeraso.top%2Fiptv%2FR3QU4VS75GHKL5%2F123%2Findex.m3u8"><div class="t">Матч! Планета</div><div class="f">SD</div></a></div></div>
 <div id="sec-foot" style="display:none"><h2>LiveBall · футбол <small id="lbtime"></small></h2><div id="lb" class="row"></div></div>
 <div id="view" style="display:none"><h2 id="vh"></h2><div id="vi" class="row"></div></div>
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1"></script>
@@ -81,10 +86,10 @@ function tile(i){var img=i.image?'<div class="poster" style="height:'+(i.title.i
  return '<a class="card'+(i.image?'':' big')+mark(i)+'" href="'+esc(href(i.action))+'">'+img+'<div class="info"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';}
 function route(){var h=location.hash,m=h.match(/^#v=(.+)$/),f=(h.match(/^#f=(\w+)/)||[])[1]||'';
  function sh(id,on){document.getElementById(id).style.display=on?'':'none';}
- sh('home',!m&&!f);sh('sec-series',f=='series');sh('sec-fast',f=='fast');sh('sec-foot',!m&&!f);sh('view',!!m);
- document.getElementById('ttl').innerHTML=f=='series'?'Мои <span>сериалы</span>':f=='fast'?'Fast <span>TV</span>':'Моё <span>ТВ</span>';
+ sh('home',!m&&!f);sh('sec-series',f=='series');sh('sec-fast',f=='fast');sh('sec-match',f=='match');sh('sec-foot',!m&&!f);sh('view',!!m);
+ document.getElementById('ttl').innerHTML=f=='series'?'Мои <span>сериалы</span>':f=='fast'?'Fast <span>TV</span>':f=='match'?'Матч <span>ТВ</span>':'Моё <span>ТВ</span>';
  window.scrollTo(0,0);
- if(!m){var fc=document.querySelector(f=='series'?'#series a.card':f=='fast'?'#sec-fast a.card':'#home a.card');if(fc)fc.focus();return;}
+ if(!m){var fc=document.querySelector(f=='series'?'#series a.card':f=='fast'?'#sec-fast a.card':f=='match'?'#sec-match a.card':'#home a.card');if(fc)fc.focus();return;}
  var x=new XMLHttpRequest();x.open('GET',decodeURIComponent(m[1])+'?t='+Date.now(),true);x.onload=function(){var d=JSON.parse(x.responseText);
  curList=d;document.getElementById('vh').textContent=d.headline||'';var h='';d.items.forEach(function(i){h+=tile(i);});document.getElementById('vi').innerHTML=h;window.scrollTo(0,0);var nx=document.querySelector('#vi .next');if(nx&&nx.getBoundingClientRect().top>innerHeight-200)nx.scrollIntoView();};x.send();}
 // Кнопка «Назад» пульта: из папки или сезона — на экран выше.
