@@ -52,10 +52,12 @@ a.card.next:focus,a.card.next:hover{border-color:#fff}
 #pmsg{position:absolute;left:0;right:0;bottom:60px;text-align:center;font-size:34px;color:#fff;text-shadow:0 2px 8px #000}
 </style></head><body>
 <div id="watch"><iframe id="wf" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe><div id="wmsg"></div></div>
+<div id="ytw" style="display:none;position:fixed;inset:0;background:#000;z-index:98"><iframe id="ytf" style="width:100%;height:100%;border:0" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div>
 <div id="player"><video id="pv" playsinline></video><div id="pmsg"></div></div>
 <div class="top"><h1 id="ttl">Моё <span>ТВ</span></h1><div id="clock"></div></div>
 <div id="home" class="row folders">
 <a class="card folder" href="#f=series"><div class="fimg coll" id="fcoll"></div><div class="info"><div class="t">Сериалы</div><div class="f" id="fs-sub">загрузка…</div></div></a>
+<a class="card folder" id="ytt" href="#" style="display:none"><div class="fimg" id="ytimg"><span class="badge">● LIVE</span></div><div class="info"><div class="t">Парламент Армении</div><div class="f" id="ytsub">прямая трансляция</div></div></a>
 </div>
 <div id="sec-series" style="display:none"><h2>Сериалы</h2><div id="series" class="row"></div>
 <h2>Просмотренные <small id="wcount"></small></h2><div id="watched" class="row"></div>
@@ -109,7 +111,13 @@ function playerShow(u){if(hls){hls.destroy();hls=null;}var p=document.getElement
 var hls=null;
 function playerHide(){if(hls){hls.destroy();hls=null;}var v=document.getElementById('pv');v.pause();v.removeAttribute('src');v.load();document.getElementById('player').style.display='none';
  if(document.fullscreenElement||document.webkitFullscreenElement){var x=document.exitFullscreen||document.webkitExitFullscreen;try{var r=x.call(document);if(r&&r.catch)r.catch(function(){});}catch(e){}}}
-function onHash(){var m=location.hash.match(/^#play=(.+)$/);if(m){playerShow(decodeURIComponent(m[1]));return;}
+function ytOpen(){return document.getElementById('ytw').style.display=='block';}
+function ytShow(id){var w=document.getElementById('ytw');w.style.display='block';document.getElementById('ytf').src='https://www.youtube.com/embed/'+id+'?autoplay=1&rel=0';
+ var r=w.requestFullscreen||w.webkitRequestFullscreen;if(r){try{var q=r.call(w);if(q&&q.catch)q.catch(function(){});}catch(e){}}}
+function ytHide(){document.getElementById('ytf').src='about:blank';document.getElementById('ytw').style.display='none';
+ if(document.fullscreenElement||document.webkitFullscreenElement){var x=document.exitFullscreen||document.webkitExitFullscreen;try{var r=x.call(document);if(r&&r.catch)r.catch(function(){});}catch(e){}}}
+function onHash(){var y=location.hash.match(/^#yt=([\w-]{11})$/);if(y){ytShow(y[1]);return;}if(ytOpen())ytHide();
+ var m=location.hash.match(/^#play=(.+)$/);if(m){playerShow(decodeURIComponent(m[1]));return;}
  if(playerOpen())playerHide();
  var w=location.hash.match(/^#watch=(.+)$/);if(w){watchShow(decodeURIComponent(w[1]));return;}if(watchOpen())watchHide();if(location.hash!==lastRoute){lastRoute=location.hash;route();}}
 // Матч LiveBall: страница матча открывается внутри, сразу на плеере (#player_block) и увеличена на весь экран.
@@ -189,7 +197,12 @@ function lbLoad2(){lbDirect(function(d){matches(d,'lb');},function(){load('liveb
 
 function watchedList(d){var h='';d.items.forEach(function(i){h+='<a class="card" href="'+esc(href(i.action))+'"><div class="poster" style="background-image:url(\''+esc(i.image)+'\')"></div><div class="info"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';});
  document.getElementById('watched').innerHTML=h;document.getElementById('wcount').textContent=d.items.length||'';}
-function all(){load('series.json',series);load('watched.json',watchedList);lbLoad();lbKick();}
+// Парламент Армении: плитка видна, только когда на YouTube идёт прямая трансляция.
+function ytCheck(){var x=new XMLHttpRequest();x.open('GET',LBW+'?yt=1&t='+Date.now(),true);x.timeout=15000;
+ x.onload=function(){var d={};try{d=JSON.parse(x.responseText);}catch(e){}var t=document.getElementById('ytt');
+  if(d.live&&d.id){t.style.display='';t.href='#yt='+d.id;document.getElementById('ytimg').style.backgroundImage="url('https://i.ytimg.com/vi/"+d.id+"/hqdefault_live.jpg')";document.getElementById('ytsub').textContent=d.title||'прямая трансляция';}
+  else t.style.display='none';};x.send();}
+function all(){ytCheck();load('series.json',series);load('watched.json',watchedList);lbLoad();lbKick();}
 function tick(){var d=new Date();document.getElementById('clock').textContent=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);}
 
 // Стрелки пульта: рамка переходит на ближайшую плитку в нужную сторону, OK открывает её.
@@ -203,7 +216,7 @@ document.addEventListener('keydown',function(e){if(playerOpen()||watchOpen())ret
   var ok=d=='l'?dx<-5:d=='r'?dx>5:d=='u'?dy<-5:dy>5;if(!ok)continue;
   var main=(d=='l'||d=='r')?Math.abs(dx):Math.abs(dy),side=(d=='l'||d=='r')?Math.abs(dy):Math.abs(dx);var s=main+side*3;if(s<bs){bs=s;best=o;}}
  if(best){best.el.focus();best.el.scrollIntoView({block:'center'});}});
-all();tick();onHash();setInterval(tick,10000);setInterval(lbLoad,120000);setInterval(lbKick,300000);
+all();tick();onHash();setInterval(tick,10000);setInterval(lbLoad,120000);setInterval(ytCheck,180000);setInterval(lbKick,300000);
 </script>
 <!-- Панель управления плеером. Вставить в tv.html прямо перед </body> -->
 <style>
