@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 03:13",
+   "titleFooter": "Все матчи · обновлено 03:18",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Росарио Сентраль — Ривер Плейт",
    "titleHeader": "Примера А",
-   "titleFooter": "● LIVE 51′ · 0 : 0",
+   "titleFooter": "● LIVE 57′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/128.png",
    "imageFiller": "smart",
    "color": "msx-red",
