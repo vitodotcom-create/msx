@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:33",
+   "titleFooter": "Все матчи · обновлено 01:36",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Кальчо Комо — Болонья",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 88′ · 2 : 1",
+   "titleFooter": "● LIVE 90′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -42,6 +42,15 @@
    "action": "link:https://liveball.sx/match/1552848#player_block"
   },
   {
+   "title": "Гавр — Ле-Ман",
+   "titleHeader": "Лига 1",
+   "titleFooter": "● LIVE 90′ · 2 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/61.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1552849#player_block"
+  },
+  {
    "title": "Ницца — Ланс",
    "titleHeader": "Лига 1",
    "titleFooter": "● LIVE 90′ · 1 : 2",
@@ -51,18 +60,9 @@
    "action": "link:https://liveball.sx/match/1552851#player_block"
   },
   {
-   "title": "Гавр — Ле-Ман",
-   "titleHeader": "Лига 1",
-   "titleFooter": "● LIVE 88′ · 2 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/61.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1552849#player_block"
-  },
-  {
    "title": "Анже — Страсбург",
    "titleHeader": "Лига 1",
-   "titleFooter": "● LIVE 85′ · 1 : 0",
+   "titleFooter": "● LIVE 88′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/61.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +71,7 @@
   {
    "title": "Waasland-beveren — Серкль Брюгге",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 89′ · 3 : 0",
+   "titleFooter": "● LIVE 90′ · 3 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +80,7 @@
   {
    "title": "Зюлте Варегем — Стандард",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 86′ · 4 : 2",
+   "titleFooter": "● LIVE 89′ · 4 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +89,7 @@
   {
    "title": "Реал Бетис — Расинг",
    "titleHeader": "Ла Лига",
-   "titleFooter": "● LIVE 71′ · 1 : 1",
+   "titleFooter": "● LIVE 74′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/140.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +98,7 @@
   {
    "title": "Зволле — Эксельсиор",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 72′ · 0 : 2",
+   "titleFooter": "● LIVE 75′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,7 +107,7 @@
   {
    "title": "Лас-Пальмас — Сельта Фортуна",
    "titleHeader": "Сегунда",
-   "titleFooter": "● LIVE 72′ · 0 : 0",
+   "titleFooter": "● LIVE 75′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/141.png",
    "imageFiller": "smart",
    "color": "msx-red",
