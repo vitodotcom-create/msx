@@ -1,5 +1,3 @@
-      - name: Install dependencies
-        run: npm install playwright axios https-proxy-agent
 name: Update Stream Link
 
 on:
