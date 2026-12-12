@@ -1,3 +1,10 @@
+npm install axios https-proxy-agent
+      - name: Install dependencies
+        run: npm install axios https-proxy-agent
+      - name: Run Scraper
+        env:
+          SITE_COOKIES: ${{ secrets.SITE_COOKIES }}
+        run: node scraper.js
 name: Update Stream Link
 
 on:
