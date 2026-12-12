@@ -27,7 +27,7 @@ jobs:
     defaults:
       run:
         # полный путь: служба runner не видит bash в PATH
-        shell: '"C:\Program Files\Git\bin\bash.exe" --noprofile --norc -eo pipefail {0}'
+        shell: C:\PROGRA~1\Git\bin\bash.exe --noprofile --norc -eo pipefail {0}
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
