@@ -41,6 +41,15 @@ jobs:
         env:
           MATCH_ID: ${{ github.event.inputs.match_id }}
 
+      - name: Upload Debug Screenshot
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: debug-screenshot
+          path: debug_screen.png
+          if-no-files-found: ignore
+          retention-days: 3
+
       - name: Commit and Push changes
         run: |
           git config --global user.name "github-actions[bot]"

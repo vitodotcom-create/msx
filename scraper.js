@@ -20,6 +20,16 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   const context = await browser.newContext({ userAgent: UA, locale: 'ru-RU', viewport: { width: 1280, height: 900 } });
   const page = await context.newPage();
 
+  // Отладка: что отвечает сайт на запрос плеера (первые 3 ответа)
+  let apiLogged = 0;
+  page.on('response', async r => {
+    if (apiLogged < 3 && r.url().includes('/api/c/')) {
+      apiLogged++;
+      const body = await r.text().catch(() => '');
+      console.log(`  [api] ${r.status()} ${r.url().split('?')[0]} → ${body.slice(0, 150).replace(/\s+/g, ' ')}`);
+    }
+  });
+
   let matches = wanted.map(id => ({ id, title: `Матч ${id}` }));
   const found = [];
 
@@ -42,7 +52,17 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       page.on('request', onRequest);
       try {
         await page.goto(`${SITE}/match/${m.id}`, { waitUntil: 'domcontentloaded', timeout: 45000 });
-        for (let i = 0; i < WAIT_SEC && !streamUrl; i++) await page.waitForTimeout(1000);
+        for (let i = 0; i < WAIT_SEC && !streamUrl; i++) {
+          await page.waitForTimeout(1000);
+          // Через 8 секунд без ссылки пробуем нажать Play в плеере
+          if (i === 8 && !streamUrl) await page.click('#player .lb-play, #player', { timeout: 3000 }).catch(() => {});
+        }
+        if (!streamUrl) {
+          const hasPlayer = await page.$('#player') !== null;
+          console.log(`  ${m.id}: заголовок «${await page.title()}», плеер на странице: ${hasPlayer ? 'да' : 'нет'}`);
+          // Скриншот первой страницы без ссылки — для отладки (артефакт в Actions)
+          if (!fs.existsSync('debug_screen.png')) await page.screenshot({ path: 'debug_screen.png', fullPage: true }).catch(() => {});
+        }
       } catch (err) {
         console.log(`  ${m.id}: ошибка — ${err.message.split('\n')[0]}`);
       }
