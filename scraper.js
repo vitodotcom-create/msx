@@ -26,7 +26,6 @@ async function getRussianProxyList() {
  */
 async function runWithProxy() {
     const proxies = await getRussianProxyList();
-    const cookies = process.env.SITE_COOKIES || ''; // Считываем куки из настроек GitHub
 
     if (proxies.length === 0) {
         console.error("Список прокси пуст. Попробуйте запустить позже.");
@@ -42,7 +41,6 @@ async function runWithProxy() {
                 httpsAgent: agent,
                 timeout: 12000, // Таймаут 12 секунд для медленных прокси
                 headers: {
-                    'Cookie': cookies,
                     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
                     'Accept-Language': 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7',
                     'Referer': 'https://liveball.sx/'
@@ -75,11 +73,7 @@ const fs = require('fs');
 const path = require('path');
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36';
-// С cookie сессии работаем через liveball.im (там живёт вход через Telegram),
-// без них — через liveball.sx. Можно переопределить переменной SITE_URL.
-const HAS_COOKIES = !!(process.env.SITE_COOKIES || '').trim();
-const SITE = (process.env.SITE_URL || (HAS_COOKIES ? 'https://liveball.im' : 'https://liveball.sx')).replace(/\/+$/, '');
-const SITE_HOST = new URL(SITE).hostname;
+const SITE = 'https://liveball.sx';
 const OUT_DIR = 'streams';
 const MAX_MATCHES = 20;   // не больше стольких матчей за запуск
 const WAIT_SEC = 20;      // сколько ждать плейлист на одной странице
@@ -94,23 +88,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
 (async () => {
   const browser = await chromium.launch({ headless: true });
   const context = await browser.newContext({ userAgent: UA, locale: 'ru-RU', viewport: { width: 1280, height: 900 } });
-
-  // Cookie вашей сессии на сайте (секрет SITE_COOKIES в GitHub).
-  // Формат — как в заголовке Cookie: "name1=value1; name2=value2"
-  const rawCookies = (process.env.SITE_COOKIES || '').trim().replace(/^cookie:\s*/i, '');
-  if (rawCookies) {
-    const cookies = rawCookies.split(';').map(s => s.trim()).filter(s => s.includes('=')).map(s => {
-      const i = s.indexOf('=');
-      return { name: s.slice(0, i).trim(), value: s.slice(i + 1).trim(), domain: '.' + SITE_HOST, path: '/', secure: true };
-    });
-    await context.addCookies(cookies);
-    console.log(`Cookie из SITE_COOKIES: ${cookies.length} шт., сайт ${SITE}`);
-  } else {
-    console.log('SITE_COOKIES не задан — заходим без входа.');
-  }
-
   const page = await context.newPage();
-  // Сработал ли вход, видно по строке [api]: 200 {"d":...} — да, 403 {"e":"auth"} — нет.
 
   // Отладка: что отвечает сайт на запрос плеера (первые 3 ответа)
   let apiLogged = 0;
@@ -128,8 +106,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   try {
     if (!matches.length) {
       await page.goto(SITE + '/', { waitUntil: 'domcontentloaded', timeout: 60000 });
-      console.log('Главная:', await page.title(), '|', page.url());
-      if (page.url().includes('/login')) console.log('Сайт перенаправил на /login — cookie не приняты (сессия истекла или не та).');
+      console.log('Главная:', await page.title());
       matches = await page.$$eval('a.lb-fixture[data-st="live"]', links => links.map(a => {
         const t = s => (a.querySelector(s)?.textContent || '').trim();
         const home = t('.lb-fixture__home span'), away = t('.lb-fixture__away span');
