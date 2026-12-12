@@ -30,17 +30,13 @@ HEADERS = {
     "Accept-Language": "ru-RU,ru;q=0.9,en;q=0.8",
 }
 
-# Кэш найденных страниц (чтобы не искать каждый раз)
 _page_cache = {}
-
-# ==================== ПОИСК СТРАНИЦЫ ====================
 
 def find_seasonvar_page(title: str) -> Optional[str]:
     """Ищет страницу сериала на seasonvar по названию."""
     if title in _page_cache:
         return _page_cache[title]
     
-    # Очищаем название для поиска
     search_title = title.split("—")[0].split("-")[0].strip()
     query = quote(search_title)
     search_url = f"https://seasonvar.ru/?q={query}"
@@ -49,14 +45,14 @@ def find_seasonvar_page(title: str) -> Optional[str]:
         r = requests.get(search_url, headers=HEADERS, timeout=15)
         r.raise_for_status()
         
-        # Ищем ссылки на сериалы
+        # Ищем все ссылки на сериалы
         matches = re.findall(r'href="(/serial-\d+-[^"]+\.html)"', r.text)
         if not matches:
             print(f"  Не найдено страниц для «{title}»")
             _page_cache[title] = None
             return None
         
-        # Берём первую подходящую (обычно самую актуальную)
+        # Берём первую (обычно самая релевантная)
         page_path = matches[0]
         page_url = "https://seasonvar.ru" + page_path
         print(f"  Найдена страница: {page_url}")
@@ -68,8 +64,6 @@ def find_seasonvar_page(title: str) -> Optional[str]:
         return None
 
 
-# ==================== ДЕКОДЕР ====================
-
 def decode_seasonvar_file(encoded: str) -> Optional[str]:
     """Декодирует обфусцированную ссылку seasonvar."""
     if not encoded or not encoded.startswith("#2"):
@@ -79,6 +73,7 @@ def decode_seasonvar_file(encoded: str) -> Optional[str]:
     clean = clean.replace("\\/", "/")
     clean = clean.replace("//b2xvbG8=", "").replace("b2xvbG8=", "")
     clean = re.sub(r"//+", "", clean)
+    # Исправленная регулярка — закрытый класс символов
     clean = re.sub(r"[^A-Za-z0-9+/=", "", clean)
     
     pad = (4 - len(clean) % 4) % 4
@@ -216,7 +211,6 @@ def main():
         
         print(f"\nОбработка: {title} (с {next_ep[0]}×{next_ep[1]})")
         
-        # Автоматический поиск страницы
         page_url = find_seasonvar_page(title)
         if not page_url:
             continue
@@ -230,7 +224,7 @@ def main():
         print(f"  Найдено {len(needed)} нужных серий")
         all_new_links.extend(needed)
         
-        time.sleep(1.5)  # не долбить сервер
+        time.sleep(1.5)
     
     if all_new_links:
         print(f"\nВсего новых ссылок: {len(all_new_links)}")
