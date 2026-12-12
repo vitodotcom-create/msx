@@ -40,6 +40,7 @@ jobs:
         run: node scraper.js
         env:
           MATCH_ID: ${{ github.event.inputs.match_id }}
+          SITE_COOKIES: ${{ secrets.SITE_COOKIES }}
 
       - name: Upload Debug Screenshot
         if: always()

@@ -18,7 +18,23 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
 (async () => {
   const browser = await chromium.launch({ headless: true });
   const context = await browser.newContext({ userAgent: UA, locale: 'ru-RU', viewport: { width: 1280, height: 900 } });
+
+  // Cookie вашей сессии на сайте (секрет SITE_COOKIES в GitHub).
+  // Формат — как в заголовке Cookie: "name1=value1; name2=value2"
+  const rawCookies = (process.env.SITE_COOKIES || '').trim().replace(/^cookie:\s*/i, '');
+  if (rawCookies) {
+    const cookies = rawCookies.split(';').map(s => s.trim()).filter(s => s.includes('=')).map(s => {
+      const i = s.indexOf('=');
+      return { name: s.slice(0, i).trim(), value: s.slice(i + 1).trim(), domain: '.liveball.sx', path: '/', secure: true };
+    });
+    await context.addCookies(cookies);
+    console.log(`Cookie из SITE_COOKIES: ${cookies.length} шт.`);
+  } else {
+    console.log('SITE_COOKIES не задан — заходим без входа.');
+  }
+
   const page = await context.newPage();
+  // Сработал ли вход, видно по строке [api]: 200 {"d":...} — да, 403 {"e":"auth"} — нет.
 
   // Отладка: что отвечает сайт на запрос плеера (первые 3 ответа)
   let apiLogged = 0;
