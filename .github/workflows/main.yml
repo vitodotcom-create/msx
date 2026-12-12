@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '*/10 * * * *' # Запуск каждые 10 минут
   workflow_dispatch: # Позволяет запускать вручную кнопкой
+    inputs:
+      match_id:
+        description: 'ID матча (пусто = первый матч в прямом эфире)'
+        required: false
+        default: ''
 
 permissions:
   contents: write # нужно, чтобы бот мог делать git push
@@ -17,12 +22,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: Setup Node.js
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v4
         with:
-          node-version: '18'
+          node-version: '20'
 
       - name: Install dependencies
         run: npm install playwright
@@ -32,6 +37,8 @@ jobs:
 
       - name: Run Scraper
         run: node scraper.js
+        env:
+          MATCH_ID: ${{ github.event.inputs.match_id }}
 
       - name: Commit and Push changes
         run: |
