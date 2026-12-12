@@ -10,14 +10,17 @@ h1{font-size:60px;font-weight:800}h1 span{color:#ff5a5f}
 #clock{font-size:44px;color:#aab}
 h2{font-size:32px;color:#9aa6c8;margin:34px 0 18px;text-transform:uppercase;letter-spacing:3px}
 h2 small{font-size:22px;letter-spacing:0;text-transform:none;color:#6f7896;margin-left:14px}
-.row{display:flex;flex-wrap:wrap;gap:22px}
+.row{display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start}
+.info .t{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.info .f{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.poster+.info{height:112px;overflow:hidden}
 a.card{display:block;width:200px;border-radius:18px;overflow:hidden;background:#151b2c;color:#fff;text-decoration:none;box-shadow:0 8px 24px #0008;border:5px solid transparent}
 a.card:hover,a.card:focus{border-color:#fff;transform:scale(1.04)}
 a.card:focus{outline:none;box-shadow:0 0 0 4px #ffcc00,0 8px 24px #0008}
-.poster{height:290px;background:#222 center/cover no-repeat}
-.info{padding:12px 14px 16px}
-.t{font-size:24px;font-weight:700;line-height:1.15}
-.f{font-size:21px;color:#8a93ad;margin-top:6px}
+.poster{height:200px;background:#222 center/cover no-repeat}
+.info{padding:10px 12px 12px}
+.t{font-size:22px;font-weight:700;line-height:1.15}
+.f{font-size:19px;color:#8a93ad;margin-top:4px}
 a.match{width:360px;padding:16px 18px;display:flex;gap:14px;align-items:center}
 a.match img{width:56px;height:56px;object-fit:contain;flex:none}
 a.match .h{font-size:18px;color:#8a93ad}
@@ -67,7 +70,7 @@ function load(f,cb){var x=new XMLHttpRequest();x.open('GET','data/'+f+'?t='+Date
 
 function href(a){a=a||'';if(a=='back')return 'javascript:history.back()';if(a.indexOf('video:')==0)return '#play='+encodeURIComponent(a.slice(6));if(a.indexOf('content:')==0)return '#v='+encodeURIComponent(a.slice(8));return url(a);}
 function mark(i){return i.action=='back'?'':i.color=='msx-gray'?' seen':i.color=='msx-green'?' next':'';}
-function tile(i){var img=i.image?'<div class="poster" style="height:'+(i.title.indexOf('Серия')==0?0:290)+'px;background-image:url(\''+esc(i.image)+'\')"></div>':'';
+function tile(i){var img=i.image?'<div class="poster" style="height:'+(i.title.indexOf('Серия')==0?0:200)+'px;background-image:url(\''+esc(i.image)+'\')"></div>':'';
  return '<a class="card'+(i.image?'':' big')+mark(i)+'" href="'+esc(href(i.action))+'">'+img+'<div class="info"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';}
 function route(){var h=location.hash,m=h.match(/^#v=(.+)$/),f=(h.match(/^#f=(\w+)/)||[])[1]||'';
  function sh(id,on){document.getElementById(id).style.display=on?'':'none';}
