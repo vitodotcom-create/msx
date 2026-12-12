@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:28",
+   "titleFooter": "Все матчи · обновлено 23:33",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Палмейрас — Мамелоди Сандаунз",
    "titleHeader": "Межконтинентальный кубок ФИФА",
-   "titleFooter": "● LIVE 117′ · 0 : 0",
+   "titleFooter": "● LIVE 120′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/1168_1797033718472.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Херенвен — Гоу Эхед Иглс",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 80′ · 2 : 0",
+   "titleFooter": "● LIVE 84′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Маритиму — Риу Аве",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 69′ · 1 : 1",
+   "titleFooter": "● LIVE 73′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "Лузитания — Тондела",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 64′ · 3 : 0",
+   "titleFooter": "● LIVE 68′ · 3 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Стяуа — Сепси",
    "titleHeader": "Лига I",
-   "titleFooter": "● LIVE 69′ · 3 : 0",
+   "titleFooter": "● LIVE 73′ · 3 : 0",
    "image": "https://img.balllive.icu/football/leagues/283.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +98,7 @@
   {
    "title": "Мец — Реймс",
    "titleHeader": "Лига 2",
-   "titleFooter": "● LIVE 28′ · 0 : 1",
+   "titleFooter": "● LIVE 32′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/62.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,7 +107,7 @@
   {
    "title": "Белуиздад — Ред Эрроуз",
    "titleHeader": "Кубок Конфедерации КАФ",
-   "titleFooter": "● LIVE 28′ · 1 : 0",
+   "titleFooter": "● LIVE 32′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/20.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -116,11 +116,38 @@
   {
    "title": "Шленск — Гурник Забже",
    "titleHeader": "Экстракласса",
-   "titleFooter": "● LIVE 11′ · 0 : 0",
+   "titleFooter": "● LIVE 15′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/106.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1553260#player_block"
+  },
+  {
+   "title": "Динамо Дрезден — Энерги",
+   "titleHeader": "Вторая Бундеслига",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/79.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1576267#player_block"
+  },
+  {
+   "title": "Алавес (жен) — Реал Мадрид (жен)",
+   "titleHeader": "Лига Ф",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/142.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1573664#player_block"
+  },
+  {
+   "title": "Янг Бойз — Лозанна",
+   "titleHeader": "Суперлига",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/207.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1555447#player_block"
   },
   {
    "title": "Gama — Rio Verde",
@@ -130,33 +157,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1655908#player_block"
-  },
-  {
-   "title": "Динамо Дрезден — Энерги",
-   "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "12.12 · 23:30",
-   "image": "https://cdn.lbnet.top/football/leagues/79.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1576267#player_block"
-  },
-  {
-   "title": "Алавес (жен) — Реал Мадрид (жен)",
-   "titleHeader": "Лига Ф",
-   "titleFooter": "12.12 · 23:30",
-   "image": "https://cdn.lbnet.top/football/leagues/142.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1573664#player_block"
-  },
-  {
-   "title": "Янг Бойз — Лозанна",
-   "titleHeader": "Суперлига",
-   "titleFooter": "12.12 · 23:30",
-   "image": "https://img.balllive.icu/football/leagues/207.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1555447#player_block"
   },
   {
    "title": "Кальчо Комо — Болонья",
