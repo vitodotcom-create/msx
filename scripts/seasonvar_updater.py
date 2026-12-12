@@ -131,13 +131,21 @@ def parse_next_episode(title_footer: str) -> Optional[Tuple[int, int]]:
 
 
 def filter_from_episode(links: List[str], start_season: int, start_ep: int) -> List[str]:
-    """Оставляет только серии начиная с указанной."""
+    """Оставляет только серии начиная с указанной. Поддерживает SxxExx и простые номера."""
     result = []
     for link in links:
+        # Формат S04E07
         match = re.search(r"S(\d+)E(\d+)", link, re.IGNORECASE)
         if match:
             s, e = int(match.group(1)), int(match.group(2))
             if (s > start_season) or (s == start_season and e >= start_ep):
+                result.append(link)
+            continue
+        # Простой номер (01, 02 или [AniMaunt]01)
+        match = re.search(r"(?:\]|\.|_)(\d{1,3})(?:\.|v|\.|$)", link)
+        if match and start_season == 1:
+            e = int(match.group(1))
+            if e >= start_ep:
                 result.append(link)
     return result
 
