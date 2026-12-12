@@ -2,12 +2,13 @@ name: Update episode links
 
 on:
   schedule:
-    # Каждый день в 06:00 UTC (примерно 10:00 по Еревану)
-    - cron: '0 6 * * *'
+    # 3 раза в день: 09:00, 15:00, 21:00 по Еревану
+    - cron: '0 5,11,17 * * *'
   workflow_dispatch:  # запуск вручную по кнопке
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   update:
@@ -30,3 +31,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/seasonvar_updater.py
+
+      - name: Rebuild tiles
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run shows --repo ${{ github.repository }} --ref main

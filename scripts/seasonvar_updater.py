@@ -1,148 +1,163 @@
 #!/usr/bin/env python3
 """
-Полностью автоматический updater.
-Каждый запуск читает series.json → ищет на seasonvar → пишет в links.txt.
-Никаких ручных словарей.
+Автоматически добирает в links.txt прямые ссылки на серии, которых нет на плитках.
+
+Откуда берутся нужные серии: tools/shows.py уже нашёл для каждой плитки точные
+страницы сезонов на seasonvar и записал их в data/show-<slug>-s<N>.json.
+Серия без ссылки там выглядит как action "link:<страница сезона>#rewind=<N>_seriya...".
+Значит, поиск по названию не нужен: берём ровно эту страницу сезона, её плейлист
+и серию с этим номером. Так не бывает чужих сериалов («Паук» вместо «Паук-Нуар»).
+
+Каждая ссылка пишется с меткой плитки:  [ms89037 1x3] https://...mp4
+По метке tools/shows.py прикрепляет её к нужной плитке, даже если файл назван иначе.
 """
 
-import os, requests, base64, re, time
-from typing import List, Optional, Tuple
-from urllib.parse import quote
+import base64, glob, json, os, re, sys, time
+from typing import Dict, List, Optional
+import requests
 
-SERIES_JSON_URL = "https://vitodotcom-create.github.io/msx/data/series.json"
 GITHUB_OWNER = "vitodotcom-create"
 GITHUB_REPO = "msx"
 GITHUB_BRANCH = "claude/focused-ritchie-npbods"
 LINKS_PATH = "links.txt"
-HEADERS = {"User-Agent": "Mozilla/5.0", "Accept": "*/*"}
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, "data")
+HEADERS = {"User-Agent": "Mozilla/5.0 (SMART-TV; Linux) AppleWebKit/537.36 Chrome/112 Safari/537.36", "Accept": "*/*"}
+TAG = re.compile(r"^\[(\S+) (\d+)x(\d+)\]\s+(https?://\S+)")
 
-def search(query: str, limit: int = 10) -> List[str]:
-    try:
-        r = requests.get(f"https://seasonvar.ru/search?q={quote(query)}", headers=HEADERS, timeout=15)
-        r.raise_for_status()
-        matches = re.findall(r'href="(/serial-\d+-[^"]+\.html)"', r.text)
-        seen = []
-        for m in matches:
-            if m not in seen:
-                seen.append(m)
-            if len(seen) >= limit:
-                break
-        return ["https://seasonvar.ru" + p for p in seen]
-    except Exception:
-        return []
 
 def decode(encoded: str) -> Optional[str]:
-    if not encoded or not encoded.startswith("#2"):
+    if not encoded:
         return None
-    c = encoded[2:].replace("\\/", "/").replace("//b2xvbG8=", "").replace("b2xvbG8=", "")
-    c = re.sub(r"//+", "", c)
-    c = re.sub(r"[^A-Za-z0-9+/=]", "", c)
-    pad = (4 - len(c) % 4) % 4
-    try:
-        d = base64.b64decode(c + "=" * pad).decode()
-        if d.startswith("//"):
-            d = "https:" + d
-        return d if ".mp4" in d else None
-    except Exception:
+    if encoded.startswith("http") or encoded.startswith("//"):
+        d = encoded
+    elif encoded.startswith("#2"):
+        c = encoded[2:].replace("\\/", "/").replace("//b2xvbG8=", "").replace("b2xvbG8=", "")
+        c = re.sub(r"//+", "", c)
+        c = re.sub(r"[^A-Za-z0-9+/=]", "", c)
+        try:
+            d = base64.b64decode(c + "=" * ((4 - len(c) % 4) % 4)).decode()
+        except Exception:
+            return None
+    else:
         return None
+    if d.startswith("//"):
+        d = "https:" + d
+    d = d.split(" or ")[0].strip()
+    return d if ".mp4" in d else None
 
-def get_links(page: str) -> List[str]:
+
+def flat(items):
+    for it in items or []:
+        if isinstance(it, dict) and it.get("folder"):
+            yield from flat(it["folder"])
+        elif isinstance(it, dict):
+            yield it
+
+
+def ep_of(item: dict, url: str) -> Optional[int]:
+    m = re.search(r"(\d+)\s*сери", item.get("title", ""), re.I)
+    if m:
+        return int(m.group(1))
+    name = url.rsplit("/", 1)[-1]
+    m = re.search(r"[Ss]\d+[. _-]*[Ee][Pp]?(\d+)", name) or re.search(r"[. _-][Ee](\d{1,3})(?!\d)", name) \
+        or re.search(r"^(?:\w{1,3}_)?(\d{1,3})[. _-]", name) or re.search(r"[. _-](\d{1,3})[. _-]+seriya", name, re.I)
+    return int(m.group(1)) if m else None
+
+
+def season_videos(page: str) -> Dict[int, str]:
+    """Страница сезона seasonvar → {номер серии: прямая ссылка mp4}."""
+    r = requests.get(page, headers=HEADERS, timeout=20)
+    r.raise_for_status()
+    m = re.search(r'((?:https?://seasonvar\.ru)?/playls2/[^"\'\s]+?/plist\.txt[^"\'\s]*)', r.text)
+    if not m:
+        return {}
+    plist = m.group(1)
+    if plist.startswith("/"):
+        plist = "https://seasonvar.ru" + plist
+    pr = requests.get(plist, headers={**HEADERS, "Referer": page}, timeout=20)
+    pr.raise_for_status()
+    res = {}
+    for it in flat(pr.json()):
+        u = decode(it.get("file", ""))
+        n = u and ep_of(it, u)
+        if n:
+            res.setdefault(n, u)
+    return res
+
+
+def wanted() -> Dict[str, List[tuple]]:
+    """{страница сезона: [(slug, сезон, серия), ...]} — непросмотренные серии без ссылки."""
     try:
-        r = requests.get(page, headers=HEADERS, timeout=12)
-        r.raise_for_status()
-        m = re.search(r'(https?://seasonvar\.ru/playls2/[a-f0-9]+/trans/\d+/plist\.txt[^"\']*)', r.text)
-        if not m:
-            m = re.search(r'(/playls2/[a-f0-9]+/trans/\d+/plist\.txt[^"\']*)', r.text)
-            if not m:
-                return []
-            plist = "https://seasonvar.ru" + m.group(1)
-        else:
-            plist = m.group(1)
-        pr = requests.get(plist, headers={**HEADERS, "Referer": page}, timeout=12)
-        pr.raise_for_status()
-        return [u for it in pr.json() if (u := decode(it.get("file", "")))]
+        tiles = json.load(open(os.path.join(DATA, "series.json"), encoding="utf-8"))["items"]
+        on_screen = {re.search(r"show-(.+?)\.json", t["action"]).group(1) for t in tiles if "show-" in t.get("action", "")}
     except Exception:
-        return []
+        on_screen = None
+    need = {}
+    for f in sorted(glob.glob(os.path.join(DATA, "show-*-s*.json"))):
+        m = re.search(r"show-(.+)-s(\d+)\.json$", f)
+        slug, season = m.group(1), int(m.group(2))
+        if on_screen is not None and slug not in on_screen:
+            continue
+        for it in json.load(open(f, encoding="utf-8")).get("items", []):
+            a, t = it.get("action", ""), it.get("title", "")
+            r = re.match(r"link:(\S+?)#rewind=(\d+)_seriya", a)
+            if r and not t.startswith("✓"):
+                need.setdefault(r.group(1), []).append((slug, season, int(r.group(2))))
+    return need
 
-def next_ep(footer: str) -> Optional[Tuple[int, int]]:
-    m = re.search(r"след\.\s*(\d+)×(\d+)", footer)
-    return (int(m.group(1)), int(m.group(2))) if m else None
 
-def ep_num(url: str) -> Optional[Tuple[int, int]]:
-    m = re.search(r"[Ss](\d+)[. ]?[Ee][Pp]?(\d+)", url)
-    if m:
-        return int(m.group(1)), int(m.group(2))
-    m = re.search(r"(?:\]|\.|_)(\d{1,3})(?:\.|v|_|$)", url)
-    if m:
-        return 1, int(m.group(1))
-    return None
-
-def filter_eps(links: List[str], ss: int, se: int) -> List[str]:
-    return [l for l in links if (ep := ep_num(l)) and (ep[0] > ss or (ep[0] == ss and ep[1] >= se))]
-
-def update(new: List[str], token: str):
-    if not new:
-        return
+def push(add: List[str], token: str):
     api = f"https://api.github.com/repos/{GITHUB_OWNER}/{GITHUB_REPO}/contents/{LINKS_PATH}"
     h = {"Authorization": f"token {token}", "Accept": "application/vnd.github.v3+json"}
-    r = requests.get(api, headers=h, params={"ref": GITHUB_BRANCH})
-    if r.status_code != 200:
-        print("links.txt", r.status_code)
-        return
-    cur = r.json()
-    cont = base64.b64decode(cur["content"]).decode()
-    exist = {x.strip() for x in cont.splitlines() if x.strip().startswith("http")}
-    add = [l for l in new if l not in exist]
-    if not add:
-        print("уже есть")
-        return
-    nc = cont.rstrip() + "\n\n" + "\n".join(add) + "\n"
-    pl = {"message": f"Auto +{len(add)}", "content": base64.b64encode(nc.encode()).decode(), "sha": cur["sha"], "branch": GITHUB_BRANCH}
-    r = requests.put(api, headers=h, json=pl)
-    print(f"добавлено {len(add)}" if r.status_code in (200, 201) else f"err {r.status_code}")
+    for attempt in range(3):
+        r = requests.get(api, headers=h, params={"ref": GITHUB_BRANCH})
+        if r.status_code != 200:
+            print("links.txt:", r.status_code); return
+        cur = r.json()
+        cont = base64.b64decode(cur["content"]).decode()
+        have = {l.strip() for l in cont.splitlines()}
+        new = [l for l in add if l not in have]
+        if not new:
+            print("всё уже есть в links.txt"); return
+        body = cont.rstrip() + "\n\n# авто: seasonvar " + time.strftime("%d.%m.%Y %H:%M") + "\n" + "\n".join(new) + "\n"
+        pl = {"message": f"links: +{len(new)} с seasonvar", "content": base64.b64encode(body.encode()).decode(),
+              "sha": cur["sha"], "branch": GITHUB_BRANCH}
+        r = requests.put(api, headers=h, json=pl)
+        if r.status_code in (200, 201):
+            print(f"добавлено в links.txt: {len(new)}"); return
+        print("ошибка записи", r.status_code, "— повтор"); time.sleep(3)
+
 
 def main():
-    print("Читаю series.json...")
-    data = requests.get(SERIES_JSON_URL, timeout=10).json()
-    all_new = []
-    for it in data.get("items", []):
-        title = it.get("title", "")
-        footer = it.get("titleFooter", "")
-        if "Осталось" not in footer and "след." not in footer:
-            continue
-        nxt = next_ep(footer)
-        if not nxt:
-            continue
-        print(f"\n{title} (с {nxt[0]}×{nxt[1]})")
-        pages = search(title.split("—")[0].split("-")[0].strip())
-        if not pages:
-            print("  не нашёл страниц")
-            continue
-        ok = False
-        for p in pages:
-            print(f"  пробую {p}")
-            links = get_links(p)
-            if not links:
-                continue
-            need = filter_eps(links, nxt[0], nxt[1])
-            if need:
-                print(f"  нашёл {len(need)}")
-                all_new.extend(need)
-                ok = True
-                break
-        if not ok:
-            print("  ничего не подошло")
+    need = wanted()
+    if not need:
+        print("Все непросмотренные серии уже со ссылками."); return
+    lines = []
+    for page, eps in need.items():
+        slug, season = eps[0][0], eps[0][1]
+        print(f"\n{slug} {season} сезон: нужно {len(eps)} — {page}")
+        try:
+            vids = season_videos(page)
+        except Exception as e:
+            print("  ошибка seasonvar:", e); continue
+        if not vids:
+            print("  плейлист пуст или не найден"); continue
+        miss = []
+        for s, sn, n in eps:
+            if n in vids:
+                lines.append(f"[{s} {sn}x{n}] {vids[n]}")
+            else:
+                miss.append(n)
+        print(f"  нашёл {len(eps) - len(miss)}" + (f", нет серий: {miss}" if miss else ""))
         time.sleep(1)
-    if all_new:
-        print(f"\nВсего новых: {len(all_new)}")
-        tok = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
-        if tok:
-            update(all_new, tok)
-        else:
-            for l in all_new:
-                print(l)
+    print(f"\nВсего ссылок: {len(lines)}")
+    tok = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if lines and tok:
+        push(lines, tok)
     else:
-        print("\nНет новых")
+        print("\n".join(lines))
+
 
 if __name__ == "__main__":
     main()
