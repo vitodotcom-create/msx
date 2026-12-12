@@ -1,252 +1,148 @@
 #!/usr/bin/env python3
 """
-Seasonvar → links.txt updater (полностью автоматический)
-Сам ищет страницы сериалов на seasonvar.ru по названию,
-достаёт непросмотренные серии и обновляет links.txt.
-
-Не требует ручного маппинга.
-В CI берёт токен из переменной окружения GITHUB_TOKEN.
+Полностью автоматический updater.
+Каждый запуск читает series.json → ищет на seasonvar → пишет в links.txt.
+Никаких ручных словарей.
 """
 
-import os
-import requests
-import base64
-import re
-import json
-import time
+import os, requests, base64, re, time
 from typing import List, Optional, Tuple
 from urllib.parse import quote
 
-# ==================== КОНФИГУРАЦИЯ ====================
 SERIES_JSON_URL = "https://vitodotcom-create.github.io/msx/data/series.json"
 GITHUB_OWNER = "vitodotcom-create"
 GITHUB_REPO = "msx"
 GITHUB_BRANCH = "claude/focused-ritchie-npbods"
 LINKS_PATH = "links.txt"
+HEADERS = {"User-Agent": "Mozilla/5.0", "Accept": "*/*"}
 
-HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-    "Accept": "*/*",
-    "Accept-Language": "ru-RU,ru;q=0.9,en;q=0.8",
-}
-
-_page_cache = {}
-
-def find_seasonvar_candidates(title: str) -> list:
-    search_title = title.split("—")[0].split("-")[0].strip()
-    query = quote(search_title)
-    search_url = f"https://seasonvar.ru/search?q={query}"
+def search(query: str, limit: int = 10) -> List[str]:
     try:
-        r = requests.get(search_url, headers=HEADERS, timeout=15)
+        r = requests.get(f"https://seasonvar.ru/search?q={quote(query)}", headers=HEADERS, timeout=15)
         r.raise_for_status()
         matches = re.findall(r'href="(/serial-\d+-[^"]+\.html)"', r.text)
         seen = []
         for m in matches:
             if m not in seen:
                 seen.append(m)
-            if len(seen) >= 5:
+            if len(seen) >= limit:
                 break
         return ["https://seasonvar.ru" + p for p in seen]
-    except Exception as e:
-        print(f"  Ошибка поиска для «{title}»: {e}")
+    except Exception:
         return []
 
-def decode_seasonvar_file(encoded: str) -> Optional[str]:
-    """Декодирует обфусцированную ссылку seasonvar."""
+def decode(encoded: str) -> Optional[str]:
     if not encoded or not encoded.startswith("#2"):
         return None
-    
-    clean = encoded[2:]
-    clean = clean.replace("\\/", "/")
-    clean = clean.replace("//b2xvbG8=", "").replace("b2xvbG8=", "")
-    clean = re.sub(r"//+", "", clean)
-    # Исправлено: закрытый класс символов
-    clean = re.sub(r"[^A-Za-z0-9+/=]", "", clean)
-    
-    pad = (4 - len(clean) % 4) % 4
+    c = encoded[2:].replace("\\/", "/").replace("//b2xvbG8=", "").replace("b2xvbG8=", "")
+    c = re.sub(r"//+", "", c)
+    c = re.sub(r"[^A-Za-z0-9+/=]", "", c)
+    pad = (4 - len(c) % 4) % 4
     try:
-        decoded = base64.b64decode(clean + "=" * pad).decode("utf-8")
-        if decoded.startswith("//"):
-            decoded = "https:" + decoded
-        return decoded if ".mp4" in decoded else None
+        d = base64.b64decode(c + "=" * pad).decode()
+        if d.startswith("//"):
+            d = "https:" + d
+        return d if ".mp4" in d else None
     except Exception:
         return None
 
-
-def extract_playlist_url(page_url: str) -> Optional[str]:
-    """Находит URL плейлиста на странице сериала."""
+def get_links(page: str) -> List[str]:
     try:
-        r = requests.get(page_url, headers=HEADERS, timeout=15)
+        r = requests.get(page, headers=HEADERS, timeout=12)
         r.raise_for_status()
-        match = re.search(r'(https?://seasonvar\.ru/playls2/[a-f0-9]+/trans/\d+/plist\.txt[^"\']*)', r.text)
-        if match:
-            return match.group(1)
-        match = re.search(r'(/playls2/[a-f0-9]+/trans/\d+/plist\.txt[^"\']*)', r.text)
-        if match:
-            return "https://seasonvar.ru" + match.group(1)
-    except Exception as e:
-        print(f"  Ошибка при загрузке страницы: {e}")
-    return None
-
-
-def get_episode_links(page_url: str) -> List[str]:
-    """Возвращает список прямых MP4-ссылок."""
-    playlist_url = extract_playlist_url(page_url)
-    if not playlist_url:
-        print(f"  Не найден playlist")
-        return []
-    
-    try:
-        r = requests.get(playlist_url, headers={**HEADERS, "Referer": page_url}, timeout=15)
-        r.raise_for_status()
-        data = r.json()
-        links = []
-        for item in data:
-            url = decode_seasonvar_file(item.get("file", ""))
-            if url:
-                links.append(url)
-        return links
-    except Exception as e:
-        print(f"  Ошибка плейлиста: {e}")
+        m = re.search(r'(https?://seasonvar\.ru/playls2/[a-f0-9]+/trans/\d+/plist\.txt[^"\']*)', r.text)
+        if not m:
+            m = re.search(r'(/playls2/[a-f0-9]+/trans/\d+/plist\.txt[^"\']*)', r.text)
+            if not m:
+                return []
+            plist = "https://seasonvar.ru" + m.group(1)
+        else:
+            plist = m.group(1)
+        pr = requests.get(plist, headers={**HEADERS, "Referer": page}, timeout=12)
+        pr.raise_for_status()
+        return [u for it in pr.json() if (u := decode(it.get("file", "")))]
+    except Exception:
         return []
 
+def next_ep(footer: str) -> Optional[Tuple[int, int]]:
+    m = re.search(r"след\.\s*(\d+)×(\d+)", footer)
+    return (int(m.group(1)), int(m.group(2))) if m else None
 
-def parse_next_episode(title_footer: str) -> Optional[Tuple[int, int]]:
-    """Парсит 'след. 4×7' → (4, 7)."""
-    match = re.search(r"след\.\s*(\d+)×(\d+)", title_footer)
-    if match:
-        return int(match.group(1)), int(match.group(2))
+def ep_num(url: str) -> Optional[Tuple[int, int]]:
+    m = re.search(r"[Ss](\d+)[. ]?[Ee][Pp]?(\d+)", url)
+    if m:
+        return int(m.group(1)), int(m.group(2))
+    m = re.search(r"(?:\]|\.|_)(\d{1,3})(?:\.|v|_|$)", url)
+    if m:
+        return 1, int(m.group(1))
     return None
 
+def filter_eps(links: List[str], ss: int, se: int) -> List[str]:
+    return [l for l in links if (ep := ep_num(l)) and (ep[0] > ss or (ep[0] == ss and ep[1] >= se))]
 
-def filter_from_episode(links: List[str], start_season: int, start_ep: int) -> List[str]:
-    """Оставляет только серии начиная с указанной. Поддерживает SxxExx и простые номера."""
-    result = []
-    for link in links:
-        # Формат S04E07
-        match = re.search(r"S(\d+)E(\d+)", link, re.IGNORECASE)
-        if match:
-            s, e = int(match.group(1)), int(match.group(2))
-            if (s > start_season) or (s == start_season and e >= start_ep):
-                result.append(link)
-            continue
-        # Простой номер (01, 02 или [AniMaunt]01)
-        match = re.search(r"(?:\]|\.|_)(\d{1,3})(?:\.|v|\.|$)", link)
-        if match and start_season == 1:
-            e = int(match.group(1))
-            if e >= start_ep:
-                result.append(link)
-    return result
-
-
-def update_links_file(new_links: List[str], github_token: str):
-    """Обновляет links.txt через GitHub API."""
-    if not new_links:
-        print("Нет новых ссылок для добавления.")
+def update(new: List[str], token: str):
+    if not new:
         return
-    
     api = f"https://api.github.com/repos/{GITHUB_OWNER}/{GITHUB_REPO}/contents/{LINKS_PATH}"
-    headers = {
-        "Authorization": f"token {github_token}",
-        "Accept": "application/vnd.github.v3+json",
-    }
-    
-    r = requests.get(api, headers=headers, params={"ref": GITHUB_BRANCH})
+    h = {"Authorization": f"token {token}", "Accept": "application/vnd.github.v3+json"}
+    r = requests.get(api, headers=h, params={"ref": GITHUB_BRANCH})
     if r.status_code != 200:
-        print(f"Не удалось получить links.txt: {r.status_code}")
+        print("links.txt", r.status_code)
         return
-    
-    current = r.json()
-    sha = current["sha"]
-    content = base64.b64decode(current["content"]).decode("utf-8")
-    
-    existing = set(line.strip() for line in content.splitlines() if line.strip().startswith("http"))
-    to_add = [link for link in new_links if link not in existing]
-    
-    if not to_add:
-        print("Все ссылки уже есть в файле.")
+    cur = r.json()
+    cont = base64.b64decode(cur["content"]).decode()
+    exist = {x.strip() for x in cont.splitlines() if x.strip().startswith("http")}
+    add = [l for l in new if l not in exist]
+    if not add:
+        print("уже есть")
         return
-    
-    new_content = content.rstrip() + "\n\n" + "\n".join(to_add) + "\n"
-    
-    payload = {
-        "message": f"Auto-update: added {len(to_add)} episode links",
-        "content": base64.b64encode(new_content.encode()).decode(),
-        "sha": sha,
-        "branch": GITHUB_BRANCH,
-    }
-    
-    r = requests.put(api, headers=headers, json=payload)
-    if r.status_code in (200, 201):
-        print(f"Успешно добавлено {len(to_add)} ссылок.")
-    else:
-        print(f"Ошибка обновления: {r.status_code} {r.text}")
-
+    nc = cont.rstrip() + "\n\n" + "\n".join(add) + "\n"
+    pl = {"message": f"Auto +{len(add)}", "content": base64.b64encode(nc.encode()).decode(), "sha": cur["sha"], "branch": GITHUB_BRANCH}
+    r = requests.put(api, headers=h, json=pl)
+    print(f"добавлено {len(add)}" if r.status_code in (200, 201) else f"err {r.status_code}")
 
 def main():
-    print("Загрузка списка сериалов...")
-    try:
-        series_data = requests.get(SERIES_JSON_URL, timeout=10).json()
-    except Exception as e:
-        print(f"Не удалось загрузить series.json: {e}")
-        return
-    
-    all_new_links = []
-    
-    for item in series_data.get("items", []):
-        title = item.get("title", "")
-        footer = item.get("titleFooter", "")
-        
+    print("Читаю series.json...")
+    data = requests.get(SERIES_JSON_URL, timeout=10).json()
+    all_new = []
+    for it in data.get("items", []):
+        title = it.get("title", "")
+        footer = it.get("titleFooter", "")
         if "Осталось" not in footer and "след." not in footer:
             continue
-        
-        next_ep = parse_next_episode(footer)
-        if not next_ep:
+        nxt = next_ep(footer)
+        if not nxt:
             continue
-        
-        print(f"\nОбработка: {title} (с {next_ep[0]}×{next_ep[1]})")
-        
-        candidates = find_seasonvar_candidates(title)
-        if not candidates:
-            print("  Не найдено страниц")
+        print(f"\n{title} (с {nxt[0]}×{nxt[1]})")
+        pages = search(title.split("—")[0].split("-")[0].strip())
+        if not pages:
+            print("  не нашёл страниц")
             continue
-        
-        found = False
-        for page_url in candidates:
-            print(f"  Пробую: {page_url}")
-            links = get_episode_links(page_url)
+        ok = False
+        for p in pages:
+            print(f"  пробую {p}")
+            links = get_links(p)
             if not links:
                 continue
-            needed = filter_from_episode(links, next_ep[0], next_ep[1])
-            if needed:
-                print(f"  Найдено {len(needed)} нужных серий")
-                all_new_links.extend(needed)
-                found = True
+            need = filter_eps(links, nxt[0], nxt[1])
+            if need:
+                print(f"  нашёл {len(need)}")
+                all_new.extend(need)
+                ok = True
                 break
-        if not found:
-            print("  Нет подходящих серий ни на одной странице")
-        
-        time.sleep(1.5)
-    
-    if all_new_links:
-        print(f"\nВсего новых ссылок: {len(all_new_links)}")
-        
-        token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
-        if not token:
-            try:
-                token = input("GitHub Personal Access Token (или Enter для пропуска): ").strip() or None
-            except EOFError:
-                token = None
-        
-        if token:
-            update_links_file(all_new_links, token)
+        if not ok:
+            print("  ничего не подошло")
+        time.sleep(1)
+    if all_new:
+        print(f"\nВсего новых: {len(all_new)}")
+        tok = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+        if tok:
+            update(all_new, tok)
         else:
-            print("\n--- Новые ссылки ---")
-            for link in all_new_links:
-                print(link)
+            for l in all_new:
+                print(l)
     else:
-        print("\nНет новых серий для добавления.")
-
+        print("\nНет новых")
 
 if __name__ == "__main__":
     main()
