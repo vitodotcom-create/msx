@@ -5,6 +5,13 @@ on:
     - cron: '*/10 * * * *' # Запуск каждые 10 минут
   workflow_dispatch: # Позволяет запускать вручную кнопкой
 
+permissions:
+  contents: write # нужно, чтобы бот мог делать git push
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -30,6 +37,7 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          [ -f index.m3u8 ] || exit 0  # ссылка не найдена — коммитить нечего
           git add index.m3u8
           git commit -m "Update stream link" || exit 0
-          git push
+          for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 3; done
