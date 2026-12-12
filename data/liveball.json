@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 02:23",
+   "titleFooter": "Все матчи · обновлено 02:26",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Жил Висенте — Спортинг",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 89′ · 0 : 4",
+   "titleFooter": "● LIVE 90′ · 0 : 4",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Росарио Сентраль — Ривер Плейт",
    "titleHeader": "Примера А",
-   "titleFooter": "● LIVE 21′ · 0 : 0",
+   "titleFooter": "● LIVE 25′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/128.png",
    "imageFiller": "smart",
    "color": "msx-red",
