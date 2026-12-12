@@ -92,6 +92,8 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   for (const m of found) fs.writeFileSync(path.join(OUT_DIR, `${m.id}.m3u8`), playlist(m.url));
   fs.writeFileSync(path.join(OUT_DIR, 'all.m3u8'),
     '#EXTM3U\n' + found.map(m => `#EXTINF:-1,${m.title || 'Матч ' + m.id}\n${m.url}\n`).join(''));
+  // list.json — номера матчей, для которых есть ссылка (читает tv.html).
+  fs.writeFileSync(path.join(OUT_DIR, 'list.json'), JSON.stringify(found.map(m => String(m.id))));
   // index.m3u8 — первый найденный матч, чтобы старая ссылка тоже работала.
   fs.writeFileSync('index.m3u8', playlist(found[0].url));
   console.log(`Готово: ${found.length} из ${matches.length} матчей.`);
