@@ -25,6 +25,9 @@ a.match{width:360px;padding:16px 18px;display:flex;gap:14px;align-items:center}
 a.match img{width:56px;height:56px;object-fit:contain;flex:none}
 a.match .h{font-size:18px;color:#8a93ad}
 a.live{background:#5a1a20}
+a.folder .fimg.fastimg{background:linear-gradient(135deg,#c8102e,#1a0b2e 70%);display:flex;align-items:center;justify-content:center}
+a.folder .fastimg span{font-size:64px;font-weight:900;font-style:italic;letter-spacing:4px;line-height:.95;text-align:center;color:#fff;text-shadow:0 4px 18px #000a;position:relative;z-index:1}
+a.card.big.fastch{background:linear-gradient(135deg,#8e0f24,#24112f);padding:30px 24px}
 #watched a.card{opacity:.8}
 #watched a.card .f{color:#7fd69a}
 .folders{gap:40px;margin-top:20px}
@@ -57,11 +60,13 @@ a.card.next:focus,a.card.next:hover{border-color:#fff}
 <div class="top"><h1 id="ttl">Моё <span>ТВ</span></h1><div id="clock"></div></div>
 <div id="home" class="row folders">
 <a class="card folder" href="#f=series"><div class="fimg coll" id="fcoll"></div><div class="info"><div class="t">Сериалы</div><div class="f" id="fs-sub">загрузка…</div></div></a>
+<a class="card folder" href="#f=fast"><div class="fimg fastimg"><span>FAST<br>SPORTS</span></div><div class="info"><div class="t">Fast TV</div><div class="f">4 канала · прямой эфир</div></div></a>
 <a class="card folder" id="ytt" href="#" style="display:none"><div class="fimg" id="ytimg"><span class="badge">● LIVE</span></div><div class="info"><div class="t">Парламент Армении</div><div class="f" id="ytsub">прямая трансляция</div></div></a>
 </div>
 <div id="sec-series" style="display:none"><h2>Сериалы</h2><div id="series" class="row"></div>
 <h2>Просмотренные <small id="wcount"></small></h2><div id="watched" class="row"></div>
 <div class="row" style="margin-top:22px"><a class="card big" href="login.html"><div class="t">Вход в seasonvar</div><div class="f">крупная форма для пульта</div></a></div></div>
+<div id="sec-fast" style="display:none"><h2>Fast TV</h2><div class="row"><a class="card big fastch" href="#play=https%3A%2F%2Fgmjfe8g0.nexeraso.top%2Fiptv%2FR3QU4VS75GHKL5%2F30199%2Findex.m3u8"><div class="t">Fast Sports FHD</div><div class="f">Full HD</div></a><a class="card big fastch" href="#play=https%3A%2F%2Fgmjfe8g0.nexeraso.top%2Fiptv%2FR3QU4VS75GHKL5%2F30200%2Findex.m3u8"><div class="t">Fast Sports 1</div><div class="f">HD</div></a><a class="card big fastch" href="#play=https%3A%2F%2Fgmjfe8g0.nexeraso.top%2Fiptv%2FR3QU4VS75GHKL5%2F30201%2Findex.m3u8"><div class="t">Fast Sports 2</div><div class="f">HD</div></a><a class="card big fastch" href="#play=https%3A%2F%2Fgmjfe8g0.nexeraso.top%2Fiptv%2FR3QU4VS75GHKL5%2F15507%2Findex.m3u8"><div class="t">Fast Sports</div><div class="f">HD · Հայկական</div></a></div></div>
 <div id="sec-foot" style="display:none"><h2>LiveBall · футбол <small id="lbtime"></small></h2><div id="lb" class="row"></div></div>
 <div id="view" style="display:none"><h2 id="vh"></h2><div id="vi" class="row"></div></div>
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1"></script>
@@ -76,10 +81,10 @@ function tile(i){var img=i.image?'<div class="poster" style="height:'+(i.title.i
  return '<a class="card'+(i.image?'':' big')+mark(i)+'" href="'+esc(href(i.action))+'">'+img+'<div class="info"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';}
 function route(){var h=location.hash,m=h.match(/^#v=(.+)$/),f=(h.match(/^#f=(\w+)/)||[])[1]||'';
  function sh(id,on){document.getElementById(id).style.display=on?'':'none';}
- sh('home',!m&&!f);sh('sec-series',f=='series');sh('sec-foot',!m&&!f);sh('view',!!m);
- document.getElementById('ttl').innerHTML=f=='series'?'Мои <span>сериалы</span>':'Моё <span>ТВ</span>';
+ sh('home',!m&&!f);sh('sec-series',f=='series');sh('sec-fast',f=='fast');sh('sec-foot',!m&&!f);sh('view',!!m);
+ document.getElementById('ttl').innerHTML=f=='series'?'Мои <span>сериалы</span>':f=='fast'?'Fast <span>TV</span>':'Моё <span>ТВ</span>';
  window.scrollTo(0,0);
- if(!m){var fc=document.querySelector(f=='series'?'#series a.card':'#home a.card');if(fc)fc.focus();return;}
+ if(!m){var fc=document.querySelector(f=='series'?'#series a.card':f=='fast'?'#sec-fast a.card':'#home a.card');if(fc)fc.focus();return;}
  var x=new XMLHttpRequest();x.open('GET',decodeURIComponent(m[1])+'?t='+Date.now(),true);x.onload=function(){var d=JSON.parse(x.responseText);
  curList=d;document.getElementById('vh').textContent=d.headline||'';var h='';d.items.forEach(function(i){h+=tile(i);});document.getElementById('vi').innerHTML=h;window.scrollTo(0,0);var nx=document.querySelector('#vi .next');if(nx&&nx.getBoundingClientRect().top>innerHeight-200)nx.scrollIntoView();};x.send();}
 // Кнопка «Назад» пульта: из папки или сезона — на экран выше.
