@@ -22,6 +22,9 @@ a.match{width:360px;padding:16px 18px;display:flex;gap:14px;align-items:center}
 a.match img{width:56px;height:56px;object-fit:contain;flex:none}
 a.match .h{font-size:18px;color:#8a93ad}
 a.live{background:#5a1a20}
+.mw{display:flex;flex-direction:column;gap:8px}
+a.slink{display:block;width:360px;padding:10px 14px;border-radius:12px;background:#1f7a3a;color:#fff;text-decoration:none;font-size:20px;text-align:center;border:4px solid transparent;word-break:break-all}
+a.slink:focus,a.slink:hover{border-color:#fff;outline:none}
 a.live .f{color:#ff8a8f;font-weight:700}
 a.big{width:360px;padding:26px 22px;background:#1f3b78}
 a.big.red{background:#7a1f26}
@@ -124,7 +127,10 @@ function series(d){var h='';d.items.forEach(function(i){h+='<a class="card'+mark
 function matches(d,el){var h='';d.items.forEach(function(i,n){
  if(!i.image){h+='<a class="card big" href="'+esc(url(i.action))+'"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></a>';if(el=='lb')document.getElementById('lbtime').textContent=i.titleFooter.replace('Все матчи · ','');return;}
  var live=(i.titleFooter||'').indexOf('LIVE')>=0;
- h+='<a class="card match'+(live?' live':'')+'" href="'+esc(watchHref(url(i.action)))+'"><img src="'+esc(i.image)+'"><div><div class="h">'+esc(i.titleHeader)+'</div><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';});
+ var card='<a class="card match'+(live?' live':'')+'" href="'+esc(watchHref(url(i.action)))+'"><img src="'+esc(i.image)+'"><div><div class="h">'+esc(i.titleHeader)+'</div><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';
+ var id=((i.action||'').match(/\/match\/(?:[a-z0-9-]*-)?(\d+)/i)||[])[1];
+ if(id&&SL[id]){var su=SRAW+id+'.m3u8';card='<div class="mw">'+card+'<a class="slink" href="'+esc(su)+'" target="_blank">🔗 Ссылка на поток · '+esc(id)+'</a></div>';}
+ h+=card;});
  document.getElementById(el).innerHTML=h;}
 function dz(d){var h='';d.items.forEach(function(i){if(/dz\.html/.test(i.action))return;h+='<a class="card big red" href="'+esc(url(i.action))+'"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></a>';});document.getElementById('dz').innerHTML=h;}
 
@@ -148,7 +154,12 @@ function lbKick(){if(!LBW)return;var x=new XMLHttpRequest();x.open('GET',LBW+'?t
   if(s=='started'||s=='recent'){var el=document.getElementById('lbtime');if(el&&el.textContent.indexOf('обновляю')<0)el.textContent+=' · обновляю…';lbPoll(9);}
   var sh='';try{sh=JSON.parse(x.responseText).shows;}catch(e){}if(sh=='started'||sh=='recent')shPoll(12);};x.send();}
 function shPoll(n){if(n<=0)return;setTimeout(function(){if(!/^#v=/.test(location.hash))load('series.json',series);shPoll(n-1);},30000);}
-function lbLoad(){lbDirect(function(d){matches(d,'lb');},function(){load('liveball.json',function(d){matches(d,'lb');});});}
+// Ссылки на потоки матчей: программа main.yml (компьютер в Ереване) кладёт их в ветку main.
+var SRAW='https://raw.githubusercontent.com/vitodotcom-create/msx/main/streams/',SL={};
+function slLoad(cb){var x=new XMLHttpRequest();x.open('GET',SRAW+'list.json?t='+Date.now(),true);x.timeout=10000;
+ x.onload=function(){try{var a=JSON.parse(x.responseText),o={};a.forEach(function(k){o[k]=1;});SL=o;}catch(e){}cb();};x.onerror=x.ontimeout=function(){cb();};x.send();}
+function lbLoad(){slLoad(lbLoad2);}
+function lbLoad2(){lbDirect(function(d){matches(d,'lb');},function(){load('liveball.json',function(d){matches(d,'lb');});});}
 
 
 function dzDiag(x){var t=x.responseText||'';var api=(t.match(/["'](\/?(?:api|v\d)[^"'\s]{2,80})["']/g)||[]).slice(0,6).join(' ');
