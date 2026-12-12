@@ -3,8 +3,11 @@
 Seasonvar → links.txt updater
 Автоматически достаёт непросмотренные серии с seasonvar.ru
 и обновляет links.txt в репозитории msx.
+
+В CI (ГитХаб Actions) берёт токен из переменной окружения GITHUB_TOKEN.
 """
 
+import os
 import requests
 import base64
 import re
@@ -20,13 +23,11 @@ GITHUB_BRANCH = "claude/focused-ritchie-npbods"
 LINKS_PATH = "links.txt"
 
 # Маппинг: русское название → URL страницы на seasonvar
-# Добавляй сюда новые сериалы по мере необходимости
 TITLE_TO_SEASONVAR = {
     "Извне": "https://seasonvar.ru/serial-48047-Izvne-4-season.html",
     "Мессия": "https://seasonvar.ru/serial-24390-Messiya_2020_psjgiet.html",
-    # Добавляй остальные по мере нахождения:
+    # Добавляй остальные:
     # "Шершни": "https://seasonvar.ru/...",
-    # "Позолоченный век": "https://seasonvar.ru/...",
 }
 
 HEADERS = {
@@ -42,14 +43,12 @@ def decode_seasonvar_file(encoded: str) -> Optional[str]:
     if not encoded or not encoded.startswith("#2"):
         return None
     
-    clean = encoded[2:]  # убираем #2
-    # Убираем JSON-эскейпы и мусорные вставки
+    clean = encoded[2:]
     clean = clean.replace("\\/", "/")
     clean = clean.replace("//b2xvbG8=", "").replace("b2xvbG8=", "")
     clean = re.sub(r"//+", "", clean)
     clean = re.sub(r"[^A-Za-z0-9+/=", "", clean)
     
-    # Паддинг
     pad = (4 - len(clean) % 4) % 4
     try:
         decoded = base64.b64decode(clean + "=" * pad).decode("utf-8")
@@ -65,11 +64,9 @@ def extract_playlist_url(page_url: str) -> Optional[str]:
     try:
         r = requests.get(page_url, headers=HEADERS, timeout=15)
         r.raise_for_status()
-        # Ищем playls2/.../plist.txt
         match = re.search(r'(https?://seasonvar\.ru/playls2/[a-f0-9]+/trans/\d+/plist\.txt[^"\']*)', r.text)
         if match:
             return match.group(1)
-        # Альтернативный поиск без протокола
         match = re.search(r'(/playls2/[a-f0-9]+/trans/\d+/plist\.txt[^"\']*)', r.text)
         if match:
             return "https://seasonvar.ru" + match.group(1)
@@ -112,7 +109,6 @@ def filter_from_episode(links: List[str], start_season: int, start_ep: int) -> L
     """Оставляет только серии начиная с указанной."""
     result = []
     for link in links:
-        # Ищем S04E07 в имени файла
         match = re.search(r"S(\d+)E(\d+)", link, re.IGNORECASE)
         if match:
             s, e = int(match.group(1)), int(match.group(2))
@@ -120,8 +116,6 @@ def filter_from_episode(links: List[str], start_season: int, start_ep: int) -> L
                 result.append(link)
     return result
 
-
-# ==================== GITHUB ====================
 
 def update_links_file(new_links: List[str], github_token: str):
     """Обновляет links.txt через GitHub API."""
@@ -135,7 +129,6 @@ def update_links_file(new_links: List[str], github_token: str):
         "Accept": "application/vnd.github.v3+json",
     }
     
-    # Получаем текущий файл
     r = requests.get(api, headers=headers, params={"ref": GITHUB_BRANCH})
     if r.status_code != 200:
         print(f"Не удалось получить links.txt: {r.status_code}")
@@ -145,7 +138,6 @@ def update_links_file(new_links: List[str], github_token: str):
     sha = current["sha"]
     content = base64.b64decode(current["content"]).decode("utf-8")
     
-    # Добавляем только те ссылки, которых ещё нет
     existing = set(line.strip() for line in content.splitlines() if line.strip().startswith("http"))
     to_add = [link for link in new_links if link not in existing]
     
@@ -169,8 +161,6 @@ def update_links_file(new_links: List[str], github_token: str):
         print(f"Ошибка обновления: {r.status_code} {r.text}")
 
 
-# ==================== MAIN ====================
-
 def main():
     print("Загрузка списка сериалов...")
     try:
@@ -185,7 +175,6 @@ def main():
         title = item.get("title", "")
         footer = item.get("titleFooter", "")
         
-        # Только сериалы с оставшимися сериями
         if "Осталось" not in footer and "след." not in footer:
             continue
         
@@ -208,12 +197,19 @@ def main():
         print(f"  Найдено {len(needed)} нужных серий")
         all_new_links.extend(needed)
         
-        time.sleep(1)  # не долбить сервер
+        time.sleep(1)
     
     if all_new_links:
         print(f"\nВсего новых ссылок: {len(all_new_links)}")
-        # Для обновления GitHub нужен токен
-        token = input("GitHub Personal Access Token (или Enter для пропуска): ").strip()
+        
+        # Сначала ищем токен в окружении (CI), потом спрашиваем интерактивно
+        token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+        if not token:
+            try:
+                token = input("GitHub Personal Access Token (или Enter для пропуска): ").strip() or None
+            except EOFError:
+                token = None
+        
         if token:
             update_links_file(all_new_links, token)
         else:
