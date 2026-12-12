@@ -9,72 +9,54 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 12:43",
+   "titleFooter": "Все матчи · обновлено 14:45",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Гамба Осака — Токио Верди",
-   "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 84′ · 1 : 0",
-   "image": "https://img.balllive.icu/football/leagues/98.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1556183"
-  },
-  {
-   "title": "Мельбурн Виктори — Ньюкасл Джетс",
-   "titleHeader": "A-Лига",
-   "titleFooter": "12.12 · 12:40",
-   "image": "https://cdn.lbnet.top/football/leagues/188.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1593718"
-  },
-  {
    "title": "Сурхан — Олимпик-Мобиуз",
    "titleHeader": "Суперлига",
-   "titleFooter": "12.12 · 14:00",
+   "titleFooter": "● LIVE 45′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/369.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1655913"
   },
   {
    "title": "Эрзурумспор — Касымпаша",
    "titleHeader": "Суперлига",
-   "titleFooter": "12.12 · 14:30",
+   "titleFooter": "● LIVE 13′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/203.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1584495"
   },
   {
    "title": "Кечиоренгюджю — Мардин",
    "titleHeader": "Первая лига",
-   "titleFooter": "12.12 · 14:30",
+   "titleFooter": "● LIVE 13′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1585863"
   },
   {
    "title": "Сивасспор — Карагюмрюк",
    "titleHeader": "Первая лига",
-   "titleFooter": "12.12 · 14:30",
+   "titleFooter": "● LIVE 13′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1585866"
   },
   {
    "title": "Сардарапат — Ширак",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "12.12 · 14:30",
+   "titleFooter": "● LIVE 13′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/342_1793986794172.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1581584"
   },
   {
@@ -553,6 +535,24 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1560100"
+  },
+  {
+   "title": "Аль-Иттифак — Аль-Хазм",
+   "titleHeader": "Про-лига",
+   "titleFooter": "12.12 · 18:25",
+   "image": "https://cdn.lbnet.top/football/leagues/307.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1603100"
+  },
+  {
+   "title": "Боруссия Д — Аугсбург",
+   "titleHeader": "Бундеслига",
+   "titleFooter": "12.12 · 18:30",
+   "image": "https://cdn.lbnet.top/football/leagues/78.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1575250"
   }
  ]
 }
