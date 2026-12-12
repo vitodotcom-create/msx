@@ -6,7 +6,7 @@ on:
   workflow_dispatch: # Позволяет запускать вручную кнопкой
     inputs:
       match_id:
-        description: 'ID матча (пусто = первый матч в прямом эфире)'
+        description: 'ID матчей через запятую (пусто = все матчи в прямом эфире)'
         required: false
         default: ''
 
@@ -20,6 +20,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Checkout code
         uses: actions/checkout@v5
@@ -44,7 +45,7 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          [ -f index.m3u8 ] || exit 0  # ссылка не найдена — коммитить нечего
-          git add index.m3u8
-          git commit -m "Update stream link" || exit 0
+          [ -f index.m3u8 ] || exit 0  # ссылок не найдено — коммитить нечего
+          git add -A index.m3u8 streams
+          git commit -m "Update stream links" || exit 0
           for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 3; done
