@@ -3,7 +3,11 @@ const fs = require('fs');
 const path = require('path');
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36';
-const SITE = 'https://liveball.sx';
+// С cookie сессии работаем через liveball.im (там живёт вход через Telegram),
+// без них — через liveball.sx. Можно переопределить переменной SITE_URL.
+const HAS_COOKIES = !!(process.env.SITE_COOKIES || '').trim();
+const SITE = (process.env.SITE_URL || (HAS_COOKIES ? 'https://liveball.im' : 'https://liveball.sx')).replace(/\/+$/, '');
+const SITE_HOST = new URL(SITE).hostname;
 const OUT_DIR = 'streams';
 const MAX_MATCHES = 20;   // не больше стольких матчей за запуск
 const WAIT_SEC = 20;      // сколько ждать плейлист на одной странице
@@ -25,10 +29,10 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   if (rawCookies) {
     const cookies = rawCookies.split(';').map(s => s.trim()).filter(s => s.includes('=')).map(s => {
       const i = s.indexOf('=');
-      return { name: s.slice(0, i).trim(), value: s.slice(i + 1).trim(), domain: '.liveball.sx', path: '/', secure: true };
+      return { name: s.slice(0, i).trim(), value: s.slice(i + 1).trim(), domain: '.' + SITE_HOST, path: '/', secure: true };
     });
     await context.addCookies(cookies);
-    console.log(`Cookie из SITE_COOKIES: ${cookies.length} шт.`);
+    console.log(`Cookie из SITE_COOKIES: ${cookies.length} шт., сайт ${SITE}`);
   } else {
     console.log('SITE_COOKIES не задан — заходим без входа.');
   }
@@ -52,7 +56,8 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   try {
     if (!matches.length) {
       await page.goto(SITE + '/', { waitUntil: 'domcontentloaded', timeout: 60000 });
-      console.log('Главная:', await page.title());
+      console.log('Главная:', await page.title(), '|', page.url());
+      if (page.url().includes('/login')) console.log('Сайт перенаправил на /login — cookie не приняты (сессия истекла или не та).');
       matches = await page.$$eval('a.lb-fixture[data-st="live"]', links => links.map(a => {
         const t = s => (a.querySelector(s)?.textContent || '').trim();
         const home = t('.lb-fixture__home span'), away = t('.lb-fixture__away span');
