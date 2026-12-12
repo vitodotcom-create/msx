@@ -93,30 +93,64 @@ def myshows_progress(show, watched):
 def norm(t):
     return re.sub(r"[^a-z0-9а-яё]", "", (t or "").lower())
 
+ALIASES = "tools/aliases.json"
+
+def parse_link(ln):
+    """Имя файла → (название, сезон, серия, дата файла или ''). Понимает S02E03, s2.ep03, S05.E01, Name.e07, 05..Name..2022, Name.05.seriya."""
+    f = urllib.parse.unquote(ln.rsplit("/", 1)[-1])
+    f = re.sub(r"^[0-9a-z]{1,3}_", "", f, flags=re.I)
+    d = re.search(r"\.(\d{2})\.(\d{2})\.(\d{2})\.\w+$", f)
+    day = f"20{d.group(3)}-{d.group(2)}-{d.group(1)}" if d else ""
+    for rx, order in ((r"^(.+?)[. _-]+S(\d{1,2})[. _-]*EP?(\d{1,3})(?!\d)", "nse"),
+                      (r"^(.+?)[. _-]+E(\d{1,3})(?!\d)", "ne"),
+                      (r"^(\d{1,3})[. _-]+(.+?)[. _-]+(?:(?:19|20)\d\d|HDTV|WEB|\d{3,4}p)", "en"),
+                      (r"^(.+?)[. _-]+(\d{1,3})[. _-]+seriya", "ne")):
+        m = re.search(rx, f, re.I)
+        if not m:
+            continue
+        g = m.groups()
+        if order == "nse":
+            return g[0], int(g[1]), int(g[2]), day
+        if order == "ne":
+            return g[0], 1, int(g[1]), day
+        return g[1], 1, int(g[0]), day
+    return None
+
 def load_links(shows, path="links.txt"):
-    """links.txt: прямые ссылки на серии. Name.S04E05 в имени файла → {slug: {"4x5": url}}."""
+    """links.txt: прямые ссылки на серии → {slug: {(сезон, серия): (url, дата)}}.
+    Сериал узнаётся по названию из имени файла; свои варианты названий — в tools/aliases.json."""
     try:
         lines = open(path, encoding="utf-8").read().splitlines()
     except FileNotFoundError:
         return {}
+    try:
+        aliases = json.load(open(ALIASES, encoding="utf-8"))
+    except FileNotFoundError:
+        aliases = {}
     keys = {}
     for sh in shows:
-        for k in (sh.get("alt"), sh.get("tvmaze"), sh.get("title"), sh["slug"]):
+        for k in [sh.get("alt"), sh.get("tvmaze"), sh.get("title"), sh["slug"]] + aliases.get(sh["slug"], []):
             if norm(k):
                 keys.setdefault(norm(k), sh["slug"])
-    res = {}
+    res, missing = {}, {}
     for ln in lines:
         ln = ln.strip()
         if not ln.startswith("http"):
             continue
-        m = re.search(r"/(?:[0-9a-z]{1,3}_)?([^/]+?)[. _-]S(\d{1,2})E(\d{1,3})\b", ln, re.I)
-        slug = m and keys.get(norm(m.group(1)))
+        p = parse_link(ln)
+        slug = p and keys.get(norm(p[0]))
         if not slug:
-            print("link: show not found", ln); continue
-        res.setdefault(slug, {})[f"{int(m.group(2))}x{int(m.group(3))}"] = ln
+            name = p[0] if p else ln.rsplit("/", 1)[-1]
+            missing[name] = missing.get(name, 0) + 1; continue
+        res.setdefault(slug, {}).setdefault((p[1], p[2]), (ln, p[3]))
+    for name, n in sorted(missing.items()):
+        print("link: no tile for", repr(name), n, "lines")
     for slug, v in res.items():
         print(slug, "links", len(v))
     return res
+
+def ep_footer(airdate):
+    return airdate[8:10] + "." + airdate[5:7] + "." + airdate[:4] if airdate and airdate[:4] != "0000" else "по ссылке"
 
 def dump(name, data):
     with open(f"{OUT}/{name}", "w", encoding="utf-8") as f:
@@ -155,25 +189,35 @@ def main():
             tm = pr["eps"]
         last = max(sv) if sv else None
         poster = f"https://cdn.svstat.net/oblojka/{sv[last]['id']}.jpg" if last else None
+        mine = videos.get(sh["slug"], {})
         season_items = []
-        for n in sorted(sv):
-            s = sv[n]
-            eps = tm.get(n, [])
-            item = {"title": f"{n} сезон", "image": f"https://cdn.svstat.net/oblojka/{s['id']}.jpg", "imageFiller": "cover"}
+        for n in sorted(set(sv) | {k[0] for k in mine}):
+            s = sv.get(n)
+            eps = list(tm.get(n, []))
+            have = {e["number"] for e in eps}
+            eps += [{"number": e, "airdate": d} for (sn, e), (_, d) in mine.items() if sn == n and e not in have]
+            eps.sort(key=lambda e: e["number"])
+            if not s and not eps:
+                continue
+            item = {"title": f"{n} сезон", "image": f"https://cdn.svstat.net/oblojka/{s['id']}.jpg" if s else poster, "imageFiller": "cover"}
             if eps:
                 ep_items = []
                 for e in eps:
-                    it = {"title": f"Серия {e['number']}", "titleFooter": e["airdate"][8:10] + "." + e["airdate"][5:7] + "." + e["airdate"][:4],
-                          "action": f"link:{s['url']}#rewind={e['number']}_seriya_na_0_minute_1_sekunde"}
-                    vid = videos.get(sh["slug"], {}).get(f"{n}x{e['number']}")
+                    it = {"title": f"Серия {e['number']}", "titleFooter": ep_footer(e.get("airdate"))}
+                    if s:
+                        it["action"] = f"link:{s['url']}#rewind={e['number']}_seriya_na_0_minute_1_sekunde"
+                    vid = mine.get((n, e["number"]))
                     if vid:
-                        it["action"] = "video:" + vid
+                        it["action"] = "video:" + vid[0]
+                    elif not s:
+                        continue
                     if pr and (n, e["number"]) in pr["seen"]:
                         it.update(title=f"✓ Серия {e['number']}", titleFooter="просмотрено", color="msx-gray")
                     elif pr and pr["next"] == (n, e["number"]):
                         it.update(title=f"▶ Серия {e['number']}", titleFooter="Следующая", color="msx-green")
                     ep_items.append(it)
-                ep_items.append({"title": "Весь сезон", "titleFooter": "страница на seasonvar", "color": "msx-glass", "action": "link:" + s["url"]})
+                if s:
+                    ep_items.append({"title": "Весь сезон", "titleFooter": "страница на seasonvar", "color": "msx-glass", "action": "link:" + s["url"]})
                 dump(f"show-{sh['slug']}-s{n}.json", {"type": "list", "headline": f"{sh['title']} · {n} сезон",
                      "template": {"type": "separate", "layout": "0,0,2,2", "color": "msx-blue"}, "items": [BACK] + ep_items})
                 item["titleFooter"] = f"{len(eps)} серий"

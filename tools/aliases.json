@@ -1,0 +1,10 @@
+{
+ "_": "Другие названия сериалов, как они пишутся в именах файлов из links.txt. Ключ — slug плитки (msNNNNN = id сериала в MyShows).",
+ "messing": ["Uchenica Messinga"],
+ "ms74266": ["Interview with the Vampire"],
+ "ms74859": ["One Hundred Years of Solitude"],
+ "ms84772": ["Cherniy dvor"],
+ "ms78800": ["Yuzzz"],
+ "ms87795": ["A Shop for Killers", "A Shop for Killers TVShows"],
+ "ms75337": ["From"]
+}
