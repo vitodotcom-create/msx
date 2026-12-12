@@ -32,35 +32,24 @@ HEADERS = {
 
 _page_cache = {}
 
-def find_seasonvar_page(title: str) -> Optional[str]:
-    """Ищет страницу сериала на seasonvar по названию."""
-    if title in _page_cache:
-        return _page_cache[title]
-    
+def find_seasonvar_candidates(title: str) -> list:
     search_title = title.split("—")[0].split("-")[0].strip()
     query = quote(search_title)
     search_url = f"https://seasonvar.ru/search?q={query}"
-    
     try:
         r = requests.get(search_url, headers=HEADERS, timeout=15)
         r.raise_for_status()
-        
         matches = re.findall(r'href="(/serial-\d+-[^"]+\.html)"', r.text)
-        if not matches:
-            print(f"  Не найдено страниц для «{title}»")
-            _page_cache[title] = None
-            return None
-        
-        page_path = matches[0]
-        page_url = "https://seasonvar.ru" + page_path
-        print(f"  Найдена страница: {page_url}")
-        _page_cache[title] = page_url
-        return page_url
+        seen = []
+        for m in matches:
+            if m not in seen:
+                seen.append(m)
+            if len(seen) >= 5:
+                break
+        return ["https://seasonvar.ru" + p for p in seen]
     except Exception as e:
         print(f"  Ошибка поиска для «{title}»: {e}")
-        _page_cache[title] = None
-        return None
-
+        return []
 
 def decode_seasonvar_file(encoded: str) -> Optional[str]:
     """Декодирует обфусцированную ссылку seasonvar."""
