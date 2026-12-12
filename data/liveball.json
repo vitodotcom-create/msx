@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:53",
+   "titleFooter": "Все матчи · обновлено 01:56",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -24,15 +24,6 @@
    "action": "link:https://liveball.sx/match/1570484#player_block"
   },
   {
-   "title": "Зволле — Эксельсиор",
-   "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 90′ · 0 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/88.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1552260#player_block"
-  },
-  {
    "title": "Лас-Пальмас — Сельта Фортуна",
    "titleHeader": "Сегунда",
    "titleFooter": "● LIVE 90′ · 1 : 1",
@@ -44,7 +35,7 @@
   {
    "title": "Жил Висенте — Спортинг",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 60′ · 0 : 1",
+   "titleFooter": "● LIVE 62′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
