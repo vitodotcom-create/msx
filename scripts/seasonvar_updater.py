@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """
-Seasonvar → links.txt updater
-Автоматически достаёт непросмотренные серии с seasonvar.ru
-и обновляет links.txt в репозитории msx.
+Seasonvar → links.txt updater (полностью автоматический)
+Сам ищет страницы сериалов на seasonvar.ru по названию,
+достаёт непросмотренные серии и обновляет links.txt.
 
-В CI (ГитХаб Actions) берёт токен из переменной окружения GITHUB_TOKEN.
+Не требует ручного маппинга.
+В CI берёт токен из переменной окружения GITHUB_TOKEN.
 """
 
 import os
@@ -13,7 +14,8 @@ import base64
 import re
 import json
 import time
-from typing import List, Dict, Optional, Tuple
+from typing import List, Optional, Tuple
+from urllib.parse import quote
 
 # ==================== КОНФИГУРАЦИЯ ====================
 SERIES_JSON_URL = "https://vitodotcom-create.github.io/msx/data/series.json"
@@ -22,24 +24,54 @@ GITHUB_REPO = "msx"
 GITHUB_BRANCH = "claude/focused-ritchie-npbods"
 LINKS_PATH = "links.txt"
 
-# Маппинг: русское название → URL страницы на seasonvar
-TITLE_TO_SEASONVAR = {
-    "Извне": "https://seasonvar.ru/serial-48047-Izvne-4-season.html",
-    "Мессия": "https://seasonvar.ru/serial-24390-Messiya_2020_psjgiet.html",
-    # Добавляй остальные:
-    # "Шершни": "https://seasonvar.ru/...",
-}
-
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
     "Accept": "*/*",
     "Accept-Language": "ru-RU,ru;q=0.9,en;q=0.8",
 }
 
+# Кэш найденных страниц (чтобы не искать каждый раз)
+_page_cache = {}
+
+# ==================== ПОИСК СТРАНИЦЫ ====================
+
+def find_seasonvar_page(title: str) -> Optional[str]:
+    """Ищет страницу сериала на seasonvar по названию."""
+    if title in _page_cache:
+        return _page_cache[title]
+    
+    # Очищаем название для поиска
+    search_title = title.split("—")[0].split("-")[0].strip()
+    query = quote(search_title)
+    search_url = f"https://seasonvar.ru/?q={query}"
+    
+    try:
+        r = requests.get(search_url, headers=HEADERS, timeout=15)
+        r.raise_for_status()
+        
+        # Ищем ссылки на сериалы
+        matches = re.findall(r'href="(/serial-\d+-[^"]+\.html)"', r.text)
+        if not matches:
+            print(f"  Не найдено страниц для «{title}»")
+            _page_cache[title] = None
+            return None
+        
+        # Берём первую подходящую (обычно самую актуальную)
+        page_path = matches[0]
+        page_url = "https://seasonvar.ru" + page_path
+        print(f"  Найдена страница: {page_url}")
+        _page_cache[title] = page_url
+        return page_url
+    except Exception as e:
+        print(f"  Ошибка поиска для «{title}»: {e}")
+        _page_cache[title] = None
+        return None
+
+
 # ==================== ДЕКОДЕР ====================
 
 def decode_seasonvar_file(encoded: str) -> Optional[str]:
-    """Декодирует обфусцированную ссылку seasonvar (#2 + base64 с вставками)."""
+    """Декодирует обфусцированную ссылку seasonvar."""
     if not encoded or not encoded.startswith("#2"):
         return None
     
@@ -76,10 +108,10 @@ def extract_playlist_url(page_url: str) -> Optional[str]:
 
 
 def get_episode_links(page_url: str) -> List[str]:
-    """Возвращает список прямых MP4-ссылок для сезона."""
+    """Возвращает список прямых MP4-ссылок."""
     playlist_url = extract_playlist_url(page_url)
     if not playlist_url:
-        print(f"  Не найден playlist на {page_url}")
+        print(f"  Не найден playlist")
         return []
     
     try:
@@ -182,12 +214,13 @@ def main():
         if not next_ep:
             continue
         
-        page_url = TITLE_TO_SEASONVAR.get(title)
+        print(f"\nОбработка: {title} (с {next_ep[0]}×{next_ep[1]})")
+        
+        # Автоматический поиск страницы
+        page_url = find_seasonvar_page(title)
         if not page_url:
-            print(f"[ПРОПУСК] {title} — нет маппинга на seasonvar")
             continue
         
-        print(f"\nОбработка: {title} (с {next_ep[0]}×{next_ep[1]})")
         links = get_episode_links(page_url)
         if not links:
             print("  Нет ссылок")
@@ -197,12 +230,11 @@ def main():
         print(f"  Найдено {len(needed)} нужных серий")
         all_new_links.extend(needed)
         
-        time.sleep(1)
+        time.sleep(1.5)  # не долбить сервер
     
     if all_new_links:
         print(f"\nВсего новых ссылок: {len(all_new_links)}")
         
-        # Сначала ищем токен в окружении (CI), потом спрашиваем интерактивно
         token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
         if not token:
             try:
