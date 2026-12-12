@@ -217,18 +217,25 @@ def main():
         
         print(f"\nОбработка: {title} (с {next_ep[0]}×{next_ep[1]})")
         
-        page_url = find_seasonvar_page(title)
-        if not page_url:
+        candidates = find_seasonvar_candidates(title)
+        if not candidates:
+            print("  Не найдено страниц")
             continue
         
-        links = get_episode_links(page_url)
-        if not links:
-            print("  Нет ссылок")
-            continue
-        
-        needed = filter_from_episode(links, next_ep[0], next_ep[1])
-        print(f"  Найдено {len(needed)} нужных серий")
-        all_new_links.extend(needed)
+        found = False
+        for page_url in candidates:
+            print(f"  Пробую: {page_url}")
+            links = get_episode_links(page_url)
+            if not links:
+                continue
+            needed = filter_from_episode(links, next_ep[0], next_ep[1])
+            if needed:
+                print(f"  Найдено {len(needed)} нужных серий")
+                all_new_links.extend(needed)
+                found = True
+                break
+        if not found:
+            print("  Нет подходящих серий ни на одной странице")
         
         time.sleep(1.5)
     
