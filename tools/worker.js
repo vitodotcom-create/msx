@@ -10,6 +10,24 @@ const JOBS = [
 export default {
   async fetch(req, env) {
     const cors = { "Access-Control-Allow-Origin": "*", "Content-Type": "application/json; charset=utf-8" };
+    // ?yt=1 — идёт ли сейчас прямая трансляция на YouTube-канале парламента Армении.
+    if (new URL(req.url).searchParams.get("yt")) {
+      const out = { live: false };
+      try {
+        const r = await fetch("https://www.youtube.com/@ParliamentofArmenia/live", {
+          headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36",
+                     "Accept-Language": "hy,ru;q=0.8,en;q=0.6", "Cookie": "SOCS=CAI; CONSENT=YES+1" },
+          cf: { cacheTtl: 60 },
+        });
+        const h = await r.text();
+        const id = (h.match(/<link rel="canonical" href="https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})"/) || [])[1];
+        if (id && /"isLiveNow":true/.test(h)) {
+          out.live = true; out.id = id;
+          out.title = ((h.match(/<meta name="title" content="([^"]*)"/) || [])[1] || "").replace(/&amp;/g, "&").replace(/&quot;/g, '"');
+        }
+      } catch (e) { out.error = String(e); }
+      return new Response(JSON.stringify(out), { headers: { ...cors, "Cache-Control": "max-age=60" } });
+    }
     const gh = (path, opt = {}) => fetch(`https://api.github.com/repos/${REPO}/actions/${path}`, {
       ...opt,
       headers: { "Authorization": `Bearer ${env.GH_TOKEN}`, "Accept": "application/vnd.github+json",
