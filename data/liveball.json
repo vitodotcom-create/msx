@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 11:56",
+   "titleFooter": "Все матчи · обновлено 12:43",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Гамба Осака — Токио Верди",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE Перерыв · 1 : 0",
+   "titleFooter": "● LIVE 84′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -276,15 +276,6 @@
    "action": "link:https://liveball.sx/match/1570488"
   },
   {
-   "title": "JIPPO — KuPS Akatemia",
-   "titleHeader": "Товарищеский матч",
-   "titleFooter": "12.12 · 17:00",
-   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1654234"
-  },
-  {
    "title": "Аланьяспор — Самсунспор",
    "titleHeader": "Суперлига",
    "titleFooter": "12.12 · 17:00",
@@ -391,6 +382,15 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1555576"
+  },
+  {
+   "title": "JIPPO — KuPS Akatemia",
+   "titleHeader": "Товарищеский матч",
+   "titleFooter": "12.12 · 17:15",
+   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654234"
   },
   {
    "title": "Лумеццане — Тревизо",
