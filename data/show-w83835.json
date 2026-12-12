@@ -1,0 +1,50 @@
+{
+ "type": "list",
+ "headline": "Дипломатка",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,4",
+  "color": "msx-glass"
+ },
+ "items": [
+  {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
+   "title": "1 сезон",
+   "titleFooter": "открыть на seasonvar",
+   "image": "https://cdn.svstat.net/oblojka/36210.jpg",
+   "imageFiller": "cover",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-36210-Diplomat_202_psbmigr.html"
+  },
+  {
+   "title": "2 сезон",
+   "titleFooter": "открыть на seasonvar",
+   "image": "https://cdn.svstat.net/oblojka/41558.jpg",
+   "imageFiller": "cover",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-41558-Diplomat_2023_psdgxwh-2-season.html"
+  },
+  {
+   "title": "3 сезон",
+   "titleFooter": "открыть на seasonvar",
+   "image": "https://cdn.svstat.net/oblojka/44630.jpg",
+   "imageFiller": "cover",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-44630-Diplomat_2023_pscbwjn-3-season.html"
+  },
+  {
+   "title": "4 сезон",
+   "titleFooter": "открыть на seasonvar",
+   "image": "https://cdn.svstat.net/oblojka/50443.jpg",
+   "imageFiller": "cover",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-50443-Diplomat_2023-4-season.html"
+  }
+ ]
+}

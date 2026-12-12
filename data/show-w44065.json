@@ -1,0 +1,42 @@
+{
+ "type": "list",
+ "headline": "Подлый Пит",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,4",
+  "color": "msx-glass"
+ },
+ "items": [
+  {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
+   "title": "1 сезон",
+   "titleFooter": "открыть на seasonvar",
+   "image": "https://cdn.svstat.net/oblojka/12102.jpg",
+   "imageFiller": "cover",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-12102-Hitryj_Pit_psoqbwp-0-sezon.html"
+  },
+  {
+   "title": "2 сезон",
+   "titleFooter": "открыть на seasonvar",
+   "image": "https://cdn.svstat.net/oblojka/17797.jpg",
+   "imageFiller": "cover",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-17797-Hitryj_Pit_psckzsx-2-sezon.html"
+  },
+  {
+   "title": "3 сезон",
+   "titleFooter": "открыть на seasonvar",
+   "image": "https://cdn.svstat.net/oblojka/22048.jpg",
+   "imageFiller": "cover",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-22048-Hitryj_Pit_psaefwj-3-season.html"
+  }
+ ]
+}

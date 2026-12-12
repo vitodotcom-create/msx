@@ -1,0 +1,34 @@
+{
+ "type": "list",
+ "headline": "Оно: Добро пожаловать в Дерри",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,4",
+  "color": "msx-glass"
+ },
+ "items": [
+  {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
+   "title": "1 сезон",
+   "titleFooter": "открыть на seasonvar",
+   "image": "https://cdn.svstat.net/oblojka/41264.jpg",
+   "imageFiller": "cover",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-41264-Dobro_pozhalovat__v_Derri_psmgwsb.html"
+  },
+  {
+   "title": "2 сезон",
+   "titleFooter": "открыть на seasonvar",
+   "image": "https://cdn.svstat.net/oblojka/51072.jpg",
+   "imageFiller": "cover",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-51072-Ono_Dobro_pozhalovat__v_Derri-2-season.html"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "type": "list",
+ "headline": "Шпион",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,4",
+  "color": "msx-glass"
+ },
+ "items": [
+  {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
+   "title": "1 сезон",
+   "titleFooter": "открыть на seasonvar",
+   "image": "https://cdn.svstat.net/oblojka/22871.jpg",
+   "imageFiller": "cover",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-22871-SHpion_Rossiya_psslprc-0-season.html"
+  },
+  {
+   "title": "2 сезон",
+   "titleFooter": "открыть на seasonvar",
+   "image": "https://cdn.svstat.net/oblojka/5359.jpg",
+   "imageFiller": "cover",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-5359-SHpion_pswlmcr-2-season.html"
+  }
+ ]
+}

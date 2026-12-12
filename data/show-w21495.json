@@ -1,0 +1,58 @@
+{
+ "type": "list",
+ "headline": "Главарь",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,4",
+  "color": "msx-glass"
+ },
+ "items": [
+  {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
+   "title": "1 сезон",
+   "titleFooter": "открыть на seasonvar",
+   "image": "https://cdn.svstat.net/oblojka/9050.jpg",
+   "imageFiller": "cover",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-9050-Glavar__pshfvxj-1-season.html"
+  },
+  {
+   "title": "2 сезон",
+   "titleFooter": "открыть на seasonvar",
+   "image": "https://cdn.svstat.net/oblojka/9330.jpg",
+   "imageFiller": "cover",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-9330-Glavar__pscjaoe-2-season.html"
+  },
+  {
+   "title": "3 сезон",
+   "titleFooter": "открыть на seasonvar",
+   "image": "https://cdn.svstat.net/oblojka/23422.jpg",
+   "imageFiller": "cover",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-23422-Glavar__psbjusa-3-season.html"
+  },
+  {
+   "title": "4 сезон",
+   "titleFooter": "открыть на seasonvar",
+   "image": "https://cdn.svstat.net/oblojka/32430.jpg",
+   "imageFiller": "cover",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-32430-Glavar__pstengp-4-season.html"
+  },
+  {
+   "title": "5 сезон",
+   "titleFooter": "открыть на seasonvar",
+   "image": "https://cdn.svstat.net/oblojka/32675.jpg",
+   "imageFiller": "cover",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-32675-Glavar__psjsurw-5-season.html"
+  }
+ ]
+}
