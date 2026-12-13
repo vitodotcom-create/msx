@@ -9,24 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 00:06",
+   "titleFooter": "Все матчи · обновлено 00:11",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Гент — Сент-Трюйден",
-   "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 90′ · 2 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/144.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1558702#player_block"
-  },
-  {
    "title": "Вердер — Байер",
    "titleHeader": "Бундеслига",
-   "titleFooter": "● LIVE 74′ · 0 : 2",
+   "titleFooter": "● LIVE 79′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/78.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +26,7 @@
   {
    "title": "Модена — Катандзаро",
    "titleHeader": "Серия В",
-   "titleFooter": "● LIVE 75′ · 1 : 0",
+   "titleFooter": "● LIVE 80′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/136.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +35,7 @@
   {
    "title": "Ганза — Ферль",
    "titleHeader": "Третья лига",
-   "titleFooter": "● LIVE 79′ · 1 : 1",
+   "titleFooter": "● LIVE 83′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/80.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +44,7 @@
   {
    "title": "Рапид Бухарест — УТА Арад",
    "titleHeader": "Лига I",
-   "titleFooter": "● LIVE 75′ · 2 : 2",
+   "titleFooter": "● LIVE 80′ · 2 : 2",
    "image": "https://img.balllive.icu/football/leagues/283.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +53,7 @@
   {
    "title": "Кристал Пэлас — Манчестер Юнайтед",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 49′ · 1 : 0",
+   "titleFooter": "● LIVE 53′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +62,7 @@
   {
    "title": "Аякс — Камбуур",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 47′ · 1 : 1",
+   "titleFooter": "● LIVE 52′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +71,7 @@
   {
    "title": "Наполи — Милан",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 20′ · 0 : 0",
+   "titleFooter": "● LIVE 24′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +80,7 @@
   {
    "title": "Лион — Марсель",
    "titleHeader": "Лига 1",
-   "titleFooter": "● LIVE 20′ · 0 : 1",
+   "titleFooter": "● LIVE 24′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/61.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +89,7 @@
   {
    "title": "Реал Мадрид — Осасуна",
    "titleHeader": "Ла Лига",
-   "titleFooter": "● LIVE 3′ · 0 : 0",
+   "titleFooter": "● LIVE 8′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/140.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,7 +98,7 @@
   {
    "title": "Вальядолид — Тенерифе",
    "titleHeader": "Сегунда",
-   "titleFooter": "● LIVE 3′ · 0 : 0",
+   "titleFooter": "● LIVE 7′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/141.png",
    "imageFiller": "smart",
    "color": "msx-red",
