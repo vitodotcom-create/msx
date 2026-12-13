@@ -107,9 +107,13 @@ document.addEventListener('keydown',function(e){var k=e.keyCode;if((k==8||k==27|
 var lastRoute=null,curList=null;
 // Соседние серии текущего сезона (только те, что открываются в плеере).
 function eps(){var r=[];(curList&&curList.items||[]).forEach(function(i){if((i.action||'').indexOf('video:')==0)r.push({u:i.action.slice(6),t:i.title.replace(/^[✓▶] /,'')});});return r;}
-function epStep(u,d){var l=eps();for(var k=0;k<l.length;k++)if(l[k].u==u)return l[k+d]||null;return null;}
+// Каналы (Fast TV, Матч ТВ, Setanta): соседние каналы той же папки, по кругу.
+function chans(u){var r=[],secs=document.querySelectorAll('#sec-fast,#sec-match,#sec-setanta');for(var i=0;i<secs.length;i++){var a=secs[i].querySelectorAll('a[href^="#play="]'),l=[],hit=false;
+ for(var j=0;j<a.length;j++){var x=decodeURIComponent(a[j].getAttribute('href').slice(6)),t=a[j].querySelector('.t');l.push({u:x,t:t?t.textContent:''});if(x==u)hit=true;}if(hit)return l;}return r;}
+function epStep(u,d){var l=eps();for(var k=0;k<l.length;k++)if(l[k].u==u)return l[k+d]||null;
+ l=chans(u);for(k=0;k<l.length;k++)if(l[k].u==u)return l[(k+d+l.length)%l.length];return null;}
 function curUrl(){var m=location.hash.match(/^#play=(.+)$/);return m?decodeURIComponent(m[1]):'';}
-function epGo(d){var e=epStep(curUrl(),d);if(!e){pmsg(d>0?'Это последняя серия':'Это первая серия');return false;}location.replace('#play='+encodeURIComponent(e.u));return true;}
+function epGo(d){var e=epStep(curUrl(),d);if(!e){pmsg(d>0?'Это последняя серия':'Это первая серия');return false;}location.replace('#play='+encodeURIComponent(e.u));if(e.t)setTimeout(function(){pmsg(e.t);},300);return true;}
 function pmsg(t){document.getElementById('pmsg').textContent=t;}
 function goFull(){var el=document.getElementById('player');var f=el.requestFullscreen||el.webkitRequestFullscreen;if(f&&!(document.fullscreenElement||document.webkitFullscreenElement)){try{var r=f.call(el);if(r&&r.catch)r.catch(function(){});}catch(e){}}}
 function playerOpen(){return document.getElementById('player').style.display=='block';}
