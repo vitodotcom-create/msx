@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 02:30",
+   "titleFooter": "Все матчи · обновлено 02:35",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "США — Ямайка",
-   "titleHeader": "Товарищеский матч",
-   "titleFooter": "● LIVE 90′ · 4 : 0",
-   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1650874#player_block"
   },
   {
    "title": "Санта-Фе — Букараманга",
