@@ -9,27 +9,18 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 13:57",
+   "titleFooter": "Все матчи · обновлено 14:02",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Уэстерн Сидней Уондерерс — Веллингтон Феникс",
-   "titleHeader": "A-Лига",
-   "titleFooter": "● LIVE 90′ · 1 : 6",
-   "image": "https://cdn.lbnet.top/football/leagues/188.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1593719#player_block"
-  },
-  {
    "title": "Спартак Варна — Добруджа",
    "titleHeader": "Кубок Болгарии",
-   "titleFooter": "13.12 · 14:00",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/174.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1648217#player_block"
   },
   {
@@ -553,6 +544,15 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1553254#player_block"
+  },
+  {
+   "title": "Арсенал — Борнмут",
+   "titleHeader": "АПЛ",
+   "titleFooter": "13.12 · 18:00",
+   "image": "https://cdn.lbnet.top/football/leagues/39.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1557507#player_block"
   }
  ]
 }
