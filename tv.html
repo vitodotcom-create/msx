@@ -107,8 +107,8 @@ document.addEventListener('keydown',function(e){var k=e.keyCode;if((k==8||k==27|
 var lastRoute=null,curList=null;
 // Соседние серии текущего сезона (только те, что открываются в плеере).
 function eps(){var r=[];(curList&&curList.items||[]).forEach(function(i){if((i.action||'').indexOf('video:')==0)r.push({u:i.action.slice(6),t:i.title.replace(/^[✓▶] /,'')});});return r;}
-// Каналы (Fast TV, Матч ТВ, Setanta): соседние каналы той же папки, по кругу.
-function chans(u){var r=[],secs=document.querySelectorAll('#sec-fast,#sec-match,#sec-setanta');for(var i=0;i<secs.length;i++){var a=secs[i].querySelectorAll('a[href^="#play="]'),l=[],hit=false;
+// Каналы (Fast TV, Матч ТВ, Setanta) и матчи LiveBall с потоком: соседние плитки того же раздела, по кругу.
+function chans(u){var r=[],secs=document.querySelectorAll('#sec-fast,#sec-match,#sec-setanta,#lb');for(var i=0;i<secs.length;i++){var a=secs[i].querySelectorAll('a[href^="#play="]'),l=[],hit=false;
  for(var j=0;j<a.length;j++){var x=decodeURIComponent(a[j].getAttribute('href').slice(6)),t=a[j].querySelector('.t');l.push({u:x,t:t?t.textContent:''});if(x==u)hit=true;}if(hit)return l;}return r;}
 function epStep(u,d){var l=eps();for(var k=0;k<l.length;k++)if(l[k].u==u)return l[k+d]||null;
  l=chans(u);for(k=0;k<l.length;k++)if(l[k].u==u)return l[(k+d+l.length)%l.length];return null;}
