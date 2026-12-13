@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 15:01",
+   "titleFooter": "Все матчи · обновлено 15:06",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Спартак Варна — Добруджа",
    "titleHeader": "Кубок Болгарии",
-   "titleFooter": "● LIVE Перерыв · 1 : 0",
+   "titleFooter": "● LIVE 48′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/174.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Коджаэлиспор — Генчлербирлиги",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 30′ · 1 : 0",
+   "titleFooter": "● LIVE 35′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/203.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Бандырмаспор — Кайсериспор",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 30′ · 1 : 0",
+   "titleFooter": "● LIVE 34′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,82 +44,82 @@
   {
    "title": "Болуспор — Истанбулспор",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 30′ · 1 : 0",
+   "titleFooter": "● LIVE 34′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1585862#player_block"
   },
   {
-   "title": "Спортинг (Б) — Академика",
-   "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 2′ · 0 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/95.png",
+   "title": "Полесье — Черноморец",
+   "titleHeader": "УПЛ",
+   "titleFooter": "● LIVE 4′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/333.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1576565#player_block"
+   "action": "link:https://liveball.sx/match/1565558#player_block"
+  },
+  {
+   "title": "Колос Ковалёвка — Заря",
+   "titleHeader": "УПЛ",
+   "titleFooter": "● LIVE 3′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/333.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1565554#player_block"
+  },
+  {
+   "title": "Верес — Харьков",
+   "titleHeader": "УПЛ",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/333.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1565560#player_block"
   },
   {
    "title": "Фаренсе — Амаранте",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "titleFooter": "● LIVE 6′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1576564#player_block"
   },
   {
+   "title": "Спортинг (Б) — Академика",
+   "titleHeader": "Сегунда лига",
+   "titleFooter": "● LIVE 6′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/95.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1576565#player_block"
+  },
+  {
+   "title": "Сталь Мелец — Скерневице",
+   "titleHeader": "Первая лига",
+   "titleFooter": "● LIVE 5′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/107.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1558309#player_block"
+  },
+  {
    "title": "Гранада (жен) — Атлетик (жен)",
    "titleHeader": "Лига Ф",
-   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "titleFooter": "● LIVE 6′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/142.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1573668#player_block"
   },
   {
-   "title": "Колос Ковалёвка — Заря",
-   "titleHeader": "УПЛ",
-   "titleFooter": "13.12 · 15:00",
-   "image": "https://cdn.lbnet.top/football/leagues/333.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1565554#player_block"
-  },
-  {
-   "title": "Полесье — Черноморец",
-   "titleHeader": "УПЛ",
-   "titleFooter": "13.12 · 15:00",
-   "image": "https://cdn.lbnet.top/football/leagues/333.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1565558#player_block"
-  },
-  {
-   "title": "Верес — Харьков",
-   "titleHeader": "УПЛ",
-   "titleFooter": "13.12 · 15:00",
-   "image": "https://cdn.lbnet.top/football/leagues/333.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1565560#player_block"
-  },
-  {
-   "title": "Сталь Мелец — Скерневице",
-   "titleHeader": "Первая лига",
-   "titleFooter": "13.12 · 15:00",
-   "image": "https://img.balllive.icu/football/leagues/107.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1558309#player_block"
-  },
-  {
    "title": "Реал Сосьедад (жен) — Атлетико Мадрид (жен)",
    "titleHeader": "Лига Ф",
-   "titleFooter": "13.12 · 15:00",
+   "titleFooter": "● LIVE 5′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/142.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1573670#player_block"
   },
   {
