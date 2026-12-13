@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 14:02",
+   "titleFooter": "Все матчи · обновлено 14:07",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Спартак Варна — Добруджа",
    "titleHeader": "Кубок Болгарии",
-   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "titleFooter": "● LIVE 7′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/174.png",
    "imageFiller": "smart",
    "color": "msx-red",
