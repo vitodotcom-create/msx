@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 15:27",
+   "titleFooter": "Все матчи · обновлено 15:32",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Спартак Варна — Добруджа",
    "titleHeader": "Кубок Болгарии",
-   "titleFooter": "● LIVE 69′ · 3 : 0",
+   "titleFooter": "● LIVE 74′ · 3 : 0",
    "image": "https://img.balllive.icu/football/leagues/174.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "Полесье — Черноморец",
    "titleHeader": "УПЛ",
-   "titleFooter": "● LIVE 25′ · 0 : 1",
+   "titleFooter": "● LIVE 30′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/333.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Колос Ковалёвка — Заря",
    "titleHeader": "УПЛ",
-   "titleFooter": "● LIVE 24′ · 0 : 2",
+   "titleFooter": "● LIVE 29′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/333.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +71,7 @@
   {
    "title": "Верес — Харьков",
    "titleHeader": "УПЛ",
-   "titleFooter": "● LIVE 23′ · 0 : 0",
+   "titleFooter": "● LIVE 28′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/333.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +80,7 @@
   {
    "title": "Фаренсе — Амаранте",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 27′ · 0 : 1",
+   "titleFooter": "● LIVE 32′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +89,7 @@
   {
    "title": "Спортинг (Б) — Академика",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 27′ · 1 : 1",
+   "titleFooter": "● LIVE 32′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +98,7 @@
   {
    "title": "Сталь Мелец — Скерневице",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 26′ · 1 : 1",
+   "titleFooter": "● LIVE 31′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/107.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,7 +107,7 @@
   {
    "title": "Гранада (жен) — Атлетик (жен)",
    "titleHeader": "Лига Ф",
-   "titleFooter": "● LIVE 27′ · 0 : 0",
+   "titleFooter": "● LIVE 32′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/142.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -116,7 +116,7 @@
   {
    "title": "Реал Сосьедад (жен) — Атлетико Мадрид (жен)",
    "titleHeader": "Лига Ф",
-   "titleFooter": "● LIVE 26′ · 0 : 0",
+   "titleFooter": "● LIVE 31′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/142.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -125,7 +125,7 @@
   {
    "title": "ПСВ — Телстар",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 10′ · 0 : 0",
+   "titleFooter": "● LIVE 15′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -134,11 +134,20 @@
   {
    "title": "Корона — Ягеллония",
    "titleHeader": "Экстракласса",
-   "titleFooter": "● LIVE 11′ · 1 : 0",
+   "titleFooter": "● LIVE 16′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/106.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1553256#player_block"
+  },
+  {
+   "title": "Ювентус (U-23) — Фольгоре Чаратезе",
+   "titleHeader": "Серия C - Группа A",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://media.api-sports.io/football/leagues/138.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1608405#player_block"
   },
   {
    "title": "Лацио — Рома",
@@ -157,15 +166,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1608403#player_block"
-  },
-  {
-   "title": "Ювентус (U-23) — Фольгоре Чаратезе",
-   "titleHeader": "Серия C - Группа A",
-   "titleFooter": "13.12 · 15:30",
-   "image": "https://media.api-sports.io/football/leagues/138.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1608405#player_block"
   },
   {
    "title": "Сассуоло (жен) — Лацио (жен)",
