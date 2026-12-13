@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 02:25",
+   "titleFooter": "Все матчи · обновлено 02:30",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,20 +17,11 @@
   {
    "title": "США — Ямайка",
    "titleHeader": "Товарищеский матч",
-   "titleFooter": "● LIVE 87′ · 3 : 0",
+   "titleFooter": "● LIVE 90′ · 4 : 0",
    "image": "https://cdn.lbnet.top/liveball/img/ball.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1650874#player_block"
-  },
-  {
-   "title": "Порту — Эштрела",
-   "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 90′ · 3 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/94.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1575567#player_block"
   },
   {
    "title": "Санта-Фе — Букараманга",
