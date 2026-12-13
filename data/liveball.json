@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 16:59",
+   "titleFooter": "Все матчи · обновлено 17:03",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "ПСВ — Телстар",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 83′ · 3 : 0",
+   "titleFooter": "● LIVE 88′ · 3 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Корона — Ягеллония",
    "titleHeader": "Экстракласса",
-   "titleFooter": "● LIVE 83′ · 1 : 1",
+   "titleFooter": "● LIVE 88′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/106.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Лацио — Рома",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 63′ · 1 : 1",
+   "titleFooter": "● LIVE 68′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Ювентус (U-23) — Фольгоре Чаратезе",
    "titleHeader": "Серия C - Группа A",
-   "titleFooter": "● LIVE 69′ · 3 : 0",
+   "titleFooter": "● LIVE 74′ · 3 : 0",
    "image": "https://media.api-sports.io/football/leagues/138.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "Athletic Carpi — Тренто",
    "titleHeader": "Серия C - Группа A",
-   "titleFooter": "● LIVE 67′ · 1 : 0",
+   "titleFooter": "● LIVE 72′ · 1 : 1",
    "image": "https://media.api-sports.io/football/leagues/138.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,29 +62,29 @@
   {
    "title": "Сассуоло (жен) — Лацио (жен)",
    "titleHeader": "Серия A (жен)",
-   "titleFooter": "● LIVE 70′ · 0 : 0",
+   "titleFooter": "● LIVE 75′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/139.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1601301#player_block"
   },
   {
-   "title": "Манчестер Юнайтед (жен) — Брайтон (жен)",
-   "titleHeader": "Женская Суперлига",
-   "titleFooter": "● LIVE Перерыв · 1 : 0",
-   "image": "https://img.balllive.icu/football/leagues/44.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1607741#player_block"
-  },
-  {
    "title": "Кристал Пэлас (жен) — Манчестер Сити (жен)",
    "titleHeader": "Женская Суперлига",
-   "titleFooter": "● LIVE Перерыв · 1 : 1",
+   "titleFooter": "● LIVE 47′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/44.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1607744#player_block"
+  },
+  {
+   "title": "Манчестер Юнайтед (жен) — Брайтон (жен)",
+   "titleHeader": "Женская Суперлига",
+   "titleFooter": "● LIVE 46′ · 1 : 0",
+   "image": "https://img.balllive.icu/football/leagues/44.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1607741#player_block"
   },
   {
    "title": "БСК Баня-Лука — Борац",
@@ -125,7 +125,7 @@
   {
    "title": "Залаэгерсег — Гонвед",
    "titleHeader": "Высшая лига",
-   "titleFooter": "● LIVE 42′ · 1 : 0",
+   "titleFooter": "● LIVE 45′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/271.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -134,7 +134,7 @@
   {
    "title": "Андерлехт — Шарлеруа",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 26′ · 0 : 0",
+   "titleFooter": "● LIVE 31′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -143,7 +143,7 @@
   {
    "title": "Бохум — Хайденхайм",
    "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE 28′ · 1 : 1",
+   "titleFooter": "● LIVE 33′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/79.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -152,7 +152,7 @@
   {
    "title": "Гройтер — Вольфсбург",
    "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE 28′ · 0 : 1",
+   "titleFooter": "● LIVE 33′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/79.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -161,7 +161,7 @@
   {
    "title": "Оснабрюк — Санкт-Паули",
    "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE 26′ · 0 : 0",
+   "titleFooter": "● LIVE 31′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/79.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -170,7 +170,7 @@
   {
    "title": "Гроссашпах — Алемания",
    "titleHeader": "Третья лига",
-   "titleFooter": "● LIVE 28′ · 0 : 0",
+   "titleFooter": "● LIVE 33′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/80.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -179,7 +179,7 @@
   {
    "title": "Сенегал (U-17) — Франция (U-17)",
    "titleHeader": "Чемпионат мира (U-17)",
-   "titleFooter": "● LIVE 29′ · 0 : 0",
+   "titleFooter": "● LIVE 34′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/587.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -188,11 +188,83 @@
   {
    "title": "Tampere United — Хака",
    "titleHeader": "Товарищеский матч",
-   "titleFooter": "● LIVE 8′ · 1 : 1",
+   "titleFooter": "● LIVE 13′ · 1 : 1",
    "image": "https://cdn.lbnet.top/liveball/img/ball.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1654235#player_block"
+  },
+  {
+   "title": "Атлетико Мадрид — Валенсия",
+   "titleHeader": "Ла Лига",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/140.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1570483#player_block"
+  },
+  {
+   "title": "Ризеспор — Истанбул Башакшехир",
+   "titleHeader": "Суперлига",
+   "titleFooter": "● LIVE 5′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/203.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1584501#player_block"
+  },
+  {
+   "title": "Гёзтепе — Коньяспор",
+   "titleHeader": "Суперлига",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/203.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1584499#player_block"
+  },
+  {
+   "title": "Эйбар — Спортинг Хихон",
+   "titleHeader": "Сегунда",
+   "titleFooter": "● LIVE 3′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/141.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1570061#player_block"
+  },
+  {
+   "title": "Унион (жен) — Майнц 05 (жен)",
+   "titleHeader": "Женская Бундеслига",
+   "titleFooter": "● LIVE 3′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/82.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1593189#player_block"
+  },
+  {
+   "title": "ЦСКА 1948 — Ботев Враца",
+   "titleHeader": "Кубок Болгарии",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/174.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1648212#player_block"
+  },
+  {
+   "title": "Умраниеспор — Бэтмен Петролспор",
+   "titleHeader": "Первая лига",
+   "titleFooter": "● LIVE 3′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/204.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1585867#player_block"
+  },
+  {
+   "title": "Люцерн — Серветт",
+   "titleHeader": "Суперлига",
+   "titleFooter": "● LIVE 3′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/207.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1555444#player_block"
   },
   {
    "title": "Сент-Джонстон — Рейнджерс",
@@ -211,78 +283,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1650443#player_block"
-  },
-  {
-   "title": "Атлетико Мадрид — Валенсия",
-   "titleHeader": "Ла Лига",
-   "titleFooter": "13.12 · 17:00",
-   "image": "https://cdn.lbnet.top/football/leagues/140.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1570483#player_block"
-  },
-  {
-   "title": "Гёзтепе — Коньяспор",
-   "titleHeader": "Суперлига",
-   "titleFooter": "13.12 · 17:00",
-   "image": "https://cdn.lbnet.top/football/leagues/203.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1584499#player_block"
-  },
-  {
-   "title": "Ризеспор — Истанбул Башакшехир",
-   "titleHeader": "Суперлига",
-   "titleFooter": "13.12 · 17:00",
-   "image": "https://cdn.lbnet.top/football/leagues/203.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1584501#player_block"
-  },
-  {
-   "title": "Эйбар — Спортинг Хихон",
-   "titleHeader": "Сегунда",
-   "titleFooter": "13.12 · 17:00",
-   "image": "https://cdn.lbnet.top/football/leagues/141.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1570061#player_block"
-  },
-  {
-   "title": "Унион (жен) — Майнц 05 (жен)",
-   "titleHeader": "Женская Бундеслига",
-   "titleFooter": "13.12 · 17:00",
-   "image": "https://cdn.lbnet.top/football/leagues/82.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1593189#player_block"
-  },
-  {
-   "title": "ЦСКА 1948 — Ботев Враца",
-   "titleHeader": "Кубок Болгарии",
-   "titleFooter": "13.12 · 17:00",
-   "image": "https://img.balllive.icu/football/leagues/174.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1648212#player_block"
-  },
-  {
-   "title": "Умраниеспор — Бэтмен Петролспор",
-   "titleHeader": "Первая лига",
-   "titleFooter": "13.12 · 17:00",
-   "image": "https://cdn.lbnet.top/football/leagues/204.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1585867#player_block"
-  },
-  {
-   "title": "Люцерн — Серветт",
-   "titleHeader": "Суперлига",
-   "titleFooter": "13.12 · 17:00",
-   "image": "https://img.balllive.icu/football/leagues/207.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1555444#player_block"
   },
   {
    "title": "Chester-le-Street Town W — Halifax",
