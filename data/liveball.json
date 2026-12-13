@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 14:55",
+   "titleFooter": "Все матчи · обновлено 15:01",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Коджаэлиспор — Генчлербирлиги",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 24′ · 1 : 0",
+   "titleFooter": "● LIVE 30′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/203.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Бандырмаспор — Кайсериспор",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 23′ · 1 : 0",
+   "titleFooter": "● LIVE 30′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,11 +44,38 @@
   {
    "title": "Болуспор — Истанбулспор",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 23′ · 1 : 0",
+   "titleFooter": "● LIVE 30′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1585862#player_block"
+  },
+  {
+   "title": "Спортинг (Б) — Академика",
+   "titleHeader": "Сегунда лига",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/95.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1576565#player_block"
+  },
+  {
+   "title": "Фаренсе — Амаранте",
+   "titleHeader": "Сегунда лига",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/95.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1576564#player_block"
+  },
+  {
+   "title": "Гранада (жен) — Атлетик (жен)",
+   "titleHeader": "Лига Ф",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/142.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1573668#player_block"
   },
   {
    "title": "Колос Ковалёвка — Заря",
@@ -78,24 +105,6 @@
    "action": "link:https://liveball.sx/match/1565560#player_block"
   },
   {
-   "title": "Фаренсе — Амаранте",
-   "titleHeader": "Сегунда лига",
-   "titleFooter": "13.12 · 15:00",
-   "image": "https://cdn.lbnet.top/football/leagues/95.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1576564#player_block"
-  },
-  {
-   "title": "Спортинг (Б) — Академика",
-   "titleHeader": "Сегунда лига",
-   "titleFooter": "13.12 · 15:00",
-   "image": "https://cdn.lbnet.top/football/leagues/95.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1576565#player_block"
-  },
-  {
    "title": "Сталь Мелец — Скерневице",
    "titleHeader": "Первая лига",
    "titleFooter": "13.12 · 15:00",
@@ -103,15 +112,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1558309#player_block"
-  },
-  {
-   "title": "Гранада (жен) — Атлетик (жен)",
-   "titleHeader": "Лига Ф",
-   "titleFooter": "13.12 · 15:00",
-   "image": "https://cdn.lbnet.top/football/leagues/142.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1573668#player_block"
   },
   {
    "title": "Реал Сосьедад (жен) — Атлетико Мадрид (жен)",
