@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:26",
+   "titleFooter": "Все матчи · обновлено 23:31",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Реал Сосьедад — Хетафе",
-   "titleHeader": "Ла Лига",
-   "titleFooter": "● LIVE 90′ · 2 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/140.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1570491#player_block"
   },
   {
    "title": "ПАОК — Панатинаикос",
@@ -42,27 +33,9 @@
    "action": "link:https://liveball.sx/match/1570060#player_block"
   },
   {
-   "title": "Мальорка — Бургос",
-   "titleHeader": "Сегунда",
-   "titleFooter": "● LIVE 90′ · 1 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/141.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1570066#player_block"
-  },
-  {
-   "title": "ДУКС Логроньо (жен) — Депортиво (жен)",
-   "titleHeader": "Лига Ф",
-   "titleFooter": "● LIVE 90′ · 2 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/142.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1573666#player_block"
-  },
-  {
    "title": "Гимарайнш — Алверка",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 66′ · 2 : 1",
+   "titleFooter": "● LIVE 72′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +44,7 @@
   {
    "title": "Гент — Сент-Трюйден",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 52′ · 0 : 1",
+   "titleFooter": "● LIVE 58′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -116,7 +89,7 @@
   {
    "title": "Кристал Пэлас — Манчестер Юнайтед",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 25′ · 0 : 0",
+   "titleFooter": "● LIVE 31′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -125,7 +98,7 @@
   {
    "title": "Аякс — Камбуур",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 23′ · 1 : 0",
+   "titleFooter": "● LIVE 29′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
