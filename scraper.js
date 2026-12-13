@@ -13,6 +13,12 @@ const WAIT_SEC = 20;      // сколько ждать плейлист на о�
 const wanted = (process.argv.slice(2).join(',') || process.env.MATCH_ID || '')
   .split(/[\s,]+/).filter(Boolean);
 
+// Уже найденные ссылки (с прошлого запуска). Матч длится не больше ~2 часов, а ссылка живёт ~4 часа,
+// поэтому рабочую ссылку не ищем заново — только если до конца её срока осталось меньше 30 минут.
+let known = {};
+try { known = JSON.parse(fs.readFileSync(path.join(OUT_DIR, 'list.json'), 'utf8')); if (Array.isArray(known)) known = {}; } catch (e) {}
+const stillValid = url => { const m = url.match(/\.(\d{10})\.(\d{10})\./); return !m || +m[2] * 1000 - Date.now() > 30 * 60 * 1000; };
+
 const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`;
 
 (async () => {
@@ -51,6 +57,11 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     }
 
     for (const m of matches) {
+      if (known[m.id] && stillValid(known[m.id])) {
+        found.push({ ...m, url: known[m.id] });
+        console.log(`  ${m.id} ${m.title}: ссылка уже есть, не трогаю`);
+        continue;
+      }
       let streamUrl = '';
       const onRequest = r => { const u = r.url(); if (u.includes('play.m3u8') && u.includes('sha=1')) streamUrl = u; };
       page.on('request', onRequest);
