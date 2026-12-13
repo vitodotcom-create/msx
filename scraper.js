@@ -35,7 +35,11 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
 
   try {
     if (!matches.length) {
-      await page.goto(SITE + '/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+      // Сайт иногда долго не отвечает: до 3 попыток, прежде чем сдаться.
+      for (let a = 1; ; a++) {
+        try { await page.goto(SITE + '/', { waitUntil: 'domcontentloaded', timeout: 45000 }); break; }
+        catch (e) { if (a >= 3) throw e; console.log(`Главная не открылась (попытка ${a}), пробую ещё раз…`); await new Promise(r => setTimeout(r, 5000)); }
+      }
       console.log('Главная:', await page.title());
       matches = await page.$$eval('a.lb-fixture[data-st="live"]', links => links.map(a => {
         const t = s => (a.querySelector(s)?.textContent || '').trim();
