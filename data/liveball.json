@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 15:59",
+   "titleFooter": "Все матчи · обновлено 16:04",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Коджаэлиспор — Генчлербирлиги",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 66′ · 2 : 1",
+   "titleFooter": "● LIVE 71′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/203.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Бандырмаспор — Кайсериспор",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 68′ · 2 : 1",
+   "titleFooter": "● LIVE 73′ · 2 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Болуспор — Истанбулспор",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 63′ · 1 : 1",
+   "titleFooter": "● LIVE 68′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +89,7 @@
   {
    "title": "Сталь Мелец — Скерневице",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE Перерыв · 1 : 1",
+   "titleFooter": "● LIVE 46′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/107.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +98,7 @@
   {
    "title": "Гранада (жен) — Атлетик (жен)",
    "titleHeader": "Лига Ф",
-   "titleFooter": "● LIVE Перерыв · 0 : 0",
+   "titleFooter": "● LIVE 46′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/142.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -116,7 +116,7 @@
   {
    "title": "ПСВ — Телстар",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 41′ · 2 : 0",
+   "titleFooter": "● LIVE 45′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -125,7 +125,7 @@
   {
    "title": "Корона — Ягеллония",
    "titleHeader": "Экстракласса",
-   "titleFooter": "● LIVE 42′ · 1 : 1",
+   "titleFooter": "● LIVE 45′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/106.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -134,38 +134,83 @@
   {
    "title": "Лацио — Рома",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 26′ · 1 : 0",
+   "titleFooter": "● LIVE 31′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1550232#player_block"
   },
   {
-   "title": "Ювентус (U-23) — Фольгоре Чаратезе",
-   "titleHeader": "Серия C - Группа A",
-   "titleFooter": "● LIVE 27′ · 0 : 0",
-   "image": "https://media.api-sports.io/football/leagues/138.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1608405#player_block"
-  },
-  {
    "title": "Athletic Carpi — Тренто",
    "titleHeader": "Серия C - Группа A",
-   "titleFooter": "● LIVE 26′ · 0 : 0",
+   "titleFooter": "● LIVE 32′ · 0 : 0",
    "image": "https://media.api-sports.io/football/leagues/138.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1608403#player_block"
   },
   {
+   "title": "Ювентус (U-23) — Фольгоре Чаратезе",
+   "titleHeader": "Серия C - Группа A",
+   "titleFooter": "● LIVE 32′ · 0 : 0",
+   "image": "https://media.api-sports.io/football/leagues/138.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1608405#player_block"
+  },
+  {
    "title": "Сассуоло (жен) — Лацио (жен)",
    "titleHeader": "Серия A (жен)",
-   "titleFooter": "● LIVE 25′ · 0 : 0",
+   "titleFooter": "● LIVE 32′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/139.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1601301#player_block"
+  },
+  {
+   "title": "Манчестер Юнайтед (жен) — Брайтон (жен)",
+   "titleHeader": "Женская Суперлига",
+   "titleFooter": "● LIVE 3′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/44.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1607741#player_block"
+  },
+  {
+   "title": "Кристал Пэлас (жен) — Манчестер Сити (жен)",
+   "titleHeader": "Женская Суперлига",
+   "titleFooter": "● LIVE 3′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/44.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1607744#player_block"
+  },
+  {
+   "title": "БСК Баня-Лука — Борац",
+   "titleHeader": "Премьер-лига",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/315.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1635123#player_block"
+  },
+  {
+   "title": "Сигма — Словацко",
+   "titleHeader": "Первая лига",
+   "titleFooter": "● LIVE 3′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/345.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1560101#player_block"
+  },
+  {
+   "title": "Карабах — Зиря",
+   "titleHeader": "Премьер-лига",
+   "titleFooter": "● LIVE 3′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/419.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1601953#player_block"
   },
   {
    "title": "Сент-Джонстон — Рейнджерс",
@@ -177,33 +222,6 @@
    "action": "link:https://liveball.sx/match/1556735#player_block"
   },
   {
-   "title": "Манчестер Юнайтед (жен) — Брайтон (жен)",
-   "titleHeader": "Женская Суперлига",
-   "titleFooter": "13.12 · 16:00",
-   "image": "https://img.balllive.icu/football/leagues/44.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1607741#player_block"
-  },
-  {
-   "title": "Кристал Пэлас (жен) — Манчестер Сити (жен)",
-   "titleHeader": "Женская Суперлига",
-   "titleFooter": "13.12 · 16:00",
-   "image": "https://img.balllive.icu/football/leagues/44.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1607744#player_block"
-  },
-  {
-   "title": "БСК Баня-Лука — Борац",
-   "titleHeader": "Премьер-лига",
-   "titleFooter": "13.12 · 16:00",
-   "image": "https://cdn.lbnet.top/football/leagues/315.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1635123#player_block"
-  },
-  {
    "title": "Пюник — Сюник",
    "titleHeader": "Премьер-лига",
    "titleFooter": "13.12 · 16:00",
@@ -211,24 +229,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1581583#player_block"
-  },
-  {
-   "title": "Сигма — Словацко",
-   "titleHeader": "Первая лига",
-   "titleFooter": "13.12 · 16:00",
-   "image": "https://img.balllive.icu/football/leagues/345.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1560101#player_block"
-  },
-  {
-   "title": "Карабах — Зиря",
-   "titleHeader": "Премьер-лига",
-   "titleFooter": "13.12 · 16:00",
-   "image": "https://cdn.lbnet.top/football/leagues/419.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1601953#player_block"
   },
   {
    "title": "Norwich City — Бристоль Сити (жен)",
