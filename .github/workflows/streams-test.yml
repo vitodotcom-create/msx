@@ -1,0 +1,18 @@
+name: Stream links test (cloud)
+
+# Проверка: даёт ли LiveBall рабочие ссылки серверам GitHub (без компьютера). Ничего не коммитит.
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install playwright@1 && npx playwright install chromium --with-deps
+      - run: rm -rf streams && MAX=8 node scraper.js || true
+      - run: cat streams/list.json 2>/dev/null || echo "no list"
