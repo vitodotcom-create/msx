@@ -9,33 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:31",
+   "titleFooter": "Все матчи · обновлено 23:36",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "ПАОК — Панатинаикос",
-   "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 90′ · 1 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/197.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1593386#player_block"
-  },
-  {
-   "title": "Кордоба — Кастельон",
-   "titleHeader": "Сегунда",
-   "titleFooter": "● LIVE 90′ · 1 : 4",
-   "image": "https://cdn.lbnet.top/football/leagues/141.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1570060#player_block"
-  },
-  {
    "title": "Гимарайнш — Алверка",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 72′ · 2 : 1",
+   "titleFooter": "● LIVE 77′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +26,7 @@
   {
    "title": "Гент — Сент-Трюйден",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 58′ · 1 : 1",
+   "titleFooter": "● LIVE 63′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +44,7 @@
   {
    "title": "Модена — Катандзаро",
    "titleHeader": "Серия В",
-   "titleFooter": "● LIVE Перерыв · 1 : 0",
+   "titleFooter": "● LIVE 46′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/136.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +53,7 @@
   {
    "title": "Ганза — Ферль",
    "titleHeader": "Третья лига",
-   "titleFooter": "● LIVE Перерыв · 0 : 0",
+   "titleFooter": "● LIVE 50′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/80.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +62,7 @@
   {
    "title": "Рапид Бухарест — УТА Арад",
    "titleHeader": "Лига I",
-   "titleFooter": "● LIVE Перерыв · 0 : 2",
+   "titleFooter": "● LIVE 46′ · 0 : 2",
    "image": "https://img.balllive.icu/football/leagues/283.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +71,7 @@
   {
    "title": "Кристал Пэлас — Манчестер Юнайтед",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 31′ · 0 : 0",
+   "titleFooter": "● LIVE 36′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +80,7 @@
   {
    "title": "Аякс — Камбуур",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 29′ · 1 : 0",
+   "titleFooter": "● LIVE 35′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
