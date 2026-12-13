@@ -34,12 +34,14 @@ export default {
                  "User-Agent": "msx-liveball-helper", ...(opt.headers || {}) },
     });
     const out = {};
+    // ?force=1 — кнопка «Обновить» на странице: матчи и ссылки запускаются сразу, без паузы (сериалы — нет).
+    const force = !!new URL(req.url).searchParams.get("force");
     for (const j of JOBS) {
       try {
         const runs = await (await gh(`workflows/${j.wf}/runs?per_page=1`)).json();
         const last = runs.workflow_runs && runs.workflow_runs[0];
         const age = last ? (Date.now() - Date.parse(last.created_at)) / 1000 : 1e9;
-        if (last && (last.status !== "completed" || age < j.gap)) { out[j.name] = "recent"; continue; }
+        if (last && (last.status !== "completed" || (age < j.gap && !(force && j.name !== "shows")))) { out[j.name] = "recent"; continue; }
         const r = await gh(`workflows/${j.wf}/dispatches`, { method: "POST", body: JSON.stringify({ ref: "main" }),
                                                           headers: { "Content-Type": "application/json" } });
         out[j.name] = r.status === 204 ? "started" : "error " + r.status;
