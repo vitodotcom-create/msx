@@ -239,6 +239,12 @@ document.addEventListener('keydown',function(e){if(playerOpen()||watchOpen())ret
   var ok=d=='l'?dx<-5:d=='r'?dx>5:d=='u'?dy<-5:dy>5;if(!ok)continue;
   var main=(d=='l'||d=='r')?Math.abs(dx):Math.abs(dy),side=(d=='l'||d=='r')?Math.abs(dy):Math.abs(dx);var s=main+side*3;if(s<bs){bs=s;best=o;}}
  if(best){best.el.focus();best.el.scrollIntoView({block:'center'});}});
+// Телевизор выключали или браузер «заморозил» страницу: при возвращении сразу обновляем матчи и ссылки.
+var lastAlive=Date.now();
+function wake(){lbLoad();lbKick();ytCheck();}
+setInterval(function(){var n=Date.now();if(n-lastAlive>180000)wake();lastAlive=n;},20000);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)wake();});
+window.addEventListener('pageshow',function(e){if(e.persisted)wake();});
 all();tick();onHash();setInterval(tick,10000);setInterval(lbLoad,120000);setInterval(ytCheck,180000);setInterval(lbKick,300000);
 </script>
 <!-- Панель управления плеером. Вставить в tv.html прямо перед </body> -->
