@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 12:47",
+   "titleFooter": "Все матчи · обновлено 12:52",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Уэстерн Сидней Уондерерс — Веллингтон Феникс",
    "titleHeader": "A-Лига",
-   "titleFooter": "● LIVE 44′ · 1 : 2",
+   "titleFooter": "● LIVE 45′ · 1 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/188.png",
    "imageFiller": "smart",
    "color": "msx-red",
