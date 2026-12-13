@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 15:54",
+   "titleFooter": "Все матчи · обновлено 15:59",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Коджаэлиспор — Генчлербирлиги",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 61′ · 2 : 1",
+   "titleFooter": "● LIVE 66′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/203.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Бандырмаспор — Кайсериспор",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 63′ · 2 : 1",
+   "titleFooter": "● LIVE 68′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Болуспор — Истанбулспор",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 58′ · 1 : 1",
+   "titleFooter": "● LIVE 63′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -116,7 +116,7 @@
   {
    "title": "ПСВ — Телстар",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 36′ · 2 : 0",
+   "titleFooter": "● LIVE 41′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -125,7 +125,7 @@
   {
    "title": "Корона — Ягеллония",
    "titleHeader": "Экстракласса",
-   "titleFooter": "● LIVE 37′ · 1 : 1",
+   "titleFooter": "● LIVE 42′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/106.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -134,34 +134,34 @@
   {
    "title": "Лацио — Рома",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 21′ · 1 : 0",
+   "titleFooter": "● LIVE 26′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1550232#player_block"
   },
   {
-   "title": "Athletic Carpi — Тренто",
-   "titleHeader": "Серия C - Группа A",
-   "titleFooter": "● LIVE 22′ · 0 : 0",
-   "image": "https://media.api-sports.io/football/leagues/138.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1608403#player_block"
-  },
-  {
    "title": "Ювентус (U-23) — Фольгоре Чаратезе",
    "titleHeader": "Серия C - Группа A",
-   "titleFooter": "● LIVE 22′ · 0 : 0",
+   "titleFooter": "● LIVE 27′ · 0 : 0",
    "image": "https://media.api-sports.io/football/leagues/138.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1608405#player_block"
   },
   {
+   "title": "Athletic Carpi — Тренто",
+   "titleHeader": "Серия C - Группа A",
+   "titleFooter": "● LIVE 26′ · 0 : 0",
+   "image": "https://media.api-sports.io/football/leagues/138.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1608403#player_block"
+  },
+  {
    "title": "Сассуоло (жен) — Лацио (жен)",
    "titleHeader": "Серия A (жен)",
-   "titleFooter": "● LIVE 20′ · 0 : 0",
+   "titleFooter": "● LIVE 25′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/139.png",
    "imageFiller": "smart",
    "color": "msx-red",
