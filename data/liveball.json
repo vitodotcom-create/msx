@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 14:27",
+   "titleFooter": "Все матчи · обновлено 14:32",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Спартак Варна — Добруджа",
    "titleHeader": "Кубок Болгарии",
-   "titleFooter": "● LIVE 27′ · 0 : 0",
+   "titleFooter": "● LIVE 32′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/174.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,10 +26,10 @@
   {
    "title": "Коджаэлиспор — Генчлербирлиги",
    "titleHeader": "Суперлига",
-   "titleFooter": "13.12 · 14:30",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/203.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1584500#player_block"
   },
   {
