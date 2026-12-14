@@ -25,7 +25,10 @@ const stillValid = url => { const m = url.match(/\.(\d{10})\.(\d{10})\./); retur
 const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`;
 
 (async () => {
-  const browser = await chromium.launch({ headless: true });
+  // HEADED=1 — обычный видимый браузер (сайт хуже отличает его от зрителя). Пробуем установленный Chrome, иначе Chromium.
+  const headed = process.env.HEADED === '1';
+  const browser = await chromium.launch({ headless: !headed, channel: headed ? 'chrome' : undefined }).catch(() => chromium.launch({ headless: !headed }));
+  console.log(`Браузер: ${headed ? 'видимый' : 'невидимый'}`);
   const context = await browser.newContext({ userAgent: UA, locale: 'ru-RU', viewport: { width: 1280, height: 900 } });
   const page = await context.newPage();
 

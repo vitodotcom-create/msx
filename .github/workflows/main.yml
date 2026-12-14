@@ -9,6 +9,10 @@ on:
         description: 'ID матчей через запятую (пусто = все матчи в прямом эфире)'
         required: false
         default: ''
+      headed:
+        description: 'Видимый браузер (1 = да)'
+        required: false
+        default: ''
 
 permissions:
   contents: write # нужно, чтобы бот мог делать git push
@@ -50,6 +54,7 @@ jobs:
         run: node scraper.js
         env:
           MATCH_ID: ${{ github.event.inputs.match_id }}
+          HEADED: ${{ github.event.inputs.headed }}
 
       - name: Commit and Push changes
         run: |
