@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 02:11",
+   "titleFooter": "Все матчи · обновлено 02:13",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Бенфика — Брага",
-   "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 90′ · 3 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/94.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1575564#player_block"
   },
   {
    "title": "Шавеш — Порту (Б)",
