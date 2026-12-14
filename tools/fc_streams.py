@@ -10,17 +10,10 @@ LIMIT = int(os.environ.get("LIMIT", "3"))
 PROXY = os.environ.get("PROXY", "auto")
 
 # Скрипт в браузере: ждём плеер, жмём Play, собираем адреса m3u8 из загруженных ресурсов страницы.
-JS = r"""
-const found = new Set();
-const scan = () => performance.getEntriesByType('resource').forEach(e => { if (/play\.m3u8/.test(e.name)) found.add(e.name); });
-for (let i = 0; i < 20 && !found.size; i++) {
-  scan();
-  if (i === 6) { const b = document.querySelector('#player .lb-play, #player'); if (b) b.click(); }
-  await new Promise(r => setTimeout(r, 1000));
-}
-scan();
-return JSON.stringify({ found: [...found], title: document.title, player: !!document.querySelector('#player') });
-"""
+CLICK = r"""(function(){var b=document.querySelector('#player .lb-play')||document.querySelector('#player');if(b)b.click();return !!b;})()"""
+# Синхронный скрипт (Firecrawl не ждёт await): адреса m3u8 из загруженных ресурсов страницы.
+JS = r"""(function(){var f=[];performance.getEntriesByType('resource').forEach(function(e){if(/play\.m3u8|pugovka/.test(e.name))f.push(e.name);});
+return JSON.stringify({found:f,title:document.title,player:!!document.querySelector('#player')});})()"""
 
 
 def live_matches():
@@ -38,7 +31,7 @@ def live_matches():
 def fc(url):
     body = {"url": url, "formats": ["rawHtml"], "onlyMainContent": False, "proxy": PROXY,
             "location": {"country": "AM", "languages": ["ru-RU"]}, "timeout": 90000,
-            "actions": [{"type": "wait", "milliseconds": 2000}, {"type": "executeJavascript", "script": JS}]}
+            "actions": [{"type": "wait", "milliseconds": 4000}, {"type": "executeJavascript", "script": CLICK}, {"type": "wait", "milliseconds": 9000}, {"type": "executeJavascript", "script": JS}]}
     req = urllib.request.Request("https://api.firecrawl.dev/v2/scrape", data=json.dumps(body).encode(),
                                  headers={"Authorization": "Bearer " + KEY, "Content-Type": "application/json"})
     try:
@@ -46,7 +39,8 @@ def fc(url):
     except urllib.error.HTTPError as e:
         return {"error": e.code, "body": e.read().decode()[:300]}
     d = r.get("data", {})
-    js = ((d.get("actions") or {}).get("javascriptReturns") or [{}])[0].get("value")
+    js = [x.get("value") for x in ((d.get("actions") or {}).get("javascriptReturns") or [])]
+    js = js[-1] if js else None
     try:
         js = json.loads(js) if isinstance(js, str) else js
     except Exception:
