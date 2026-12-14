@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 13:03",
+   "titleFooter": "Все матчи · обновлено 16:05",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,28 +17,28 @@
   {
    "title": "Ван — Алашкерт",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "14.12 · 14:30",
+   "titleFooter": "● LIVE 72′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/342_1793986794172.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1581586#player_block"
   },
   {
    "title": "Оболонь — Эпицентр",
    "titleHeader": "УПЛ",
-   "titleFooter": "14.12 · 15:00",
+   "titleFooter": "● LIVE Перерыв · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/333.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1565557#player_block"
   },
   {
    "title": "Арарат-Армения — Арарат",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "14.12 · 15:00",
+   "titleFooter": "● LIVE Перерыв · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/342_1793986794172.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1581581#player_block"
   },
   {
