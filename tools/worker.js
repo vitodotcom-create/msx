@@ -11,21 +11,42 @@ export default {
   async fetch(req, env) {
     const cors = { "Access-Control-Allow-Origin": "*", "Content-Type": "application/json; charset=utf-8" };
     // ?yt=1 — идёт ли сейчас прямая трансляция на YouTube-канале парламента Армении.
-    if (new URL(req.url).searchParams.get("yt")) {
+    // 1) страница /live канала; 2) если YouTube отдал не её (например, окно согласия в Европе) —
+    //    RSS канала + проверка последних видео через внутренний API плеера YouTube.
+    const qs = new URL(req.url).searchParams;
+    if (qs.get("yt")) {
+      const CH = "UCnbiSB0cBe9AngwbcdwWzng";
+      const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36";
+      const hdr = { "User-Agent": UA, "Accept-Language": "hy,ru;q=0.8,en;q=0.6", "Cookie": "SOCS=CAI; CONSENT=YES+1" };
       const out = { live: false };
+      const dbg = [];
       try {
-        const r = await fetch("https://www.youtube.com/@ParliamentofArmenia/live", {
-          headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36",
-                     "Accept-Language": "hy,ru;q=0.8,en;q=0.6", "Cookie": "SOCS=CAI; CONSENT=YES+1" },
-          cf: { cacheTtl: 60 },
-        });
-        const h = await r.text();
+        const h = await (await fetch("https://www.youtube.com/@ParliamentofArmenia/live", { headers: hdr })).text();
         const id = (h.match(/<link rel="canonical" href="https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})"/) || [])[1];
+        dbg.push("live-page " + h.length + " " + (id || "-") + " " + /"isLiveNow":true/.test(h));
         if (id && /"isLiveNow":true/.test(h)) {
           out.live = true; out.id = id;
           out.title = ((h.match(/<meta name="title" content="([^"]*)"/) || [])[1] || "").replace(/&amp;/g, "&").replace(/&quot;/g, '"');
         }
-      } catch (e) { out.error = String(e); }
+      } catch (e) { dbg.push("live-page error " + e); }
+      if (!out.live) {
+        try {
+          const x = await (await fetch("https://www.youtube.com/feeds/videos.xml?channel_id=" + CH, { headers: hdr })).text();
+          const ids = [...x.matchAll(/<yt:videoId>([\w-]{11})<\/yt:videoId>/g)].map(m => m[1]).slice(0, 3);
+          dbg.push("rss " + ids.join(","));
+          for (const vid of ids) {
+            const r = await fetch("https://www.youtube.com/youtubei/v1/player?prettyPrint=false", {
+              method: "POST", headers: { ...hdr, "Content-Type": "application/json" },
+              body: JSON.stringify({ videoId: vid, context: { client: { clientName: "WEB", clientVersion: "2.20261210.10.00", hl: "hy" } } }),
+            });
+            const j = await r.json();
+            const vd = j.videoDetails || {}, lb = ((j.microformat || {}).playerMicroformatRenderer || {}).liveBroadcastDetails || {};
+            dbg.push(vid + " isLive=" + vd.isLive + " now=" + lb.isLiveNow);
+            if (vd.isLive === true || lb.isLiveNow === true) { out.live = true; out.id = vid; out.title = vd.title || ""; break; }
+          }
+        } catch (e) { dbg.push("rss error " + e); }
+      }
+      if (qs.get("dbg")) out.dbg = dbg;
       return new Response(JSON.stringify(out), { headers: { ...cors, "Cache-Control": "max-age=60" } });
     }
     const gh = (path, opt = {}) => fetch(`https://api.github.com/repos/${REPO}/actions/${path}`, {
