@@ -27,7 +27,12 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
 (async () => {
   // HEADED=1 — обычный видимый браузер (сайт хуже отличает его от зрителя). Пробуем установленный Chrome, иначе Chromium.
   const headed = process.env.HEADED !== '0'; // по умолчанию видимый: невидимому сайт чаще отдаёт P2P без ссылки
-  const browser = await chromium.launch({ headless: !headed, channel: headed ? 'chrome' : undefined }).catch(() => chromium.launch({ headless: !headed }));
+  // Окно ставим за пределы экрана: его не видно, только значок на панели задач. Флаги — чтобы Chrome
+  // не «усыплял» страницу, которую никто не видит (иначе плеер может не запуститься).
+  const args = headed ? ['--window-position=-32000,-32000', '--disable-background-timer-throttling',
+    '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows', '--no-first-run', '--no-default-browser-check'] : [];
+  const browser = await chromium.launch({ headless: !headed, channel: headed ? 'chrome' : undefined, args })
+    .catch(() => chromium.launch({ headless: !headed, args }));
   console.log(`Браузер: ${headed ? 'видимый' : 'невидимый'}`);
   const context = await browser.newContext({ userAgent: UA, locale: 'ru-RU', viewport: { width: 1280, height: 900 } });
   const page = await context.newPage();
