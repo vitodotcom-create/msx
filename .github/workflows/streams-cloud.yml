@@ -1,0 +1,30 @@
+name: Stream links (Firecrawl)
+
+# Ссылки на потоки LiveBall через Firecrawl на серверах GitHub — компьютер не нужен.
+# Запускает помощник Cloudflare (не чаще раза в 10 минут, пока открыта tv.html) или кнопка «Обновить».
+# Откат на компьютер: в tools/worker.js вернуть wf: "main.yml".
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stream-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/fc_streams.py
+        env:
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A index.m3u8 streams
+          git commit -q -m "Update stream links (Firecrawl)" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 3; done
