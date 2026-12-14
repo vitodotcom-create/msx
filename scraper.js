@@ -17,6 +17,9 @@ const wanted = (process.argv.slice(2).join(',') || process.env.MATCH_ID || '')
 // поэтому рабочую ссылку не ищем заново — только если до конца её срока осталось меньше 30 минут.
 let known = {};
 try { known = JSON.parse(fs.readFileSync(path.join(OUT_DIR, 'list.json'), 'utf8')); if (Array.isArray(known)) known = {}; } catch (e) {}
+// Матчи, где ссылку не нашли: не мучаем их каждый запуск, повтор не раньше чем через 20 минут.
+let noLink = {};
+try { noLink = JSON.parse(fs.readFileSync(path.join(OUT_DIR, 'none.json'), 'utf8')); } catch (e) {}
 const stillValid = url => { const m = url.match(/\.(\d{10})\.(\d{10})\./); return !m || +m[2] * 1000 - Date.now() > 30 * 60 * 1000; };
 
 const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`;
@@ -57,6 +60,10 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     }
 
     for (const m of matches) {
+      if (!wanted.length && !(known[m.id] && stillValid(known[m.id])) && Date.now() - (noLink[m.id] || 0) < 20 * 60 * 1000) {
+        console.log(`  ${m.id} ${m.title}: ссылки не было, проверю позже`);
+        continue;
+      }
       if (known[m.id] && stillValid(known[m.id])) {
         found.push({ ...m, url: known[m.id] });
         console.log(`  ${m.id} ${m.title}: ссылка уже есть, не трогаю`);
@@ -99,8 +106,10 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       page.off('request', onRequest); page.off('request', onDbg);
       if (streamUrl) {
         found.push({ ...m, url: streamUrl });
+        delete noLink[m.id];
         console.log(`  ${m.id} ${m.title}: ссылка найдена`);
       } else {
+        noLink[m.id] = Date.now();
         console.log(`  ${m.id} ${m.title}: ссылки нет`);
       }
     }
@@ -110,8 +119,10 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     await browser.close();
   }
 
-  // Ничего не нашли (сайт недоступен или матчей нет) — старые файлы не трогаем.
   if (!found.length) {
+    // Запомним, где ссылок не было, чтобы не проверять их снова каждые 10 минут.
+    fs.mkdirSync(OUT_DIR, { recursive: true });
+    fs.writeFileSync(path.join(OUT_DIR, 'none.json'), JSON.stringify(noLink));
     console.log('Ни одной ссылки не найдено, файлы не изменены.');
     return;
   }
@@ -119,6 +130,11 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   // Пересобираем папку: файлы закончившихся матчей удаляются.
   fs.rmSync(OUT_DIR, { recursive: true, force: true });
   fs.mkdirSync(OUT_DIR, { recursive: true });
+  // Ручной запуск по номерам матчей: остальные найденные раньше ссылки не теряем.
+  if (wanted.length) for (const [id, u] of Object.entries(known)) if (!found.some(m => String(m.id) === id) && stillValid(u)) found.push({ id, title: `Матч ${id}`, url: u });
+  const liveIds = new Set(matches.map(m => String(m.id)));
+  for (const id of Object.keys(noLink)) if (!wanted.length && !liveIds.has(id)) delete noLink[id];
+  fs.writeFileSync(path.join(OUT_DIR, 'none.json'), JSON.stringify(noLink));
   for (const m of found) fs.writeFileSync(path.join(OUT_DIR, `${m.id}.m3u8`), playlist(m.url));
   fs.writeFileSync(path.join(OUT_DIR, 'all.m3u8'),
     '#EXTM3U\n' + found.map(m => `#EXTINF:-1,${m.title || 'Матч ' + m.id}\n${m.url}\n`).join(''));
