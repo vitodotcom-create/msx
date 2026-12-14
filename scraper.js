@@ -6,7 +6,7 @@ const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 const SITE = 'https://liveball.sx';
 const OUT_DIR = 'streams';
 const MAX_MATCHES = 20;   // не больше стольких матчей за запуск
-const WAIT_SEC = 20;      // сколько ждать плейлист на одной странице
+const WAIT_SEC = +process.env.WAIT_SEC || 45; // сколько ждать плейлист на одной странице (новый плеер сначала крутит рекламу)
 
 // Можно передать конкретные ID через аргументы или MATCH_ID="1,2,3";
 // иначе берутся все матчи, которые сейчас идут в прямом эфире.
@@ -64,6 +64,9 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       }
       let streamUrl = '';
       // Поток: раньше .../live/<id>/play.m3u8?t=...&sha=1, с 14.12.2026 часто сразу .../t/<токен>/<id>/s/<hash>/0/index.m3u8?sha=1
+      let dbgN = 0;
+      const onDbg = r => { const u = r.url(); if (dbgN < 6 && /m3u8|pugovka|relay|p2p/.test(u)) { dbgN++; console.log('    [req] ' + u.slice(0, 160)); } };
+      page.on('request', onDbg);
       const onRequest = r => { const u = r.url(); if (/\.m3u8/.test(u) && u.includes('sha=1') && /pugovka|\/t\/v2\.|\/live\//.test(u)) { if (!streamUrl || u.includes('play.m3u8')) streamUrl = u; } };
       page.on('request', onRequest);
       try {
@@ -71,7 +74,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         for (let i = 0; i < WAIT_SEC && !streamUrl; i++) {
           await page.waitForTimeout(1000);
           // Через 8 секунд без ссылки пробуем нажать Play в плеере
-          if (i === 8 && !streamUrl) await page.click('#player .lb-play, #player', { timeout: 3000 }).catch(() => {});
+          if (i >= 6 && i % 8 === 6 && !streamUrl) await page.click('#player .lb-play, #player, button[class*=skip], [class*=skip]', { timeout: 2000 }).catch(() => {});
         }
         if (!streamUrl) {
           const hasPlayer = await page.$('#player') !== null;
@@ -82,7 +85,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       } catch (err) {
         console.log(`  ${m.id}: ошибка — ${err.message.split('\n')[0]}`);
       }
-      page.off('request', onRequest);
+      page.off('request', onRequest); page.off('request', onDbg);
       if (streamUrl) {
         found.push({ ...m, url: streamUrl });
         console.log(`  ${m.id} ${m.title}: ссылка найдена`);

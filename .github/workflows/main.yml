@@ -23,7 +23,7 @@ concurrency:
 jobs:
   build:
     runs-on: self-hosted
-    timeout-minutes: 15
+    timeout-minutes: 30
     defaults:
       run:
         # полный путь: служба runner не видит bash в PATH
