@@ -24,17 +24,14 @@ return JSON.stringify({ found: [...found], title: document.title, player: !!docu
 
 
 def live_matches():
-    req = urllib.request.Request(SITE + "/", headers={"User-Agent": UA})
-    h = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
+    # Список матчей в эфире берём из data/liveball.json (его обновляет liveball.yml).
+    u = "https://raw.githubusercontent.com/vitodotcom-create/msx/claude/focused-ritchie-npbods/data/liveball.json?t=%d" % time.time()
+    d = json.loads(urllib.request.urlopen(u, timeout=30).read())
     out = []
-    for m in re.finditer(r'<a[^>]*class="[^"]*lb-fixture[^"]*"[^>]*>', h):
-        tag = m.group(0)
-        if 'data-st="live"' in tag:
-            href = re.search(r'href="([^"]+)"', tag)
-            if href:
-                mid = href.group(1).rstrip("/").split("/")[-1]
-                if mid not in out:
-                    out.append(mid)
+    for i in d["items"]:
+        m = re.search(r"/match/(?:[a-z0-9-]*-)?(\d+)", i.get("action", ""))
+        if m and "LIVE" in i.get("titleFooter", "") and m.group(1) not in out:
+            out.append(m.group(1))
     return out
 
 
