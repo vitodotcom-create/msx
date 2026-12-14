@@ -1,3 +1,4 @@
+const { execFileSync } = require('child_process');
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -21,6 +22,54 @@ try { known = JSON.parse(fs.readFileSync(path.join(OUT_DIR, 'list.json'), 'utf8'
 let noLink = {};
 try { noLink = JSON.parse(fs.readFileSync(path.join(OUT_DIR, 'none.json'), 'utf8')); } catch (e) {}
 const stillValid = url => { const m = url.match(/\.(\d{10})\.(\d{10})\./); return !m || +m[2] * 1000 - Date.now() > 30 * 60 * 1000; };
+
+
+// Запись файлов со ссылками (вызывается после каждого круга поиска и в конце).
+let ctx = null; // { found, matches, wanted }
+function writeOut(final) {
+  if (!ctx) return false;
+  const { found, matches } = ctx;
+  if (!found.length) {
+    // Запомним, где ссылок не было, чтобы не проверять их снова каждые 10 минут.
+    fs.mkdirSync(OUT_DIR, { recursive: true });
+    fs.writeFileSync(path.join(OUT_DIR, 'none.json'), JSON.stringify(noLink));
+    console.log('Ни одной ссылки не найдено, файлы не изменены.');
+    return false;
+  }
+
+  // Пересобираем папку: файлы закончившихся матчей удаляются.
+  fs.rmSync(OUT_DIR, { recursive: true, force: true });
+  fs.mkdirSync(OUT_DIR, { recursive: true });
+  // Ручной запуск по номерам матчей: остальные найденные раньше ссылки не теряем.
+  if (wanted.length) for (const [id, u] of Object.entries(known)) if (!found.some(m => String(m.id) === id) && stillValid(u)) found.push({ id, title: `Матч ${id}`, url: u });
+  const liveIds = new Set(matches.map(m => String(m.id)));
+  for (const id of Object.keys(noLink)) if (!wanted.length && !liveIds.has(id)) delete noLink[id];
+  fs.writeFileSync(path.join(OUT_DIR, 'none.json'), JSON.stringify(noLink));
+  for (const m of found) fs.writeFileSync(path.join(OUT_DIR, `${m.id}.m3u8`), playlist(m.url));
+  fs.writeFileSync(path.join(OUT_DIR, 'all.m3u8'),
+    '#EXTM3U\n' + found.map(m => `#EXTINF:-1,${m.title || 'Матч ' + m.id}\n${m.url}\n`).join(''));
+  // list.json — {номер матча: ссылка на поток}, по ней tv.html запускает видео.
+  fs.writeFileSync(path.join(OUT_DIR, 'list.json'), JSON.stringify(Object.fromEntries(found.map(m => [String(m.id), m.url]))));
+  // index.m3u8 — первый найденный матч, чтобы старая ссылка тоже работала.
+  fs.writeFileSync('index.m3u8', playlist(found[0].url));
+  return true;
+}
+
+// Сразу отправить найденное на GitHub, не дожидаясь конца запуска (поиск может идти до 15 минут).
+function publish() {
+  try {
+    const tok = process.env.GH_TOKEN;
+    if (!tok) return;
+    const auth = 'AUTHORIZATION: basic ' + Buffer.from('x-access-token:' + tok).toString('base64');
+    const g = (...a) => execFileSync('git', a, { stdio: 'pipe' }).toString();
+    g('add', '-A', 'index.m3u8', OUT_DIR);
+    try { g('-c', 'user.name=github-actions[bot]', '-c', 'user.email=github-actions[bot]@users.noreply.github.com', 'commit', '-q', '-m', 'Update stream links'); } catch (e) { return; }
+    for (let i = 0; i < 3; i++) {
+      try { g('-c', 'http.extraheader=' + auth, 'pull', '-q', '--rebase', 'origin', 'main'); g('-c', 'http.extraheader=' + auth, 'push', '-q', 'origin', 'HEAD:main'); console.log('  → отправлено на GitHub'); return; }
+      catch (e) { }
+    }
+  } catch (e) { console.log('  publish:', e.message.split('\n')[0]); }
+}
 
 const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`;
 
@@ -67,16 +116,8 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       console.log('Матчей в прямом эфире:', matches.length);
     }
 
-    for (const m of matches) {
-      if (false) { // пауза для матчей без ссылки отключена: ищем при каждом запуске, пока не найдётся
-        console.log(`  ${m.id} ${m.title}: ссылки не было, проверю позже`);
-        continue;
-      }
-      if (known[m.id] && stillValid(known[m.id])) {
-        found.push({ ...m, url: known[m.id] });
-        console.log(`  ${m.id} ${m.title}: ссылка уже есть, не трогаю`);
-        continue;
-      }
+    // Поиск одной ссылки: страница матча, до 2 открытий по 45 секунд.
+    const search = async m => {
       let streamUrl = '';
       // Поток: раньше .../live/<id>/play.m3u8?t=...&sha=1, с 14.12.2026 часто сразу .../t/<токен>/<id>/s/<hash>/0/index.m3u8?sha=1
       let dbgN = 0;
@@ -112,14 +153,41 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         console.log(`  ${m.id}: ошибка — ${err.message.split('\n')[0]}`);
       }
       page.off('request', onRequest); page.off('request', onDbg);
-      if (streamUrl) {
-        found.push({ ...m, url: streamUrl });
-        delete noLink[m.id];
-        console.log(`  ${m.id} ${m.title}: ссылка найдена`);
-      } else {
-        noLink[m.id] = Date.now();
-        console.log(`  ${m.id} ${m.title}: ссылки нет`);
+      return streamUrl;
+    };
+
+    // noLink[id] = { first: когда впервые не нашли, gaveUp: искали 15 минут — считаем, что на сайте трансляции нет }
+    for (const [id, v] of Object.entries(noLink)) if (typeof v === 'number') noLink[id] = { first: v };
+    const GIVE_UP = 15 * 60 * 1000, ROUND = 2 * 60 * 1000;
+    ctx = { found, matches };
+    let pending = [];
+    for (const m of matches) {
+      if (known[m.id] && stillValid(known[m.id])) {
+        found.push({ ...m, url: known[m.id] });
+        console.log(`  ${m.id} ${m.title}: ссылка уже есть, не трогаю`);
+      } else if (!wanted.length && noLink[m.id] && noLink[m.id].gaveUp) {
+        console.log(`  ${m.id} ${m.title}: искали 15 минут — на сайте трансляции нет`);
+      } else pending.push(m);
+    }
+    // Ненайденные — снова каждые 2 минуты, пока не найдём или не пройдёт 15 минут с первой попытки.
+    for (let round = 1; pending.length; round++) {
+      const t0 = Date.now(), left = [];
+      if (round > 1) console.log(`— круг ${round}: ищу ещё ${pending.length}`);
+      for (const m of pending) {
+        const url = await search(m);
+        if (url) {
+          found.push({ ...m, url });
+          delete noLink[m.id];
+          console.log(`  ${m.id} ${m.title}: ссылка найдена`);
+          continue;
+        }
+        const nl = noLink[m.id] = noLink[m.id] || { first: Date.now() };
+        if (Date.now() - nl.first >= GIVE_UP) { nl.gaveUp = true; console.log(`  ${m.id} ${m.title}: 15 минут без ссылки — на сайте трансляции нет`); }
+        else { left.push(m); console.log(`  ${m.id} ${m.title}: ссылки нет, повторю через 2 минуты`); }
       }
+      pending = left;
+      if (pending.length && writeOut(false)) publish(); // найденное — сразу на страницу
+      if (pending.length) await page.waitForTimeout(Math.max(0, ROUND - (Date.now() - t0)));
     }
   } catch (err) {
     console.error('Ошибка при парсинге:', err);
@@ -127,28 +195,6 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     await browser.close();
   }
 
-  if (!found.length) {
-    // Запомним, где ссылок не было, чтобы не проверять их снова каждые 10 минут.
-    fs.mkdirSync(OUT_DIR, { recursive: true });
-    fs.writeFileSync(path.join(OUT_DIR, 'none.json'), JSON.stringify(noLink));
-    console.log('Ни одной ссылки не найдено, файлы не изменены.');
-    return;
-  }
-
-  // Пересобираем папку: файлы закончившихся матчей удаляются.
-  fs.rmSync(OUT_DIR, { recursive: true, force: true });
-  fs.mkdirSync(OUT_DIR, { recursive: true });
-  // Ручной запуск по номерам матчей: остальные найденные раньше ссылки не теряем.
-  if (wanted.length) for (const [id, u] of Object.entries(known)) if (!found.some(m => String(m.id) === id) && stillValid(u)) found.push({ id, title: `Матч ${id}`, url: u });
-  const liveIds = new Set(matches.map(m => String(m.id)));
-  for (const id of Object.keys(noLink)) if (!wanted.length && !liveIds.has(id)) delete noLink[id];
-  fs.writeFileSync(path.join(OUT_DIR, 'none.json'), JSON.stringify(noLink));
-  for (const m of found) fs.writeFileSync(path.join(OUT_DIR, `${m.id}.m3u8`), playlist(m.url));
-  fs.writeFileSync(path.join(OUT_DIR, 'all.m3u8'),
-    '#EXTM3U\n' + found.map(m => `#EXTINF:-1,${m.title || 'Матч ' + m.id}\n${m.url}\n`).join(''));
-  // list.json — {номер матча: ссылка на поток}, по ней tv.html запускает видео.
-  fs.writeFileSync(path.join(OUT_DIR, 'list.json'), JSON.stringify(Object.fromEntries(found.map(m => [String(m.id), m.url]))));
-  // index.m3u8 — первый найденный матч, чтобы старая ссылка тоже работала.
-  fs.writeFileSync('index.m3u8', playlist(found[0].url));
+  writeOut(true);
   console.log(`Готово: ${found.length} из ${matches.length} матчей.`);
 })();
