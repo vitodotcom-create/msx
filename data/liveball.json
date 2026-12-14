@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:51",
+   "titleFooter": "Все матчи · обновлено 01:56",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -35,7 +35,7 @@
   {
    "title": "Бенфика — Брага",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 76′ · 2 : 2",
+   "titleFooter": "● LIVE 81′ · 2 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
