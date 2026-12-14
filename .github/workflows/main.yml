@@ -10,7 +10,7 @@ on:
         required: false
         default: ''
       headed:
-        description: 'Видимый браузер (1 = да)'
+        description: 'Браузер: пусто = видимый Chrome, 0 = невидимый'
         required: false
         default: ''
 
