@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:55",
+   "titleFooter": "Все матчи · обновлено 22:00",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Карпаты — Кривбасс",
-   "titleHeader": "УПЛ",
-   "titleFooter": "● LIVE 90′ · 1 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/333.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1565553#player_block"
   },
   {
    "title": "Аль-Садд — Эр-Райян",
@@ -125,7 +116,7 @@
   {
    "title": "Аталанта — Дженоа",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 25′ · 0 : 0",
+   "titleFooter": "● LIVE 30′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -134,7 +125,7 @@
   {
    "title": "Оцелул — Петролул",
    "titleHeader": "Лига I",
-   "titleFooter": "● LIVE 22′ · 0 : 0",
+   "titleFooter": "● LIVE 27′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/283.png",
    "imageFiller": "smart",
    "color": "msx-red",
