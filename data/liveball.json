@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:54",
+   "titleFooter": "Все матчи · обновлено 22:56",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,43 +26,16 @@
   {
    "title": "Газиантеп — Бешикташ",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 90′ · 1 : 2",
+   "titleFooter": "● LIVE 90′ · 1 : 3",
    "image": "https://cdn.lbnet.top/football/leagues/203.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1584498#player_block"
   },
   {
-   "title": "Байер (жен) — Кёльн (жен)",
-   "titleHeader": "Женская Бундеслига",
-   "titleFooter": "● LIVE 90′ · 1 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/82.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1593184#player_block"
-  },
-  {
-   "title": "Ванспор — Эрокспор",
-   "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 90′ · 0 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/204.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1585868#player_block"
-  },
-  {
-   "title": "Маккаби Ахи Назарет — Хапоэль Раанана",
-   "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE 90′ · 0 : 2",
-   "image": "https://img.balllive.icu/football/leagues/382.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1555232#player_block"
-  },
-  {
    "title": "Аталанта — Дженоа",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 65′ · 2 : 0",
+   "titleFooter": "● LIVE 68′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +44,7 @@
   {
    "title": "Оцелул — Петролул",
    "titleHeader": "Лига I",
-   "titleFooter": "● LIVE 62′ · 1 : 0",
+   "titleFooter": "● LIVE 65′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/283.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +62,7 @@
   {
    "title": "Бенфика (Б) — Визела",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 45′ · 2 : 1",
+   "titleFooter": "● LIVE Перерыв · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -116,7 +89,7 @@
   {
    "title": "Ференцварош — Пушкаш-Академия",
    "titleHeader": "Высшая лига",
-   "titleFooter": "● LIVE 23′ · 0 : 0",
+   "titleFooter": "● LIVE 26′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/271.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -125,7 +98,7 @@
   {
    "title": "Бейтар — Хапоэль Тель-Авив",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 22′ · 0 : 0",
+   "titleFooter": "● LIVE 25′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -134,7 +107,7 @@
   {
    "title": "Фелгейраш — Торренси",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 7′ · 0 : 1",
+   "titleFooter": "● LIVE 10′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
