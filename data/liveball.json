@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 04:21",
+   "titleFooter": "Все матчи · обновлено 04:25",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Санта-Фе — Букараманга",
    "titleHeader": "Примера А",
-   "titleFooter": "● LIVE 45′ · 0 : 0",
+   "titleFooter": "● LIVE Перерыв · 0 : 0",
    "image": "https://media.api-sports.io/football/leagues/239.png",
    "imageFiller": "smart",
    "color": "msx-red",
