@@ -63,7 +63,8 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         continue;
       }
       let streamUrl = '';
-      const onRequest = r => { const u = r.url(); if (u.includes('play.m3u8') && u.includes('sha=1')) streamUrl = u; };
+      // Поток: раньше .../live/<id>/play.m3u8?t=...&sha=1, с 14.12.2026 часто сразу .../t/<токен>/<id>/s/<hash>/0/index.m3u8?sha=1
+      const onRequest = r => { const u = r.url(); if (/\.m3u8/.test(u) && u.includes('sha=1') && /pugovka|\/t\/v2\.|\/live\//.test(u)) { if (!streamUrl || u.includes('play.m3u8')) streamUrl = u; } };
       page.on('request', onRequest);
       try {
         await page.goto(`${SITE}/match/${m.id}`, { waitUntil: 'domcontentloaded', timeout: 45000 });
