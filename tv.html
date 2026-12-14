@@ -203,7 +203,16 @@ function matches(d,el){var h='';sortMatches(d.items).forEach(function(i,n){
  if(id&&!SL[id]&&live&&NL[id]&&NL[id].gaveUp)card=card.replace('<div class="f">','<div class="f"><span class="nolink">⚠ прямой ссылки нет · </span>');
  if(id&&SL[id]){PM[SL[id]]=url(i.action);card=card.replace(/href="[^"]*"/,'href="'+esc('#play='+encodeURIComponent(SL[id]))+'"');}
  h+=card;});
- document.getElementById(el).innerHTML=h;}
+ lbPaint(el,h);}
+// Без «прыжков»: если набор и порядок плиток тот же — меняем только содержимое плиток (счёт, минута, ссылка),
+// сами плитки остаются на месте; если набор изменился — перерисовываем, сохранив прокрутку и выбранную плитку.
+function lbPaint(el,h){var box=document.getElementById(el),tmp=document.createElement('div');tmp.innerHTML=h;
+ var a=box.children,b=tmp.children,same=a.length===b.length;
+ for(var k=0;same&&k<a.length;k++)if(a[k].querySelector('.t')&&b[k].querySelector('.t')?a[k].querySelector('.t').textContent!==b[k].querySelector('.t').textContent:a[k].className!==b[k].className&&!/match/.test(a[k].className+b[k].className))same=false;
+ if(same){for(k=0;k<a.length;k++){if(a[k].innerHTML!==b[k].innerHTML)a[k].innerHTML=b[k].innerHTML;if(a[k].getAttribute('href')!==b[k].getAttribute('href'))a[k].setAttribute('href',b[k].getAttribute('href'));if(a[k].className!==b[k].className)a[k].className=b[k].className;}return;}
+ var y=window.scrollY,f=document.activeElement,ft=f&&f.querySelector&&f.querySelector('.t')?f.querySelector('.t').textContent:null;
+ box.innerHTML=h;window.scrollTo(0,y);
+ if(ft){var c=box.querySelectorAll('a.card');for(k=0;k<c.length;k++)if(c[k].querySelector('.t')&&c[k].querySelector('.t').textContent===ft){c[k].focus({preventScroll:true});break;}}}
 
 function lbDirect(ok,fail){var x=new XMLHttpRequest();x.open('GET','https://liveball.sx/',true);x.timeout=12000;
  x.onload=function(){try{if(x.status!=200)return fail();var doc=new DOMParser().parseFromString(x.responseText,'text/html');var live=[],up=[];
