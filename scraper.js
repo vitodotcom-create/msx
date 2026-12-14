@@ -74,6 +74,9 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         for (let i = 0; i < WAIT_SEC && !streamUrl; i++) {
           await page.waitForTimeout(1000);
           // Через 8 секунд без ссылки пробуем нажать Play в плеере
+          // На сайте две кнопки: «Плеер 1» (обычный поток, даёт ссылку /t/…/index.m3u8) и «Плеер 2» (P2P, без общей ссылки).
+          // Если плеер выбрал P2P — переключаемся на «Плеер 1».
+          if ((i === 4 || i === 20) && !streamUrl) await page.click('button[data-p2o="0"]', { timeout: 2000 }).catch(() => {});
           if (i >= 6 && i % 8 === 6 && !streamUrl) await page.click('#player .lb-play, #player, button[class*=skip], [class*=skip]', { timeout: 2000 }).catch(() => {});
         }
         if (!streamUrl) {
