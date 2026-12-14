@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:19",
+   "titleFooter": "Все матчи · обновлено 23:21",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Аталанта — Дженоа",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 90′ · 2 : 0",
+   "titleFooter": "● LIVE 90′ · 3 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Оцелул — Петролул",
    "titleHeader": "Лига I",
-   "titleFooter": "● LIVE 87′ · 1 : 0",
+   "titleFooter": "● LIVE 90′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/283.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Пяст — Заглембе",
    "titleHeader": "Экстракласса",
-   "titleFooter": "● LIVE 61′ · 1 : 0",
+   "titleFooter": "● LIVE 64′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/106.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Бенфика (Б) — Визела",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 54′ · 2 : 1",
+   "titleFooter": "● LIVE 57′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "Теплице — Спарта Прага",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 61′ · 1 : 0",
+   "titleFooter": "● LIVE 64′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/345.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Хапоэль Хайфа — Хапоэль Беэр-Шева",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 59′ · 0 : 3",
+   "titleFooter": "● LIVE 62′ · 0 : 3",
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +89,7 @@
   {
    "title": "Фелгейраш — Торренси",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 32′ · 1 : 1",
+   "titleFooter": "● LIVE 35′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
