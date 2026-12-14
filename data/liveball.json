@@ -9,24 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:26",
+   "titleFooter": "Все матчи · обновлено 23:29",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Оцелул — Петролул",
-   "titleHeader": "Лига I",
-   "titleFooter": "● LIVE 90′ · 1 : 0",
-   "image": "https://img.balllive.icu/football/leagues/283.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1565333#player_block"
-  },
-  {
    "title": "Пяст — Заглембе",
    "titleHeader": "Экстракласса",
-   "titleFooter": "● LIVE 69′ · 2 : 0",
+   "titleFooter": "● LIVE 71′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/106.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +26,7 @@
   {
    "title": "Бенфика (Б) — Визела",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 62′ · 2 : 1",
+   "titleFooter": "● LIVE 64′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +35,7 @@
   {
    "title": "Теплице — Спарта Прага",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 69′ · 2 : 0",
+   "titleFooter": "● LIVE 71′ · 2 : 0",
    "image": "https://img.balllive.icu/football/leagues/345.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +44,7 @@
   {
    "title": "Хапоэль Хайфа — Хапоэль Беэр-Шева",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 67′ · 0 : 3",
+   "titleFooter": "● LIVE 69′ · 0 : 3",
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +71,7 @@
   {
    "title": "Фелгейраш — Торренси",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 40′ · 1 : 1",
+   "titleFooter": "● LIVE 42′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
