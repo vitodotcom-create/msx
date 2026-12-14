@@ -70,6 +70,9 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       const onRequest = r => { const u = r.url(); if (/\.m3u8/.test(u) && u.includes('sha=1') && /pugovka|\/t\/v2\.|\/live\//.test(u)) { if (!streamUrl || u.includes('play.m3u8')) streamUrl = u; } };
       page.on('request', onRequest);
       try {
+        // Сайт то отдаёт обычный поток, то P2P: если за 45 секунд ссылки нет — открываем страницу ещё раз.
+        for (let attempt = 1; attempt <= 2 && !streamUrl; attempt++) {
+        if (attempt > 1) console.log(`  ${m.id}: повторная попытка`);
         await page.goto(`${SITE}/match/${m.id}`, { waitUntil: 'domcontentloaded', timeout: 45000 });
         for (let i = 0; i < WAIT_SEC && !streamUrl; i++) {
           await page.waitForTimeout(1000);
@@ -78,6 +81,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
           // Если плеер выбрал P2P — переключаемся на «Плеер 1».
           if ((i === 4 || i === 20) && !streamUrl) await page.click('button[data-p2o="0"]', { timeout: 2000 }).catch(() => {});
           if (i >= 6 && i % 8 === 6 && !streamUrl) await page.click('#player .lb-play, #player, button[class*=skip], [class*=skip]', { timeout: 2000 }).catch(() => {});
+        }
         }
         if (!streamUrl) {
           const hasPlayer = await page.$('#player') !== null;
