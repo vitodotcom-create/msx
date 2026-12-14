@@ -68,7 +68,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     }
 
     for (const m of matches) {
-      if (!wanted.length && !(known[m.id] && stillValid(known[m.id])) && Date.now() - (noLink[m.id] || 0) < 20 * 60 * 1000) {
+      if (false) { // пауза для матчей без ссылки отключена: ищем при каждом запуске, пока не найдётся
         console.log(`  ${m.id} ${m.title}: ссылки не было, проверю позже`);
         continue;
       }
