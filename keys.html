@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>Проверка пульта</title>
+<style>body{background:#111;color:#fff;font:32px sans-serif;margin:40px}#log{font-size:30px;line-height:1.5}b{color:#ffd400}
+a{display:inline-block;margin:10px;padding:20px 40px;background:#1f3b78;color:#fff;border:4px solid transparent;border-radius:12px;text-decoration:none}a:focus{border-color:#ffd400;outline:none}</style></head>
+<body><h1>Проверка пульта</h1>
+<p>Нажимайте стрелки, ОК и «Назад» на пульте. Ниже появятся нажатия, которые получила страница.</p>
+<a href="#1">Плитка 1</a><a href="#2">Плитка 2</a><a href="#3">Плитка 3</a>
+<p>Нажатий клавиш: <b id="kc">0</b> · движений мыши/курсора: <b id="mc">0</b></p>
+<div id="log"></div>
+<script>
+var kc=0,mc=0,log=document.getElementById('log');
+function add(t){log.innerHTML='<div>'+t+'</div>'+log.innerHTML.split('</div>').slice(0,12).join('</div>');}
+document.addEventListener('keydown',function(e){kc++;document.getElementById('kc').textContent=kc;add('keydown: keyCode=<b>'+e.keyCode+'</b> key=<b>'+e.key+'</b> code='+e.code);},true);
+document.addEventListener('mousemove',function(){mc++;document.getElementById('mc').textContent=mc;},true);
+document.addEventListener('focusin',function(e){add('фокус на: '+(e.target.textContent||e.target.tagName));},true);
+</script></body></html>
