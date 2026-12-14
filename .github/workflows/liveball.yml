@@ -16,8 +16,9 @@ jobs:
         with:
           ref: claude/focused-ritchie-npbods
       - run: python3 tools/liveball.py data/liveball.json
+      - run: python3 tools/parliament.py data/parliament.json || true  # эфир парламента на YouTube
       - run: |
           git config user.name "msx-bot"
           git config user.email "msx-bot@users.noreply.github.com"
-          git add data/liveball.json
+          git add data/liveball.json data/parliament.json
           git diff --cached --quiet || (git commit -m "liveball: update" && for i in 1 2 3; do git pull --rebase -q origin claude/focused-ritchie-npbods && git push && break; sleep 3; done)
