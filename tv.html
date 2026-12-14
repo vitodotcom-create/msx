@@ -230,10 +230,10 @@ function lbLoad2(){lbDirect(function(d){matches(d,'lb');},function(){load('liveb
 function watchedList(d){var h='';d.items.forEach(function(i){h+='<a class="card" href="'+esc(href(i.action))+'"><div class="poster" style="background-image:url(\''+esc(i.image)+'\')"></div><div class="info"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';});
  document.getElementById('watched').innerHTML=h;document.getElementById('wcount').textContent=d.items.length||'';}
 // Парламент Армении: плитка видна, только когда на YouTube идёт прямая трансляция.
-function ytCheck(){var x=new XMLHttpRequest();x.open('GET',LBW+'?yt=1&t='+Date.now(),true);x.timeout=15000;
- x.onload=function(){var d={};try{d=JSON.parse(x.responseText);}catch(e){}var t=document.getElementById('ytt');
+// Статус эфира пишет tools/parliament.py (запускается вместе с обновлением матчей) в data/parliament.json.
+function ytCheck(){load('parliament.json',function(d){var t=document.getElementById('ytt');
   if(d.live&&d.id){t.style.display='';t.href='#yt='+d.id;document.getElementById('ytimg').style.backgroundImage="url('https://i.ytimg.com/vi/"+d.id+"/hqdefault_live.jpg')";document.getElementById('ytsub').textContent=d.title||'прямая трансляция';}
-  else t.style.display='none';};x.send();}
+  else t.style.display='none';});}
 function all(){ytCheck();load('series.json',series);load('watched.json',watchedList);lbLoad();lbKick();}
 function tick(){var d=new Date();document.getElementById('clock').textContent=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);}
 
