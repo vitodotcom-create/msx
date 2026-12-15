@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:58",
+   "titleFooter": "Все матчи · обновлено 21:02",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Шавеш — Порту (Б)",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 84′ · 0 : 0",
+   "titleFooter": "● LIVE 88′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -33,6 +33,15 @@
    "action": "link:https://liveball.sx/match/1648214#player_block"
   },
   {
+   "title": "Омония Арадипу — Омония",
+   "titleHeader": "Первый дивизион",
+   "titleFooter": "● LIVE 3′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/318.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1603639#player_block"
+  },
+  {
    "title": "Аль-Ахли Джидда — Аль-Иттифак",
    "titleHeader": "Про-лига",
    "titleFooter": "15.12 · 21:00",
@@ -40,15 +49,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1603107#player_block"
-  },
-  {
-   "title": "Омония Арадипу — Омония",
-   "titleHeader": "Первый дивизион",
-   "titleFooter": "15.12 · 21:00",
-   "image": "https://cdn.lbnet.top/football/leagues/318.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1603639#player_block"
   },
   {
    "title": "Европа — Малага",
