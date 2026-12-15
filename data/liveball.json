@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 13:28",
+   "titleFooter": "Все матчи · обновлено 13:33",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,11 +17,20 @@
   {
    "title": "Аделаида Юнайтед — Брисбен Роар",
    "titleHeader": "A-Лига",
-   "titleFooter": "● LIVE Перерыв · 0 : 1",
+   "titleFooter": "● LIVE 46′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/188.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1593685#player_block"
+  },
+  {
+   "title": "Шавеш — Порту (Б)",
+   "titleHeader": "Сегунда лига",
+   "titleFooter": "● LIVE Матч прерван · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/95.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1576559#player_block"
   },
   {
    "title": "Аль-Хазм — Аль-Кадисия",
@@ -42,6 +51,15 @@
    "action": "link:https://liveball.sx/match/1648214#player_block"
   },
   {
+   "title": "Аль-Ахли Джидда — Аль-Иттифак",
+   "titleHeader": "Про-лига",
+   "titleFooter": "15.12 · 21:00",
+   "image": "https://cdn.lbnet.top/football/leagues/307.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1603107#player_block"
+  },
+  {
    "title": "Омония Арадипу — Омония",
    "titleHeader": "Первый дивизион",
    "titleFooter": "15.12 · 21:00",
@@ -49,15 +67,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1603639#player_block"
-  },
-  {
-   "title": "Аль-Ахли Джидда — Аль-Иттифак",
-   "titleHeader": "Про-лига",
-   "titleFooter": "15.12 · 21:30",
-   "image": "https://cdn.lbnet.top/football/leagues/307.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1603107#player_block"
   },
   {
    "title": "Европа — Малага",
@@ -166,15 +175,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1654365#player_block"
-  },
-  {
-   "title": "Bahamas W — British Virgin Islands W",
-   "titleHeader": "Товарищеский матч (жен)",
-   "titleFooter": "16.12 · 05:00",
-   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1654441#player_block"
   }
  ]
 }
