@@ -9,37 +9,28 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:41",
+   "titleFooter": "Все матчи · обновлено 19:36",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
+   "title": "Аль-Хазм — Аль-Кадисия",
+   "titleHeader": "Про-лига",
+   "titleFooter": "● LIVE 44′ · 1 : 3",
+   "image": "https://cdn.lbnet.top/football/leagues/307.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1603110#player_block"
+  },
+  {
    "title": "Шавеш — Порту (Б)",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE Матч прерван · 0 : 0",
+   "titleFooter": "● LIVE 19′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1576559#player_block"
-  },
-  {
-   "title": "Уругвай (U-20) — Чили (U-20)",
-   "titleHeader": "Товарищеский матч",
-   "titleFooter": "15.12 · 17:00",
-   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1657487#player_block"
-  },
-  {
-   "title": "Аль-Хазм — Аль-Кадисия",
-   "titleHeader": "Про-лига",
-   "titleFooter": "15.12 · 18:50",
-   "image": "https://cdn.lbnet.top/football/leagues/307.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1603110#player_block"
   },
   {
    "title": "Левски — Лудогорец",
