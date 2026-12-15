@@ -9,33 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:40",
+   "titleFooter": "Все матчи · обновлено 01:43",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Донкастер Роверс — Оксфорд Юнайтед",
-   "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 90′ · 1 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/41.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1564321#player_block"
-  },
-  {
-   "title": "Питерборо Юнайтед — Ноттс Каунти",
-   "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 90′ · 1 : 4",
-   "image": "https://cdn.lbnet.top/football/leagues/41.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1564339#player_block"
-  },
-  {
    "title": "Манчестер Сити — Брэдфорд",
    "titleHeader": "Кубок Лиги",
-   "titleFooter": "● LIVE 78′ · 5 : 0",
+   "titleFooter": "● LIVE 81′ · 5 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/48.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +26,7 @@
   {
    "title": "Болонья — Палермо",
    "titleHeader": "Кубок Италии",
-   "titleFooter": "● LIVE 82′ · 1 : 1",
+   "titleFooter": "● LIVE 85′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/137.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +35,7 @@
   {
    "title": "Антекера — Вильярреал",
    "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE 84′ · 1 : 1",
+   "titleFooter": "● LIVE 87′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/143.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +44,7 @@
   {
    "title": "Реал Сарагоса — Барселона",
    "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE 81′ · 0 : 3",
+   "titleFooter": "● LIVE 84′ · 0 : 3",
    "image": "https://cdn.lbnet.top/football/leagues/143.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +53,7 @@
   {
    "title": "Картахена — Севилья",
    "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE 79′ · 0 : 1",
+   "titleFooter": "● LIVE 82′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/143.png",
    "imageFiller": "smart",
    "color": "msx-red",
