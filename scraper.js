@@ -80,11 +80,15 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   // не «усыплял» страницу, которую никто не видит (иначе плеер может не запуститься).
   const args = headed ? ['--mute-audio', '--window-position=-32000,-32000', '--disable-background-timer-throttling',
     '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows', '--no-first-run', '--no-default-browser-check'] : [];
-  const browser = await chromium.launch({ headless: !headed, channel: headed ? 'chrome' : undefined, args })
-    .catch(() => chromium.launch({ headless: !headed, args }));
-  console.log(`Браузер: ${headed ? 'видимый' : 'невидимый'}`);
-  const context = await browser.newContext({ userAgent: UA, locale: 'ru-RU', viewport: { width: 1280, height: 900 } });
-  const page = await context.newPage();
+  // Постоянный профиль Chrome (как у обычного зрителя): сайт помнит прошлые визиты, настройки плеера,
+  // «Плеер 1» и cookies. В свежем пустом профиле сайт почти всегда включает P2P без ссылки.
+  const profile = path.join(require('os').homedir(), 'liveball-chrome-profile');
+  const opts = { headless: !headed, args, locale: 'ru-RU', viewport: { width: 1280, height: 900 }, ...(headed ? {} : { userAgent: UA }) };
+  const context = await chromium.launchPersistentContext(profile, { ...opts, channel: headed ? 'chrome' : undefined })
+    .catch(() => chromium.launchPersistentContext(profile, opts));
+  const browser = context; // для browser.close() ниже
+  console.log(`Браузер: ${headed ? 'видимый' : 'невидимый'}, профиль ${profile}`);
+  const page = context.pages()[0] || await context.newPage();
 
   // Отладка: что отвечает сайт на запрос плеера (первые 3 ответа)
   let apiLogged = 0;
