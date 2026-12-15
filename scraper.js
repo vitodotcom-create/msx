@@ -82,7 +82,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows', '--no-first-run', '--no-default-browser-check'] : [];
   // Постоянный профиль Chrome (как у обычного зрителя): сайт помнит прошлые визиты, настройки плеера,
   // «Плеер 1» и cookies. В свежем пустом профиле сайт почти всегда включает P2P без ссылки.
-  const profile = path.join(require('os').homedir(), 'liveball-chrome-profile');
+  const profile = path.join(require('os').homedir(), 'liveball-chrome-profile2');
   const opts = { headless: !headed, args, locale: 'ru-RU', viewport: { width: 1280, height: 900 }, ...(headed ? {} : { userAgent: UA }) };
   const context = await chromium.launchPersistentContext(profile, { ...opts, channel: headed ? 'chrome' : undefined })
     .catch(() => chromium.launchPersistentContext(profile, opts));
@@ -91,7 +91,8 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   const page = context.pages()[0] || await context.newPage();
 
   // Отладка: что отвечает сайт на запрос плеера (первые 3 ответа)
-  let apiLogged = 0;
+  let apiLogged = 0, apiSeen = false, searched = 0;
+  page.on('response', r => { if (r.url().includes('/api/c/')) apiSeen = true; });
   page.on('response', async r => {
     if (apiLogged < 3 && r.url().includes('/api/c/')) {
       apiLogged++;
@@ -132,12 +133,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       try {
         // Сайт то отдаёт обычный поток, то P2P: если за 45 секунд ссылки нет — открываем страницу ещё раз.
         for (let attempt = 1; attempt <= 2 && !streamUrl; attempt++) {
-        if (attempt > 1) {
-          // Сайт запомнил P2P для этого браузера — стираем его память о нас и открываем заново
-          console.log(`  ${m.id}: повторная попытка с чистыми cookies`);
-          await page.evaluate(() => { try { localStorage.clear(); sessionStorage.clear(); } catch (e) {} }).catch(() => {});
-          await context.clearCookies().catch(() => {});
-        }
+        if (attempt > 1) console.log(`  ${m.id}: повторная попытка`);
         await page.goto(`${SITE}/match/${m.id}`, { waitUntil: 'domcontentloaded', timeout: 45000 });
         for (let i = 0; i < WAIT_SEC && !streamUrl; i++) {
           await page.waitForTimeout(1000);
@@ -203,6 +199,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         console.log(`— круг ${round}: ищу ещё ${pending.length}`);
       }
       for (const m of pending) {
+        searched++;
         const url = await search(m);
         if (url) {
           found.push({ ...m, url });
@@ -222,6 +219,11 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     console.error('Ошибка при парсинге:', err);
   } finally {
     await browser.close();
+  }
+  // Плеер ни разу не обратился к сайту за потоком — профиль Chrome «сломался». Удаляем его:
+  // следующий запуск начнёт с чистого профиля (с ним сайт снова отдаёт ссылки).
+  if (searched && !apiSeen) {
+    try { fs.rmSync(profile, { recursive: true, force: true }); console.log('Плеер не запускался — профиль Chrome сброшен'); } catch (e) {}
   }
 
   writeOut(true);
