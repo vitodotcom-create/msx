@@ -9,28 +9,172 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 02:13",
+   "titleFooter": "Все матчи · обновлено 10:46",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Шавеш — Порту (Б)",
-   "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE Матч прерван · 0 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/95.png",
+   "title": "Аделаида Юнайтед — Брисбен Роар",
+   "titleHeader": "A-Лига",
+   "titleFooter": "15.12 · 12:30",
+   "image": "https://cdn.lbnet.top/football/leagues/188.png",
    "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1576559#player_block"
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1593685#player_block"
   },
   {
-   "title": "Turks and Caicos Islands W — British Virgin Islands W",
+   "title": "Аль-Хазм — Аль-Кадисия",
+   "titleHeader": "Про-лига",
+   "titleFooter": "15.12 · 18:50",
+   "image": "https://cdn.lbnet.top/football/leagues/307.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1603110#player_block"
+  },
+  {
+   "title": "Левски — Лудогорец",
+   "titleHeader": "Кубок Болгарии",
+   "titleFooter": "15.12 · 20:00",
+   "image": "https://img.balllive.icu/football/leagues/174.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1648214#player_block"
+  },
+  {
+   "title": "Омония Арадипу — Омония",
+   "titleHeader": "Первый дивизион",
+   "titleFooter": "15.12 · 21:00",
+   "image": "https://cdn.lbnet.top/football/leagues/318.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1603639#player_block"
+  },
+  {
+   "title": "Аль-Ахли Джидда — Аль-Иттифак",
+   "titleHeader": "Про-лига",
+   "titleFooter": "15.12 · 21:30",
+   "image": "https://cdn.lbnet.top/football/leagues/307.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1603107#player_block"
+  },
+  {
+   "title": "Европа — Малага",
+   "titleHeader": "Кубок Испании",
+   "titleFooter": "15.12 · 22:00",
+   "image": "https://cdn.lbnet.top/football/leagues/143.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654361#player_block"
+  },
+  {
+   "title": "Самора — Реал Бетис",
+   "titleHeader": "Кубок Испании",
+   "titleFooter": "15.12 · 22:00",
+   "image": "https://cdn.lbnet.top/football/leagues/143.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654362#player_block"
+  },
+  {
+   "title": "Aston Villa U21 — Боруссия Дортмунд II",
+   "titleHeader": "Международный кубок Премьер-лиги",
+   "titleFooter": "15.12 · 23:00",
+   "image": "https://cdn.lbnet.top/football/leagues/1039.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1623298#player_block"
+  },
+  {
+   "title": "Донкастер Роверс — Оксфорд Юнайтед",
+   "titleHeader": "Первая лига",
+   "titleFooter": "15.12 · 23:45",
+   "image": "https://cdn.lbnet.top/football/leagues/41.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1564321#player_block"
+  },
+  {
+   "title": "Барнсли — Милтон Кинс Донс",
+   "titleHeader": "Первая лига",
+   "titleFooter": "15.12 · 23:45",
+   "image": "https://cdn.lbnet.top/football/leagues/41.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1564332#player_block"
+  },
+  {
+   "title": "Питерборо Юнайтед — Ноттс Каунти",
+   "titleHeader": "Первая лига",
+   "titleFooter": "15.12 · 23:45",
+   "image": "https://cdn.lbnet.top/football/leagues/41.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1564339#player_block"
+  },
+  {
+   "title": "Данфермлин Атлетик — Гринок Мортон",
+   "titleHeader": "Чемпионшип",
+   "titleFooter": "15.12 · 23:45",
+   "image": "https://img.balllive.icu/football/leagues/180.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1556902#player_block"
+  },
+  {
+   "title": "Манчестер Сити — Брэдфорд",
+   "titleHeader": "Кубок Лиги",
+   "titleFooter": "16.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/48.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1647903#player_block"
+  },
+  {
+   "title": "Болонья — Палермо",
+   "titleHeader": "Кубок Италии",
+   "titleFooter": "16.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/137.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1638207#player_block"
+  },
+  {
+   "title": "Антекера — Вильярреал",
+   "titleHeader": "Кубок Испании",
+   "titleFooter": "16.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/143.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654363#player_block"
+  },
+  {
+   "title": "Картахена — Севилья",
+   "titleHeader": "Кубок Испании",
+   "titleFooter": "16.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/143.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654364#player_block"
+  },
+  {
+   "title": "Реал Сарагоса — Барселона",
+   "titleHeader": "Кубок Испании",
+   "titleFooter": "16.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/143.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654365#player_block"
+  },
+  {
+   "title": "Bahamas W — British Virgin Islands W",
    "titleHeader": "Товарищеский матч (жен)",
-   "titleFooter": "15.12 · 05:00",
+   "titleFooter": "16.12 · 05:00",
    "image": "https://cdn.lbnet.top/liveball/img/ball.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1654440#player_block"
+   "action": "link:https://liveball.sx/match/1654441#player_block"
   }
  ]
 }
