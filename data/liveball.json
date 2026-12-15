@@ -9,24 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:41",
+   "titleFooter": "Все матчи · обновлено 20:46",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Аль-Хазм — Аль-Кадисия",
-   "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 89′ · 1 : 6",
-   "image": "https://cdn.lbnet.top/football/leagues/307.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1603110#player_block"
-  },
-  {
    "title": "Шавеш — Порту (Б)",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 66′ · 0 : 0",
+   "titleFooter": "● LIVE 71′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +26,7 @@
   {
    "title": "Левски — Лудогорец",
    "titleHeader": "Кубок Болгарии",
-   "titleFooter": "● LIVE 39′ · 1 : 1",
+   "titleFooter": "● LIVE 44′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/174.png",
    "imageFiller": "smart",
    "color": "msx-red",
