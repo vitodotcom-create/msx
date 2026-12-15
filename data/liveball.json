@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 11:37",
+   "titleFooter": "Все матчи · обновлено 12:58",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,10 +17,10 @@
   {
    "title": "Аделаида Юнайтед — Брисбен Роар",
    "titleHeader": "A-Лига",
-   "titleFooter": "15.12 · 12:30",
+   "titleFooter": "● LIVE 28′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/188.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1593685#player_block"
   },
   {
