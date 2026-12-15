@@ -7,7 +7,38 @@ const JOBS = [
   { name: "streams", wf: "main.yml", gap: 600 },     // ссылки на потоки (компьютер в Ереване): не чаще раза в 10 минут
 ];
 
+// Запуск обновлений на GitHub (общий для страницы и для расписания Cloudflare).
+async function kick(env, force) {
+  const gh = (path, opt = {}) => fetch(`https://api.github.com/repos/${REPO}/actions/${path}`, {
+    ...opt,
+    headers: { "Authorization": `Bearer ${env.GH_TOKEN}`, "Accept": "application/vnd.github+json",
+               "User-Agent": "msx-liveball-helper", ...(opt.headers || {}) },
+  });
+  const out = {};
+  for (const j of JOBS) {
+    try {
+      const runs = await (await gh(`workflows/${j.wf}/runs?per_page=1`)).json();
+      const last = runs.workflow_runs && runs.workflow_runs[0];
+      const age = last ? (Date.now() - Date.parse(last.created_at)) / 1000 : 1e9;
+      // Запуск, который «висит» дольше часа (компьютер был выключен), не считаем — ставим новый
+      const stuck = last && last.status !== "completed" && age > 3600;
+      if (last && !stuck && (last.status !== "completed" || (age < j.gap && !(force && j.name !== "shows")))) { out[j.name] = "recent"; continue; }
+      const r = await gh(`workflows/${j.wf}/dispatches`, { method: "POST", body: JSON.stringify({ ref: "main" }),
+                                                        headers: { "Content-Type": "application/json" } });
+      out[j.name] = r.status === 204 ? "started" : "error " + r.status;
+    } catch (e) {
+      out[j.name] = "error";
+    }
+  }
+  return out;
+}
+
 export default {
+  // Расписание Cloudflare (каждые 2 минуты): всё обновляется само, даже если tv.html никто не открыл
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(kick(env, false));
+  },
+
   async fetch(req, env) {
     const cors = { "Access-Control-Allow-Origin": "*", "Content-Type": "application/json; charset=utf-8" };
     // ?yt=1 — идёт ли сейчас прямая трансляция на YouTube-канале парламента Армении.
@@ -49,27 +80,7 @@ export default {
       if (qs.get("dbg")) out.dbg = dbg;
       return new Response(JSON.stringify(out), { headers: { ...cors, "Cache-Control": "max-age=60" } });
     }
-    const gh = (path, opt = {}) => fetch(`https://api.github.com/repos/${REPO}/actions/${path}`, {
-      ...opt,
-      headers: { "Authorization": `Bearer ${env.GH_TOKEN}`, "Accept": "application/vnd.github+json",
-                 "User-Agent": "msx-liveball-helper", ...(opt.headers || {}) },
-    });
-    const out = {};
-    // ?force=1 — кнопка «Обновить» на странице: матчи и ссылки запускаются сразу, без паузы (сериалы — нет).
-    const force = !!new URL(req.url).searchParams.get("force");
-    for (const j of JOBS) {
-      try {
-        const runs = await (await gh(`workflows/${j.wf}/runs?per_page=1`)).json();
-        const last = runs.workflow_runs && runs.workflow_runs[0];
-        const age = last ? (Date.now() - Date.parse(last.created_at)) / 1000 : 1e9;
-        if (last && (last.status !== "completed" || (age < j.gap && !(force && j.name !== "shows")))) { out[j.name] = "recent"; continue; }
-        const r = await gh(`workflows/${j.wf}/dispatches`, { method: "POST", body: JSON.stringify({ ref: "main" }),
-                                                          headers: { "Content-Type": "application/json" } });
-        out[j.name] = r.status === 204 ? "started" : "error " + r.status;
-      } catch (e) {
-        out[j.name] = "error";
-      }
-    }
+    const out = await kick(env, !!qs.get("force"));
     out.status = out.liveball; // для старой версии страницы
     return new Response(JSON.stringify(out), { headers: cors });
   },

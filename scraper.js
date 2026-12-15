@@ -66,166 +66,172 @@ function publish() {
     try { g('-c', 'user.name=github-actions[bot]', '-c', 'user.email=github-actions[bot]@users.noreply.github.com', 'commit', '-q', '-m', 'Update stream links'); } catch (e) { return; }
     for (let i = 0; i < 3; i++) {
       try { g('-c', 'http.extraheader=' + auth, 'pull', '-q', '--rebase', 'origin', 'main'); g('-c', 'http.extraheader=' + auth, 'push', '-q', 'origin', 'HEAD:main'); console.log('  → отправлено на GitHub'); return; }
-      catch (e) { }
+      catch (e) { try { g('rebase', '--abort'); } catch (e2) {} } // не оставляем git в полу-сделанном состоянии
     }
+    console.log('  publish: не удалось отправить, отправлю в следующий раз');
   } catch (e) { console.log('  publish:', e.message.split('\n')[0]); }
 }
 
 const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`;
 
 (async () => {
-  // HEADED=1 — обычный видимый браузер (сайт хуже отличает его от зрителя). Пробуем установленный Chrome, иначе Chromium.
-  const headed = process.env.HEADED !== '0'; // по умолчанию видимый: невидимому сайт чаще отдаёт P2P без ссылки
-  // Окно ставим за пределы экрана: его не видно, только значок на панели задач. Флаги — чтобы Chrome
-  // не «усыплял» страницу, которую никто не видит (иначе плеер может не запуститься).
+  // Видимый Chrome за пределами экрана (только значок на панели задач), без звука.
+  // Невидимому (headless) сайт почти всегда отдаёт P2P без ссылки.
+  const headed = process.env.HEADED !== '0';
   const args = headed ? ['--mute-audio', '--window-position=-32000,-32000', '--disable-background-timer-throttling',
     '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows', '--no-first-run', '--no-default-browser-check'] : [];
-  // Постоянный профиль Chrome (как у обычного зрителя): сайт помнит прошлые визиты, настройки плеера,
-  // «Плеер 1» и cookies. В свежем пустом профиле сайт почти всегда включает P2P без ссылки.
+  // Постоянный профиль Chrome: сайт видит «знакомого» зрителя.
   const profile = path.join(require('os').homedir(), 'liveball-chrome-profile2');
   const opts = { headless: !headed, args, locale: 'ru-RU', viewport: { width: 1280, height: 900 }, ...(headed ? {} : { userAgent: UA }) };
-  const context = await chromium.launchPersistentContext(profile, { ...opts, channel: headed ? 'chrome' : undefined })
-    .catch(() => chromium.launchPersistentContext(profile, opts));
-  const browser = context; // для browser.close() ниже
-  console.log(`Браузер: ${headed ? 'видимый' : 'невидимый'}, профиль ${profile}`);
-  const page = context.pages()[0] || await context.newPage();
 
-  // Отладка: что отвечает сайт на запрос плеера (первые 3 ответа)
-  let apiLogged = 0, apiSeen = false, searched = 0;
-  page.on('response', r => { if (r.url().includes('/api/c/')) apiSeen = true; });
-  page.on('response', async r => {
-    if (apiLogged < 3 && r.url().includes('/api/c/')) {
-      apiLogged++;
-      const body = await r.text().catch(() => '');
-      console.log(`  [api] ${r.status()} ${r.url().split('?')[0]} → ${body.slice(0, 150).replace(/\s+/g, ' ')}`);
+  // ---- Браузер открывается только когда есть что искать, и закрывается, когда искать нечего ----
+  let context = null, page = null, apiLogged = 0, apiSeen = false, searchedInSession = 0;
+  async function openBrowser() {
+    if (context) return;
+    context = await chromium.launchPersistentContext(profile, { ...opts, channel: headed ? 'chrome' : undefined })
+      .catch(() => chromium.launchPersistentContext(profile, opts));
+    page = context.pages()[0] || await context.newPage();
+    apiSeen = false; searchedInSession = 0;
+    page.on('response', async r => {
+      if (!r.url().includes('/api/c/')) return;
+      apiSeen = true;
+      if (apiLogged < 6) { apiLogged++; const body = await r.text().catch(() => ''); console.log(`  [api] ${r.status()} ${r.url().split('?')[0]} → ${body.slice(0, 120).replace(/\s+/g, ' ')}`); }
+    });
+    console.log(`  (браузер открыт: ${headed ? 'видимый за экраном' : 'невидимый'})`);
+  }
+  async function closeBrowser() {
+    if (!context) return;
+    await context.close().catch(() => {});
+    context = null; page = null;
+    // Плеер ни разу не обратился к сайту — профиль Chrome «сломан». Удаляем: следующий раз начнём с чистого.
+    if (searchedInSession >= 2 && !apiSeen) {
+      try { fs.rmSync(profile, { recursive: true, force: true }); console.log('  Плеер не запускался — профиль Chrome сброшен'); } catch (e) {}
     }
-  });
+    console.log('  (браузер закрыт)');
+  }
 
-  let matches = wanted.map(id => ({ id, title: `Матч ${id}` }));
-  const found = [];
-
-  try {
-    if (!matches.length) {
-      // Сайт иногда долго не отвечает: до 3 попыток, прежде чем сдаться.
-      for (let a = 1; ; a++) {
-        try { await page.goto(SITE + '/', { waitUntil: 'domcontentloaded', timeout: 45000 }); break; }
-        catch (e) { if (a >= 3) throw e; console.log(`Главная не открылась (попытка ${a}), пробую ещё раз…`); await new Promise(r => setTimeout(r, 5000)); }
-      }
-      console.log('Главная:', await page.title());
-      matches = await page.$$eval('a.lb-fixture[data-st="live"]', links => links.map(a => {
-        const t = s => (a.querySelector(s)?.textContent || '').trim();
-        const home = t('.lb-fixture__home span'), away = t('.lb-fixture__away span');
-        return { id: a.getAttribute('href').split('/').pop(), title: home && away ? `${home} — ${away}` : '' };
-      }));
-      matches = matches.filter((m, i, a) => m.id && a.findIndex(x => x.id === m.id) === i).slice(0, MAX_MATCHES);
-      console.log('Матчей в прямом эфире:', matches.length);
+  // ---- Список матчей в прямом эфире: обычный запрос к главной, без браузера (быстро и незаметно) ----
+  const decode = s => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').trim();
+  async function fetchLive() {
+    const r = await fetch(SITE + '/', { headers: { 'User-Agent': UA, 'Accept-Language': 'ru-RU,ru;q=0.9' }, signal: AbortSignal.timeout(25000) });
+    const h = await r.text();
+    const all = [];
+    for (const m of h.matchAll(/<a class="lb-fixture" href="([^"]+)" data-st="(\w+)"(?: data-ts="(\d+)")?([\s\S]*?)<\/a>/g)) {
+      const home = decode((m[4].match(/lb-fixture__home"><span>([\s\S]*?)<\/span>/) || [])[1] || '');
+      const away = decode((m[4].match(/lb-fixture__away">[\s\S]*?<span>([\s\S]*?)<\/span>/) || [])[1] || '');
+      all.push({ id: m[1].split('/').pop(), st: m[2], ts: +m[3] || 0, title: home && away ? `${home} — ${away}` : '' });
     }
+    if (!all.length) throw new Error(`на главной нет матчей (HTTP ${r.status}, ${h.length} байт)`);
+    return all.filter((m, i, a) => m.id && m.st === 'live' && a.findIndex(x => x.id === m.id) === i).slice(0, MAX_MATCHES);
+  }
+  // Запасной способ — через браузер (если обычный запрос не прошёл)
+  async function browserLive() {
+    await openBrowser();
+    await page.goto(SITE + '/', { waitUntil: 'domcontentloaded', timeout: 45000 });
+    const l = await page.$$eval('a.lb-fixture[data-st="live"]', links => links.map(a => {
+      const t = s => (a.querySelector(s)?.textContent || '').trim();
+      const home = t('.lb-fixture__home span'), away = t('.lb-fixture__away span');
+      return { id: a.getAttribute('href').split('/').pop(), ts: +a.getAttribute('data-ts') || 0, title: home && away ? `${home} — ${away}` : '' };
+    }));
+    return l.filter((m, i, a) => m.id && a.findIndex(x => x.id === m.id) === i).slice(0, MAX_MATCHES);
+  }
 
-    // Поиск одной ссылки: страница матча, до 2 открытий по 45 секунд.
-    const search = async m => {
-      let streamUrl = '';
-      // Поток: раньше .../live/<id>/play.m3u8?t=...&sha=1, с 14.12.2026 часто сразу .../t/<токен>/<id>/s/<hash>/0/index.m3u8?sha=1
-      let dbgN = 0;
-      const onDbg = r => { const u = r.url(); if (dbgN < 10 && /m3u8|pugovka|relay|p2p|\/t\/v2|\/k\//.test(u)) { dbgN++; console.log('    [req] ' + u.slice(0, 160)); } };
-      context.on('request', onDbg); // на уровне контекста: видны и запросы из воркеров плеера
-      const onRequest = r => { const u = r.url(); if (/\.m3u8/.test(u) && u.includes('sha=1') && /pugovka|\/t\/v2\.|\/live\//.test(u)) { if (!streamUrl || u.includes('play.m3u8')) streamUrl = u; } };
-      context.on('request', onRequest);
-      try {
-        // Сайт то отдаёт обычный поток, то P2P: если за 45 секунд ссылки нет — открываем страницу ещё раз.
-        for (let attempt = 1; attempt <= 2 && !streamUrl; attempt++) {
+  // ---- Поиск ссылки на одной странице матча ----
+  const search = async (m, attempts) => {
+    await openBrowser();
+    searchedInSession++;
+    let streamUrl = '', dbgN = 0;
+    const onDbg = r => { const u = r.url(); if (dbgN < 6 && /m3u8|pugovka|p2p|\/t\/v2/.test(u)) { dbgN++; console.log('    [req] ' + u.slice(0, 140)); } };
+    // Поток: …/live/<id>/play.m3u8?t=…&sha=1 или …/t/<токен>/<id>/s/<hash>/0/index.m3u8?sha=1 (слушаем весь браузер — запросы идут и из воркеров плеера)
+    const onRequest = r => { const u = r.url(); if (/\.m3u8/.test(u) && u.includes('sha=1') && /pugovka|\/t\/v2\.|\/live\//.test(u)) { if (!streamUrl || u.includes('play.m3u8')) streamUrl = u; } };
+    context.on('request', onDbg); context.on('request', onRequest);
+    try {
+      for (let attempt = 1; attempt <= attempts && !streamUrl; attempt++) {
         if (attempt > 1) console.log(`  ${m.id}: повторная попытка`);
         await page.goto(`${SITE}/match/${m.id}`, { waitUntil: 'domcontentloaded', timeout: 45000 });
         for (let i = 0; i < WAIT_SEC && !streamUrl; i++) {
           await page.waitForTimeout(1000);
-          // Через 8 секунд без ссылки пробуем нажать Play в плеере
-          // На сайте две кнопки: «Плеер 1» (обычный поток, даёт ссылку /t/…/index.m3u8) и «Плеер 2» (P2P, без общей ссылки).
-          // Если плеер выбрал P2P — переключаемся на «Плеер 1».
-          if ((i === 4 || i === 14 || i === 26) && !streamUrl) {
-            // Кнопка может быть скрыта до наведения мыши — нажимаем её прямо в странице.
-            const sw = await page.evaluate(() => { const b = document.querySelector('button[data-p2o="0"]'); if (b) b.click(); return !!b; }).catch(() => false);
-            console.log(`    «Плеер 1»: ${sw ? 'нажата' : 'кнопки нет'}`);
-          }
+          // «Плеер 1» — обычный поток со ссылкой («Плеер 2» — P2P без ссылки). Кнопка бывает скрыта — жмём в самой странице.
+          if (i === 4 || i === 14 || i === 26) await page.evaluate(() => { const b = document.querySelector('button[data-p2o="0"]'); if (b) b.click(); }).catch(() => {});
           if (i >= 6 && i % 8 === 6 && !streamUrl) await page.click('#player .lb-play, #player, button[class*=skip], [class*=skip]', { timeout: 2000 }).catch(() => {});
         }
-        }
-        if (!streamUrl) {
-          const hasPlayer = await page.$('#player') !== null;
-          console.log(`  ${m.id}: заголовок «${await page.title()}», плеер на странице: ${hasPlayer ? 'да' : 'нет'}`);
-          // Скриншот первой страницы без ссылки — для отладки (артефакт в Actions)
-          if (!fs.existsSync('debug_screen.png')) await page.screenshot({ path: 'debug_screen.png', fullPage: true }).catch(() => {});
-        }
-      } catch (err) {
-        console.log(`  ${m.id}: ошибка — ${err.message.split('\n')[0]}`);
       }
-      context.off('request', onRequest); context.off('request', onDbg);
-      return streamUrl;
-    };
-
-    // noLink[id] = { first: когда впервые не нашли, gaveUp: искали 15 минут — считаем, что на сайте трансляции нет }
-    for (const [id, v] of Object.entries(noLink)) if (typeof v === 'number') noLink[id] = { first: v };
-    const GIVE_UP = 15 * 60 * 1000, ROUND = 2 * 60 * 1000;
-    ctx = { found, matches };
-    let pending = [];
-    for (const m of matches) {
-      if (known[m.id] && stillValid(known[m.id])) {
-        found.push({ ...m, url: known[m.id] });
-        console.log(`  ${m.id} ${m.title}: ссылка уже есть, не трогаю`);
-      } else pending.push(m);
+    } catch (err) {
+      console.log(`  ${m.id}: ошибка — ${err.message.split('\n')[0]}`);
+      if (/closed|crash|Target page/i.test(err.message)) { context = null; page = null; } // браузер упал — откроем заново
     }
-    // Ненайденные — снова каждые 2 минуты, пока не найдём или не пройдёт 15 минут с первой попытки.
-    // Ищем, пока матч идёт: круг каждые 2 минуты. Один запуск — не дольше 24 минут, дальше продолжит следующий.
-    const runStart = Date.now();
-    for (let round = 1; (pending.length || round === 1 || !wanted.length) && Date.now() - runStart < 24 * 60 * 1000; round++) {
-      const t0 = Date.now(), left = [];
-      if (round > 1) {
-        // Закончившиеся матчи больше не ищем
-        try {
-          await page.goto(SITE + '/', { waitUntil: 'domcontentloaded', timeout: 45000 });
-          const liveList = await page.$$eval('a.lb-fixture[data-st="live"]', links => links.map(a => {
-            const t = s => (a.querySelector(s)?.textContent || '').trim();
-            const home = t('.lb-fixture__home span'), away = t('.lb-fixture__away span');
-            return { id: a.getAttribute('href').split('/').pop(), title: home && away ? `${home} — ${away}` : '' };
-          }));
-          const liveNow = liveList.map(x => String(x.id));
-          if (liveNow.length) pending = pending.filter(m => liveNow.includes(String(m.id)));
-          // Матчи, которые начались уже во время этого запуска, тоже ищем сразу
-          if (!wanted.length) for (const x of liveList) {
-            if (!x.id || found.some(f => String(f.id) === x.id) || pending.some(p => String(p.id) === x.id)) continue;
-            if (known[x.id] && stillValid(known[x.id])) { found.push({ ...x, url: known[x.id] }); continue; }
-            pending.push(x); matches.push(x); console.log(`  ${x.id} ${x.title}: начался — ищу`);
-          }
-        } catch (e) {}
-        if (!pending.length) break;
-        console.log(`— круг ${round}: ищу ещё ${pending.length}`);
-      }
-      for (const m of pending) {
-        searched++;
-        const url = await search(m);
-        if (url) {
-          found.push({ ...m, url });
-          delete noLink[m.id];
-          console.log(`  ${m.id} ${m.title}: ссылка найдена`);
-          continue;
+    if (context) { context.off('request', onRequest); context.off('request', onDbg); }
+    return streamUrl;
+  };
+
+  // ---- Основной цикл ----
+  // Один запуск — 24 минуты (дальше продолжит следующий). Каждые ~20 секунд проверяем главную:
+  // только что начавшийся матч ищется сразу, первым; ненайденные — повтор не чаще раза в 2 минуты.
+  for (const [id, v] of Object.entries(noLink)) if (typeof v === 'number') noLink[id] = { first: v };
+  const E = process.env; // переопределения — только для проверочного теста
+  const GIVE_UP = +E.GIVE_UP_MS || 15 * 60 * 1000, RETRY = +E.RETRY_MS || 2 * 60 * 1000, LIMIT = +E.LIMIT_MS || 24 * 60 * 1000,
+    CHECK = +E.CHECK_MS || 20000, IDLE = +E.IDLE_MS || 10000, runStart = Date.now();
+  const found = [], tries = {}, nextTry = {};
+  let live = wanted.map(id => ({ id, ts: 0, title: `Матч ${id}` }));
+  ctx = { found, matches: live };
+  let lastCheck = 0, lastNonePublish = Date.now(), noneDirty = false;
+  console.log(wanted.length ? `Ищу матчи: ${wanted.join(', ')}` : 'Слежу за матчами в прямом эфире 24 минуты');
+
+  try {
+    while (Date.now() - runStart < LIMIT) {
+      if (!wanted.length && Date.now() - lastCheck > CHECK) {
+        lastCheck = Date.now();
+        let l = null;
+        try { l = await fetchLive(); } catch (e) {
+          console.log('  главная (запрос):', e.message.split('\n')[0]);
+          try { l = await browserLive(); } catch (e2) { console.log('  главная (браузер):', e2.message.split('\n')[0]); }
         }
-        const nl = noLink[m.id] = noLink[m.id] || { first: Date.now() };
-        if (Date.now() - nl.first >= GIVE_UP) nl.gaveUp = true; // только для пометки на странице — искать продолжаем
-        left.push(m); console.log(`  ${m.id} ${m.title}: ссылки нет, повторю через 2 минуты`);
+        if (l) {
+          const before = new Set(live.map(m => String(m.id)));
+          for (const m of l) if (!before.has(String(m.id))) console.log(`  ${m.id} ${m.title}: в эфире`);
+          live = l; ctx.matches = live;
+          // Закончившиеся матчи убираем из найденных
+          for (let i = found.length - 1; i >= 0; i--) if (!live.some(m => String(m.id) === String(found[i].id))) found.splice(i, 1);
+        }
       }
-      pending = left;
-      if (pending.length && writeOut(false)) publish(); // найденное — сразу на страницу
-      if (pending.length) await page.waitForTimeout(Math.max(0, ROUND - (Date.now() - t0)));
+      // Готовые ссылки с прошлых запусков не трогаем
+      for (const m of live) {
+        if (found.some(f => String(f.id) === String(m.id))) continue;
+        if (known[m.id] && stillValid(known[m.id])) { found.push({ ...m, url: known[m.id] }); console.log(`  ${m.id} ${m.title}: ссылка уже есть, не трогаю`); }
+      }
+      const pending = live.filter(m => !found.some(f => String(f.id) === String(m.id)));
+      if (wanted.length && !pending.length) break;
+      const ready = pending.filter(m => (nextTry[m.id] || 0) <= Date.now())
+        .sort((a, b) => (tries[a.id] || 0) - (tries[b.id] || 0) || b.ts - a.ts); // сначала ещё не искавшиеся, свежие — первыми
+      if (!ready.length) {
+        if (!pending.length) await closeBrowser(); // искать нечего — Chrome закрыт
+        if (noneDirty && Date.now() - lastNonePublish > 5 * 60 * 1000) { noneDirty = false; lastNonePublish = Date.now(); writeOut(false); publish(); }
+        await new Promise(r => setTimeout(r, IDLE));
+        continue;
+      }
+      const m = ready[0];
+      const n = tries[m.id] = (tries[m.id] || 0) + 1;
+      // Первые два раза — по 2 открытия страницы, дальше по одному, чтобы не задерживать другие матчи
+      const url = await search(m, n <= 2 ? 2 : 1);
+      if (url) {
+        found.push({ ...m, url });
+        delete noLink[m.id];
+        console.log(`  ${m.id} ${m.title}: ссылка найдена`);
+        if (writeOut(false)) publish(); // сразу на страницу
+      } else {
+        nextTry[m.id] = Date.now() + RETRY;
+        const nl = noLink[m.id] = noLink[m.id] || { first: Date.now() };
+        if (Date.now() - nl.first >= GIVE_UP) nl.gaveUp = true; // только пометка на странице — искать продолжаем
+        noneDirty = true;
+        console.log(`  ${m.id} ${m.title}: ссылки нет (попытка ${n}), повторю через 2 минуты`);
+      }
     }
   } catch (err) {
-    console.error('Ошибка при парсинге:', err);
+    console.error('Ошибка:', err);
   } finally {
-    await browser.close();
-  }
-  // Плеер ни разу не обратился к сайту за потоком — профиль Chrome «сломался». Удаляем его:
-  // следующий запуск начнёт с чистого профиля (с ним сайт снова отдаёт ссылки).
-  if (searched && !apiSeen) {
-    try { fs.rmSync(profile, { recursive: true, force: true }); console.log('Плеер не запускался — профиль Chrome сброшен'); } catch (e) {}
+    await closeBrowser();
   }
 
   writeOut(true);
-  console.log(`Готово: ${found.length} из ${matches.length} матчей.`);
+  console.log(`Готово: ${found.length} из ${live.length} матчей.`);
 })();

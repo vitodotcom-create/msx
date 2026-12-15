@@ -2,3 +2,7 @@
 name = "msx-liveball"
 main = "tools/worker.js"
 compatibility_date = "2026-12-01"
+
+# Само запускает обновления каждые 2 минуты — не нужно держать tv.html открытой
+[triggers]
+crons = ["*/2 * * * *"]

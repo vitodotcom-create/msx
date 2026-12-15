@@ -39,6 +39,7 @@ jobs:
         run: |
           auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
           [ -d .git ] || { git init -q; git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"; }
+          git rebase --abort 2>/dev/null || true  # если прошлый запуск оборвался посреди отправки
           git -c http.extraheader="$auth" fetch -q --depth 1 origin main
           git reset -q --hard FETCH_HEAD
           git clean -qfdx -e node_modules
@@ -67,5 +68,6 @@ jobs:
           for i in 1 2 3; do
             git -c http.extraheader="$auth" pull -q --rebase origin main &&
             git -c http.extraheader="$auth" push -q origin HEAD:main && break
+            git rebase --abort 2>/dev/null || true
             sleep 3
           done
