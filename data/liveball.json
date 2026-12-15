@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 13:38",
+   "titleFooter": "Все матчи · обновлено 13:43",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Аделаида Юнайтед — Брисбен Роар",
    "titleHeader": "A-Лига",
-   "titleFooter": "● LIVE 51′ · 0 : 1",
+   "titleFooter": "● LIVE 56′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/188.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -31,6 +31,15 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1576559#player_block"
+  },
+  {
+   "title": "Уругвай (U-20) — Чили (U-20)",
+   "titleHeader": "Товарищеский матч",
+   "titleFooter": "15.12 · 17:00",
+   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1657487#player_block"
   },
   {
    "title": "Аль-Хазм — Аль-Кадисия",
