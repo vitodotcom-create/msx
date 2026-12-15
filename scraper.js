@@ -85,16 +85,16 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   const opts = { headless: !headed, args, locale: 'ru-RU', viewport: { width: 1280, height: 900 }, ...(headed ? {} : { userAgent: UA }) };
 
   // ---- Браузер открывается только когда есть что искать, и закрывается, когда искать нечего ----
-  let context = null, page = null, apiLogged = 0, apiSeen = false, searchedInSession = 0;
+  let context = null, page = null, apiLogged = 0, apiSeen = false, apiCount = 0, searchedInSession = 0;
   async function openBrowser() {
     if (context) return;
     context = await chromium.launchPersistentContext(profile, { ...opts, channel: headed ? 'chrome' : undefined })
       .catch(() => chromium.launchPersistentContext(profile, opts));
     page = context.pages()[0] || await context.newPage();
-    apiSeen = false; searchedInSession = 0;
+    apiSeen = false; searchedInSession = 0; // searchedInSession — страницы, где плеер есть
     page.on('response', async r => {
       if (!r.url().includes('/api/c/')) return;
-      apiSeen = true;
+      apiSeen = true; apiCount++;
       if (apiLogged < 6) { apiLogged++; const body = await r.text().catch(() => ''); console.log(`  [api] ${r.status()} ${r.url().split('?')[0]} → ${body.slice(0, 120).replace(/\s+/g, ' ')}`); }
     });
     console.log(`  (браузер открыт: ${headed ? 'видимый за экраном' : 'невидимый'})`);
@@ -139,8 +139,8 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   // ---- Поиск ссылки на одной странице матча ----
   const search = async (m, attempts) => {
     await openBrowser();
-    searchedInSession++;
-    let streamUrl = '', dbgN = 0;
+    let streamUrl = '', dbgN = 0, hasPlayer = false;
+    const api0 = apiCount;
     const onDbg = r => { const u = r.url(); if (dbgN < 6 && /m3u8|pugovka|p2p|\/t\/v2/.test(u)) { dbgN++; console.log('    [req] ' + u.slice(0, 140)); } };
     // Поток: …/live/<id>/play.m3u8?t=…&sha=1 или …/t/<токен>/<id>/s/<hash>/0/index.m3u8?sha=1 (слушаем весь браузер — запросы идут и из воркеров плеера)
     const onRequest = r => { const u = r.url(); if (/\.m3u8/.test(u) && u.includes('sha=1') && /pugovka|\/t\/v2\.|\/live\//.test(u)) { if (!streamUrl || u.includes('play.m3u8')) streamUrl = u; } };
@@ -160,7 +160,11 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       console.log(`  ${m.id}: ошибка — ${err.message.split('\n')[0]}`);
       if (/closed|crash|Target page/i.test(err.message)) { context = null; page = null; } // браузер упал — откроем заново
     }
+    if (page && !streamUrl) hasPlayer = await page.$('#player').then(x => !!x).catch(() => false);
+    if (hasPlayer || streamUrl) searchedInSession++;
     if (context) { context.off('request', onRequest); context.off('request', onDbg); }
+    // Плеера на странице нет и сайт ни разу не отдавал поток — значит, трансляции у матча на сайте нет
+    m.noPlayer = !streamUrl && !hasPlayer && apiCount === api0;
     return streamUrl;
   };
 
@@ -222,8 +226,9 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         nextTry[m.id] = Date.now() + RETRY;
         const nl = noLink[m.id] = noLink[m.id] || { first: Date.now() };
         if (Date.now() - nl.first >= GIVE_UP) nl.gaveUp = true; // только пометка на странице — искать продолжаем
+        if (m.noPlayer) nl.noPlayer = true; else delete nl.noPlayer; // на странице tv.html: «нет трансляции»
         noneDirty = true;
-        console.log(`  ${m.id} ${m.title}: ссылки нет (попытка ${n}), повторю через 2 минуты`);
+        console.log(`  ${m.id} ${m.title}: ссылки нет${m.noPlayer ? ' (на сайте нет плеера)' : ''} (попытка ${n}), повторю через 2 минуты`);
       }
     }
   } catch (err) {
