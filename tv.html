@@ -200,7 +200,7 @@ function matches(d,el){var h='';sortMatches(d.items).forEach(function(i,n){
  var live=(i.titleFooter||'').indexOf('LIVE')>=0;
  var card='<a class="card match'+(live?' live':'')+'" href="'+esc(watchHref(url(i.action)))+'"><img src="'+esc(i.image)+'"><div><div class="h">'+esc(i.titleHeader)+'</div><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';
  var id=((i.action||'').match(/\/match\/(?:[a-z0-9-]*-)?(\d+)/i)||[])[1];
- if(id&&!SL[id]&&live&&NL[id]&&NL[id].gaveUp)card=card.replace('<div class="f">','<div class="f"><span class="nolink">⏳ ищу ссылку · </span>');
+ if(id&&!SL[id]&&live&&NL[id]&&(NL[id].noPlayer||NL[id].gaveUp))card=card.replace('<div class="f">','<div class="f"><span class="nolink">'+(NL[id].noPlayer?'нет трансляции на сайте':'⏳ ищу ссылку')+' · </span>');
  if(id&&SL[id]){PM[SL[id]]=url(i.action);card=card.replace(/href="[^"]*"/,'href="'+esc('#play='+encodeURIComponent(SL[id]))+'"');}
  h+=card;});
  lbPaint(el,h);}
@@ -277,7 +277,7 @@ function wake(){lbLoad();lbKick();ytCheck();}
 setInterval(function(){var n=Date.now();if(n-lastAlive>180000)wake();lastAlive=n;},20000);
 document.addEventListener('visibilitychange',function(){if(!document.hidden)wake();});
 window.addEventListener('pageshow',function(e){if(e.persisted)wake();});
-all();tick();onHash();setInterval(tick,10000);setInterval(lbLoad,120000);setInterval(ytCheck,180000);setInterval(lbKick,300000);
+all();tick();onHash();setInterval(tick,10000);setInterval(lbLoad,60000);setInterval(ytCheck,180000);setInterval(lbKick,300000);
 </script>
 <!-- Панель управления плеером. Вставить в tv.html прямо перед </body> -->
 <style>
