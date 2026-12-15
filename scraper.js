@@ -121,10 +121,10 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       let streamUrl = '';
       // Поток: раньше .../live/<id>/play.m3u8?t=...&sha=1, с 14.12.2026 часто сразу .../t/<токен>/<id>/s/<hash>/0/index.m3u8?sha=1
       let dbgN = 0;
-      const onDbg = r => { const u = r.url(); if (dbgN < 6 && /m3u8|pugovka|relay|p2p/.test(u)) { dbgN++; console.log('    [req] ' + u.slice(0, 160)); } };
-      page.on('request', onDbg);
+      const onDbg = r => { const u = r.url(); if (dbgN < 10 && /m3u8|pugovka|relay|p2p|\/t\/v2|\/k\//.test(u)) { dbgN++; console.log('    [req] ' + u.slice(0, 160)); } };
+      context.on('request', onDbg); // на уровне контекста: видны и запросы из воркеров плеера
       const onRequest = r => { const u = r.url(); if (/\.m3u8/.test(u) && u.includes('sha=1') && /pugovka|\/t\/v2\.|\/live\//.test(u)) { if (!streamUrl || u.includes('play.m3u8')) streamUrl = u; } };
-      page.on('request', onRequest);
+      context.on('request', onRequest);
       try {
         // Сайт то отдаёт обычный поток, то P2P: если за 45 секунд ссылки нет — открываем страницу ещё раз.
         for (let attempt = 1; attempt <= 2 && !streamUrl; attempt++) {
@@ -152,7 +152,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       } catch (err) {
         console.log(`  ${m.id}: ошибка — ${err.message.split('\n')[0]}`);
       }
-      page.off('request', onRequest); page.off('request', onDbg);
+      context.off('request', onRequest); context.off('request', onDbg);
       return streamUrl;
     };
 
