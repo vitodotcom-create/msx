@@ -9,24 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:35",
+   "titleFooter": "Все матчи · обновлено 22:40",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Левски — Лудогорец",
-   "titleHeader": "Кубок Болгарии",
-   "titleFooter": "● LIVE 120′ · 2 : 1",
-   "image": "https://img.balllive.icu/football/leagues/174.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1648214#player_block"
-  },
-  {
    "title": "Аль-Ахли Джидда — Аль-Иттифак",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 74′ · 2 : 1",
+   "titleFooter": "● LIVE 79′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +26,7 @@
   {
    "title": "Омония Арадипу — Омония",
    "titleHeader": "Первый дивизион",
-   "titleFooter": "● LIVE 78′ · 2 : 1",
+   "titleFooter": "● LIVE 83′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/318.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +35,7 @@
   {
    "title": "Европа — Малага",
    "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE 33′ · 0 : 0",
+   "titleFooter": "● LIVE 38′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/143.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +44,7 @@
   {
    "title": "Самора — Реал Бетис",
    "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE 33′ · 0 : 1",
+   "titleFooter": "● LIVE 38′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/143.png",
    "imageFiller": "smart",
    "color": "msx-red",
