@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:50",
+   "titleFooter": "Все матчи · обновлено 22:55",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,20 +17,11 @@
   {
    "title": "Аль-Ахли Джидда — Аль-Иттифак",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 89′ · 2 : 2",
+   "titleFooter": "● LIVE 90′ · 3 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1603107#player_block"
-  },
-  {
-   "title": "Омония Арадипу — Омония",
-   "titleHeader": "Первый дивизион",
-   "titleFooter": "● LIVE 90′ · 2 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/318.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1603639#player_block"
   },
   {
    "title": "Европа — Малага",
