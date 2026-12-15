@@ -9,24 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 02:36",
+   "titleFooter": "Все матчи · обновлено 02:40",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Антекера — Вильярреал",
-   "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE Пенальти · 1 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/143.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1654363#player_block"
-  },
-  {
    "title": "Картахена — Севилья",
    "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE 122′ · 1 : 1",
+   "titleFooter": "● LIVE Пенальти · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/143.png",
    "imageFiller": "smart",
    "color": "msx-red",
