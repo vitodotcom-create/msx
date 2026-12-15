@@ -15,15 +15,16 @@
    "action": "back"
   },
   {
-   "title": "▶ Серия 1",
-   "titleFooter": "Следующая",
+   "title": "✓ Серия 1",
+   "titleFooter": "просмотрено",
    "action": "video:https://data05-cdn.11cdn.org/fi2lm/873223c1760534d0ed242888b0b13ca8/7f_The.Chestnut.Man.S02E01.1080p.NF.WEB-DL.H.264-EniaHD.v2a1.07.05.26.mp4",
-   "color": "msx-green"
+   "color": "msx-gray"
   },
   {
-   "title": "Серия 2",
-   "titleFooter": "07.05.2026",
-   "action": "video:https://data05-cdn.11cdn.org/fi2lm/873223c1760534d0ed242888b0b13ca8/7f_The.Chestnut.Man.S02E02.1080p.NF.WEB-DL.H.264-EniaHD.v2a1.07.05.26.mp4"
+   "title": "▶ Серия 2",
+   "titleFooter": "Следующая",
+   "action": "video:https://data05-cdn.11cdn.org/fi2lm/873223c1760534d0ed242888b0b13ca8/7f_The.Chestnut.Man.S02E02.1080p.NF.WEB-DL.H.264-EniaHD.v2a1.07.05.26.mp4",
+   "color": "msx-green"
   },
   {
    "title": "Серия 3",
