@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 00:37",
+   "titleFooter": "Все матчи · обновлено 00:42",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Aston Villa U21 — Боруссия Дортмунд II",
    "titleHeader": "Международный кубок Премьер-лиги",
-   "titleFooter": "● LIVE 76′ · 1 : 0",
+   "titleFooter": "● LIVE 81′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/1039.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Манчестер Сити — Брэдфорд",
    "titleHeader": "Кубок Лиги",
-   "titleFooter": "● LIVE 36′ · 2 : 0",
+   "titleFooter": "● LIVE 41′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/48.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +71,7 @@
   {
    "title": "Болонья — Палермо",
    "titleHeader": "Кубок Италии",
-   "titleFooter": "● LIVE 37′ · 1 : 0",
+   "titleFooter": "● LIVE 42′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/137.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +80,7 @@
   {
    "title": "Антекера — Вильярреал",
    "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE 37′ · 0 : 1",
+   "titleFooter": "● LIVE 42′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/143.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +89,7 @@
   {
    "title": "Картахена — Севилья",
    "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE 37′ · 0 : 0",
+   "titleFooter": "● LIVE 42′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/143.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +98,7 @@
   {
    "title": "Реал Сарагоса — Барселона",
    "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE 37′ · 0 : 2",
+   "titleFooter": "● LIVE 42′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/143.png",
    "imageFiller": "smart",
    "color": "msx-red",
