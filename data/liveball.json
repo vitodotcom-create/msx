@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 02:44",
+   "titleFooter": "Все матчи · обновлено 02:48",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Картахена — Севилья",
-   "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE Пенальти · 1 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/143.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1654364#player_block"
   }
  ]
 }
