@@ -132,7 +132,12 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       try {
         // Сайт то отдаёт обычный поток, то P2P: если за 45 секунд ссылки нет — открываем страницу ещё раз.
         for (let attempt = 1; attempt <= 2 && !streamUrl; attempt++) {
-        if (attempt > 1) console.log(`  ${m.id}: повторная попытка`);
+        if (attempt > 1) {
+          // Сайт запомнил P2P для этого браузера — стираем его память о нас и открываем заново
+          console.log(`  ${m.id}: повторная попытка с чистыми cookies`);
+          await page.evaluate(() => { try { localStorage.clear(); sessionStorage.clear(); } catch (e) {} }).catch(() => {});
+          await context.clearCookies().catch(() => {});
+        }
         await page.goto(`${SITE}/match/${m.id}`, { waitUntil: 'domcontentloaded', timeout: 45000 });
         for (let i = 0; i < WAIT_SEC && !streamUrl; i++) {
           await page.waitForTimeout(1000);
@@ -174,14 +179,25 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     // Ненайденные — снова каждые 2 минуты, пока не найдём или не пройдёт 15 минут с первой попытки.
     // Ищем, пока матч идёт: круг каждые 2 минуты. Один запуск — не дольше 24 минут, дальше продолжит следующий.
     const runStart = Date.now();
-    for (let round = 1; pending.length && Date.now() - runStart < 24 * 60 * 1000; round++) {
+    for (let round = 1; (pending.length || round === 1 || !wanted.length) && Date.now() - runStart < 24 * 60 * 1000; round++) {
       const t0 = Date.now(), left = [];
       if (round > 1) {
         // Закончившиеся матчи больше не ищем
         try {
           await page.goto(SITE + '/', { waitUntil: 'domcontentloaded', timeout: 45000 });
-          const liveNow = await page.$$eval('a.lb-fixture[data-st="live"]', a => a.map(x => x.getAttribute('href').split('/').pop()));
+          const liveList = await page.$$eval('a.lb-fixture[data-st="live"]', links => links.map(a => {
+            const t = s => (a.querySelector(s)?.textContent || '').trim();
+            const home = t('.lb-fixture__home span'), away = t('.lb-fixture__away span');
+            return { id: a.getAttribute('href').split('/').pop(), title: home && away ? `${home} — ${away}` : '' };
+          }));
+          const liveNow = liveList.map(x => String(x.id));
           if (liveNow.length) pending = pending.filter(m => liveNow.includes(String(m.id)));
+          // Матчи, которые начались уже во время этого запуска, тоже ищем сразу
+          if (!wanted.length) for (const x of liveList) {
+            if (!x.id || found.some(f => String(f.id) === x.id) || pending.some(p => String(p.id) === x.id)) continue;
+            if (known[x.id] && stillValid(known[x.id])) { found.push({ ...x, url: known[x.id] }); continue; }
+            pending.push(x); matches.push(x); console.log(`  ${x.id} ${x.title}: начался — ищу`);
+          }
         } catch (e) {}
         if (!pending.length) break;
         console.log(`— круг ${round}: ищу ещё ${pending.length}`);
