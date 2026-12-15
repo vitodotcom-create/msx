@@ -185,8 +185,8 @@ document.addEventListener('keydown',function(e){if(!playerOpen())return;var k=e.
 function series(d){var h='';d.items.forEach(function(i){h+='<a class="card'+mark(i)+'" href="'+esc(href(i.action))+'"><div class="poster" style="background-image:url(\''+esc(i.image)+'\')"></div><div class="info"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';});document.getElementById('series').innerHTML=h;
  var c='';d.items.slice(0,4).forEach(function(i){c+='<div style="background-image:url(\''+esc(i.image)+'\')"></div>';});document.getElementById('fcoll').innerHTML=c;
  var n=d.items.length;document.getElementById('fs-sub').textContent=n+' '+(n%10==1&&n%100!=11?'сериал':n%10>=2&&n%10<=4&&(n%100<10||n%100>=20)?'сериала':'сериалов')+' · новые серии';}
-// Постоянный порядок плиток матчей: топ-лиги сверху (в этом порядке), потом остальные.
-// Внутри группы: сначала идущие (LIVE), потом по времени начала, при равенстве — по номеру матча.
+// Постоянный порядок плиток матчей: сначала все идущие (LIVE), потом остальные.
+// В каждой части: топ-лиги сверху (в этом порядке), потом прочие; дальше по времени начала, при равенстве — по номеру матча.
 // Лига определяется по номеру в адресе её эмблемы (…/leagues/39.png = АПЛ).
 var TOPL=[2,3,848,39,140,135,78,61,94,88,235,342,45,143,137,81,66,48,203,1,4,9];
 function lgRank(i){var m=(i.image||'').match(/leagues\/(\d+)/);var k=m?TOPL.indexOf(+m[1]):-1;return k<0?999:k;}
@@ -194,7 +194,7 @@ function kickoff(i){var m=(i.titleFooter||'').match(/(\d{2})\.(\d{2})\s*·\s*(\d
 function mid(i){return +(((i.action||'').match(/\/match\/(?:[a-z0-9-]*-)?(\d+)/i)||[])[1]||0);}
 function sortMatches(items){var head=items.filter(function(i){return !i.image;}),rest=items.filter(function(i){return i.image;});
  rest.sort(function(a,b){var la=(a.titleFooter||'').indexOf('LIVE')>=0?0:1,lb=(b.titleFooter||'').indexOf('LIVE')>=0?0:1;
-  return lgRank(a)-lgRank(b)||la-lb||kickoff(a)-kickoff(b)||mid(a)-mid(b);});return head.concat(rest);}
+  return la-lb||lgRank(a)-lgRank(b)||kickoff(a)-kickoff(b)||mid(a)-mid(b);});return head.concat(rest);}
 function matches(d,el){var h='';sortMatches(d.items).forEach(function(i,n){
  if(!i.image){h+='<a class="card big" href="'+esc(url(i.action))+'"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></a>';if(el=='lb')document.getElementById('lbtime').textContent=i.titleFooter.replace('Все матчи · ','');return;}
  var live=(i.titleFooter||'').indexOf('LIVE')>=0;
