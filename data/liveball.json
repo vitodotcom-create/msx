@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 14:08",
+   "titleFooter": "Все матчи · обновлено 15:57",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Аделаида Юнайтед — Брисбен Роар",
-   "titleHeader": "A-Лига",
-   "titleFooter": "● LIVE 80′ · 0 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/188.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1593685#player_block"
   },
   {
    "title": "Шавеш — Порту (Б)",
