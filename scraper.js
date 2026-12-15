@@ -165,14 +165,23 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       if (known[m.id] && stillValid(known[m.id])) {
         found.push({ ...m, url: known[m.id] });
         console.log(`  ${m.id} ${m.title}: ссылка уже есть, не трогаю`);
-      } else if (!wanted.length && noLink[m.id] && noLink[m.id].gaveUp) {
-        console.log(`  ${m.id} ${m.title}: искали 15 минут — на сайте трансляции нет`);
       } else pending.push(m);
     }
     // Ненайденные — снова каждые 2 минуты, пока не найдём или не пройдёт 15 минут с первой попытки.
-    for (let round = 1; pending.length; round++) {
+    // Ищем, пока матч идёт: круг каждые 2 минуты. Один запуск — не дольше 24 минут, дальше продолжит следующий.
+    const runStart = Date.now();
+    for (let round = 1; pending.length && Date.now() - runStart < 24 * 60 * 1000; round++) {
       const t0 = Date.now(), left = [];
-      if (round > 1) console.log(`— круг ${round}: ищу ещё ${pending.length}`);
+      if (round > 1) {
+        // Закончившиеся матчи больше не ищем
+        try {
+          await page.goto(SITE + '/', { waitUntil: 'domcontentloaded', timeout: 45000 });
+          const liveNow = await page.$$eval('a.lb-fixture[data-st="live"]', a => a.map(x => x.getAttribute('href').split('/').pop()));
+          if (liveNow.length) pending = pending.filter(m => liveNow.includes(String(m.id)));
+        } catch (e) {}
+        if (!pending.length) break;
+        console.log(`— круг ${round}: ищу ещё ${pending.length}`);
+      }
       for (const m of pending) {
         const url = await search(m);
         if (url) {
@@ -182,8 +191,8 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
           continue;
         }
         const nl = noLink[m.id] = noLink[m.id] || { first: Date.now() };
-        if (Date.now() - nl.first >= GIVE_UP) { nl.gaveUp = true; console.log(`  ${m.id} ${m.title}: 15 минут без ссылки — на сайте трансляции нет`); }
-        else { left.push(m); console.log(`  ${m.id} ${m.title}: ссылки нет, повторю через 2 минуты`); }
+        if (Date.now() - nl.first >= GIVE_UP) nl.gaveUp = true; // только для пометки на странице — искать продолжаем
+        left.push(m); console.log(`  ${m.id} ${m.title}: ссылки нет, повторю через 2 минуты`);
       }
       pending = left;
       if (pending.length && writeOut(false)) publish(); // найденное — сразу на страницу
