@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:45",
+   "titleFooter": "Все матчи · обновлено 20:47",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Вианенше — Мафра",
-   "titleHeader": "Кубок",
-   "titleFooter": "● LIVE Пенальти · 0 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/96.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1651285#player_block"
   },
   {
    "title": "ПСЖ — Мамелоди Сандаунз",
@@ -35,7 +26,7 @@
   {
    "title": "Аль-Фейха — Аль-Наср",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 45′ · 0 : 2",
+   "titleFooter": "● LIVE 45′ · 1 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
