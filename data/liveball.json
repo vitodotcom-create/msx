@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:15",
+   "titleFooter": "Все матчи · обновлено 21:17",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "ПСЖ — Мамелоди Сандаунз",
    "titleHeader": "Межконтинентальный кубок ФИФА",
-   "titleFooter": "● LIVE 54′ · 1 : 0",
+   "titleFooter": "● LIVE 55′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/1168_1797033718472.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Аль-Фейха — Аль-Наср",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 54′ · 1 : 2",
+   "titleFooter": "● LIVE 55′ · 1 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Атромитос — АЕК Афины",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 14′ · 0 : 0",
+   "titleFooter": "● LIVE 15′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/197.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Красава — ASIL Lysi",
    "titleHeader": "Кубок Кипра",
-   "titleFooter": "● LIVE 15′ · 0 : 0",
+   "titleFooter": "● LIVE 16′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/321.png",
    "imageFiller": "smart",
    "color": "msx-red",
