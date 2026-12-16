@@ -1,0 +1,39 @@
+{
+ "type": "list",
+ "headline": "Подразделение",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,4",
+  "color": "msx-glass"
+ },
+ "items": [
+  {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
+   "title": "1 сезон",
+   "image": "https://cdn.svstat.net/oblojka/25722.jpg",
+   "imageFiller": "cover",
+   "titleFooter": "осталось 6 из 6",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms66982-s1.json"
+  },
+  {
+   "title": "2 сезон",
+   "image": "https://cdn.svstat.net/oblojka/31817.jpg",
+   "imageFiller": "cover",
+   "titleFooter": "осталось 6 из 6",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms66982-s2.json"
+  },
+  {
+   "title": "3 сезон",
+   "image": "https://cdn.svstat.net/oblojka/35663.jpg",
+   "imageFiller": "cover",
+   "titleFooter": "осталось 6 из 6",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms66982-s3.json"
+  }
+ ]
+}

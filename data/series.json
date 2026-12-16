@@ -79,6 +79,13 @@
    "color": "msx-green"
   },
   {
+   "title": "Подразделение",
+   "titleFooter": "Осталось 18 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/35663.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms66982.json",
+   "color": "msx-green"
+  },
+  {
    "title": "Невидимый — Похищение Маттео Мессины Денаро",
    "titleFooter": "Осталось 4 · след. 1×1",
    "image": "https://cdn.svstat.net/oblojka/47784.jpg",
