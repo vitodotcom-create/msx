@@ -15,15 +15,16 @@
    "action": "back"
   },
   {
-   "title": "▶ Серия 1",
-   "titleFooter": "Следующая",
+   "title": "✓ Серия 1",
+   "titleFooter": "просмотрено",
    "action": "video:https://data04-cdn.11cdn.org/fi2lm/07d91d0f5effc6b7b5a619aeb97163ec/7f_House.of.the.Dragon.S02E01.A.Son.for.a.Son.2160p.MAX.WEB-DL.DDP5.1.DV.HDR.H.265-FLUX-RGzsRutracker.v1a1.25.06.24.mp4",
-   "color": "msx-green"
+   "color": "msx-gray"
   },
   {
-   "title": "Серия 2",
-   "titleFooter": "24.06.2024",
-   "action": "video:https://data08-cdn.11cdn.org/fi2lm/07d91d0f5effc6b7b5a619aeb97163ec/7f_House.of.the.Dragon.S02E02.Rhaenyra.the.Cruel.2160p.MAX.WEB-DL.DDP5.1.DV.HDR.H.265-FLUX-RGzsRutracker.v1a1.26.06.24.mp4"
+   "title": "▶ Серия 2",
+   "titleFooter": "Следующая",
+   "action": "video:https://data08-cdn.11cdn.org/fi2lm/07d91d0f5effc6b7b5a619aeb97163ec/7f_House.of.the.Dragon.S02E02.Rhaenyra.the.Cruel.2160p.MAX.WEB-DL.DDP5.1.DV.HDR.H.265-FLUX-RGzsRutracker.v1a1.26.06.24.mp4",
+   "color": "msx-green"
   },
   {
    "title": "Серия 3",

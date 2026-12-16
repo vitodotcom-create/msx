@@ -15,10 +15,9 @@
    "action": "back"
   },
   {
-   "title": "▶ Серия 1",
-   "titleFooter": "Следующая",
-   "action": "video:https://data01-cdn.11cdn.org/fi2lm/873223c1760534d0ed242888b0b13ca8/7f_Dan.Browns.The.Lost.Symbol.S01E01.WEB-DL.1080.25Kuzmich.a1.24.09.21.mp4",
-   "color": "msx-green"
+   "title": "Серия 1",
+   "titleFooter": "16.09.2021",
+   "action": "video:https://data01-cdn.11cdn.org/fi2lm/873223c1760534d0ed242888b0b13ca8/7f_Dan.Browns.The.Lost.Symbol.S01E01.WEB-DL.1080.25Kuzmich.a1.24.09.21.mp4"
   },
   {
    "title": "Серия 2",

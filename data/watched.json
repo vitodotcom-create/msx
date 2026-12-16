@@ -226,15 +226,15 @@
   },
   {
    "title": "Главарь",
-   "titleFooter": "✓ просмотрено · 8 серий",
-   "image": "https://cdn.svstat.net/oblojka/32675.jpg",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w21495.json"
-  },
-  {
-   "title": "Главарь",
    "titleFooter": "✓ просмотрено · 24 серий",
    "image": "https://cdn.svstat.net/oblojka/32675.jpg",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-w63546.json"
+  },
+  {
+   "title": "Главарь",
+   "titleFooter": "✓ просмотрено · 8 серий",
+   "image": "https://cdn.svstat.net/oblojka/32675.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w21495.json"
   },
   {
    "title": "Гоморра",
