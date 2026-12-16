@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:16",
+   "titleFooter": "Все матчи · обновлено 20:17",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Аль-Фатех — Аль-Холуд",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 85′ · 1 : 1",
+   "titleFooter": "● LIVE 87′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Аш-Шабаб — Неом",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 69′ · 2 : 1",
+   "titleFooter": "● LIVE 71′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "ПСЖ — Мамелоди Сандаунз",
    "titleHeader": "Межконтинентальный кубок ФИФА",
-   "titleFooter": "● LIVE 15′ · 0 : 0",
+   "titleFooter": "● LIVE 17′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/1168_1797033718472.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "Аль-Фейха — Аль-Наср",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 15′ · 1 : 1",
+   "titleFooter": "● LIVE 17′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
