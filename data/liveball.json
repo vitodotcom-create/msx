@@ -9,10 +9,19 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 15:02",
+   "titleFooter": "Все матчи · обновлено 15:06",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
+  },
+  {
+   "title": "Касима Антлерс — Матида Зельвия",
+   "titleHeader": "J-Лига",
+   "titleFooter": "● LIVE 47′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/98.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1556159#player_block"
   },
   {
    "title": "Гамба Осака — Касива Рейсол",
@@ -22,15 +31,6 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1556158#player_block"
-  },
-  {
-   "title": "Касима Антлерс — Матида Зельвия",
-   "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE Перерыв · 0 : 0",
-   "image": "https://img.balllive.icu/football/leagues/98.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1556159#player_block"
   },
   {
    "title": "Вианенше — Мафра",
@@ -476,7 +476,7 @@
   {
    "title": "Атлетико Сан-Луис — Atlante FC",
    "titleHeader": "Товарищеский матч",
-   "titleFooter": "17.12 · 01:00",
+   "titleFooter": "17.12 · 02:00",
    "image": "https://cdn.lbnet.top/liveball/img/ball.png",
    "imageFiller": "smart",
    "color": "msx-glass",
