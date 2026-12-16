@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 02:11",
+   "titleFooter": "Все матчи · обновлено 02:13",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -35,7 +35,7 @@
   {
    "title": "Спортинг — Атлетику",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 60′ · 4 : 1",
+   "titleFooter": "● LIVE 61′ · 4 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/96.png",
    "imageFiller": "smart",
    "color": "msx-red",
