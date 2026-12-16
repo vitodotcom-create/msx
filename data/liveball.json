@@ -9,109 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:59",
+   "titleFooter": "Все матчи · обновлено 02:01",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Southampton W — Брайтон (жен)",
-   "titleHeader": "Кубок Лиги (жен)",
-   "titleFooter": "● LIVE 72′ · 0 : 2",
-   "image": "https://img.balllive.icu/football/leagues/697.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1612698#player_block"
-  },
-  {
-   "title": "Сандерленд (жен) — Эвертон (жен)",
-   "titleHeader": "Кубок Лиги (жен)",
-   "titleFooter": "● LIVE 72′ · 1 : 1",
-   "image": "https://img.balllive.icu/football/leagues/697.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1612699#player_block"
-  },
-  {
-   "title": "Ipswich Town W — Тоттенхэм (жен)",
-   "titleHeader": "Кубок Лиги (жен)",
-   "titleFooter": "● LIVE 71′ · 0 : 3",
-   "image": "https://img.balllive.icu/football/leagues/697.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1612694#player_block"
-  },
-  {
-   "title": "Лондон-Сити Лайонессес — Бристоль Сити (жен)",
-   "titleHeader": "Кубок Лиги (жен)",
-   "titleFooter": "● LIVE 71′ · 0 : 0",
-   "image": "https://img.balllive.icu/football/leagues/697.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1612696#player_block"
-  },
-  {
-   "title": "Ньюкасл (жен) — Манчестер Юнайтед (жен)",
-   "titleHeader": "Кубок Лиги (жен)",
-   "titleFooter": "● LIVE 71′ · 0 : 0",
-   "image": "https://img.balllive.icu/football/leagues/697.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1612697#player_block"
-  },
-  {
-   "title": "Астон Вилла (жен) — Sheffield United W",
-   "titleHeader": "Кубок Лиги (жен)",
-   "titleFooter": "● LIVE 70′ · 4 : 0",
-   "image": "https://img.balllive.icu/football/leagues/697.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1612690#player_block"
-  },
-  {
-   "title": "Бирмингем (жен) — Ноттингем Форест (жен)",
-   "titleHeader": "Кубок Лиги (жен)",
-   "titleFooter": "● LIVE 70′ · 1 : 0",
-   "image": "https://img.balllive.icu/football/leagues/697.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1612691#player_block"
-  },
-  {
-   "title": "Лестер (жен) — Чарльтон Атлетик (жен)",
-   "titleHeader": "Кубок Лиги (жен)",
-   "titleFooter": "● LIVE 70′ · 0 : 0",
-   "image": "https://img.balllive.icu/football/leagues/697.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1612695#player_block"
-  },
-  {
-   "title": "Burnley W — Ливерпуль (жен)",
-   "titleHeader": "Кубок Лиги (жен)",
-   "titleFooter": "● LIVE 69′ · 0 : 2",
-   "image": "https://img.balllive.icu/football/leagues/697.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1612692#player_block"
-  },
-  {
-   "title": "Кристал Пэлас (жен) — Wolverhampton W",
-   "titleHeader": "Кубок Лиги (жен)",
-   "titleFooter": "● LIVE 68′ · 3 : 0",
-   "image": "https://img.balllive.icu/football/leagues/697.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1612693#player_block"
-  },
-  {
-   "title": "Watford W — Вест Хэм (жен)",
-   "titleHeader": "Кубок Лиги (жен)",
-   "titleFooter": "● LIVE 68′ · 0 : 5",
-   "image": "https://img.balllive.icu/football/leagues/697.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1612700#player_block"
   },
   {
    "title": "Cerdanyola del Vallès — Терраса",
@@ -125,25 +26,16 @@
   {
    "title": "Наполи — Фиорентина",
    "titleHeader": "Кубок Италии",
-   "titleFooter": "● LIVE 90′ · 1 : 1",
+   "titleFooter": "● LIVE Пенальти · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/137.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1639883#player_block"
   },
   {
-   "title": "Мирандес — Депортиво Ла-Корунья",
-   "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE 90′ · 1 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/143.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1654371#player_block"
-  },
-  {
    "title": "Спортинг — Атлетику",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 46′ · 2 : 1",
+   "titleFooter": "● LIVE 49′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/96.png",
    "imageFiller": "smart",
    "color": "msx-red",
