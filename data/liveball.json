@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:55",
+   "titleFooter": "Все матчи · обновлено 01:57",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -152,7 +152,7 @@
   {
    "title": "Бавария (жен) — Барселона (жен)",
    "titleHeader": "Лига Чемпионов женщины",
-   "titleFooter": "● LIVE 90′ · 4 : 1",
+   "titleFooter": "● LIVE 90′ · 4 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/525.png",
    "imageFiller": "smart",
    "color": "msx-red",
