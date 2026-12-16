@@ -179,6 +179,8 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   async function browserLive() {
     await openBrowser();
     await page.goto(SITE + '/', { waitUntil: 'domcontentloaded', timeout: 45000 });
+    await page.waitForSelector('a.lb-fixture', { timeout: 20000 }).catch(() => {}); // защита сайта сначала показывает проверку
+    pushLiveballJson(await page.content()).catch(e => console.log('  liveball.json:', e.message));
     const l = await page.$$eval('a.lb-fixture[data-st="live"]', links => links.map(a => {
       const t = s => (a.querySelector(s)?.textContent || '').trim();
       const home = t('.lb-fixture__home span'), away = t('.lb-fixture__away span');
@@ -192,7 +194,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     await openBrowser();
     let streamUrl = '', dbgN = 0, hasPlayer = false;
     const api0 = apiCount;
-    const onDbg = r => { const u = r.url(); if (dbgN < 6 && /m3u8|pugovka|p2p|\/t\/v2/.test(u)) { dbgN++; console.log('    [req] ' + u.slice(0, 140)); } };
+    const onDbg = r => { const u = r.url(); if (/p2p|pugovka|\/api\/c\//.test(u)) hasPlayer = true; if (dbgN < 6 && /m3u8|pugovka|p2p|\/t\/v2/.test(u)) { dbgN++; console.log('    [req] ' + u.slice(0, 140)); } };
     // Поток: …/live/<id>/play.m3u8?t=…&sha=1 или …/t/<токен>/<id>/s/<hash>/0/index.m3u8?sha=1 (слушаем весь браузер — запросы идут и из воркеров плеера)
     const onRequest = r => { const u = r.url(); if (/\.m3u8/.test(u) && u.includes('sha=1') && /pugovka|\/t\/v2\.|\/live\//.test(u)) { if (!streamUrl || u.includes('play.m3u8')) streamUrl = u; } };
     context.on('request', onDbg); context.on('request', onRequest);
@@ -211,7 +213,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       console.log(`  ${m.id}: ошибка — ${err.message.split('\n')[0]}`);
       if (/closed|crash|Target page/i.test(err.message)) { context = null; page = null; } // браузер упал — откроем заново
     }
-    if (page && !streamUrl) hasPlayer = await page.$('#player').then(x => !!x).catch(() => false);
+    if (page && !streamUrl && !hasPlayer) hasPlayer = await page.$('#player').then(x => !!x).catch(() => false);
     if (hasPlayer || streamUrl) searchedInSession++;
     if (context) { context.off('request', onRequest); context.off('request', onDbg); }
     // Плеера на странице нет и сайт ни разу не отдавал поток — значит, трансляции у матча на сайте нет
