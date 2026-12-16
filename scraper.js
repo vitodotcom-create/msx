@@ -235,13 +235,17 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   // Один запуск — 24 минуты (дальше продолжит следующий). Каждые ~20 секунд проверяем главную:
   // только что начавшийся матч ищется сразу, первым; ненайденные — повтор не чаще раза в 2 минуты.
   for (const [id, v] of Object.entries(noLink)) if (typeof v === 'number') noLink[id] = { first: v };
+  if (process.env.SEARCH !== '1') for (const id of Object.keys(noLink)) delete noLink[id]; // поиск выключен — пометок «ищу ссылку» нет
   const E = process.env; // переопределения — только для проверочного теста
   const GIVE_UP = +E.GIVE_UP_MS || 15 * 60 * 1000, RETRY = +E.RETRY_MS || 2 * 60 * 1000, LIMIT = +E.LIMIT_MS || 24 * 60 * 1000,
-    CHECK = +E.CHECK_MS || 20000, IDLE = +E.IDLE_MS || 10000, runStart = Date.now();
+    // Сайт отдаёт автоматическому Chrome только P2P, поэтому сам поиск ссылок выключен (включить: SEARCH=1).
+    // Компьютер обновляет плитки матчей; ссылки ставятся вручную в streams/list.json и не затираются.
+    SEARCH = E.SEARCH === '1',
+    CHECK = +E.CHECK_MS || (E.SEARCH === '1' ? 20000 : 60000), IDLE = +E.IDLE_MS || 10000, runStart = Date.now();
   const found = [], tries = {}, nextTry = {};
   let live = wanted.map(id => ({ id, ts: 0, title: `Матч ${id}` }));
   ctx = { found, matches: live };
-  let lastCheck = 0, lastNonePublish = Date.now(), noneDirty = false;
+  let homeByBrowser = false, lastCheck = 0, lastNonePublish = Date.now(), noneDirty = false;
   console.log(wanted.length ? `Ищу матчи: ${wanted.join(', ')}` : 'Слежу за матчами в прямом эфире 24 минуты');
 
   try {
@@ -249,7 +253,8 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       if (!wanted.length && Date.now() - lastCheck > CHECK) {
         lastCheck = Date.now();
         let l = null;
-        try { l = await fetchLive(); } catch (e) {
+        try { l = await fetchLive(); homeByBrowser = false; } catch (e) {
+          homeByBrowser = true;
           console.log('  главная (запрос):', e.message.split('\n')[0]);
           try { l = await browserLive(); } catch (e2) { console.log('  главная (браузер):', e2.message.split('\n')[0]); }
         }
@@ -269,10 +274,11 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       }
       const pending = live.filter(m => !found.some(f => String(f.id) === String(m.id)));
       if (wanted.length && !pending.length) break;
-      const ready = pending.filter(m => (nextTry[m.id] || 0) <= Date.now())
+      const ready = !SEARCH ? [] : pending.filter(m => (nextTry[m.id] || 0) <= Date.now())
         .sort((a, b) => (tries[a.id] || 0) - (tries[b.id] || 0) || b.ts - a.ts); // сначала ещё не искавшиеся, свежие — первыми
       if (!ready.length) {
-        if (!pending.length) await closeBrowser(); // искать нечего — Chrome закрыт
+        // Chrome закрываем, когда он не нужен (главная читается без него и искать нечего)
+        if ((!pending.length || !SEARCH) && !homeByBrowser) await closeBrowser();
         if (noneDirty && Date.now() - lastNonePublish > 5 * 60 * 1000) { noneDirty = false; lastNonePublish = Date.now(); writeOut(false); publish(); }
         await new Promise(r => setTimeout(r, IDLE));
         continue;
