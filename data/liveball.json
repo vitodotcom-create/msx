@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 00:48",
+   "titleFooter": "Все матчи · обновлено 00:50",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Hoek — АЗ",
    "titleHeader": "Кубок Нидерландов",
-   "titleFooter": "● LIVE 87′ · 1 : 1",
+   "titleFooter": "● LIVE 89′ · 1 : 2",
    "image": "https://img.balllive.icu/football/leagues/90.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Ягеллония — Погонь",
    "titleHeader": "Экстракласса",
-   "titleFooter": "● LIVE 88′ · 1 : 0",
+   "titleFooter": "● LIVE 90′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/106.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -143,7 +143,7 @@
   {
    "title": "Ноттингем Форест (U-21) — Реал Сосьедад (Б)",
    "titleHeader": "Международный кубок Премьер-лиги",
-   "titleFooter": "● LIVE 88′ · 1 : 0",
+   "titleFooter": "● LIVE 90′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/1039.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -161,7 +161,7 @@
   {
    "title": "Кристал Пэлас — Сандерленд",
    "titleHeader": "Кубок Лиги",
-   "titleFooter": "● LIVE 57′ · 1 : 0",
+   "titleFooter": "● LIVE 59′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/48.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -170,7 +170,7 @@
   {
    "title": "Ливерпуль — Борнмут",
    "titleHeader": "Кубок Лиги",
-   "titleFooter": "● LIVE 45′ · 2 : 0",
+   "titleFooter": "● LIVE Перерыв · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/48.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -179,7 +179,7 @@
   {
    "title": "ПСВ — Витесс",
    "titleHeader": "Кубок Нидерландов",
-   "titleFooter": "● LIVE 45′ · 0 : 0",
+   "titleFooter": "● LIVE Перерыв · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/90.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -206,7 +206,7 @@
   {
    "title": "Райо Махадаонда — Осасуна",
    "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE 45′ · 0 : 0",
+   "titleFooter": "● LIVE Перерыв · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/143.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -215,7 +215,7 @@
   {
    "title": "Сант-Андрю — Валенсия",
    "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE 45′ · 1 : 0",
+   "titleFooter": "● LIVE Перерыв · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/143.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -224,11 +224,47 @@
   {
    "title": "Мирандес — Депортиво Ла-Корунья",
    "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE 44′ · 0 : 0",
+   "titleFooter": "● LIVE 45′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/143.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1654371#player_block"
+  },
+  {
+   "title": "Рома (жен) — Реал Мадрид (жен)",
+   "titleHeader": "Лига Чемпионов женщины",
+   "titleFooter": "● LIVE Перерыв · 0 : 2",
+   "image": "https://cdn.lbnet.top/football/leagues/525.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1638290#player_block"
+  },
+  {
+   "title": "Бавария (жен) — Барселона (жен)",
+   "titleHeader": "Лига Чемпионов женщины",
+   "titleFooter": "● LIVE Перерыв · 3 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/525.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1638298#player_block"
+  },
+  {
+   "title": "Интер (жен) — Арсенал (жен)",
+   "titleHeader": "Лига Чемпионов женщины",
+   "titleFooter": "● LIVE Перерыв · 0 : 3",
+   "image": "https://cdn.lbnet.top/football/leagues/525.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1638307#player_block"
+  },
+  {
+   "title": "Кёге (жен) — Бенфика (жен)",
+   "titleHeader": "Лига Чемпионов женщины",
+   "titleFooter": "● LIVE Перерыв · 0 : 2",
+   "image": "https://cdn.lbnet.top/football/leagues/525.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1638314#player_block"
   },
   {
    "title": "Ауд-Хеверле Лёвен (жен) — Челси (жен)",
@@ -240,40 +276,31 @@
    "action": "link:https://liveball.sx/match/1638316#player_block"
   },
   {
-   "title": "Рома (жен) — Реал Мадрид (жен)",
+   "title": "Лион (жен) — Хеккен (жен)",
    "titleHeader": "Лига Чемпионов женщины",
-   "titleFooter": "● LIVE 45′ · 0 : 2",
+   "titleFooter": "● LIVE Перерыв · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/525.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1638290#player_block"
+   "action": "link:https://liveball.sx/match/1638323#player_block"
   },
   {
-   "title": "Бавария (жен) — Барселона (жен)",
+   "title": "ПСЖ (жен) — Ювентус (жен)",
    "titleHeader": "Лига Чемпионов женщины",
-   "titleFooter": "● LIVE 45′ · 3 : 0",
+   "titleFooter": "● LIVE Перерыв · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/525.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1638298#player_block"
+   "action": "link:https://liveball.sx/match/1638329#player_block"
   },
   {
-   "title": "Интер (жен) — Арсенал (жен)",
+   "title": "Серветт (жен) — Париж (жен)",
    "titleHeader": "Лига Чемпионов женщины",
-   "titleFooter": "● LIVE 45′ · 0 : 3",
+   "titleFooter": "● LIVE Перерыв · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/525.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1638307#player_block"
-  },
-  {
-   "title": "Кёге (жен) — Бенфика (жен)",
-   "titleHeader": "Лига Чемпионов женщины",
-   "titleFooter": "● LIVE 45′ · 0 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/525.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1638314#player_block"
+   "action": "link:https://liveball.sx/match/1638336#player_block"
   },
   {
    "title": "Манчестер Сити (жен) — Аустрия (жен)",
@@ -285,39 +312,12 @@
    "action": "link:https://liveball.sx/match/1638320#player_block"
   },
   {
-   "title": "Лион (жен) — Хеккен (жен)",
-   "titleHeader": "Лига Чемпионов женщины",
-   "titleFooter": "● LIVE 45′ · 1 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/525.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1638323#player_block"
-  },
-  {
-   "title": "ПСЖ (жен) — Ювентус (жен)",
-   "titleHeader": "Лига Чемпионов женщины",
-   "titleFooter": "● LIVE 45′ · 1 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/525.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1638329#player_block"
-  },
-  {
-   "title": "Серветт (жен) — Париж (жен)",
-   "titleHeader": "Лига Чемпионов женщины",
-   "titleFooter": "● LIVE 45′ · 0 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/525.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1638336#player_block"
-  },
-  {
    "title": "Спортинг — Атлетику",
    "titleHeader": "Кубок",
-   "titleFooter": "17.12 · 00:45",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/96.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1651286#player_block"
   },
   {
