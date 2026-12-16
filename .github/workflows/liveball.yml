@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: claude/focused-ritchie-npbods
-      - run: python3 tools/liveball.py data/liveball.json
+      - run: python3 tools/liveball.py data/liveball.json || echo "сайт не ответил серверу GitHub — плитки обновит домашний компьютер"
       - run: python3 tools/parliament.py data/parliament.json || true  # эфир парламента на YouTube
       - run: |
           git config user.name "msx-bot"

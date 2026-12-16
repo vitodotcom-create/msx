@@ -56,6 +56,56 @@ function writeOut(final) {
 }
 
 // Сразу отправить найденное на GitHub, не дожидаясь конца запуска (поиск может идти до 15 минут).
+
+// ---- Плитки матчей (data/liveball.json на ветке страницы) — теперь их собирает этот компьютер ----
+// Сайт перестал отвечать серверам GitHub (HTTP 500), а армянскому IP отвечает. Логика как в tools/liveball.py.
+const PAGES_BRANCH = 'claude/focused-ritchie-npbods';
+let lbSha = null, lbLastItems = '', lbLastPush = 0;
+function buildLiveball(h) {
+  const text = x => x.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ').trim();
+  const pad = n => String(n).padStart(2, '0');
+  const yer = ts => new Date(ts * 1000 + 4 * 3600e3); // Ереван UTC+4
+  const items = [];
+  for (const g of h.split('<div class="lb-card lb-card--clip home-group').slice(1)) {
+    const lg = g.match(/class="home-group__name[^"]*"><a[^>]*>([\s\S]*?)<\/a>/), logo = g.match(/class="home-group__logo" src="([^"]+)"/);
+    for (const m of g.matchAll(/<a class="lb-fixture" href="([^"]+)" data-st="(\w+)" data-ts="(\d+)"[\s\S]*?<\/a>/g)) {
+      const [block, url, st] = m, ts = +m[3];
+      const home = block.match(/lb-fixture__home"><span>([\s\S]*?)<\/span>/), away = block.match(/lb-fixture__away">[\s\S]*?<span>([\s\S]*?)<\/span>/);
+      const score = block.match(/lb-fixture__score[^>]*>([\s\S]*?)<\/span>/), minute = block.match(/lb-fixture__time is-live">([\s\S]*?)<\/span>\s*\n/);
+      if (!home || !away || ['ft', 'end', 'fin'].includes(st)) continue;
+      const live = st === 'live', d = yer(ts);
+      const when = live ? '● LIVE ' + (minute ? text(minute[1]) + ' · ' : '') + (score ? text(score[1]) : '')
+        : `${pad(d.getUTCDate())}.${pad(d.getUTCMonth() + 1)} · ${pad(d.getUTCHours())}:${pad(d.getUTCMinutes())}`;
+      items.push([live ? 0 : 1, ts, { title: `${text(home[1])} — ${text(away[1])}`, titleHeader: lg ? text(lg[1]) : '', titleFooter: when,
+        image: logo ? logo[1] : null, imageFiller: 'smart', color: live ? 'msx-red' : 'msx-glass', action: 'link:' + new URL(url, SITE + '/').href + '#player_block' }]);
+    }
+  }
+  items.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+  return items.map(x => x[2]).slice(0, 60);
+}
+async function pushLiveballJson(h) {
+  const tok = process.env.GH_TOKEN, repo = process.env.GITHUB_REPOSITORY;
+  if (!tok || !repo) return;
+  const items = buildLiveball(h);
+  if (!items.length) return;
+  const key = JSON.stringify(items);
+  if (key === lbLastItems && Date.now() - lbLastPush < 10 * 60e3) return; // ничего не поменялось
+  if (Date.now() - lbLastPush < 60e3) return; // не чаще раза в минуту
+  const now = new Date(Date.now() + 4 * 3600e3), stamp = `${String(now.getUTCHours()).padStart(2, '0')}:${String(now.getUTCMinutes()).padStart(2, '0')}`;
+  const data = { type: 'list', headline: 'LiveBall · футбол', template: { type: 'separate', layout: '0,0,3,2', color: 'msx-glass' },
+    items: [{ title: 'LiveBall', titleFooter: 'Все матчи · обновлено ' + stamp, icon: 'sports-soccer', color: 'msx-blue', action: 'link:' + SITE + '/' }, ...items] };
+  const api = `https://api.github.com/repos/${repo}/contents/data/liveball.json`;
+  const hdr = { Authorization: 'Bearer ' + tok, Accept: 'application/vnd.github+json', 'User-Agent': 'msx-scraper' };
+  for (let i = 0; i < 2; i++) {
+    if (!lbSha) lbSha = (await (await fetch(`${api}?ref=${encodeURIComponent(PAGES_BRANCH)}`, { headers: hdr })).json()).sha;
+    const r = await fetch(api, { method: 'PUT', headers: hdr, body: JSON.stringify({ message: 'liveball: update (home PC)', branch: PAGES_BRANCH,
+      sha: lbSha, content: Buffer.from(JSON.stringify(data, null, 1)).toString('base64'), committer: { name: 'msx-bot', email: 'msx-bot@users.noreply.github.com' } }) });
+    if (r.ok) { lbSha = (await r.json()).content.sha; lbLastItems = key; lbLastPush = Date.now(); console.log(`  плитки матчей обновлены (${items.length})`); return; }
+    lbSha = null; // файл успели поменять — возьмём свежий sha и повторим
+    if (i) console.log('  liveball.json: HTTP ' + r.status);
+  }
+}
+
 function publish() {
   try {
     const tok = process.env.GH_TOKEN;
@@ -115,6 +165,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   async function fetchLive() {
     const r = await fetch(SITE + '/', { headers: { 'User-Agent': UA, 'Accept-Language': 'ru-RU,ru;q=0.9' }, signal: AbortSignal.timeout(25000) });
     const h = await r.text();
+    if (r.status === 200) pushLiveballJson(h).catch(e => console.log('  liveball.json:', e.message));
     const all = [];
     for (const m of h.matchAll(/<a class="lb-fixture" href="([^"]+)" data-st="(\w+)"(?: data-ts="(\d+)")?([\s\S]*?)<\/a>/g)) {
       const home = decode((m[4].match(/lb-fixture__home"><span>([\s\S]*?)<\/span>/) || [])[1] || '');
