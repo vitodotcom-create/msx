@@ -29,7 +29,7 @@ let ctx = null; // { found, matches, wanted }
 function writeOut(final) {
   if (!ctx) return false;
   const { found, matches } = ctx;
-  if (!found.length) {
+  if (!found.length && !Object.values(known).some(stillValid)) {
     // Запомним, где ссылок не было, чтобы не проверять их снова каждые 10 минут.
     fs.mkdirSync(OUT_DIR, { recursive: true });
     fs.writeFileSync(path.join(OUT_DIR, 'none.json'), JSON.stringify(noLink));
@@ -41,7 +41,8 @@ function writeOut(final) {
   fs.rmSync(OUT_DIR, { recursive: true, force: true });
   fs.mkdirSync(OUT_DIR, { recursive: true });
   // Ручной запуск по номерам матчей: остальные найденные раньше ссылки не теряем.
-  if (wanted.length) for (const [id, u] of Object.entries(known)) if (!found.some(m => String(m.id) === id) && stillValid(u)) found.push({ id, title: `Матч ${id}`, url: u });
+  // Все ещё действующие ссылки (найденные раньше или поставленные вручную) не теряем, даже если матча нет в списке «в эфире»
+  for (const [id, u] of Object.entries(known)) if (!found.some(m => String(m.id) === id) && stillValid(u)) found.push({ id, title: `Матч ${id}`, url: u });
   const liveIds = new Set(matches.map(m => String(m.id)));
   for (const id of Object.keys(noLink)) if (!wanted.length && !liveIds.has(id)) delete noLink[id];
   fs.writeFileSync(path.join(OUT_DIR, 'none.json'), JSON.stringify(noLink));
@@ -195,7 +196,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     try {
       const r = await fetch(`https://raw.githubusercontent.com/${repo}/main/streams/list.json?t=${Date.now()}`, { signal: AbortSignal.timeout(15000) });
       if (!r.ok) return;
-      for (const [id, u] of Object.entries(await r.json())) if (typeof u === 'string' && stillValid(u) && !known[id]) { known[id] = u; console.log(`  ${id}: ссылка добавлена вручную — беру`); }
+      for (const [id, u] of Object.entries(await r.json())) if (typeof u === 'string' && stillValid(u) && known[id] !== u) { known[id] = u; const f = ctx && ctx.found.find(x => String(x.id) === id); if (f) f.url = u; console.log(`  ${id}: ссылка добавлена вручную — беру`); }
     } catch (e) {}
   }
 
