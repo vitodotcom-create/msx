@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:01",
+   "titleFooter": "Все матчи · обновлено 01:03",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -125,7 +125,7 @@
   {
    "title": "Кристал Пэлас — Сандерленд",
    "titleHeader": "Кубок Лиги",
-   "titleFooter": "● LIVE 71′ · 1 : 0",
+   "titleFooter": "● LIVE 73′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/48.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -161,11 +161,20 @@
   {
    "title": "Ароса — Атлетико Мадрид",
    "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE Перерыв · 0 : 1",
+   "titleFooter": "● LIVE 46′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/143.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1654370#player_block"
+  },
+  {
+   "title": "Райо Махадаонда — Осасуна",
+   "titleHeader": "Кубок Испании",
+   "titleFooter": "● LIVE 46′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/143.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1654372#player_block"
   },
   {
    "title": "Мирандес — Депортиво Ла-Корунья",
@@ -175,15 +184,6 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1654371#player_block"
-  },
-  {
-   "title": "Райо Махадаонда — Осасуна",
-   "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE Перерыв · 0 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/143.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1654372#player_block"
   },
   {
    "title": "Сант-Андрю — Валенсия",
@@ -278,7 +278,7 @@
   {
    "title": "Спортинг — Атлетику",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 13′ · 1 : 0",
+   "titleFooter": "● LIVE 14′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/96.png",
    "imageFiller": "smart",
    "color": "msx-red",
