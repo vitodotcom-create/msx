@@ -9,10 +9,19 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 14:50",
+   "titleFooter": "Все матчи · обновлено 14:54",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
+  },
+  {
+   "title": "Гамба Осака — Касива Рейсол",
+   "titleHeader": "J-Лига",
+   "titleFooter": "● LIVE Перерыв · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/98.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1556158#player_block"
   },
   {
    "title": "Касима Антлерс — Матида Зельвия",
@@ -22,15 +31,6 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1556159#player_block"
-  },
-  {
-   "title": "Гамба Осака — Касива Рейсол",
-   "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 45′ · 0 : 0",
-   "image": "https://img.balllive.icu/football/leagues/98.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1556158#player_block"
   },
   {
    "title": "Вианенше — Мафра",
