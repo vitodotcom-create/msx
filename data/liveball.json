@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:19",
+   "titleFooter": "Все матчи · обновлено 23:21",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "ГВВВ — Фейеноорд",
    "titleHeader": "Кубок Нидерландов",
-   "titleFooter": "● LIVE 69′ · 0 : 2",
+   "titleFooter": "● LIVE 70′ · 0 : 2",
    "image": "https://img.balllive.icu/football/leagues/90.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "Маритиму — Лузитания",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 62′ · 3 : 1",
+   "titleFooter": "● LIVE 63′ · 3 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/96.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +80,7 @@
   {
    "title": "Коста-Адехе Тенерифе (жен) — Алавес (жен)",
    "titleHeader": "Лига Ф",
-   "titleFooter": "● LIVE 19′ · 0 : 0",
+   "titleFooter": "● LIVE 20′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/142.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,11 +89,47 @@
   {
    "title": "Кристал Пэлас (жен) — Wolverhampton W",
    "titleHeader": "Кубок Лиги (жен)",
-   "titleFooter": "● LIVE 20′ · 2 : 0",
+   "titleFooter": "● LIVE 21′ · 2 : 0",
    "image": "https://img.balllive.icu/football/leagues/697.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1612693#player_block"
+  },
+  {
+   "title": "Астон Вилла (жен) — Sheffield United W",
+   "titleHeader": "Кубок Лиги (жен)",
+   "titleFooter": "● LIVE 20′ · 1 : 0",
+   "image": "https://img.balllive.icu/football/leagues/697.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1612690#player_block"
+  },
+  {
+   "title": "Бирмингем (жен) — Ноттингем Форест (жен)",
+   "titleHeader": "Кубок Лиги (жен)",
+   "titleFooter": "● LIVE 20′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/697.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1612691#player_block"
+  },
+  {
+   "title": "Ipswich Town W — Тоттенхэм (жен)",
+   "titleHeader": "Кубок Лиги (жен)",
+   "titleFooter": "● LIVE 20′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/697.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1612694#player_block"
+  },
+  {
+   "title": "Лондон-Сити Лайонессес — Бристоль Сити (жен)",
+   "titleHeader": "Кубок Лиги (жен)",
+   "titleFooter": "● LIVE 20′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/697.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1612696#player_block"
   },
   {
    "title": "Ньюкасл (жен) — Манчестер Юнайтед (жен)",
@@ -114,22 +150,13 @@
    "action": "link:https://liveball.sx/match/1612698#player_block"
   },
   {
-   "title": "Астон Вилла (жен) — Sheffield United W",
+   "title": "Сандерленд (жен) — Эвертон (жен)",
    "titleHeader": "Кубок Лиги (жен)",
-   "titleFooter": "● LIVE 19′ · 1 : 0",
+   "titleFooter": "● LIVE 20′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/697.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1612690#player_block"
-  },
-  {
-   "title": "Бирмингем (жен) — Ноттингем Форест (жен)",
-   "titleHeader": "Кубок Лиги (жен)",
-   "titleFooter": "● LIVE 19′ · 0 : 0",
-   "image": "https://img.balllive.icu/football/leagues/697.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1612691#player_block"
+   "action": "link:https://liveball.sx/match/1612699#player_block"
   },
   {
    "title": "Burnley W — Ливерпуль (жен)",
@@ -141,15 +168,6 @@
    "action": "link:https://liveball.sx/match/1612692#player_block"
   },
   {
-   "title": "Ipswich Town W — Тоттенхэм (жен)",
-   "titleHeader": "Кубок Лиги (жен)",
-   "titleFooter": "● LIVE 19′ · 0 : 0",
-   "image": "https://img.balllive.icu/football/leagues/697.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1612694#player_block"
-  },
-  {
    "title": "Лестер (жен) — Чарльтон Атлетик (жен)",
    "titleHeader": "Кубок Лиги (жен)",
    "titleFooter": "● LIVE 19′ · 0 : 0",
@@ -157,24 +175,6 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1612695#player_block"
-  },
-  {
-   "title": "Лондон-Сити Лайонессес — Бристоль Сити (жен)",
-   "titleHeader": "Кубок Лиги (жен)",
-   "titleFooter": "● LIVE 19′ · 0 : 0",
-   "image": "https://img.balllive.icu/football/leagues/697.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1612696#player_block"
-  },
-  {
-   "title": "Сандерленд (жен) — Эвертон (жен)",
-   "titleHeader": "Кубок Лиги (жен)",
-   "titleFooter": "● LIVE 19′ · 0 : 0",
-   "image": "https://img.balllive.icu/football/leagues/697.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1612699#player_block"
   },
   {
    "title": "Watford W — Вест Хэм (жен)",
@@ -188,7 +188,7 @@
   {
    "title": "Ноттингем Форест (U-21) — Реал Сосьедад (Б)",
    "titleHeader": "Международный кубок Премьер-лиги",
-   "titleFooter": "● LIVE 19′ · 0 : 0",
+   "titleFooter": "● LIVE 20′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/1039.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -197,7 +197,7 @@
   {
    "title": "Cerdanyola del Vallès — Терраса",
    "titleHeader": "Товарищеский матч",
-   "titleFooter": "● LIVE 5′ · 0 : 0",
+   "titleFooter": "● LIVE 6′ · 0 : 0",
    "image": "https://cdn.lbnet.top/liveball/img/ball.png",
    "imageFiller": "smart",
    "color": "msx-red",
