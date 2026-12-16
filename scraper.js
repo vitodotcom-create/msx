@@ -115,7 +115,7 @@ function publish() {
     g('add', '-A', 'index.m3u8', OUT_DIR);
     try { g('-c', 'user.name=github-actions[bot]', '-c', 'user.email=github-actions[bot]@users.noreply.github.com', 'commit', '-q', '-m', 'Update stream links'); } catch (e) { return; }
     for (let i = 0; i < 3; i++) {
-      try { g('-c', 'http.extraheader=' + auth, 'pull', '-q', '--rebase', 'origin', 'main'); g('-c', 'http.extraheader=' + auth, 'push', '-q', 'origin', 'HEAD:main'); console.log('  → отправлено на GitHub'); return; }
+      try { g('-c', 'http.extraheader=' + auth, 'pull', '-q', '--rebase', '-X', 'theirs', 'origin', 'main'); g('-c', 'http.extraheader=' + auth, 'push', '-q', 'origin', 'HEAD:main'); console.log('  → отправлено на GitHub'); return; }
       catch (e) { try { g('rebase', '--abort'); } catch (e2) {} } // не оставляем git в полу-сделанном состоянии
     }
     console.log('  publish: не удалось отправить, отправлю в следующий раз');
@@ -189,6 +189,16 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     return l.filter((m, i, a) => m.id && a.findIndex(x => x.id === m.id) === i).slice(0, MAX_MATCHES);
   }
 
+  // Свежий streams/list.json с GitHub: ссылку можно добавить вручную, и запуск её не затрёт
+  async function refreshKnown() {
+    const repo = process.env.GITHUB_REPOSITORY; if (!repo) return;
+    try {
+      const r = await fetch(`https://raw.githubusercontent.com/${repo}/main/streams/list.json?t=${Date.now()}`, { signal: AbortSignal.timeout(15000) });
+      if (!r.ok) return;
+      for (const [id, u] of Object.entries(await r.json())) if (typeof u === 'string' && stillValid(u) && !known[id]) { known[id] = u; console.log(`  ${id}: ссылка добавлена вручную — беру`); }
+    } catch (e) {}
+  }
+
   // ---- Поиск ссылки на одной странице матча ----
   const search = async (m, attempts) => {
     await openBrowser();
@@ -243,6 +253,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
           console.log('  главная (запрос):', e.message.split('\n')[0]);
           try { l = await browserLive(); } catch (e2) { console.log('  главная (браузер):', e2.message.split('\n')[0]); }
         }
+        await refreshKnown(); // ссылки, добавленные вручную на GitHub, тоже берём
         if (l) {
           const before = new Set(live.map(m => String(m.id)));
           for (const m of l) if (!before.has(String(m.id))) console.log(`  ${m.id} ${m.title}: в эфире`);
