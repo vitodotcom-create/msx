@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:57",
+   "titleFooter": "Все матчи · обновлено 01:59",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -141,45 +141,9 @@
    "action": "link:https://liveball.sx/match/1654371#player_block"
   },
   {
-   "title": "Сант-Андрю — Валенсия",
-   "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE 90′ · 1 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/143.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1654373#player_block"
-  },
-  {
-   "title": "Бавария (жен) — Барселона (жен)",
-   "titleHeader": "Лига Чемпионов женщины",
-   "titleFooter": "● LIVE 90′ · 4 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/525.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1638298#player_block"
-  },
-  {
-   "title": "Кёге (жен) — Бенфика (жен)",
-   "titleHeader": "Лига Чемпионов женщины",
-   "titleFooter": "● LIVE 90′ · 3 : 3",
-   "image": "https://cdn.lbnet.top/football/leagues/525.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1638314#player_block"
-  },
-  {
-   "title": "ПСЖ (жен) — Ювентус (жен)",
-   "titleHeader": "Лига Чемпионов женщины",
-   "titleFooter": "● LIVE 90′ · 1 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/525.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1638329#player_block"
-  },
-  {
    "title": "Спортинг — Атлетику",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE Перерыв · 2 : 1",
+   "titleFooter": "● LIVE 46′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/96.png",
    "imageFiller": "smart",
    "color": "msx-red",
