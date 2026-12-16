@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 13:28",
+   "titleFooter": "Все матчи · обновлено 13:30",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -96,6 +96,15 @@
    "action": "link:https://liveball.sx/match/1650183#player_block"
   },
   {
+   "title": "Badalona II — Espanyol II",
+   "titleHeader": "Товарищеский матч",
+   "titleFooter": "16.12 · 21:30",
+   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1657614#player_block"
+  },
+  {
    "title": "ГВВВ — Фейеноорд",
    "titleHeader": "Кубок Нидерландов",
    "titleFooter": "16.12 · 21:45",
@@ -148,6 +157,15 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1648196#player_block"
+  },
+  {
+   "title": "Tona — Girona II",
+   "titleHeader": "Товарищеский матч",
+   "titleFooter": "16.12 · 23:00",
+   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1657615#player_block"
   },
   {
    "title": "Ягеллония — Погонь",
@@ -283,6 +301,15 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1623300#player_block"
+  },
+  {
+   "title": "Cerdanyola del Vallès — Терраса",
+   "titleHeader": "Товарищеский матч",
+   "titleFooter": "16.12 · 23:15",
+   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1657616#player_block"
   },
   {
    "title": "Кристал Пэлас — Сандерленд",
