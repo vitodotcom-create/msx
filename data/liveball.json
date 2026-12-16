@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 00:51",
+   "titleFooter": "Все матчи · обновлено 00:53",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -31,15 +31,6 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1553130#player_block"
-  },
-  {
-   "title": "Коста-Адехе Тенерифе (жен) — Алавес (жен)",
-   "titleHeader": "Лига Ф",
-   "titleFooter": "● LIVE 90′ · 1 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/142.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1573635#player_block"
   },
   {
    "title": "Southampton W — Брайтон (жен)",
@@ -143,7 +134,7 @@
   {
    "title": "Ноттингем Форест (U-21) — Реал Сосьедад (Б)",
    "titleHeader": "Международный кубок Премьер-лиги",
-   "titleFooter": "● LIVE 90′ · 1 : 1",
+   "titleFooter": "● LIVE 90′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/1039.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -161,7 +152,7 @@
   {
    "title": "Кристал Пэлас — Сандерленд",
    "titleHeader": "Кубок Лиги",
-   "titleFooter": "● LIVE 61′ · 1 : 0",
+   "titleFooter": "● LIVE 63′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/48.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -314,7 +305,7 @@
   {
    "title": "Спортинг — Атлетику",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "titleFooter": "● LIVE 4′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/96.png",
    "imageFiller": "smart",
    "color": "msx-red",
