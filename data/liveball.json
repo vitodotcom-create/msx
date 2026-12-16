@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 02:26",
+   "titleFooter": "Все матчи · обновлено 02:54",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Спортинг — Атлетику",
-   "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 74′ · 5 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/96.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1651286#player_block"
   },
   {
    "title": "Coruripe — Сержипи",
