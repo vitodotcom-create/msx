@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 13:30",
+   "titleFooter": "Все матчи · обновлено 13:34",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -472,6 +472,24 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1651286#player_block"
+  },
+  {
+   "title": "Атлетико Сан-Луис — Atlante FC",
+   "titleHeader": "Товарищеский матч",
+   "titleFooter": "17.12 · 01:00",
+   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1657617#player_block"
+  },
+  {
+   "title": "Coruripe — Сержипи",
+   "titleHeader": "Товарищеский матч",
+   "titleFooter": "17.12 · 02:00",
+   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1657618#player_block"
   },
   {
    "title": "Букараманга — Санта-Фе",
