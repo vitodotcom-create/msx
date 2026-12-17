@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:34",
+   "titleFooter": "Все матчи · обновлено 22:36",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Kongsvinger — Хам-Кам",
    "titleHeader": "Элитсерия",
-   "titleFooter": "● LIVE 76′ · 1 : 1",
+   "titleFooter": "● LIVE 78′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/103.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Кадис — Спортинг Хихон",
    "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE 33′ · 1 : 0",
+   "titleFooter": "● LIVE 35′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/143.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Андорра — Тенерифе",
    "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE 29′ · 1 : 0",
+   "titleFooter": "● LIVE 31′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/143.png",
    "imageFiller": "smart",
    "color": "msx-red",
