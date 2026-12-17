@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:31",
+   "titleFooter": "Все матчи · обновлено 18:33",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,11 +17,20 @@
   {
    "title": "Мардин — Сариер",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 31′ · 1 : 1",
+   "titleFooter": "● LIVE 33′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1585857#player_block"
+  },
+  {
+   "title": "Карабах — Кяпаз",
+   "titleHeader": "Премьер-лига",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/419.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1601875#player_block"
   },
   {
    "title": "Уругвай (U-20) — Чили (U-20)",
@@ -31,15 +40,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1657489#player_block"
-  },
-  {
-   "title": "Карабах — Кяпаз",
-   "titleHeader": "Премьер-лига",
-   "titleFooter": "17.12 · 18:30",
-   "image": "https://cdn.lbnet.top/football/leagues/419.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1601875#player_block"
   },
   {
    "title": "Аль-Рияд — Аль-Иттихад",
