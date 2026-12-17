@@ -9,28 +9,28 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:59",
+   "titleFooter": "Все матчи · обновлено 00:00",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Кадис — Спортинг Хихон",
-   "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE 96′ · 1 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/143.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1654374#player_block"
-  },
-  {
    "title": "Андорра — Тенерифе",
    "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE 90′ · 1 : 1",
+   "titleFooter": "● LIVE Перерыв · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/143.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1654369#player_block"
+  },
+  {
+   "title": "Кадис — Спортинг Хихон",
+   "titleHeader": "Кубок Испании",
+   "titleFooter": "● LIVE 97′ · 2 : 1",
+   "image": "https://cdn.lbnet.top/football/leagues/143.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1654374#player_block"
   },
   {
    "title": "Висла Плоцк — Лех",
@@ -58,6 +58,501 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1623303#player_block"
+  },
+  {
+   "title": "Аякс — Хетафе",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "18.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1636380#player_block"
+  },
+  {
+   "title": "Аталанта — Мьельбю",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "18.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1636384#player_block"
+  },
+  {
+   "title": "Борац — Рига",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "18.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1636387#player_block"
+  },
+  {
+   "title": "Брага — Эгнатия",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "18.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1636390#player_block"
+  },
+  {
+   "title": "Црвена Звезда — Трабзонспор",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "18.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1636398#player_block"
+  },
+  {
+   "title": "ЦСКА София — Тун",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "18.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1636400#player_block"
+  },
+  {
+   "title": "Гент — Бранн",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "18.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1636413#player_block"
+  },
+  {
+   "title": "Интер — Орхус",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "18.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1636427#player_block"
+  },
+  {
+   "title": "Яблонец — Иберия",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "18.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1636432#player_block"
+  },
+  {
+   "title": "Кауно Жальгирис — Фрайбург",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "18.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1636436#player_block"
+  },
+  {
+   "title": "Лугано — Сент-Трюйден",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "18.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1636446#player_block"
+  },
+  {
+   "title": "Митьюлланд — Хайдук",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "18.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1636450#player_block"
+  },
+  {
+   "title": "Монако — Линкольн Ред Импс",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "18.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1636455#player_block"
+  },
+  {
+   "title": "Норшелланн — КуПС",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "18.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1636458#player_block"
+  },
+  {
+   "title": "Пафос — Хартс",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "18.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1636461#player_block"
+  },
+  {
+   "title": "Панатинаикос — Брайтон",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "18.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1636463#player_block"
+  },
+  {
+   "title": "Твенте — Кайрат",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "18.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1636479#player_block"
+  },
+  {
+   "title": "Университатя Крайова — Копенгаген",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "18.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1636481#player_block"
+  },
+  {
+   "title": "Флитвуд Таун — Эвертон",
+   "titleHeader": "Кубок Лиги",
+   "titleFooter": "18.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/48.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1648238#player_block"
+  },
+  {
+   "title": "Гранада — Атлетик",
+   "titleHeader": "Кубок Испании",
+   "titleFooter": "18.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/143.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654375#player_block"
+  },
+  {
+   "title": "Реал Авила — Реал Мадрид",
+   "titleHeader": "Кубок Испании",
+   "titleFooter": "18.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/143.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654376#player_block"
+  },
+  {
+   "title": "Бенфика — Тондела",
+   "titleHeader": "Кубок",
+   "titleFooter": "18.12 · 00:45",
+   "image": "https://cdn.lbnet.top/football/leagues/96.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1651279#player_block"
+  },
+  {
+   "title": "Сидней — Перт Глори",
+   "titleHeader": "A-Лига",
+   "titleFooter": "18.12 · 12:40",
+   "image": "https://cdn.lbnet.top/football/leagues/188.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1593720#player_block"
+  },
+  {
+   "title": "Хапоэль Иерусалим — Хапоэль Петах-Тиква",
+   "titleHeader": "Премьер-лига",
+   "titleFooter": "18.12 · 16:00",
+   "image": "https://img.balllive.icu/football/leagues/383.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1555577#player_block"
+  },
+  {
+   "title": "Аль-Халидж — Аль-Дирия",
+   "titleHeader": "Про-лига",
+   "titleFooter": "18.12 · 17:00",
+   "image": "https://cdn.lbnet.top/football/leagues/307.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1603112#player_block"
+  },
+  {
+   "title": "Хапоэль Акко — Кафр-Касем",
+   "titleHeader": "Лига Леумит",
+   "titleFooter": "18.12 · 17:00",
+   "image": "https://img.balllive.icu/football/leagues/382.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1555235#player_block"
+  },
+  {
+   "title": "Хапоэль Афула — Маккаби Ахи Назарет",
+   "titleHeader": "Лига Леумит",
+   "titleFooter": "18.12 · 17:00",
+   "image": "https://img.balllive.icu/football/leagues/382.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1555236#player_block"
+  },
+  {
+   "title": "Хапоэль Ришон-Ле-Цион — Кирьят Гат",
+   "titleHeader": "Лига Леумит",
+   "titleFooter": "18.12 · 17:00",
+   "image": "https://img.balllive.icu/football/leagues/382.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1555238#player_block"
+  },
+  {
+   "title": "Хапоэль Раанана — Маккаби Герцлия",
+   "titleHeader": "Лига Леумит",
+   "titleFooter": "18.12 · 17:00",
+   "image": "https://img.balllive.icu/football/leagues/382.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1555239#player_block"
+  },
+  {
+   "title": "Маккаби Бней-Рейне — Кирьят-Ям",
+   "titleHeader": "Лига Леумит",
+   "titleFooter": "18.12 · 17:00",
+   "image": "https://img.balllive.icu/football/leagues/382.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1555241#player_block"
+  },
+  {
+   "title": "Аль-Таавун — Аль-Фейсали",
+   "titleHeader": "Про-лига",
+   "titleFooter": "18.12 · 18:45",
+   "image": "https://cdn.lbnet.top/football/leagues/307.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1603115#player_block"
+  },
+  {
+   "title": "Фарул — Арджеш",
+   "titleHeader": "Лига I",
+   "titleFooter": "18.12 · 19:00",
+   "image": "https://img.balllive.icu/football/leagues/283.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1565337#player_block"
+  },
+  {
+   "title": "Пирамидс — Аль-Хилал Омдурман",
+   "titleHeader": "Лига чемпионов КАФ",
+   "titleFooter": "18.12 · 20:00",
+   "image": "https://img.balllive.icu/football/leagues/12.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1647692#player_block"
+  },
+  {
+   "title": "Ницца — Тулуза",
+   "titleHeader": "Кубок Франции",
+   "titleFooter": "18.12 · 21:00",
+   "image": "https://img.balllive.icu/football/leagues/66.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1653662#player_block"
+  },
+  {
+   "title": "Ним — Канн",
+   "titleHeader": "Кубок Франции",
+   "titleFooter": "18.12 · 21:00",
+   "image": "https://img.balllive.icu/football/leagues/66.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1653663#player_block"
+  },
+  {
+   "title": "Реймс — Руан",
+   "titleHeader": "Кубок Франции",
+   "titleFooter": "18.12 · 21:00",
+   "image": "https://img.balllive.icu/football/leagues/66.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1653668#player_block"
+  },
+  {
+   "title": "Амедспор — Гёзтепе",
+   "titleHeader": "Суперлига",
+   "titleFooter": "18.12 · 21:00",
+   "image": "https://cdn.lbnet.top/football/leagues/203.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1584502#player_block"
+  },
+  {
+   "title": "Касымпаша — Фенербахче",
+   "titleHeader": "Суперлига",
+   "titleFooter": "18.12 · 21:00",
+   "image": "https://cdn.lbnet.top/football/leagues/203.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1584507#player_block"
+  },
+  {
+   "title": "Бурсаспор — Умраниеспор",
+   "titleHeader": "Первая лига",
+   "titleFooter": "18.12 · 21:00",
+   "image": "https://cdn.lbnet.top/football/leagues/204.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1585870#player_block"
+  },
+  {
+   "title": "Истра — Осиек",
+   "titleHeader": "Первая лига",
+   "titleFooter": "18.12 · 21:00",
+   "image": "https://cdn.lbnet.top/football/leagues/210.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1548583#player_block"
+  },
+  {
+   "title": "Фрозиноне — Лацио",
+   "titleHeader": "Серия А",
+   "titleFooter": "18.12 · 21:30",
+   "image": "https://cdn.lbnet.top/football/leagues/135.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1550241#player_block"
+  },
+  {
+   "title": "Энерги — Хольштайн",
+   "titleHeader": "Вторая Бундеслига",
+   "titleFooter": "18.12 · 21:30",
+   "image": "https://cdn.lbnet.top/football/leagues/79.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1576270#player_block"
+  },
+  {
+   "title": "Нюрнберг — Оснабрюк",
+   "titleHeader": "Вторая Бундеслига",
+   "titleFooter": "18.12 · 21:30",
+   "image": "https://cdn.lbnet.top/football/leagues/79.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1576275#player_block"
+  },
+  {
+   "title": "Айнтрахт (жен) — Фрайбург (жен)",
+   "titleHeader": "Женская Бундеслига",
+   "titleFooter": "18.12 · 21:30",
+   "image": "https://cdn.lbnet.top/football/leagues/82.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1593192#player_block"
+  },
+  {
+   "title": "Виктория — Вальдхоф",
+   "titleHeader": "Третья лига",
+   "titleFooter": "18.12 · 22:00",
+   "image": "https://img.balllive.icu/football/leagues/80.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1584122#player_block"
+  },
+  {
+   "title": "ЧФР Клуж — Хунедоара",
+   "titleHeader": "Лига I",
+   "titleFooter": "18.12 · 22:00",
+   "image": "https://img.balllive.icu/football/leagues/283.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1565335#player_block"
+  },
+  {
+   "title": "Телстар — Виллем II",
+   "titleHeader": "Эредивизи",
+   "titleFooter": "18.12 · 23:00",
+   "image": "https://cdn.lbnet.top/football/leagues/88.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1552268#player_block"
+  },
+  {
+   "title": "Эсперанс — Петру Атлетику",
+   "titleHeader": "Лига чемпионов КАФ",
+   "titleFooter": "18.12 · 23:00",
+   "image": "https://img.balllive.icu/football/leagues/12.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1647690#player_block"
+  },
+  {
+   "title": "Белуиздад — Маниема",
+   "titleHeader": "Кубок Конфедерации КАФ",
+   "titleFooter": "18.12 · 23:00",
+   "image": "https://img.balllive.icu/football/leagues/20.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1653769#player_block"
+  },
+  {
+   "title": "Leicester City U21 — Боруссия Дортмунд II",
+   "titleHeader": "Международный кубок Премьер-лиги",
+   "titleFooter": "18.12 · 23:00",
+   "image": "https://cdn.lbnet.top/football/leagues/1039.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1623301#player_block"
+  },
+  {
+   "title": "Бавария — Вердер",
+   "titleHeader": "Бундеслига",
+   "titleFooter": "18.12 · 23:30",
+   "image": "https://cdn.lbnet.top/football/leagues/78.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1575257#player_block"
+  },
+  {
+   "title": "Верона — Кремонезе",
+   "titleHeader": "Серия В",
+   "titleFooter": "18.12 · 23:30",
+   "image": "https://cdn.lbnet.top/football/leagues/136.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1601672#player_block"
+  },
+  {
+   "title": "Куинз Парк — Рэйт Роверс",
+   "titleHeader": "Чемпионшип",
+   "titleFooter": "18.12 · 23:30",
+   "image": "https://img.balllive.icu/football/leagues/180.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1556919#player_block"
+  },
+  {
+   "title": "Гроссето — Форли",
+   "titleHeader": "Серия C - Группа B",
+   "titleFooter": "18.12 · 23:30",
+   "image": "https://media.api-sports.io/football/leagues/942.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1608792#player_block"
+  },
+  {
+   "title": "Самбенедеттезе — Остия Маре",
+   "titleHeader": "Серия C - Группа B",
+   "titleFooter": "18.12 · 23:30",
+   "image": "https://media.api-sports.io/football/leagues/942.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1608798#player_block"
   }
  ]
 }
