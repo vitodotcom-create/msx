@@ -939,6 +939,12 @@
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-w83888.json"
   },
   {
+   "title": "Ученица Мессинга",
+   "titleFooter": "✓ просмотрено · 16 серий",
+   "image": "https://cdn.svstat.net/oblojka/24695.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w65204.json"
+  },
+  {
    "title": "Фарго",
    "titleFooter": "✓ просмотрено · 51 серий",
    "image": "https://cdn.svstat.net/oblojka/37849.jpg",
