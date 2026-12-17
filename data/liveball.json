@@ -9,10 +9,19 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 17:56",
+   "titleFooter": "Все матчи · обновлено 18:02",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
+  },
+  {
+   "title": "Мардин — Сариер",
+   "titleHeader": "Первая лига",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/204.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1585857#player_block"
   },
   {
    "title": "Уругвай (U-20) — Чили (U-20)",
@@ -22,15 +31,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1657489#player_block"
-  },
-  {
-   "title": "Мардин — Сариер",
-   "titleHeader": "Первая лига",
-   "titleFooter": "17.12 · 18:00",
-   "image": "https://cdn.lbnet.top/football/leagues/204.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1585857#player_block"
   },
   {
    "title": "Карабах — Кяпаз",
