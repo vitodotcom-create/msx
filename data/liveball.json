@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:04",
+   "titleFooter": "Все матчи · обновлено 21:06",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Kongsvinger — Хам-Кам",
    "titleHeader": "Элитсерия",
-   "titleFooter": "● LIVE 4′ · 0 : 0",
+   "titleFooter": "● LIVE 6′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/103.png",
    "imageFiller": "smart",
    "color": "msx-red",
