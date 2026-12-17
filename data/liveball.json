@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 19:22",
+   "titleFooter": "Все матчи · обновлено 19:24",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Мардин — Сариер",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 58′ · 1 : 1",
+   "titleFooter": "● LIVE 60′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Аль-Рияд — Аль-Иттихад",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 37′ · 0 : 2",
+   "titleFooter": "● LIVE 39′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
