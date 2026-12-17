@@ -107,6 +107,21 @@ async function pushLiveballJson(h) {
   }
 }
 
+// Прячет окна «нашего» Chrome (запущенного с профилем liveball-chrome-profile*) — без значка на панели задач,
+// на любом рабочем столе. Только Windows; работает через PowerShell и стандартный ShowWindow.
+function hideWindows() {
+  if (process.platform !== 'win32') return;
+  const ps = `
+Add-Type -Namespace W -Name U -MemberDefinition '[DllImport("user32.dll")] public static extern bool ShowWindow(System.IntPtr h, int c);
+[DllImport("user32.dll")] public static extern bool EnumWindows(EnumProc f, System.IntPtr p);
+[DllImport("user32.dll")] public static extern uint GetWindowThreadProcessId(System.IntPtr h, out uint pid);
+[DllImport("user32.dll")] public static extern bool IsWindowVisible(System.IntPtr h);
+public delegate bool EnumProc(System.IntPtr h, System.IntPtr p);'
+$ids = @(Get-CimInstance Win32_Process -Filter "Name='chrome.exe'" | Where-Object { $_.CommandLine -like '*liveball-chrome-profile*' } | ForEach-Object { [uint32]$_.ProcessId })
+[W.U]::EnumWindows({ param($h, $p) $id = 0; [void][W.U]::GetWindowThreadProcessId($h, [ref]$id); if ($ids -contains $id -and [W.U]::IsWindowVisible($h)) { [void][W.U]::ShowWindow($h, 0) }; $true }, [System.IntPtr]::Zero) | Out-Null`;
+  try { require('child_process').execFileSync('powershell', ['-NoProfile', '-NonInteractive', '-Command', ps], { stdio: 'ignore', timeout: 20000, windowsHide: true }); } catch (e) {}
+}
+
 function publish() {
   try {
     const tok = process.env.GH_TOKEN;
@@ -145,10 +160,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     context = await (headed ? chromium.launchPersistentContext(profile, { ...opts, channel: 'chrome' }) : Promise.reject())
       .catch(() => chromium.launchPersistentContext(headed ? profile : profile + '-hl', opts)); // у невидимого свой профиль
     page = context.pages()[0] || await context.newPage();
-    if (headed) { // окно Chrome сразу сворачиваем: на экране его не видно, только значок на панели задач
-      try { const cdp = await context.newCDPSession(page); const { windowId } = await cdp.send('Browser.getWindowForTarget');
-        await cdp.send('Browser.setWindowBounds', { windowId, bounds: { windowState: 'minimized' } }); } catch (e) {}
-    }
+    if (headed) { hideWindows(); setTimeout(hideWindows, 3000); } // окно Chrome прячем совсем: ни на экране, ни на панели задач
     apiSeen = false; searchedInSession = 0; // searchedInSession — страницы, где плеер есть
     page.on('response', async r => {
       if (!r.url().includes('/api/c/')) return;
