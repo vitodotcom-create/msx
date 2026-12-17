@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 15:29",
+   "titleFooter": "Все матчи · обновлено 15:31",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,20 +17,11 @@
   {
    "title": "Сабах — Сумгаит",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 26′ · 1 : 0",
+   "titleFooter": "● LIVE 28′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/419.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1601876#player_block"
-  },
-  {
-   "title": "Japan U18 — South Korea U18",
-   "titleHeader": "Товарищеский матч",
-   "titleFooter": "17.12 · 13:30",
-   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1657488#player_block"
   },
   {
    "title": "Уругвай (U-20) — Чили (U-20)",
