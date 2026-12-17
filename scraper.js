@@ -145,6 +145,10 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     context = await (headed ? chromium.launchPersistentContext(profile, { ...opts, channel: 'chrome' }) : Promise.reject())
       .catch(() => chromium.launchPersistentContext(headed ? profile : profile + '-hl', opts)); // у невидимого свой профиль
     page = context.pages()[0] || await context.newPage();
+    if (headed) { // окно Chrome сразу сворачиваем: на экране его не видно, только значок на панели задач
+      try { const cdp = await context.newCDPSession(page); const { windowId } = await cdp.send('Browser.getWindowForTarget');
+        await cdp.send('Browser.setWindowBounds', { windowId, bounds: { windowState: 'minimized' } }); } catch (e) {}
+    }
     apiSeen = false; searchedInSession = 0; // searchedInSession — страницы, где плеер есть
     page.on('response', async r => {
       if (!r.url().includes('/api/c/')) return;
