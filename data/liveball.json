@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:00",
+   "titleFooter": "Все матчи · обновлено 22:02",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,11 +26,20 @@
   {
    "title": "Эксельсиор '31 — НЕК",
    "titleHeader": "Кубок Нидерландов",
-   "titleFooter": "● LIVE 15′ · 1 : 1",
+   "titleFooter": "● LIVE 17′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/90.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1648192#player_block"
+  },
+  {
+   "title": "Кадис — Спортинг Хихон",
+   "titleHeader": "Кубок Испании",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/143.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1654374#player_block"
   },
   {
    "title": "Андорра — Тенерифе",
@@ -40,15 +49,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1654369#player_block"
-  },
-  {
-   "title": "Кадис — Спортинг Хихон",
-   "titleHeader": "Кубок Испании",
-   "titleFooter": "17.12 · 22:00",
-   "image": "https://cdn.lbnet.top/football/leagues/143.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1654374#player_block"
   },
   {
    "title": "Висла Плоцк — Лех",
