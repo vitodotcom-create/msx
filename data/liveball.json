@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:44",
+   "titleFooter": "Все матчи · обновлено 21:46",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Аль-Хиляль — Абха",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 81′ · 0 : 0",
+   "titleFooter": "● LIVE 83′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Kongsvinger — Хам-Кам",
    "titleHeader": "Элитсерия",
-   "titleFooter": "● LIVE 44′ · 0 : 1",
+   "titleFooter": "● LIVE 45′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/103.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,10 +35,10 @@
   {
    "title": "Эксельсиор '31 — НЕК",
    "titleHeader": "Кубок Нидерландов",
-   "titleFooter": "17.12 · 21:45",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/90.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1648192#player_block"
   },
   {
