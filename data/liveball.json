@@ -9,28 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 07:49",
+   "titleFooter": "Все матчи · обновлено 11:16",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Turks and Caicos Islands W — British Virgin Islands W",
-   "titleHeader": "Товарищеский матч (жен)",
-   "titleFooter": "17.12 · 05:00",
-   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1654440#player_block"
-  },
-  {
-   "title": "Turks and Caicos Islands W — Bahamas W",
-   "titleHeader": "Товарищеский матч (жен)",
-   "titleFooter": "17.12 · 05:00",
-   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1654442#player_block"
   },
   {
    "title": "Japan U18 — South Korea U18",
