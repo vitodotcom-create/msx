@@ -10,7 +10,7 @@
  "items": [
   {
    "title": "Шершни",
-   "titleFooter": "Осталось 4 · след. 4×1",
+   "titleFooter": "Осталось 5 · след. 4×1",
    "image": "https://cdn.svstat.net/oblojka/50132.jpg",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-yellowjackets.json",
    "color": "msx-green"
@@ -122,7 +122,7 @@
   },
   {
    "title": "Король Талсы",
-   "titleFooter": "Осталось 9 · след. 4×1",
+   "titleFooter": "Осталось 10 · след. 4×1",
    "image": "https://cdn.svstat.net/oblojka/50241.jpg",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms76891.json",
    "color": "msx-green"
