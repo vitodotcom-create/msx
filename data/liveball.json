@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 16:52",
+   "titleFooter": "Все матчи · обновлено 16:54",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Сабах — Сумгаит",
-   "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 90′ · 5 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/419.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1601876#player_block"
   },
   {
    "title": "Уругвай (U-20) — Чили (U-20)",
