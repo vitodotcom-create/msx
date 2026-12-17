@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:44",
+   "titleFooter": "Все матчи · обновлено 20:46",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Аль-Хиляль — Абха",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 42′ · 0 : 0",
+   "titleFooter": "● LIVE 44′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
