@@ -1,0 +1,640 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		012D99A10AFF774DBD2EAAC7 /* MatchRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFF4023131F76FFB3B614E30 /* MatchRepository.swift */; };
+		0804E339BDB598BF99228D8B /* MatchOrder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A2C3957A973445E6BE3418F /* MatchOrder.swift */; };
+		0E9FDBB97E19C2D75CC0779D /* Match.swift in Sources */ = {isa = PBXBuildFile; fileRef = B025219E7F09D8F9CEBBACD6 /* Match.swift */; };
+		14C09AB8A81EBA4092D5A78C /* AIFootballTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD2A7B84113F07FE266D913E /* AIFootballTests.swift */; };
+		19B0FEA6594F19CF5E649F5E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5F4C95511F641006BAED08BA /* Assets.xcassets */; };
+		276C528D4FAADB29CDFDE803 /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF3AC7488B9D04197D999F38 /* Config.swift */; };
+		30EFD3BE73375DB99879B8DB /* LogoStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E7540CE80DBBC16A305AA98 /* LogoStore.swift */; };
+		4B518C61F073F3DD673DABF0 /* WidgetViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82AC43256D5A663C831FA981 /* WidgetViews.swift */; };
+		4FF8B28F466DD63510FF643E /* MatchOrder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A2C3957A973445E6BE3418F /* MatchOrder.swift */; };
+		50A4981721821B582C2275EF /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24B8331CD1F50014BE1FFCDA /* HomeView.swift */; };
+		553C90B64937E6FDFD1F0770 /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67E27CA780B1C374695541FB /* SharedStore.swift */; };
+		59E6422D1A18DE93C220ACA8 /* WidgetIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D97CC3E21935CF8C9D95226 /* WidgetIntents.swift */; };
+		5BA98646EB81AF6FFA5783DA /* FeedParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC5B53B9860B657AEE47F172 /* FeedParser.swift */; };
+		62A8EA25B79115A995EE2280 /* MatchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D27375D9497A693EA27A863 /* MatchView.swift */; };
+		763E664FF0A8D4622720C905 /* AIFootballWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = FDA5E21A436EF6BF449E5D68 /* AIFootballWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8793353389607AF275D375F0 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6122E1AA04A3C13A4240186 /* SettingsView.swift */; };
+		8B774324512E6C0D0C933A87 /* liveball.json in Resources */ = {isa = PBXBuildFile; fileRef = DAA55353C3171242FEDDDB95 /* liveball.json */; };
+		9303D45CCEDEF11B09BEFCD6 /* MatchStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45B7B8FDC92DEFCCEC9D633C /* MatchStore.swift */; };
+		9573F036A37FE90B3AACEDD7 /* MatchesWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0EAA0D8E0697B9A371BE0EB /* MatchesWidget.swift */; };
+		995ED7916E92DD435594F6CC /* Match.swift in Sources */ = {isa = PBXBuildFile; fileRef = B025219E7F09D8F9CEBBACD6 /* Match.swift */; };
+		9D26FE393F07711AEA81089A /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF3AC7488B9D04197D999F38 /* Config.swift */; };
+		AB88746D3B7B3AEB2F668FBE /* FeedParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC5B53B9860B657AEE47F172 /* FeedParser.swift */; };
+		AE20A9905DE571CFEDE38C6B /* LogoStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E7540CE80DBBC16A305AA98 /* LogoStore.swift */; };
+		B533385D12BA3E038A0B4305 /* MatchRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFF4023131F76FFB3B614E30 /* MatchRepository.swift */; };
+		CF88999A933FDBC096E51C9E /* WidgetIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D97CC3E21935CF8C9D95226 /* WidgetIntents.swift */; };
+		D954A0DF8F8DBE6FD7B276B4 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D219AB562D5AA55C5104C3A /* Theme.swift */; };
+		DA8A16FD02C4DE65366CB7CC /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67E27CA780B1C374695541FB /* SharedStore.swift */; };
+		DBE6603AF8E74CB81C5116C1 /* PlayerScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 745975208B69E419BE99E586 /* PlayerScreen.swift */; };
+		E4097C7DF80EC0AD89685B30 /* WidgetViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82AC43256D5A663C831FA981 /* WidgetViews.swift */; };
+		E784AE00B219334EB8AC5E4E /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D219AB562D5AA55C5104C3A /* Theme.swift */; };
+		EE4D48BB22541588F0049DE6 /* AIFootballLiveApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6FD3352069AFB57A59DAF13 /* AIFootballLiveApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D3E517C07BF291759BE85702 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3A50EF0DFF5113910E8EAA5E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 07A0E20213A78525DC071A61;
+			remoteInfo = AIFootballLive;
+		};
+		F47CED88B5F70E562E306734 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3A50EF0DFF5113910E8EAA5E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6EFD38E6FFF9E66A39FD430E;
+			remoteInfo = AIFootballWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E0CEE44DA20F937EA109FD41 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				763E664FF0A8D4622720C905 /* AIFootballWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		10DB1D91DF9A66EE00C0132C /* Widget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Widget.entitlements; sourceTree = "<group>"; };
+		24B8331CD1F50014BE1FFCDA /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		33554611C3FE079E1318AD6D /* AIFootballTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = AIFootballTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3D97CC3E21935CF8C9D95226 /* WidgetIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetIntents.swift; sourceTree = "<group>"; };
+		45B7B8FDC92DEFCCEC9D633C /* MatchStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchStore.swift; sourceTree = "<group>"; };
+		4D219AB562D5AA55C5104C3A /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		4E7540CE80DBBC16A305AA98 /* LogoStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogoStore.swift; sourceTree = "<group>"; };
+		5F4C95511F641006BAED08BA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		67E27CA780B1C374695541FB /* SharedStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedStore.swift; sourceTree = "<group>"; };
+		6A2C3957A973445E6BE3418F /* MatchOrder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchOrder.swift; sourceTree = "<group>"; };
+		745975208B69E419BE99E586 /* PlayerScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerScreen.swift; sourceTree = "<group>"; };
+		7D27375D9497A693EA27A863 /* MatchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchView.swift; sourceTree = "<group>"; };
+		82AC43256D5A663C831FA981 /* WidgetViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetViews.swift; sourceTree = "<group>"; };
+		836D6B9D7D4DF0BD7F159C43 /* App.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = App.entitlements; sourceTree = "<group>"; };
+		A1BD8F323F5518D174C66A8B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		AF3AC7488B9D04197D999F38 /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
+		B025219E7F09D8F9CEBBACD6 /* Match.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Match.swift; sourceTree = "<group>"; };
+		C0EAA0D8E0697B9A371BE0EB /* MatchesWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchesWidget.swift; sourceTree = "<group>"; };
+		D6122E1AA04A3C13A4240186 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		D793256A287F6E3E7A0176D4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		DAA55353C3171242FEDDDB95 /* liveball.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = liveball.json; sourceTree = "<group>"; };
+		EC5B53B9860B657AEE47F172 /* FeedParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedParser.swift; sourceTree = "<group>"; };
+		F6FD3352069AFB57A59DAF13 /* AIFootballLiveApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIFootballLiveApp.swift; sourceTree = "<group>"; };
+		FC72B4111C819A4B2FA2BF18 /* AIFootballLive.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AIFootballLive.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FD2A7B84113F07FE266D913E /* AIFootballTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIFootballTests.swift; sourceTree = "<group>"; };
+		FDA5E21A436EF6BF449E5D68 /* AIFootballWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = AIFootballWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		FFF4023131F76FFB3B614E30 /* MatchRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchRepository.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		3F40FC4A0B0D1625A63BAE0F /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				D793256A287F6E3E7A0176D4 /* Info.plist */,
+				C0EAA0D8E0697B9A371BE0EB /* MatchesWidget.swift */,
+				10DB1D91DF9A66EE00C0132C /* Widget.entitlements */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		5531AB2C6706E4ADC4D73312 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				FD2A7B84113F07FE266D913E /* AIFootballTests.swift */,
+				71FD64C0F17CB30A17DAD499 /* Fixtures */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		55D09411FC64DC405A497124 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				AF3AC7488B9D04197D999F38 /* Config.swift */,
+				EC5B53B9860B657AEE47F172 /* FeedParser.swift */,
+				4E7540CE80DBBC16A305AA98 /* LogoStore.swift */,
+				B025219E7F09D8F9CEBBACD6 /* Match.swift */,
+				6A2C3957A973445E6BE3418F /* MatchOrder.swift */,
+				FFF4023131F76FFB3B614E30 /* MatchRepository.swift */,
+				67E27CA780B1C374695541FB /* SharedStore.swift */,
+				4D219AB562D5AA55C5104C3A /* Theme.swift */,
+				3D97CC3E21935CF8C9D95226 /* WidgetIntents.swift */,
+				82AC43256D5A663C831FA981 /* WidgetViews.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		71FD64C0F17CB30A17DAD499 /* Fixtures */ = {
+			isa = PBXGroup;
+			children = (
+				DAA55353C3171242FEDDDB95 /* liveball.json */,
+			);
+			path = Fixtures;
+			sourceTree = "<group>";
+		};
+		B448E27B294272735CFA0974 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F6FD3352069AFB57A59DAF13 /* AIFootballLiveApp.swift */,
+				836D6B9D7D4DF0BD7F159C43 /* App.entitlements */,
+				5F4C95511F641006BAED08BA /* Assets.xcassets */,
+				24B8331CD1F50014BE1FFCDA /* HomeView.swift */,
+				A1BD8F323F5518D174C66A8B /* Info.plist */,
+				45B7B8FDC92DEFCCEC9D633C /* MatchStore.swift */,
+				7D27375D9497A693EA27A863 /* MatchView.swift */,
+				745975208B69E419BE99E586 /* PlayerScreen.swift */,
+				D6122E1AA04A3C13A4240186 /* SettingsView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		C5D866F78B9828B29BAE44BB = {
+			isa = PBXGroup;
+			children = (
+				B448E27B294272735CFA0974 /* App */,
+				55D09411FC64DC405A497124 /* Shared */,
+				5531AB2C6706E4ADC4D73312 /* Tests */,
+				3F40FC4A0B0D1625A63BAE0F /* Widget */,
+				E198157C7017A7380C6E22E3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E198157C7017A7380C6E22E3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FC72B4111C819A4B2FA2BF18 /* AIFootballLive.app */,
+				33554611C3FE079E1318AD6D /* AIFootballTests.xctest */,
+				FDA5E21A436EF6BF449E5D68 /* AIFootballWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		07A0E20213A78525DC071A61 /* AIFootballLive */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D702FD5599673CD3A92AD14D /* Build configuration list for PBXNativeTarget "AIFootballLive" */;
+			buildPhases = (
+				555AFBEA3660C65D3E29B3DE /* Sources */,
+				95AD290984AE99823BE991A2 /* Resources */,
+				E0CEE44DA20F937EA109FD41 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B56A22BC6B1BBDD7A0B808AC /* PBXTargetDependency */,
+			);
+			name = AIFootballLive;
+			packageProductDependencies = (
+			);
+			productName = AIFootballLive;
+			productReference = FC72B4111C819A4B2FA2BF18 /* AIFootballLive.app */;
+			productType = "com.apple.product-type.application";
+		};
+		41B3D75A9571E43B2BD19EE0 /* AIFootballTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3065AB8FFFDAA611812B21D3 /* Build configuration list for PBXNativeTarget "AIFootballTests" */;
+			buildPhases = (
+				322569D382E4578ED35506C2 /* Sources */,
+				F7A65E5BC4777197564E071E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				962AD3B3D024DE1C5B1DEAEF /* PBXTargetDependency */,
+			);
+			name = AIFootballTests;
+			packageProductDependencies = (
+			);
+			productName = AIFootballTests;
+			productReference = 33554611C3FE079E1318AD6D /* AIFootballTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6EFD38E6FFF9E66A39FD430E /* AIFootballWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C486A9FDADAEF348C97FBB46 /* Build configuration list for PBXNativeTarget "AIFootballWidget" */;
+			buildPhases = (
+				B66A1FB8D733E074B898223C /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AIFootballWidget;
+			packageProductDependencies = (
+			);
+			productName = AIFootballWidget;
+			productReference = FDA5E21A436EF6BF449E5D68 /* AIFootballWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3A50EF0DFF5113910E8EAA5E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					07A0E20213A78525DC071A61 = {
+						ProvisioningStyle = Automatic;
+					};
+					41B3D75A9571E43B2BD19EE0 = {
+						ProvisioningStyle = Automatic;
+					};
+					6EFD38E6FFF9E66A39FD430E = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 271A7DD97037666914F83B6A /* Build configuration list for PBXProject "AIFootballLive" */;
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				ru,
+			);
+			mainGroup = C5D866F78B9828B29BAE44BB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E198157C7017A7380C6E22E3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				07A0E20213A78525DC071A61 /* AIFootballLive */,
+				6EFD38E6FFF9E66A39FD430E /* AIFootballWidget */,
+				41B3D75A9571E43B2BD19EE0 /* AIFootballTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		95AD290984AE99823BE991A2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				19B0FEA6594F19CF5E649F5E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A65E5BC4777197564E071E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8B774324512E6C0D0C933A87 /* liveball.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		322569D382E4578ED35506C2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				14C09AB8A81EBA4092D5A78C /* AIFootballTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		555AFBEA3660C65D3E29B3DE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EE4D48BB22541588F0049DE6 /* AIFootballLiveApp.swift in Sources */,
+				9D26FE393F07711AEA81089A /* Config.swift in Sources */,
+				AB88746D3B7B3AEB2F668FBE /* FeedParser.swift in Sources */,
+				50A4981721821B582C2275EF /* HomeView.swift in Sources */,
+				30EFD3BE73375DB99879B8DB /* LogoStore.swift in Sources */,
+				0E9FDBB97E19C2D75CC0779D /* Match.swift in Sources */,
+				0804E339BDB598BF99228D8B /* MatchOrder.swift in Sources */,
+				B533385D12BA3E038A0B4305 /* MatchRepository.swift in Sources */,
+				9303D45CCEDEF11B09BEFCD6 /* MatchStore.swift in Sources */,
+				62A8EA25B79115A995EE2280 /* MatchView.swift in Sources */,
+				DBE6603AF8E74CB81C5116C1 /* PlayerScreen.swift in Sources */,
+				8793353389607AF275D375F0 /* SettingsView.swift in Sources */,
+				553C90B64937E6FDFD1F0770 /* SharedStore.swift in Sources */,
+				D954A0DF8F8DBE6FD7B276B4 /* Theme.swift in Sources */,
+				59E6422D1A18DE93C220ACA8 /* WidgetIntents.swift in Sources */,
+				4B518C61F073F3DD673DABF0 /* WidgetViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B66A1FB8D733E074B898223C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				276C528D4FAADB29CDFDE803 /* Config.swift in Sources */,
+				5BA98646EB81AF6FFA5783DA /* FeedParser.swift in Sources */,
+				AE20A9905DE571CFEDE38C6B /* LogoStore.swift in Sources */,
+				995ED7916E92DD435594F6CC /* Match.swift in Sources */,
+				4FF8B28F466DD63510FF643E /* MatchOrder.swift in Sources */,
+				012D99A10AFF774DBD2EAAC7 /* MatchRepository.swift in Sources */,
+				9573F036A37FE90B3AACEDD7 /* MatchesWidget.swift in Sources */,
+				DA8A16FD02C4DE65366CB7CC /* SharedStore.swift in Sources */,
+				E784AE00B219334EB8AC5E4E /* Theme.swift in Sources */,
+				CF88999A933FDBC096E51C9E /* WidgetIntents.swift in Sources */,
+				E4097C7DF80EC0AD89685B30 /* WidgetViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		962AD3B3D024DE1C5B1DEAEF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 07A0E20213A78525DC071A61 /* AIFootballLive */;
+			targetProxy = D3E517C07BF291759BE85702 /* PBXContainerItemProxy */;
+		};
+		B56A22BC6B1BBDD7A0B808AC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6EFD38E6FFF9E66A39FD430E /* AIFootballWidget */;
+			targetProxy = F47CED88B5F70E562E306734 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		00B866B7E10B354B24A18621 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widget/Widget.entitlements;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vitodotcom.aifootball.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		099CCD5457D9AF88225A85BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vitodotcom.aifootball.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AIFootballLive.app/AIFootballLive";
+			};
+			name = Debug;
+		};
+		1145D317F495A1A8BE301385 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/App.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vitodotcom.aifootball;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		54465BEB02D68D7C635A0628 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vitodotcom.aifootball.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AIFootballLive.app/AIFootballLive";
+			};
+			name = Release;
+		};
+		7D76B201EBD41ECF52B28E97 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/App.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vitodotcom.aifootball;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		84F00D4FB32EBB10AA38EEDF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C0286B7CD4BB3F073DA2874A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C55774BACD4C5F9FC54AF439 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widget/Widget.entitlements;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vitodotcom.aifootball.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		271A7DD97037666914F83B6A /* Build configuration list for PBXProject "AIFootballLive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C0286B7CD4BB3F073DA2874A /* Debug */,
+				84F00D4FB32EBB10AA38EEDF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3065AB8FFFDAA611812B21D3 /* Build configuration list for PBXNativeTarget "AIFootballTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				099CCD5457D9AF88225A85BD /* Debug */,
+				54465BEB02D68D7C635A0628 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C486A9FDADAEF348C97FBB46 /* Build configuration list for PBXNativeTarget "AIFootballWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00B866B7E10B354B24A18621 /* Debug */,
+				C55774BACD4C5F9FC54AF439 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D702FD5599673CD3A92AD14D /* Build configuration list for PBXNativeTarget "AIFootballLive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1145D317F495A1A8BE301385 /* Debug */,
+				7D76B201EBD41ECF52B28E97 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3A50EF0DFF5113910E8EAA5E /* Project object */;
+}
