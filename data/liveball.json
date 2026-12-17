@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 15:42",
+   "titleFooter": "Все матчи · обновлено 15:44",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Сабах — Сумгаит",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 39′ · 3 : 0",
+   "titleFooter": "● LIVE 42′ · 3 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/419.png",
    "imageFiller": "smart",
    "color": "msx-red",
