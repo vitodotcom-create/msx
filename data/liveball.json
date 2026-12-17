@@ -9,28 +9,28 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:51",
+   "titleFooter": "Все матчи · обновлено 22:53",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Kongsvinger — Хам-Кам",
-   "titleHeader": "Элитсерия",
-   "titleFooter": "● LIVE 90′ · 1 : 1",
-   "image": "https://img.balllive.icu/football/leagues/103.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1657301#player_block"
-  },
-  {
    "title": "Эксельсиор '31 — НЕК",
    "titleHeader": "Кубок Нидерландов",
-   "titleFooter": "● LIVE 50′ · 2 : 1",
+   "titleFooter": "● LIVE 51′ · 2 : 2",
    "image": "https://img.balllive.icu/football/leagues/90.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1648192#player_block"
+  },
+  {
+   "title": "Андорра — Тенерифе",
+   "titleHeader": "Кубок Испании",
+   "titleFooter": "● LIVE Перерыв · 1 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/143.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1654369#player_block"
   },
   {
    "title": "Кадис — Спортинг Хихон",
@@ -40,15 +40,6 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1654374#player_block"
-  },
-  {
-   "title": "Андорра — Тенерифе",
-   "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE 45′ · 1 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/143.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1654369#player_block"
   },
   {
    "title": "Висла Плоцк — Лех",
