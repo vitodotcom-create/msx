@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:48",
+   "titleFooter": "Все матчи · обновлено 23:50",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Кадис — Спортинг Хихон",
    "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE 88′ · 1 : 1",
+   "titleFooter": "● LIVE 90′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/143.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Андорра — Тенерифе",
    "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE 83′ · 1 : 1",
+   "titleFooter": "● LIVE 85′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/143.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Униан Лейрия — Порту",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 44′ · 0 : 0",
+   "titleFooter": "● LIVE Перерыв · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/96.png",
    "imageFiller": "smart",
    "color": "msx-red",
