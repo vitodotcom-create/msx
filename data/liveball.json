@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 00:00",
+   "titleFooter": "Все матчи · обновлено 00:01",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Кадис — Спортинг Хихон",
    "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE 97′ · 2 : 1",
+   "titleFooter": "● LIVE 98′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/143.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -60,6 +60,42 @@
    "action": "link:https://liveball.sx/match/1623303#player_block"
   },
   {
+   "title": "Брага — Эгнатия",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1636390#player_block"
+  },
+  {
+   "title": "Норшелланн — КуПС",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1636458#player_block"
+  },
+  {
+   "title": "Пафос — Хартс",
+   "titleHeader": "Лига конференций",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/848.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1636461#player_block"
+  },
+  {
+   "title": "Флитвуд Таун — Эвертон",
+   "titleHeader": "Кубок Лиги",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/48.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1648238#player_block"
+  },
+  {
    "title": "Аякс — Хетафе",
    "titleHeader": "Лига конференций",
    "titleFooter": "18.12 · 00:00",
@@ -85,15 +121,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1636387#player_block"
-  },
-  {
-   "title": "Брага — Эгнатия",
-   "titleHeader": "Лига конференций",
-   "titleFooter": "18.12 · 00:00",
-   "image": "https://cdn.lbnet.top/football/leagues/848.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1636390#player_block"
   },
   {
    "title": "Црвена Звезда — Трабзонспор",
@@ -177,24 +204,6 @@
    "action": "link:https://liveball.sx/match/1636455#player_block"
   },
   {
-   "title": "Норшелланн — КуПС",
-   "titleHeader": "Лига конференций",
-   "titleFooter": "18.12 · 00:00",
-   "image": "https://cdn.lbnet.top/football/leagues/848.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1636458#player_block"
-  },
-  {
-   "title": "Пафос — Хартс",
-   "titleHeader": "Лига конференций",
-   "titleFooter": "18.12 · 00:00",
-   "image": "https://cdn.lbnet.top/football/leagues/848.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1636461#player_block"
-  },
-  {
    "title": "Панатинаикос — Брайтон",
    "titleHeader": "Лига конференций",
    "titleFooter": "18.12 · 00:00",
@@ -220,15 +229,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1636481#player_block"
-  },
-  {
-   "title": "Флитвуд Таун — Эвертон",
-   "titleHeader": "Кубок Лиги",
-   "titleFooter": "18.12 · 00:00",
-   "image": "https://cdn.lbnet.top/football/leagues/48.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1648238#player_block"
   },
   {
    "title": "Гранада — Атлетик",
