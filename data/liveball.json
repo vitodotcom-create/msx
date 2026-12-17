@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:54",
+   "titleFooter": "Все матчи · обновлено 22:56",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Эксельсиор '31 — НЕК",
    "titleHeader": "Кубок Нидерландов",
-   "titleFooter": "● LIVE 52′ · 2 : 2",
+   "titleFooter": "● LIVE 55′ · 2 : 2",
    "image": "https://img.balllive.icu/football/leagues/90.png",
    "imageFiller": "smart",
    "color": "msx-red",
