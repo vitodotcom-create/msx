@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write # только для ветки claude/ai-football-live-build
 
 concurrency:
   group: ios-app-${{ github.ref }}
@@ -78,3 +78,17 @@ jobs:
             !ios/AIFootballLive/build/dd
             !ios/AIFootballLive/build/dev
             ${{ runner.temp }}/shots
+      - name: Publish build branch
+        # Отдельная ветка только с готовыми файлами; main и ветку страницы не меняет.
+        run: |
+          out="$RUNNER_TEMP/out"; mkdir -p "$out/screenshots"
+          cp build/AIFootballLive.ipa "$out/"
+          cp "$RUNNER_TEMP"/shots/*.png "$out/screenshots/"
+          cp -R AIFootballLive.xcodeproj "$out/"; rm -rf "$out"/AIFootballLive.xcodeproj/xcuserdata "$out"/AIFootballLive.xcodeproj/project.xcworkspace/xcuserdata
+          mkdir "$out/plists"; cp App/Info.plist "$out/plists/App-Info.plist"; cp Widget/Info.plist "$out/plists/Widget-Info.plist"
+          cp App/App.entitlements Widget/Widget.entitlements "$out/plists/"
+          cd "$out"; git init -q -b claude/ai-football-live-build; git add -A
+          git -c user.name=ios-build -c user.email=ios-build@users.noreply.github.com commit -qm "Build of $GITHUB_SHA"
+          git -c http.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64)" push -qf "https://github.com/$GITHUB_REPOSITORY.git" claude/ai-football-live-build
+        env:
+          GH_TOKEN: ${{ github.token }}
