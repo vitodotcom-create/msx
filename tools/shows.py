@@ -299,8 +299,10 @@ def main():
             for n in sorted(sv):
                 season = {"title": f"{n} сезон", "image": f"https://cdn.svstat.net/oblojka/{sv[n]['id']}.jpg", "imageFiller": "cover", "color": "msx-gray"}
                 if eps.get(n):
+                    mine = videos.get(f"w{sid}", {})  # прямые ссылки на серии (links.txt, метка [w<id> 1x3])
                     ep_items = [{"title": f"✓ Серия {e['number']}", "titleFooter": ep_footer(e["airdate"]), "color": "msx-gray",
-                                 "action": f"link:{sv[n]['url']}#rewind={e['number']}_seriya_na_0_minute_1_sekunde"} for e in eps[n]]
+                                 "action": ("video:" + mine[(n, e["number"])][0]) if (n, e["number"]) in mine
+                                 else f"link:{sv[n]['url']}#rewind={e['number']}_seriya_na_0_minute_1_sekunde"} for e in eps[n]]
                     ep_items.append({"title": "Весь сезон", "titleFooter": "страница на seasonvar", "color": "msx-glass", "action": "link:" + sv[n]["url"]})
                     dump(f"show-w{sid}-s{n}.json", {"type": "list", "headline": f"{title} · {n} сезон",
                          "template": {"type": "separate", "layout": "0,0,2,2", "color": "msx-blue"}, "items": [BACK] + ep_items})

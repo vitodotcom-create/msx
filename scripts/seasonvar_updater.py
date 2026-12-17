@@ -91,6 +91,9 @@ def wanted() -> Dict[str, List[tuple]]:
     try:
         tiles = json.load(open(os.path.join(DATA, "series.json"), encoding="utf-8"))["items"]
         on_screen = {re.search(r"show-(.+?)\.json", t["action"]).group(1) for t in tiles if "show-" in t.get("action", "")}
+        # и просмотренные сериалы (show-w<id>): у них тоже нужны ссылки под каждой серией
+        tiles = json.load(open(os.path.join(DATA, "watched.json"), encoding="utf-8"))["items"]
+        on_screen |= {re.search(r"show-(.+?)\.json", t["action"]).group(1) for t in tiles if "show-" in t.get("action", "")}
     except Exception:
         on_screen = None
     need = {}
@@ -102,7 +105,7 @@ def wanted() -> Dict[str, List[tuple]]:
         for it in json.load(open(f, encoding="utf-8")).get("items", []):
             a, t = it.get("action", ""), it.get("title", "")
             r = re.match(r"link:(\S+?)#rewind=(\d+)_seriya", a)
-            if r and not t.startswith("✓"):
+            if r and (not t.startswith("✓") or re.match(r"w\d+$", slug)):
                 need.setdefault(r.group(1), []).append((slug, season, int(r.group(2))))
     return need
 
