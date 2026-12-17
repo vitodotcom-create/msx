@@ -16,18 +16,18 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/41263.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-41263-Rytcar__Semi_Korolevstv_Mezhevoj_rytcar__psojxwc.html"
+   "titleFooter": "✓ 6 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w74333-s1.json"
   },
   {
    "title": "2 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/51633.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
+   "titleFooter": "открыть на seasonvar",
    "action": "link:https://seasonvar.ru/serial-51633-Rytcar__Semi_Korolevstv_Mezhevoj_rytcar_-2-season.html"
   }
  ]

@@ -16,11 +16,11 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/23050.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-23050-Tredstoun_psbdyru-0000-sezon.html"
+   "titleFooter": "✓ 10 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w63303-s1.json"
   }
  ]
 }

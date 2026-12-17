@@ -16,11 +16,11 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/35885.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-35885-Oderzhimost__2023_psfregj.html"
+   "titleFooter": "✓ 4 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w83888-s1.json"
   }
  ]
 }

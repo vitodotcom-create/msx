@@ -16,11 +16,11 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/35379.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-35379-Nochnoj_administrator_psxlhwi.html"
+   "titleFooter": "✓ 12 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w48044-s1.json"
   }
  ]
 }

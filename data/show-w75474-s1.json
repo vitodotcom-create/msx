@@ -1,0 +1,48 @@
+{
+ "type": "list",
+ "headline": "Код на миллиард долларов · 1 сезон",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,2",
+  "color": "msx-blue"
+ },
+ "items": [
+  {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
+   "title": "✓ Серия 1",
+   "titleFooter": "07.10.2021",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-31203-Kod_na_milliard_dollarov_psbpnfo.html#rewind=1_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 2",
+   "titleFooter": "07.10.2021",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-31203-Kod_na_milliard_dollarov_psbpnfo.html#rewind=2_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 3",
+   "titleFooter": "07.10.2021",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-31203-Kod_na_milliard_dollarov_psbpnfo.html#rewind=3_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 4",
+   "titleFooter": "07.10.2021",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-31203-Kod_na_milliard_dollarov_psbpnfo.html#rewind=4_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "Весь сезон",
+   "titleFooter": "страница на seasonvar",
+   "color": "msx-glass",
+   "action": "link:https://seasonvar.ru/serial-31203-Kod_na_milliard_dollarov_psbpnfo.html"
+  }
+ ]
+}

@@ -16,18 +16,18 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/41169.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-41169-Den__SHakala_psqpyru.html"
+   "titleFooter": "✓ 10 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w83432-s1.json"
   },
   {
    "title": "2 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/51615.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
+   "titleFooter": "открыть на seasonvar",
    "action": "link:https://seasonvar.ru/serial-51615-Den__SHakala-2-season.html"
   }
  ]

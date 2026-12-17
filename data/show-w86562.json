@@ -16,11 +16,11 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/40155.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-40155-Olenenok_psxebyk.html"
+   "titleFooter": "✓ 7 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w86562-s1.json"
   }
  ]
 }

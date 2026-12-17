@@ -16,19 +16,19 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/65.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-65-Rim_pssyudei-1-season.html"
+   "titleFooter": "✓ 12 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w195-s1.json"
   },
   {
    "title": "2 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/66.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-66-Rim_pskbpyn-2-sezon.html"
+   "titleFooter": "✓ 10 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w195-s2.json"
   }
  ]
 }

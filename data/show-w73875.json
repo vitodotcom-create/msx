@@ -16,19 +16,19 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/30273.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-30273-Kashtanovyj_chelovechek_psskdzh.html"
+   "titleFooter": "✓ 6 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w73875-s1.json"
   },
   {
    "title": "2 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/48907.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-48907-Kashtanovyj_chelovechek-2-season.html"
+   "titleFooter": "✓ 6 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w73875-s2.json"
   }
  ]
 }

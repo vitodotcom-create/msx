@@ -16,51 +16,51 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/11247.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-11247--Luchshe_zvonite_Solu--_psoixap-1---season.html"
+   "titleFooter": "✓ 10 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w35595-s1.json"
   },
   {
    "title": "2 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/13194.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-13194--Luchshe_zvonite__Solu--_psisxpr-00002--sezon.html"
+   "titleFooter": "✓ 10 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w35595-s2.json"
   },
   {
    "title": "3 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/15485.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-15485-Luchshe_zvonite__Solu-_psficjp-003--sezon.html"
+   "titleFooter": "✓ 10 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w35595-s3.json"
   },
   {
    "title": "4 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/19136.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-19136-Luchshe_zvonite_Solu_psiwmvy-04-sezon.html"
+   "titleFooter": "✓ 10 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w35595-s4.json"
   },
   {
    "title": "5 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/24091.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-24091-Luchshe_zvonite_Solu_pslkuyd-5-sezon.html"
+   "titleFooter": "✓ 10 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w35595-s5.json"
   },
   {
    "title": "6 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/32282.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-32282-Luchshe_zvonite_Solu_psbukzc-6-season.html"
+   "titleFooter": "✓ 13 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w35595-s6.json"
   }
  ]
 }

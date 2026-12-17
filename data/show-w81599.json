@@ -16,19 +16,19 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/39189.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-39189-Dzhentl_meny_psmcwpd.html"
+   "titleFooter": "✓ 8 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w81599-s1.json"
   },
   {
    "title": "2 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/44561.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-44561-Dzhentl_meny_psxhevt-2-season.html"
+   "titleFooter": "✓ 8 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w81599-s2.json"
   }
  ]
 }

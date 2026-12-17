@@ -16,51 +16,51 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/10759.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-10759--Gosudarstvennyj_sekretar__psbrywk-00001-sezon.html"
+   "titleFooter": "✓ 22 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w37815-s1.json"
   },
   {
    "title": "2 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/12596.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-12596-Gosudarstvennyj_sekretar__pstclrv-0002-sezon.html"
+   "titleFooter": "✓ 23 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w37815-s2.json"
   },
   {
    "title": "3 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/14389.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-14389--Gosudarstvennyj_sekretar_psjlgqx-3-sezon.html"
+   "titleFooter": "✓ 23 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w37815-s3.json"
   },
   {
    "title": "4 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/16884.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-16884-Gosudarstvennyj_sekretar__psxqjrg-4-season.html"
+   "titleFooter": "✓ 22 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w37815-s4.json"
   },
   {
    "title": "5 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/20211.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-20211-Gosudarstvennyj_sekretar_psrfdcb-000005-sezon.html"
+   "titleFooter": "✓ 20 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w37815-s5.json"
   },
   {
    "title": "6 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/23468.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-23468-Gosudarstvennyj_sekretar__pscsjeb-6-season.html"
+   "titleFooter": "✓ 10 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w37815-s6.json"
   }
  ]
 }

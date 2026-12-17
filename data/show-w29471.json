@@ -16,51 +16,51 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/6432.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-6432-Vikingi--_pskgtcw-0001--sezon.html"
+   "titleFooter": "✓ 9 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w29471-s1.json"
   },
   {
    "title": "2 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/8845.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-8845-Vikingi-_pspstio-02--sezon.html"
+   "titleFooter": "✓ 10 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w29471-s2.json"
   },
   {
    "title": "3 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/11277.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-11277-Vikingi-_psilagq-3--sezon.html"
+   "titleFooter": "✓ 10 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w29471-s3.json"
   },
   {
    "title": "4 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/13204.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-13204-Vikingi--_pshjoix-004--sezon.html"
+   "titleFooter": "✓ 20 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w29471-s4.json"
   },
   {
    "title": "5 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/16304.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-16304-Vikingi-_pslmzfr-000005--sezon.html"
+   "titleFooter": "✓ 20 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w29471-s5.json"
   },
   {
    "title": "6 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/23719.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-23719-Vikingi-_psqoujw-0006--sezon.html"
+   "titleFooter": "✓ 20 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w29471-s6.json"
   }
  ]
 }

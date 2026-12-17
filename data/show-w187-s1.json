@@ -1,0 +1,66 @@
+{
+ "type": "list",
+ "headline": "Во все тяжкие · 1 сезон",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,2",
+  "color": "msx-blue"
+ },
+ "items": [
+  {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
+   "title": "✓ Серия 1",
+   "titleFooter": "21.01.2008",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-884-Vo_vse_tyazhkie-_pswepry-0001--sezon.html#rewind=1_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 2",
+   "titleFooter": "28.01.2008",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-884-Vo_vse_tyazhkie-_pswepry-0001--sezon.html#rewind=2_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 3",
+   "titleFooter": "11.02.2008",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-884-Vo_vse_tyazhkie-_pswepry-0001--sezon.html#rewind=3_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 4",
+   "titleFooter": "18.02.2008",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-884-Vo_vse_tyazhkie-_pswepry-0001--sezon.html#rewind=4_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 5",
+   "titleFooter": "25.02.2008",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-884-Vo_vse_tyazhkie-_pswepry-0001--sezon.html#rewind=5_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 6",
+   "titleFooter": "03.03.2008",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-884-Vo_vse_tyazhkie-_pswepry-0001--sezon.html#rewind=6_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 7",
+   "titleFooter": "10.03.2008",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-884-Vo_vse_tyazhkie-_pswepry-0001--sezon.html#rewind=7_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "Весь сезон",
+   "titleFooter": "страница на seasonvar",
+   "color": "msx-glass",
+   "action": "link:https://seasonvar.ru/serial-884-Vo_vse_tyazhkie-_pswepry-0001--sezon.html"
+  }
+ ]
+}

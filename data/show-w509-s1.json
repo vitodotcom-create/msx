@@ -1,0 +1,222 @@
+{
+ "type": "list",
+ "headline": "Спартак · 1 сезон",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,2",
+  "color": "msx-blue"
+ },
+ "items": [
+  {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
+   "title": "✓ Серия 1",
+   "titleFooter": "23.01.2010",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=1_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 2",
+   "titleFooter": "30.01.2010",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=2_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 3",
+   "titleFooter": "06.02.2010",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=3_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 4",
+   "titleFooter": "13.02.2010",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=4_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 5",
+   "titleFooter": "20.02.2010",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=5_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 6",
+   "titleFooter": "27.02.2010",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=6_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 7",
+   "titleFooter": "06.03.2010",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=7_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 8",
+   "titleFooter": "13.03.2010",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=8_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 9",
+   "titleFooter": "20.03.2010",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=9_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 10",
+   "titleFooter": "27.03.2010",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=10_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 11",
+   "titleFooter": "03.04.2010",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=11_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 12",
+   "titleFooter": "10.04.2010",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=12_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 13",
+   "titleFooter": "17.04.2010",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=13_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 14",
+   "titleFooter": "28.01.2012",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=14_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 15",
+   "titleFooter": "04.02.2012",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=15_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 16",
+   "titleFooter": "11.02.2012",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=16_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 17",
+   "titleFooter": "18.02.2012",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=17_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 18",
+   "titleFooter": "25.02.2012",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=18_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 19",
+   "titleFooter": "03.03.2012",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=19_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 20",
+   "titleFooter": "10.03.2012",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=20_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 21",
+   "titleFooter": "17.03.2012",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=21_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 22",
+   "titleFooter": "24.03.2012",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=22_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 23",
+   "titleFooter": "31.03.2012",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=23_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 24",
+   "titleFooter": "26.01.2013",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=24_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 25",
+   "titleFooter": "02.02.2013",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=25_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 26",
+   "titleFooter": "09.02.2013",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=26_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 27",
+   "titleFooter": "23.02.2013",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=27_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 28",
+   "titleFooter": "02.03.2013",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=28_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 29",
+   "titleFooter": "09.03.2013",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=29_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 30",
+   "titleFooter": "16.03.2013",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=30_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 31",
+   "titleFooter": "23.03.2013",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=31_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 32",
+   "titleFooter": "06.04.2013",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=32_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 33",
+   "titleFooter": "13.04.2013",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html#rewind=33_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "Весь сезон",
+   "titleFooter": "страница на seasonvar",
+   "color": "msx-glass",
+   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html"
+  }
+ ]
+}

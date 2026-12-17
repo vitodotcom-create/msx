@@ -16,11 +16,11 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/38686.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-38686-Igra_smerti_psrhbol.html"
+   "titleFooter": "✓ 8 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w85822-s1.json"
   }
  ]
 }

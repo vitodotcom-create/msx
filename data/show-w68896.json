@@ -16,11 +16,11 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/26921.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-26921-Hod_Korolevy_pswimqu.html"
+   "titleFooter": "✓ 7 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w68896-s1.json"
   }
  ]
 }

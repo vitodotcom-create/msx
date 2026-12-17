@@ -16,11 +16,11 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/42034.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-42034-Magazin_svetil_nikov_pszcxbj.html"
+   "titleFooter": "✓ 8 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w91907-s1.json"
   }
  ]
 }

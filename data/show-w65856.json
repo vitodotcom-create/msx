@@ -16,19 +16,19 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/33617.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-33617-Odni_iz_nas_pslcesx.html"
+   "titleFooter": "✓ 9 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w65856-s1.json"
   },
   {
    "title": "2 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/41262.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-41262-Odni_iz_nas_psjdmzn-2-season.html"
+   "titleFooter": "✓ 7 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w65856-s2.json"
   }
  ]
 }

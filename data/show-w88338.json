@@ -16,11 +16,11 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/44337.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-44337-Otdel_Q_pswaxes.html"
+   "titleFooter": "✓ 9 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w88338-s1.json"
   }
  ]
 }

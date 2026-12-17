@@ -16,11 +16,11 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/12443.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-12443-Brigada_psokzmr.html"
+   "titleFooter": "✓ 15 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w16004-s1.json"
   }
  ]
 }

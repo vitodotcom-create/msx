@@ -16,26 +16,26 @@
   },
   {
    "title": "4 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/19811.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
+   "titleFooter": "открыть на seasonvar",
    "action": "link:https://seasonvar.ru/serial-19811-Narki_psfexvz-4-sezon.html"
   },
   {
    "title": "5 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/24747.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
+   "titleFooter": "открыть на seasonvar",
    "action": "link:https://seasonvar.ru/serial-24747-Narki_psikstb-5-season.html"
   },
   {
    "title": "6 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/27726.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
+   "titleFooter": "открыть на seasonvar",
    "action": "link:https://seasonvar.ru/serial-27726-Narki_pskqpoe-6-season.html"
   }
  ]

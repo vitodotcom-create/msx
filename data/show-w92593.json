@@ -16,18 +16,18 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/17744.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-17744-Proryv_psqlrbp-1-season.html"
+   "titleFooter": "✓ 4 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w92593-s1.json"
   },
   {
    "title": "2 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/17745.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
+   "titleFooter": "открыть на seasonvar",
    "action": "link:https://seasonvar.ru/serial-17745-Proryv_psfilna-2-season.html"
   }
  ]

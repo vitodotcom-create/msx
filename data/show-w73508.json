@@ -16,19 +16,19 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/28319.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-28319-Andor_psxsqvd.html"
+   "titleFooter": "✓ 12 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w73508-s1.json"
   },
   {
    "title": "2 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/43376.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-43376-Andor_psvktzr-2-season.html"
+   "titleFooter": "✓ 12 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w73508-s2.json"
   }
  ]
 }

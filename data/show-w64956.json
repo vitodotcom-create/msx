@@ -16,11 +16,11 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/23279.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-23279-Nol_Nol_Nol_pszurwj-000-sezon.html"
+   "titleFooter": "✓ 8 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w64956-s1.json"
   }
  ]
 }

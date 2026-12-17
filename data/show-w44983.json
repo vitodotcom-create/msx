@@ -16,43 +16,43 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/12756.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-12756-Volshebniki_psrpuks-000001-sezon.html"
+   "titleFooter": "✓ 13 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w44983-s1.json"
   },
   {
    "title": "2 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/15079.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-15079-Volshebniki_psbcxey-002-sezon.html"
+   "titleFooter": "✓ 13 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w44983-s2.json"
   },
   {
    "title": "3 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/17204.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-17204-Volshebniki---_psrwlfb-0003---sezon.html"
+   "titleFooter": "✓ 13 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w44983-s3.json"
   },
   {
    "title": "4 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/20312.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-20312-Volshebniki_pslhqps-004-sezon.html"
+   "titleFooter": "✓ 13 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w44983-s4.json"
   },
   {
    "title": "5 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/22847.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-22847-Volshebniki_psvetof-00005-sezon.html"
+   "titleFooter": "✓ 13 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w44983-s5.json"
   }
  ]
 }

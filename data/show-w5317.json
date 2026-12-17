@@ -16,91 +16,91 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/8337.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-8337-Hodyachie_mertvetcy_psdahmx-1-sezon.html"
+   "titleFooter": "✓ 6 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w5317-s1.json"
   },
   {
    "title": "2 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/3288.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-3288--Hodyachie_mertvetcy_psxnpso-02-sezon.html"
+   "titleFooter": "✓ 13 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w5317-s2.json"
   },
   {
    "title": "3 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/5184.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-5184-Hodyachie_mertvetcy_psencwd-03-sezon.html"
+   "titleFooter": "✓ 16 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w5317-s3.json"
   },
   {
    "title": "4 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/7926.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-7926-Hodyachie_mertvetcy_psfygmb-00004-sezon.html"
+   "titleFooter": "✓ 16 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w5317-s4.json"
   },
   {
    "title": "5 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/10575.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-10575-Hodyachie_mertvetcy_psuxjlo-005-sezon.html"
+   "titleFooter": "✓ 16 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w5317-s5.json"
   },
   {
    "title": "6 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/12527.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-12527-Hodyachie_mertvetcy_psdhbkx-000006-sezon.html"
+   "titleFooter": "✓ 16 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w5317-s6.json"
   },
   {
    "title": "7 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/14031.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-14031-H0dyachie_mertvetcy-_psbjhfs-7-season.html"
+   "titleFooter": "✓ 16 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w5317-s7.json"
   },
   {
    "title": "8 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/16300.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-16300-Hodyachie_mertvetcy-_psjzvgm-00008--sezon.html"
+   "titleFooter": "✓ 16 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w5317-s8.json"
   },
   {
    "title": "9 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/19354.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-19354-Hodyachie_mertvetcy-_psxazcs-9-sezon.html"
+   "titleFooter": "✓ 16 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w5317-s9.json"
   },
   {
    "title": "10 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/22869.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-22869-Hodyachie_mertvetcy_pspvhde-10-sezon.html"
+   "titleFooter": "✓ 22 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w5317-s10.json"
   },
   {
    "title": "11 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/29480.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-29480-Hodyachie_mertvetcy_pstnmru-11-season.html"
+   "titleFooter": "✓ 24 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w5317-s11.json"
   }
  ]
 }

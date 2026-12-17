@@ -16,51 +16,51 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/7719.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-7719-Zatochennye_kepki_psqtvpr-1-sezon.html"
+   "titleFooter": "✓ 6 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w33416-s1.json"
   },
   {
    "title": "2 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/10502.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-10502-Zatochennye_kepki_psjxvgk-2-sezon.html"
+   "titleFooter": "✓ 6 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w33416-s2.json"
   },
   {
    "title": "3 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/13572.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-13572-Zatochennye_kepki_psxwajs-3-season.html"
+   "titleFooter": "✓ 6 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w33416-s3.json"
   },
   {
    "title": "4 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/17062.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-17062-Zatochennye_kepki_psgjuky-4-season.html"
+   "titleFooter": "✓ 6 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w33416-s4.json"
   },
   {
    "title": "5 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/22949.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-22949-Zatochennye_kepki_psjvbrq-5-season.html"
+   "titleFooter": "✓ 6 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w33416-s5.json"
   },
   {
    "title": "6 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/31633.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-31633-Zatochennye_kepki_psywrdq-6-season.html"
+   "titleFooter": "✓ 6 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w33416-s6.json"
   }
  ]
 }

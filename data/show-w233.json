@@ -16,59 +16,59 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/776.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-776--SHit_psflyhu-1-season.html"
+   "titleFooter": "✓ 13 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w233-s1.json"
   },
   {
    "title": "2 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/782.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-782--SHit_psckfij-2-season.html"
+   "titleFooter": "✓ 13 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w233-s2.json"
   },
   {
    "title": "3 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/786.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-786--SHit_psorqkg-3-season.html"
+   "titleFooter": "✓ 15 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w233-s3.json"
   },
   {
    "title": "4 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/791.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-791--SHit_psvgtec-4-season.html"
+   "titleFooter": "✓ 13 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w233-s4.json"
   },
   {
    "title": "5 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/797.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-797--SHit_psdxisq-5-season.html"
+   "titleFooter": "✓ 11 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w233-s5.json"
   },
   {
    "title": "6 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/799.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-799--SHit_psxqdvi-6-season.html"
+   "titleFooter": "✓ 10 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w233-s6.json"
   },
   {
    "title": "7 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/4000.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-4000--SHit_pslguev-7-season.html"
+   "titleFooter": "✓ 13 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w233-s7.json"
   }
  ]
 }

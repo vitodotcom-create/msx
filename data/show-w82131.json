@@ -16,18 +16,18 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/26957.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-26957-Prezumptciya_nevinovnosti_psbqrts-0-sezon.html"
+   "titleFooter": "✓ 8 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w82131-s1.json"
   },
   {
    "title": "2 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/51643.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
+   "titleFooter": "открыть на seasonvar",
    "action": "link:https://seasonvar.ru/serial-51643-Prezumptciya_nevinovnosti_2024-2-season.html"
   }
  ]

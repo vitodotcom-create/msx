@@ -1,0 +1,156 @@
+{
+ "type": "list",
+ "headline": "Побег · 1 сезон",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,2",
+  "color": "msx-blue"
+ },
+ "items": [
+  {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
+   "title": "✓ Серия 1",
+   "titleFooter": "30.08.2005",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html#rewind=1_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 2",
+   "titleFooter": "30.08.2005",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html#rewind=2_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 3",
+   "titleFooter": "06.09.2005",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html#rewind=3_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 4",
+   "titleFooter": "13.09.2005",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html#rewind=4_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 5",
+   "titleFooter": "20.09.2005",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html#rewind=5_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 6",
+   "titleFooter": "27.09.2005",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html#rewind=6_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 7",
+   "titleFooter": "04.10.2005",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html#rewind=7_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 8",
+   "titleFooter": "25.10.2005",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html#rewind=8_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 9",
+   "titleFooter": "01.11.2005",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html#rewind=9_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 10",
+   "titleFooter": "08.11.2005",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html#rewind=10_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 11",
+   "titleFooter": "15.11.2005",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html#rewind=11_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 12",
+   "titleFooter": "22.11.2005",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html#rewind=12_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 13",
+   "titleFooter": "29.11.2005",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html#rewind=13_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 14",
+   "titleFooter": "21.03.2006",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html#rewind=14_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 15",
+   "titleFooter": "28.03.2006",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html#rewind=15_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 16",
+   "titleFooter": "04.04.2006",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html#rewind=16_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 17",
+   "titleFooter": "11.04.2006",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html#rewind=17_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 18",
+   "titleFooter": "18.04.2006",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html#rewind=18_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 19",
+   "titleFooter": "25.04.2006",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html#rewind=19_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 20",
+   "titleFooter": "02.05.2006",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html#rewind=20_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 21",
+   "titleFooter": "09.05.2006",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html#rewind=21_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 22",
+   "titleFooter": "16.05.2006",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html#rewind=22_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "Весь сезон",
+   "titleFooter": "страница на seasonvar",
+   "color": "msx-glass",
+   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html"
+  }
+ ]
+}

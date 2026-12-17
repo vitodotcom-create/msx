@@ -16,43 +16,43 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/884.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-884-Vo_vse_tyazhkie-_pswepry-0001--sezon.html"
+   "titleFooter": "✓ 7 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w187-s1.json"
   },
   {
    "title": "2 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/936.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-936--Vo_vse_tyazhkie--_pslumfk-2--sezon.html"
+   "titleFooter": "✓ 13 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w187-s2.json"
   },
   {
    "title": "3 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/945.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-945--Vo_vse_tyazhkie-_pstvyql-00003--sezon.html"
+   "titleFooter": "✓ 13 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w187-s3.json"
   },
   {
    "title": "4 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/2757.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-2757-Vo_vse_tyazhkie-_pswltrj-000004-sezon.html"
+   "titleFooter": "✓ 13 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w187-s4.json"
   },
   {
    "title": "5 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/4448.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-4448--Vo_vse_tyazhkie-_psizfyu-5--season.html"
+   "titleFooter": "✓ 16 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w187-s5.json"
   }
  ]
 }

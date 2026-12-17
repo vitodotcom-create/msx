@@ -16,11 +16,11 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/614.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-614--Spartak_Krov__i_pesok_psouemt-1-season.html"
+   "titleFooter": "✓ 33 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w509-s1.json"
   }
  ]
 }

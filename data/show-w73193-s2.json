@@ -1,0 +1,66 @@
+{
+ "type": "list",
+ "headline": "Белый лотос · 2 сезон",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,2",
+  "color": "msx-blue"
+ },
+ "items": [
+  {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
+   "title": "✓ Серия 1",
+   "titleFooter": "31.10.2022",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-33668-Belyj_lotos_pspgicy-2-season.html#rewind=1_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 2",
+   "titleFooter": "07.11.2022",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-33668-Belyj_lotos_pspgicy-2-season.html#rewind=2_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 3",
+   "titleFooter": "14.11.2022",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-33668-Belyj_lotos_pspgicy-2-season.html#rewind=3_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 4",
+   "titleFooter": "21.11.2022",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-33668-Belyj_lotos_pspgicy-2-season.html#rewind=4_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 5",
+   "titleFooter": "28.11.2022",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-33668-Belyj_lotos_pspgicy-2-season.html#rewind=5_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 6",
+   "titleFooter": "05.12.2022",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-33668-Belyj_lotos_pspgicy-2-season.html#rewind=6_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 7",
+   "titleFooter": "12.12.2022",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-33668-Belyj_lotos_pspgicy-2-season.html#rewind=7_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "Весь сезон",
+   "titleFooter": "страница на seasonvar",
+   "color": "msx-glass",
+   "action": "link:https://seasonvar.ru/serial-33668-Belyj_lotos_pspgicy-2-season.html"
+  }
+ ]
+}

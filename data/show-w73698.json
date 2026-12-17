@@ -16,11 +16,11 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/40471.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-40471-Dyuna_Prorochestvo_psapclw.html"
+   "titleFooter": "✓ 6 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w73698-s1.json"
   }
  ]
 }

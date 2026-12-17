@@ -16,11 +16,11 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/21744.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-21744-Kogda_oni_nas_uvidyat_psigfxk.html"
+   "titleFooter": "✓ 4 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w60826-s1.json"
   }
  ]
 }

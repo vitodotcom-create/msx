@@ -16,19 +16,19 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/1549.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-1549--Pobeg_psmrkof.html"
+   "titleFooter": "✓ 22 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w14-s1.json"
   },
   {
    "title": "2 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/4158.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-4158--Pobeg_psljtye-2-season.html"
+   "titleFooter": "✓ 22 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w14-s2.json"
   }
  ]
 }

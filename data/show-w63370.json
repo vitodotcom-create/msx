@@ -16,11 +16,11 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/24276.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-24276-Novyj_Papa-_psqahmy-00000-sezon.html"
+   "titleFooter": "✓ 9 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w63370-s1.json"
   }
  ]
 }

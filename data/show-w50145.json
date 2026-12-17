@@ -16,19 +16,19 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/15208.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-15208--Bolshaya_malenkaya__lozh--_psfyjir-000--sezon.html"
+   "titleFooter": "✓ 7 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w50145-s1.json"
   },
   {
    "title": "2 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/22068.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-22068-Bol_shaya_malen_kaya_lozh_psaqksn-00002-sezon.html"
+   "titleFooter": "✓ 7 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w50145-s2.json"
   }
  ]
 }

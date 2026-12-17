@@ -16,27 +16,27 @@
   },
   {
    "title": "1 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/13957.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-13957-Poslednij_kandidat_psczemw-0001-sezon.html"
+   "titleFooter": "✓ 21 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w49331-s1.json"
   },
   {
    "title": "2 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/16541.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-16541-Poslednij_kandidat_psodjyi-002-sezon.html"
+   "titleFooter": "✓ 22 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w49331-s2.json"
   },
   {
    "title": "3 сезон",
-   "titleFooter": "открыть на seasonvar",
    "image": "https://cdn.svstat.net/oblojka/22143.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "action": "link:https://seasonvar.ru/serial-22143-Poslednij_kandidat_psobetl-3-season.html"
+   "titleFooter": "✓ 10 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w49331-s3.json"
   }
  ]
 }
