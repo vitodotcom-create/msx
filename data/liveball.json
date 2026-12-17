@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 19:26",
+   "titleFooter": "Все матчи · обновлено 19:27",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Мардин — Сариер",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 62′ · 1 : 1",
+   "titleFooter": "● LIVE 63′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,20 +35,11 @@
   {
    "title": "Аль-Рияд — Аль-Иттихад",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 41′ · 0 : 2",
+   "titleFooter": "● LIVE 42′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1603113#player_block"
-  },
-  {
-   "title": "Уругвай (U-20) — Чили (U-20)",
-   "titleHeader": "Товарищеский матч",
-   "titleFooter": "17.12 · 17:00",
-   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1657489#player_block"
   },
   {
    "title": "Аль-Хиляль — Абха",
