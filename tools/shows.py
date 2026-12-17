@@ -160,6 +160,22 @@ def dump(name, data):
     with open(f"{OUT}/{name}", "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
 
+def eps_myshows(sid):
+    """{сезон: [{number, airdate}]} — вышедшие серии показа по MyShows."""
+    try:
+        eps = (rpc("shows.GetById", {"showId": sid, "withEpisodes": True}) or {}).get("episodes") or []
+    except Exception as e:
+        print("watched", sid, "myshows episodes error", e); return {}
+    now = time.strftime("%Y-%m-%dT%H:%M:%S", time.gmtime())
+    res = {}
+    for e in sorted(eps, key=lambda e: (e.get("seasonNumber") or 0, e.get("episodeNumber") or 0)):
+        n, k = e.get("seasonNumber") or 0, e.get("episodeNumber") or 0
+        if e.get("isSpecial") or n <= 0 or k <= 0 or (e.get("airDateUTC") or e.get("airDate") or "") > now:
+            continue
+        if not any(x["number"] == k for x in res.get(n, [])):
+            res.setdefault(n, []).append({"number": k, "airdate": (e.get("airDate") or "")[:10] or "0000-00-00"})
+    return res
+
 def main():
     shows = json.load(open("tools/shows.json", encoding="utf-8"))
     series_items = []
@@ -275,8 +291,23 @@ def main():
         if sv:
             last = max(sv)
             item["image"] = f"https://cdn.svstat.net/oblojka/{sv[last]['id']}.jpg"
-            seasons = [{"title": f"{n} сезон", "titleFooter": "открыть на seasonvar", "image": f"https://cdn.svstat.net/oblojka/{sv[n]['id']}.jpg",
-                        "imageFiller": "cover", "color": "msx-gray", "action": "link:" + sv[n]["url"]} for n in sorted(sv)]
+            # Внутри сезона — плитки по сериям (как у текущих сериалов), все отмечены просмотренными
+            eps = eps_myshows(sid)
+            if len(sv) == 1 and len(eps) > 1 and 1 in sv:  # на seasonvar один сезон, а на MyShows несколько — нумеруем подряд
+                eps = {1: [{"number": i + 1, "airdate": e["airdate"]} for i, e in enumerate(e for n in sorted(eps) for e in eps[n])]}
+            seasons = []
+            for n in sorted(sv):
+                season = {"title": f"{n} сезон", "image": f"https://cdn.svstat.net/oblojka/{sv[n]['id']}.jpg", "imageFiller": "cover", "color": "msx-gray"}
+                if eps.get(n):
+                    ep_items = [{"title": f"✓ Серия {e['number']}", "titleFooter": ep_footer(e["airdate"]), "color": "msx-gray",
+                                 "action": f"link:{sv[n]['url']}#rewind={e['number']}_seriya_na_0_minute_1_sekunde"} for e in eps[n]]
+                    ep_items.append({"title": "Весь сезон", "titleFooter": "страница на seasonvar", "color": "msx-glass", "action": "link:" + sv[n]["url"]})
+                    dump(f"show-w{sid}-s{n}.json", {"type": "list", "headline": f"{title} · {n} сезон",
+                         "template": {"type": "separate", "layout": "0,0,2,2", "color": "msx-blue"}, "items": [BACK] + ep_items})
+                    season.update(titleFooter=f"✓ {len(eps[n])} серий", action=f"content:{BASE}show-w{sid}-s{n}.json")
+                else:
+                    season.update(titleFooter="открыть на seasonvar", action="link:" + sv[n]["url"])
+                seasons.append(season)
             dump(f"show-w{sid}.json", {"type": "list", "headline": title,
                  "template": {"type": "separate", "layout": "0,0,2,4", "color": "msx-glass"}, "items": [BACK] + seasons})
             item["action"] = f"content:{BASE}show-w{sid}.json"
