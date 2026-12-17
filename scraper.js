@@ -128,19 +128,22 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
 (async () => {
   // Видимый Chrome за пределами экрана (только значок на панели задач), без звука.
   // Невидимому (headless) сайт почти всегда отдаёт P2P без ссылки.
-  const headed = process.env.HEADED !== '0';
-  const args = headed ? ['--mute-audio', '--window-position=-32000,-32000', '--disable-background-timer-throttling',
-    '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows', '--no-first-run', '--no-default-browser-check'] : [];
+  // Пока поиск ссылок выключен, браузер нужен только прочитать главную — без окна (headless), без звука,
+  // отдельным Chromium, а не Chrome. Если сайт его не пустит — переключимся на Chrome за экраном.
+  let headed = process.env.HEADED === '1' || (process.env.SEARCH === '1' && process.env.HEADED !== '0');
+  const argsHeaded = ['--mute-audio', '--window-position=-32000,-32000', '--disable-background-timer-throttling',
+    '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows', '--no-first-run', '--no-default-browser-check'];
   // Постоянный профиль Chrome: сайт видит «знакомого» зрителя.
   const profile = path.join(require('os').homedir(), 'liveball-chrome-profile2');
-  const opts = { headless: !headed, args, locale: 'ru-RU', viewport: { width: 1280, height: 900 }, ...(headed ? {} : { userAgent: UA }) };
+  const optsFor = () => ({ headless: !headed, args: headed ? argsHeaded : ['--mute-audio'], locale: 'ru-RU', viewport: { width: 1280, height: 900 }, ...(headed ? {} : { userAgent: UA }) });
 
   // ---- Браузер открывается только когда есть что искать, и закрывается, когда искать нечего ----
   let context = null, page = null, apiLogged = 0, apiSeen = false, apiCount = 0, searchedInSession = 0;
   async function openBrowser() {
     if (context) return;
-    context = await chromium.launchPersistentContext(profile, { ...opts, channel: headed ? 'chrome' : undefined })
-      .catch(() => chromium.launchPersistentContext(profile, opts));
+    const opts = optsFor();
+    context = await (headed ? chromium.launchPersistentContext(profile, { ...opts, channel: 'chrome' }) : Promise.reject())
+      .catch(() => chromium.launchPersistentContext(headed ? profile : profile + '-hl', opts)); // у невидимого свой профиль
     page = context.pages()[0] || await context.newPage();
     apiSeen = false; searchedInSession = 0; // searchedInSession — страницы, где плеер есть
     page.on('response', async r => {
@@ -180,7 +183,8 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   async function browserLive() {
     await openBrowser();
     await page.goto(SITE + '/', { waitUntil: 'domcontentloaded', timeout: 45000 });
-    await page.waitForSelector('a.lb-fixture', { timeout: 20000 }).catch(() => {}); // защита сайта сначала показывает проверку
+    const ok = await page.waitForSelector('a.lb-fixture', { timeout: 20000 }).then(() => true).catch(() => false); // защита сайта сначала показывает проверку
+    if (!ok && !headed) { console.log('  главная: невидимый браузер не пустили — перехожу на Chrome за экраном'); await closeBrowser(); headed = true; return browserLive(); }
     pushLiveballJson(await page.content()).catch(e => console.log('  liveball.json:', e.message));
     const l = await page.$$eval('a.lb-fixture[data-st="live"]', links => links.map(a => {
       const t = s => (a.querySelector(s)?.textContent || '').trim();
