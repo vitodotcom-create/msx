@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:04",
+   "titleFooter": "Все матчи · обновлено 23:05",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,11 +17,20 @@
   {
    "title": "Эксельсиор '31 — НЕК",
    "titleHeader": "Кубок Нидерландов",
-   "titleFooter": "● LIVE 63′ · 2 : 2",
+   "titleFooter": "● LIVE 64′ · 2 : 2",
    "image": "https://img.balllive.icu/football/leagues/90.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1648192#player_block"
+  },
+  {
+   "title": "Кадис — Спортинг Хихон",
+   "titleHeader": "Кубок Испании",
+   "titleFooter": "● LIVE 46′ · 1 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/143.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1654374#player_block"
   },
   {
    "title": "Андорра — Тенерифе",
@@ -33,40 +42,31 @@
    "action": "link:https://liveball.sx/match/1654369#player_block"
   },
   {
-   "title": "Кадис — Спортинг Хихон",
-   "titleHeader": "Кубок Испании",
-   "titleFooter": "● LIVE Перерыв · 1 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/143.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1654374#player_block"
-  },
-  {
    "title": "Висла Плоцк — Лех",
    "titleHeader": "Экстракласса",
-   "titleFooter": "● LIVE 3′ · 0 : 0",
+   "titleFooter": "● LIVE 5′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/106.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1553135#player_block"
   },
   {
+   "title": "Униан Лейрия — Порту",
+   "titleHeader": "Кубок",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/96.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1651282#player_block"
+  },
+  {
    "title": "Brighton U21 — FC Porto U21",
    "titleHeader": "Международный кубок Премьер-лиги",
-   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "titleFooter": "● LIVE 4′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/1039.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1623303#player_block"
-  },
-  {
-   "title": "Униан Лейрия — Порту",
-   "titleHeader": "Кубок",
-   "titleFooter": "17.12 · 23:00",
-   "image": "https://cdn.lbnet.top/football/leagues/96.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1651282#player_block"
   }
  ]
 }
