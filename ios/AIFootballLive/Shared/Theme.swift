@@ -8,6 +8,7 @@ enum Theme {
     static let warning = Color(red: 1.0, green: 0.74, blue: 0.35)
     static let ink = Color(red: 0.93, green: 0.97, blue: 1.0)
     static let dim = Color(red: 0.60, green: 0.68, blue: 0.76)
+    static let logoDisc = Color(red: 0.49, green: 0.57, blue: 0.66)
     static let line = accent.opacity(0.22)
 
     static var backdrop: some View {

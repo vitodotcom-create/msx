@@ -58,6 +58,7 @@ struct SmallMatchView: View {
                     if content.hasStream(m) {
                         Label("Смотреть", systemImage: "play.fill")
                             .font(.system(size: 12, weight: .semibold)).foregroundStyle(Theme.accent)
+                            .labelStyle(CompactLabel()).lineLimit(1).minimumScaleFactor(0.75)
                     } else {
                         Text(m.league ?? "").font(.system(size: 11)).foregroundStyle(Theme.dim).lineLimit(1)
                     }
@@ -80,7 +81,7 @@ struct MatchListView: View {
     let large: Bool
 
     var body: some View {
-        VStack(alignment: .leading, spacing: large ? 8 : 5) {
+        VStack(alignment: .leading, spacing: large ? 8 : 3) {
             HStack(spacing: 6) {
                 Text(heading).font(.system(size: 13, weight: .bold)).foregroundStyle(Theme.accent).widgetAccentable()
                 Spacer(minLength: 0)
@@ -129,9 +130,9 @@ private struct WidgetRow: View {
     var body: some View {
         let phase = match.phase(at: content.now)
         HStack(spacing: 10) {
-            VStack(alignment: .leading, spacing: 1) {
+            VStack(alignment: .leading, spacing: 0) {
                 Text(phase == .live ? "LIVE" : phase == .upcoming ? Format.status(match, now: content.now) : phase == .awaiting ? "Ждём" : "Конец")
-                    .font(.system(size: phase == .upcoming ? 14 : 12, weight: .bold, design: .rounded)).monospacedDigit()
+                    .font(.system(size: phase == .upcoming && large ? 14 : 12, weight: .bold, design: .rounded)).monospacedDigit()
                     .foregroundStyle(phase.color)
                 if phase == .live {
                     if let minute = match.minute { small(minute) }
@@ -142,14 +143,14 @@ private struct WidgetRow: View {
             .lineLimit(1).minimumScaleFactor(0.8)
             .frame(width: 52, alignment: .leading)
             if large { LeagueLogo(image: match.leagueLogo.flatMap { content.logos[$0] }, size: 24) }
-            VStack(spacing: 1) {
-                TeamLine(name: match.home, score: match.score?.home, star: content.favorites.contains(match.home))
-                TeamLine(name: match.away, score: match.score?.away, star: content.favorites.contains(match.away))
+            VStack(spacing: large ? 1 : 0) {
+                TeamLine(name: match.home, score: match.score?.home, compact: !large, star: content.favorites.contains(match.home))
+                TeamLine(name: match.away, score: match.score?.away, compact: !large, star: content.favorites.contains(match.away))
             }
             Image(systemName: "play.circle.fill").font(.system(size: 20))
                 .foregroundStyle(Theme.accent).opacity(content.hasStream(match) ? 1 : 0)
         }
-        .padding(.vertical, large ? 7 : 3)
+        .padding(.vertical, large ? 7 : 2)
         .contentShape(Rectangle())
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(Format.accessibility(match, now: content.now, hasStream: content.hasStream(match)))
@@ -164,16 +165,17 @@ private struct TeamLine: View {
     let name: String
     let score: Int?
     var big = false
+    var compact = false
     var star = false
 
     var body: some View {
         HStack(spacing: 4) {
-            Text(name).font(.system(size: big ? 15 : 13, weight: .semibold)).foregroundStyle(Theme.ink)
+            Text(name).font(.system(size: big ? 15 : compact ? 12 : 13, weight: .semibold)).foregroundStyle(Theme.ink)
                 .lineLimit(1).minimumScaleFactor(0.85)
             if star { Image(systemName: "star.fill").font(.system(size: 8)).foregroundStyle(Theme.accent) }
             Spacer(minLength: 4)
             if let score {
-                Text("\(score)").font(.system(size: big ? 24 : 14, weight: .bold, design: .rounded)).monospacedDigit()
+                Text("\(score)").font(.system(size: big ? 24 : compact ? 12 : 14, weight: .bold, design: .rounded)).monospacedDigit()
                     .foregroundStyle(Theme.ink).widgetAccentable().contentTransition(.numericText())
             }
         }
@@ -212,10 +214,10 @@ private struct LeagueLogo: View {
     let image: UIImage?
     let size: CGFloat
     var body: some View {
-        // Эмблемы приходят на прозрачном фоне и часто тёмные, поэтому лежат на светлом круге.
+        // Эмблемы приходят на прозрачном фоне: одни тёмные, другие белые. На среднем тоне видны и те и другие.
         ZStack {
             if let image {
-                Circle().fill(.white.opacity(0.92))
+                Circle().fill(Theme.logoDisc)
                 Image(uiImage: image).resizable().scaledToFit().padding(size * 0.17)
             } else {
                 Circle().fill(Theme.graphite)
@@ -223,6 +225,13 @@ private struct LeagueLogo: View {
             }
         }
         .frame(width: size, height: size).accessibilityHidden(true)
+    }
+}
+
+/// Значок вплотную к слову: на маленьком виджете важен каждый пункт.
+private struct CompactLabel: LabelStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        HStack(spacing: 3) { configuration.icon.imageScale(.small); configuration.title }
     }
 }
 

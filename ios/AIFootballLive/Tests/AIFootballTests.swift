@@ -149,6 +149,7 @@ final class AIFootballTests: XCTestCase {
             MatchOrder.forWidget(s, scope: scope, favorites: fav, leagues: leagues, now: now).map(\.id)
         }
         XCTAssertEqual(Set(ids(.all).prefix(3)), ["1585857", "1601875", "1603113"])
+        XCTAssertEqual(Array(ids(.all)[3...5]), ["1603111", "1657301", "1648192"], "ближайшие идут по времени")
         XCTAssertFalse(ids(.all).contains("1657489"), "матч, зависший на два часа, в виджет не попадает")
         XCTAssertEqual(ids(.favorites, fav: ["Порту"]), ["1651282"])
         XCTAssertEqual(Set(ids(.withStream)), ["1585857", "1601875"])

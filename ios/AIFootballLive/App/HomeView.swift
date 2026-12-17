@@ -184,7 +184,7 @@ struct LeagueBadge: View {
     var body: some View {
         AsyncImage(url: url) { phase in
             if let image = phase.image {
-                image.resizable().scaledToFit().padding(size * 0.17).background(Circle().fill(.white.opacity(0.92)))
+                image.resizable().scaledToFit().padding(size * 0.17).background(Circle().fill(Theme.logoDisc))
             } else {
                 Image(systemName: "soccerball").font(.system(size: size * 0.5)).foregroundStyle(Theme.dim)
                     .frame(width: size, height: size).background(Circle().fill(Theme.graphite))
