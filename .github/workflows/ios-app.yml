@@ -1,0 +1,80 @@
+name: iOS app (AI Football Live)
+
+# Сборка, тесты и неподписанный IPA на Mac от GitHub. Трансляции и страницу не трогает.
+on:
+  push:
+    branches: [claude/ai-football-live]
+    paths: ["ios/**", ".github/workflows/ios-app.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-app-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: ios/AIFootballLive
+    steps:
+      - uses: actions/checkout@v4
+      - name: Project
+        run: |
+          xcodebuild -version
+          brew install --quiet xcodegen
+          xcodegen generate
+      - name: Pick simulator
+        run: |
+          id=$(xcrun simctl list devices available -j | python3 -c "
+          import json,sys
+          d=json.load(sys.stdin)['devices']
+          c=[(k,x['name'],x['udid']) for k,v in sorted(d.items(),reverse=True) if 'iOS' in k for x in v if x['name'].startswith('iPhone')]
+          print(c[0],file=sys.stderr); print(c[0][2])")
+          echo "SIM=$id" >> "$GITHUB_ENV"
+          xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" -b | tail -1
+      - name: Test
+        run: |
+          mkdir -p "$RUNNER_TEMP/shots"
+          set -o pipefail
+          TEST_RUNNER_SNAPSHOT_DIR="$RUNNER_TEMP/shots" xcodebuild test -project AIFootballLive.xcodeproj -scheme AIFootballLive \
+            -destination "id=$SIM" -derivedDataPath build/dd CODE_SIGNING_ALLOWED=YES CODE_SIGN_IDENTITY=- 2>&1 \
+            | grep -E "error:|warning: .*swift|Test Case|Executed|\*\*|failed" | sort -u -s | tail -80
+      - name: Screenshots
+        run: |
+          app=build/dd/Build/Products/Debug-iphonesimulator/AIFootballLive.app
+          xcrun simctl install "$SIM" "$app"
+          xcrun simctl launch "$SIM" com.vitodotcom.aifootball; sleep 15
+          xcrun simctl io "$SIM" screenshot "$RUNNER_TEMP/shots/app-home.png"
+          xcrun simctl terminate "$SIM" com.vitodotcom.aifootball
+          xcrun simctl launch "$SIM" com.vitodotcom.aifootball -openMatch first; sleep 12
+          xcrun simctl io "$SIM" screenshot "$RUNNER_TEMP/shots/app-match.png"
+      - name: Unsigned IPA
+        run: |
+          set -o pipefail
+          xcodebuild build -project AIFootballLive.xcodeproj -scheme AIFootballLive -configuration Release \
+            -destination "generic/platform=iOS" -derivedDataPath build/dev CODE_SIGNING_ALLOWED=NO 2>&1 | grep -E "error:|\*\*"
+          mkdir -p build/Payload
+          cp -R build/dev/Build/Products/Release-iphoneos/AIFootballLive.app build/Payload/
+          # Временная подпись хранит права App Group, чтобы программа установки их увидела.
+          codesign -f -s - --entitlements Widget/Widget.entitlements build/Payload/AIFootballLive.app/PlugIns/AIFootballWidget.appex
+          codesign -f -s - --entitlements App/App.entitlements build/Payload/AIFootballLive.app
+          codesign --verify --deep build/Payload/AIFootballLive.app
+          (cd build && zip -qry AIFootballLive.ipa Payload)
+          ls -l build/AIFootballLive.ipa
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: AIFootballLive
+          path: |
+            ios/AIFootballLive/build/AIFootballLive.ipa
+            ios/AIFootballLive/AIFootballLive.xcodeproj
+            ios/AIFootballLive/**/*.entitlements
+            ios/AIFootballLive/**/Info.plist
+            !ios/AIFootballLive/build/dd
+            !ios/AIFootballLive/build/dev
+            ${{ runner.temp }}/shots

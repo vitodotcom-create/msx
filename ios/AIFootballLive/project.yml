@@ -1,0 +1,77 @@
+name: AIFootballLive
+options:
+  bundleIdPrefix: com.vitodotcom
+  deploymentTarget: { iOS: "17.0" }
+  developmentLanguage: ru
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    CODE_SIGN_STYLE: Automatic
+targets:
+  AIFootballLive:
+    type: application
+    platform: iOS
+    sources: [App, Shared]
+    dependencies:
+      - target: AIFootballWidget
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.vitodotcom.aifootball
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: AI Football
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: { UIColorName: LaunchBackground }
+        UIUserInterfaceStyle: Dark
+        UIBackgroundModes: [audio]
+        UIApplicationSceneManifest: { UIApplicationSupportsMultipleScenes: false }
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        CFBundleURLTypes:
+          - CFBundleURLName: com.vitodotcom.aifootball
+            CFBundleURLSchemes: [aifootball]
+    entitlements:
+      path: App/App.entitlements
+      properties:
+        com.apple.security.application-groups: [group.com.vitodotcom.aifootball]
+  AIFootballWidget:
+    type: app-extension
+    platform: iOS
+    sources: [Widget, Shared]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.vitodotcom.aifootball.widget
+    info:
+      path: Widget/Info.plist
+      properties:
+        CFBundleDisplayName: AI Football
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension: { NSExtensionPointIdentifier: com.apple.widgetkit-extension }
+    entitlements:
+      path: Widget/Widget.entitlements
+      properties:
+        com.apple.security.application-groups: [group.com.vitodotcom.aifootball]
+  AIFootballTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Tests]
+    dependencies:
+      - target: AIFootballLive
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.vitodotcom.aifootball.tests
+schemes:
+  AIFootballLive:
+    build: { targets: { AIFootballLive: all } }
+    run: { config: Debug }
+    test: { config: Debug, targets: [AIFootballTests] }
+    archive: { config: Release }
