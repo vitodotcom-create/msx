@@ -131,10 +131,12 @@ function playerShow(u){if(hls){hls.destroy();hls=null;}var p=document.getElement
  v.onerror=function(){if(!playerOpen())return;if(hls)return;k++;if(k>=list.length&&fail())return;if(k<list.length){pmsg('Ищу видео… '+k+'/'+(list.length-1));v.src=list[k];start();}else pmsg('Видео не найдено — ссылка неверная или устарела');};
  var me=eps().filter(function(e){return e.u==u;})[0];if(me)pmsg(me.t+' · загрузка…');
  v.onended=function(){if(playerOpen()&&!epGo(1))history.back();};
- if(/\.m3u8/.test(u)&&!v.canPlayType('application/vnd.apple.mpegurl')&&window.Hls&&Hls.isSupported()){
+ if(/\.m3u8/.test(u)&&window.Hls&&Hls.isSupported()){
   hls=new Hls();hls.on(Hls.Events.ERROR,function(e,d){if(d.fatal&&playerOpen()&&!fail())pmsg('Видео не найдено — ссылка устарела');});
   hls.loadSource(u);hls.attachMedia(v);start();goFull();return;}
- v.src=list[0];start();goFull();}
+ v.src=list[0];start();goFull();
+ // Старые телевизоры (например, Samsung 2013 года) часто не умеют такое видео: показываем понятное сообщение, а не вечную загрузку
+ setTimeout(function(){if(playerOpen()&&!hls&&v.readyState<2&&v.src===list[0]&&!fail())pmsg('Этот браузер не может показать видео — откройте tv.html на другом устройстве');},25000);}
 var hls=null;
 function playerHide(){if(hls){hls.destroy();hls=null;}var v=document.getElementById('pv');v.pause();v.removeAttribute('src');v.load();document.getElementById('player').style.display='none';
  if(document.fullscreenElement||document.webkitFullscreenElement){var x=document.exitFullscreen||document.webkitExitFullscreen;try{var r=x.call(document);if(r&&r.catch)r.catch(function(){});}catch(e){}}}
