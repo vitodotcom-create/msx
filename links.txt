@@ -5608,3 +5608,21 @@ https://data11-cdn.11cdn.org/fi2lm/6528dd6db70026ce82c98ec311b81cee/7f_08..YuZZZ
 [w95651 1x7] https://data04-cdn.11cdn.org/fi2lm/010f625e253d7107cf1e5dc68eddb023/7f_Pluribus.S01E07.1080p.rus.LostFilm.TV.v1a1.13.12.25.mp4
 [w95651 1x8] https://data01-cdn.11cdn.org/fi2lm/010f625e253d7107cf1e5dc68eddb023/7f_Pluribus.S01E08.1080p.rus.LostFilm.TV.v1a1.21.12.25.mp4
 [w95651 1x9] https://data05-cdn.11cdn.org/fi2lm/010f625e253d7107cf1e5dc68eddb023/7f_Pluribus.S01E09.1080p.rus.LostFilm.TV.v1a1.25.12.25.mp4
+
+# авто: seasonvar 17.12.2026 21:00
+[w65204 1x1] https://data01-cdn.11cdn.org/fi2lm/8005f6cb8b82249f4da515dee1078b88/7f_01.Uchenica.Messinga.HDTVRip.720p.GeneralFilm.a1.24.03.20.mp4
+[w65204 1x2] https://data01-cdn.11cdn.org/fi2lm/8005f6cb8b82249f4da515dee1078b88/7f_02.Uchenica.Messinga.HDTVRip.720p.GeneralFilm.a1.24.03.20.mp4
+[w65204 1x3] https://data01-cdn.11cdn.org/fi2lm/8005f6cb8b82249f4da515dee1078b88/7f_03.Uchenica.Messinga.HDTVRip.720p.GeneralFilm.a1.24.03.20.mp4
+[w65204 1x4] https://data11-cdn.11cdn.org/fi2lm/8005f6cb8b82249f4da515dee1078b88/7f_04.Uchenica.Messinga.HDTVRip.720p.GeneralFilm.a1.24.03.20.mp4
+[w65204 1x5] https://data01-cdn.11cdn.org/fi2lm/8005f6cb8b82249f4da515dee1078b88/7f_05.Uchenica.Messinga.HDTVRip.720p.GeneralFilm.a1.24.03.20.mp4
+[w65204 1x6] https://data11-cdn.11cdn.org/fi2lm/8005f6cb8b82249f4da515dee1078b88/7f_06.Uchenica.Messinga.HDTVRip.720p.GeneralFilm.a1.24.03.20.mp4
+[w65204 1x7] https://data01-cdn.11cdn.org/fi2lm/8005f6cb8b82249f4da515dee1078b88/7f_07.Uchenica.Messinga.HDTVRip.720p.GeneralFilm.a1.24.03.20.mp4
+[w65204 1x8] https://data11-cdn.11cdn.org/fi2lm/8005f6cb8b82249f4da515dee1078b88/7f_08.Uchenica.Messinga.HDTVRip.720p.GeneralFilm.a1.24.03.20.mp4
+[w65204 1x9] https://data08-cdn.11cdn.org/fi2lm/8005f6cb8b82249f4da515dee1078b88/7f_09.Uchenica.Messinga.HDTVRip.720p.GeneralFilm.a1.24.03.20.mp4
+[w65204 1x10] https://data11-cdn.11cdn.org/fi2lm/8005f6cb8b82249f4da515dee1078b88/7f_10.Uchenica.Messinga.HDTVRip.720p.GeneralFilm.a1.24.03.20.mp4
+[w65204 1x11] https://data01-cdn.11cdn.org/fi2lm/8005f6cb8b82249f4da515dee1078b88/7f_11.Uchenica.Messinga.HDTVRip.720p.GeneralFilm.a1.24.03.20.mp4
+[w65204 1x12] https://data11-cdn.11cdn.org/fi2lm/8005f6cb8b82249f4da515dee1078b88/7f_12.Uchenica.Messinga.HDTVRip.720p.GeneralFilm.a1.24.03.20.mp4
+[w65204 1x13] https://data05-cdn.11cdn.org/fi2lm/8005f6cb8b82249f4da515dee1078b88/7f_13.Uchenica.Messinga.HDTVRip.720p.GeneralFilm.a1.24.03.20.mp4
+[w65204 1x14] https://data08-cdn.11cdn.org/fi2lm/8005f6cb8b82249f4da515dee1078b88/7f_14.Uchenica.Messinga.HDTVRip.720p.GeneralFilm.a1.24.03.20.mp4
+[w65204 1x15] https://data01-cdn.11cdn.org/fi2lm/8005f6cb8b82249f4da515dee1078b88/7f_15.Uchenica.Messinga.HDTVRip.720p.GeneralFilm.a1.24.03.20.mp4
+[w65204 1x16] https://data01-cdn.11cdn.org/fi2lm/8005f6cb8b82249f4da515dee1078b88/7f_16.Uchenica.Messinga.HDTVRip.720p.GeneralFilm.a1.24.03.20.mp4
