@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:16",
+   "titleFooter": "Все матчи · обновлено 18:19",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Мардин — Сариер",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 16′ · 0 : 1",
+   "titleFooter": "● LIVE 18′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
