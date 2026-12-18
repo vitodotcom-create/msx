@@ -19,24 +19,24 @@
    "image": "https://cdn.svstat.net/oblojka/21646.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 6 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w60092-s1.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-21646-Posle_zhizni_pstxwky.html"
   },
   {
    "title": "2 сезон",
    "image": "https://cdn.svstat.net/oblojka/25502.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 6 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w60092-s2.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-25502-Posle_zhizni_pszevmu-2-season.html"
   },
   {
    "title": "3 сезон",
    "image": "https://cdn.svstat.net/oblojka/31857.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 6 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w60092-s3.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-31857-Posle_zhizni_pscsjzf-3-season.html"
   }
  ]
 }

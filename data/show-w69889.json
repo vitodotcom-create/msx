@@ -19,24 +19,24 @@
    "image": "https://cdn.svstat.net/oblojka/28250.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 8 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w69889-s1.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-28250-Alisa_v_Pogranich_e_pshgexj.html"
   },
   {
    "title": "2 сезон",
    "image": "https://cdn.svstat.net/oblojka/33934.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 8 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w69889-s2.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-33934-Alisa_v_Pogranich_e_psznmyx-2-season.html"
   },
   {
    "title": "3 сезон",
    "image": "https://cdn.svstat.net/oblojka/43225.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 6 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w69889-s3.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-43225-Alisa_v_Pogranich_e_psnlybk-3-season.html"
   }
  ]
 }
