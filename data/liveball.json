@@ -9,46 +9,37 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:18",
+   "titleFooter": "Все матчи · обновлено 23:20",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Ним — Канн",
-   "titleHeader": "Кубок Франции",
-   "titleFooter": "● LIVE Пенальти · 1 : 1",
-   "image": "https://img.balllive.icu/football/leagues/66.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1653663#player_block"
-  },
-  {
    "title": "Фрозиноне — Лацио",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 88′ · 2 : 6",
+   "titleFooter": "● LIVE 90′ · 2 : 6",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1550241#player_block"
   },
   {
-   "title": "Нюрнберг — Оснабрюк",
-   "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE 89′ · 2 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/79.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1576275#player_block"
-  },
-  {
    "title": "Энерги — Хольштайн",
    "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE 88′ · 1 : 0",
+   "titleFooter": "● LIVE 90′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/79.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1576270#player_block"
+  },
+  {
+   "title": "Нюрнберг — Оснабрюк",
+   "titleHeader": "Вторая Бундеслига",
+   "titleFooter": "● LIVE 90′ · 2 : 2",
+   "image": "https://cdn.lbnet.top/football/leagues/79.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1576275#player_block"
   },
   {
    "title": "Айнтрахт (жен) — Фрайбург (жен)",
@@ -62,7 +53,7 @@
   {
    "title": "Виктория — Вальдхоф",
    "titleHeader": "Третья лига",
-   "titleFooter": "● LIVE 62′ · 1 : 0",
+   "titleFooter": "● LIVE 64′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/80.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +62,7 @@
   {
    "title": "ЧФР Клуж — Хунедоара",
    "titleHeader": "Лига I",
-   "titleFooter": "● LIVE 57′ · 1 : 1",
+   "titleFooter": "● LIVE 59′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/283.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +71,7 @@
   {
    "title": "Телстар — Виллем II",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 17′ · 0 : 0",
+   "titleFooter": "● LIVE 19′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +80,7 @@
   {
    "title": "Эсперанс — Петру Атлетику",
    "titleHeader": "Лига чемпионов КАФ",
-   "titleFooter": "● LIVE 17′ · 1 : 0",
+   "titleFooter": "● LIVE 19′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/12.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +89,7 @@
   {
    "title": "Белуиздад — Маниема",
    "titleHeader": "Кубок Конфедерации КАФ",
-   "titleFooter": "● LIVE 18′ · 0 : 0",
+   "titleFooter": "● LIVE 20′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/20.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,7 +98,7 @@
   {
    "title": "Leicester City U21 — Боруссия Дортмунд II",
    "titleHeader": "Международный кубок Премьер-лиги",
-   "titleFooter": "● LIVE 17′ · 0 : 0",
+   "titleFooter": "● LIVE 19′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/1039.png",
    "imageFiller": "smart",
    "color": "msx-red",
