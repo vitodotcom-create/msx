@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:48",
+   "titleFooter": "Все матчи · обновлено 18:50",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,11 +17,38 @@
   {
    "title": "Аль-Халидж — Аль-Дирия",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 86′ · 1 : 5",
+   "titleFooter": "● LIVE 89′ · 1 : 5",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1603112#player_block"
+  },
+  {
+   "title": "Хапоэль Акко — Кафр-Касем",
+   "titleHeader": "Лига Леумит",
+   "titleFooter": "● LIVE 90′ · 2 : 6",
+   "image": "https://img.balllive.icu/football/leagues/382.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1555235#player_block"
+  },
+  {
+   "title": "Хапоэль Афула — Маккаби Ахи Назарет",
+   "titleHeader": "Лига Леумит",
+   "titleFooter": "● LIVE 90′ · 1 : 0",
+   "image": "https://img.balllive.icu/football/leagues/382.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1555236#player_block"
+  },
+  {
+   "title": "Хапоэль Ришон-Ле-Цион — Кирьят Гат",
+   "titleHeader": "Лига Леумит",
+   "titleFooter": "● LIVE 90′ · 1 : 5",
+   "image": "https://img.balllive.icu/football/leagues/382.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1555238#player_block"
   },
   {
    "title": "Хапоэль Раанана — Маккаби Герцлия",
@@ -42,36 +69,9 @@
    "action": "link:https://liveball.sx/match/1555241#player_block"
   },
   {
-   "title": "Хапоэль Акко — Кафр-Касем",
-   "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE 89′ · 2 : 6",
-   "image": "https://img.balllive.icu/football/leagues/382.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1555235#player_block"
-  },
-  {
-   "title": "Хапоэль Ришон-Ле-Цион — Кирьят Гат",
-   "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE 88′ · 1 : 5",
-   "image": "https://img.balllive.icu/football/leagues/382.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1555238#player_block"
-  },
-  {
-   "title": "Хапоэль Афула — Маккаби Ахи Назарет",
-   "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE 87′ · 0 : 0",
-   "image": "https://img.balllive.icu/football/leagues/382.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1555236#player_block"
-  },
-  {
    "title": "Аль-Таавун — Аль-Фейсали",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "titleFooter": "● LIVE 5′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
