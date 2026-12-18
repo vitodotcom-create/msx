@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:30",
+   "titleFooter": "Все матчи · обновлено 23:32",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Виктория — Вальдхоф",
    "titleHeader": "Третья лига",
-   "titleFooter": "● LIVE 73′ · 1 : 0",
+   "titleFooter": "● LIVE 75′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/80.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "ЧФР Клуж — Хунедоара",
    "titleHeader": "Лига I",
-   "titleFooter": "● LIVE 68′ · 1 : 1",
+   "titleFooter": "● LIVE 70′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/283.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Телстар — Виллем II",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 28′ · 2 : 0",
+   "titleFooter": "● LIVE 30′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Эсперанс — Петру Атлетику",
    "titleHeader": "Лига чемпионов КАФ",
-   "titleFooter": "● LIVE 28′ · 2 : 0",
+   "titleFooter": "● LIVE 30′ · 2 : 0",
    "image": "https://img.balllive.icu/football/leagues/12.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "Белуиздад — Маниема",
    "titleHeader": "Кубок Конфедерации КАФ",
-   "titleFooter": "● LIVE 29′ · 0 : 0",
+   "titleFooter": "● LIVE 31′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/20.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,11 +62,65 @@
   {
    "title": "Leicester City U21 — Боруссия Дортмунд II",
    "titleHeader": "Международный кубок Премьер-лиги",
-   "titleFooter": "● LIVE 28′ · 0 : 0",
+   "titleFooter": "● LIVE 30′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/1039.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1623301#player_block"
+  },
+  {
+   "title": "Бавария — Вердер",
+   "titleHeader": "Бундеслига",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/78.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1575257#player_block"
+  },
+  {
+   "title": "Куинз Парк — Рэйт Роверс",
+   "titleHeader": "Чемпионшип",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/180.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1556919#player_block"
+  },
+  {
+   "title": "Гроссето — Форли",
+   "titleHeader": "Серия C - Группа B",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://media.api-sports.io/football/leagues/942.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1608792#player_block"
+  },
+  {
+   "title": "Самбенедеттезе — Остия Маре",
+   "titleHeader": "Серия C - Группа B",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://media.api-sports.io/football/leagues/942.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1608798#player_block"
+  },
+  {
+   "title": "Альтамура — Салернитана",
+   "titleHeader": "Серия C - Группа C",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://media.api-sports.io/football/leagues/943.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1609171#player_block"
+  },
+  {
+   "title": "Монополи — AZ Picerno",
+   "titleHeader": "Серия C - Группа C",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://media.api-sports.io/football/leagues/943.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1609178#player_block"
   },
   {
    "title": "Кашиас — Camboriú",
@@ -78,15 +132,6 @@
    "action": "link:https://liveball.sx/match/1657484#player_block"
   },
   {
-   "title": "Бавария — Вердер",
-   "titleHeader": "Бундеслига",
-   "titleFooter": "18.12 · 23:30",
-   "image": "https://cdn.lbnet.top/football/leagues/78.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1575257#player_block"
-  },
-  {
    "title": "Верона — Кремонезе",
    "titleHeader": "Серия В",
    "titleFooter": "18.12 · 23:30",
@@ -94,51 +139,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1601672#player_block"
-  },
-  {
-   "title": "Куинз Парк — Рэйт Роверс",
-   "titleHeader": "Чемпионшип",
-   "titleFooter": "18.12 · 23:30",
-   "image": "https://img.balllive.icu/football/leagues/180.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1556919#player_block"
-  },
-  {
-   "title": "Гроссето — Форли",
-   "titleHeader": "Серия C - Группа B",
-   "titleFooter": "18.12 · 23:30",
-   "image": "https://media.api-sports.io/football/leagues/942.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1608792#player_block"
-  },
-  {
-   "title": "Самбенедеттезе — Остия Маре",
-   "titleHeader": "Серия C - Группа B",
-   "titleFooter": "18.12 · 23:30",
-   "image": "https://media.api-sports.io/football/leagues/942.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1608798#player_block"
-  },
-  {
-   "title": "Альтамура — Салернитана",
-   "titleHeader": "Серия C - Группа C",
-   "titleFooter": "18.12 · 23:30",
-   "image": "https://media.api-sports.io/football/leagues/943.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1609171#player_block"
-  },
-  {
-   "title": "Монополи — AZ Picerno",
-   "titleHeader": "Серия C - Группа C",
-   "titleFooter": "18.12 · 23:30",
-   "image": "https://media.api-sports.io/football/leagues/943.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1609178#player_block"
   },
   {
    "title": "Скафатезе — Савойя",
