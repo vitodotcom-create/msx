@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:03",
+   "titleFooter": "Все матчи · обновлено 18:05",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,16 +26,25 @@
   {
    "title": "Маккаби Бней-Рейне — Кирьят-Ям",
    "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE 46′ · 0 : 0",
+   "titleFooter": "● LIVE 48′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/382.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1555241#player_block"
   },
   {
+   "title": "Хапоэль Раанана — Маккаби Герцлия",
+   "titleHeader": "Лига Леумит",
+   "titleFooter": "● LIVE 47′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/382.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1555239#player_block"
+  },
+  {
    "title": "Хапоэль Акко — Кафр-Касем",
    "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE Перерыв · 2 : 2",
+   "titleFooter": "● LIVE 46′ · 2 : 2",
    "image": "https://img.balllive.icu/football/leagues/382.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -58,15 +67,6 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1555238#player_block"
-  },
-  {
-   "title": "Хапоэль Раанана — Маккаби Герцлия",
-   "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE Перерыв · 0 : 0",
-   "image": "https://img.balllive.icu/football/leagues/382.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1555239#player_block"
   },
   {
    "title": "АБС — Ретро",
