@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:40",
+   "titleFooter": "Все матчи · обновлено 20:42",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Фарул — Арджеш",
    "titleHeader": "Лига I",
-   "titleFooter": "● LIVE 79′ · 3 : 1",
+   "titleFooter": "● LIVE 81′ · 3 : 1",
    "image": "https://img.balllive.icu/football/leagues/283.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Пирамидс — Аль-Хилал Омдурман",
    "titleHeader": "Лига чемпионов КАФ",
-   "titleFooter": "● LIVE 40′ · 1 : 1",
+   "titleFooter": "● LIVE 42′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/12.png",
    "imageFiller": "smart",
    "color": "msx-red",
