@@ -21,20 +21,22 @@
    "color": "msx-gray"
   },
   {
-   "title": "▶ Серия 2",
-   "titleFooter": "Следующая",
+   "title": "✓ Серия 2",
+   "titleFooter": "просмотрено",
    "action": "video:https://data08-cdn.11cdn.org/fi2lm/07d91d0f5effc6b7b5a619aeb97163ec/7f_House.of.the.Dragon.S02E02.Rhaenyra.the.Cruel.2160p.MAX.WEB-DL.DDP5.1.DV.HDR.H.265-FLUX-RGzsRutracker.v1a1.26.06.24.mp4",
+   "color": "msx-gray"
+  },
+  {
+   "title": "✓ Серия 3",
+   "titleFooter": "просмотрено",
+   "action": "video:https://data08-cdn.11cdn.org/fi2lm/07d91d0f5effc6b7b5a619aeb97163ec/7f_House.of.the.Dragon.2024.S02E03.2160p.HDR.Master5.v1a1.10.07.24.mp4",
+   "color": "msx-gray"
+  },
+  {
+   "title": "▶ Серия 4",
+   "titleFooter": "Следующая",
+   "action": "video:https://data11-cdn.11cdn.org/fi2lm/07d91d0f5effc6b7b5a619aeb97163ec/7f_House.of.the.Dragon.S02E04.1080p.WEB-DL.RGzsRutracker.v1a1.16.07.24.mp4",
    "color": "msx-green"
-  },
-  {
-   "title": "Серия 3",
-   "titleFooter": "01.07.2024",
-   "action": "video:https://data08-cdn.11cdn.org/fi2lm/07d91d0f5effc6b7b5a619aeb97163ec/7f_House.of.the.Dragon.2024.S02E03.2160p.HDR.Master5.v1a1.10.07.24.mp4"
-  },
-  {
-   "title": "Серия 4",
-   "titleFooter": "08.07.2024",
-   "action": "video:https://data11-cdn.11cdn.org/fi2lm/07d91d0f5effc6b7b5a619aeb97163ec/7f_House.of.the.Dragon.S02E04.1080p.WEB-DL.RGzsRutracker.v1a1.16.07.24.mp4"
   },
   {
    "title": "Серия 5",
