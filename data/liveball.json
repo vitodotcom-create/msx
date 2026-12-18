@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 17:53",
+   "titleFooter": "Все матчи · обновлено 17:56",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Хапоэль Иерусалим — Хапоэль Петах-Тиква",
-   "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 90′ · 0 : 1",
-   "image": "https://img.balllive.icu/football/leagues/383.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1555577#player_block"
   },
   {
    "title": "Аль-Халидж — Аль-Дирия",
