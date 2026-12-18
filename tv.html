@@ -47,7 +47,7 @@ a.card.big.fastch{background:linear-gradient(135deg,#8e0f24,#24112f);padding:30p
 .folders{gap:30px;margin-top:20px}
 a.folder{width:330px;border-radius:22px}
 a.folder .fimg{height:180px;background:#222 center/cover no-repeat;position:relative}
-a.folder .fimg:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 55%,#0009)}
+a.folder .fimg:after{content:'';position:absolute;top:0;right:0;bottom:0;left:0;background:linear-gradient(transparent 55%,#0009)}
 a.folder .coll{display:grid;grid-template-columns:repeat(4,1fr);gap:2px}
 a.folder .coll div{background:#222 center/cover no-repeat}
 a.folder .info{padding:14px 20px 18px}
@@ -61,16 +61,16 @@ a.card.seen{opacity:.45;filter:grayscale(1)}
 a.card.next{background:#1f7a3a;border-color:#3ddc84}
 a.card.next .f{color:#c8ffd9;font-weight:700}
 a.card.next:focus,a.card.next:hover{border-color:#fff}
-#player{display:none;position:fixed;inset:0;background:#000;z-index:99}
-#player video{width:100%;height:100%;object-fit:contain;background:#000}
-#watch{display:none;position:fixed;inset:0;background:#000;z-index:98;overflow:hidden}
+#player{display:none;position:fixed;top:0;right:0;bottom:0;left:0;background:#000;z-index:99}
+#player video{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:contain;background:#000}
+#watch{display:none;position:fixed;top:0;right:0;bottom:0;left:0;background:#000;z-index:98;overflow:hidden}
 #wf{position:absolute;left:0;top:0;border:0;transform-origin:0 0;background:#000}
 #wmsg{position:absolute;left:0;right:0;top:20px;text-align:center;font-size:28px;color:#fff;text-shadow:0 2px 8px #000;pointer-events:none;transition:opacity .5s}
 #ptitle{position:absolute;left:40px;right:40px;top:28px;font-size:34px;font-weight:600;color:#fff;text-shadow:0 2px 8px #000;transition:opacity .3s}#ptitle.hide{opacity:0}
 #pmsg{position:absolute;left:0;right:0;bottom:60px;text-align:center;font-size:34px;color:#fff;text-shadow:0 2px 8px #000}
 </style></head><body>
 <div id="watch"><iframe id="wf" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe><div id="wmsg"></div></div>
-<div id="ytw" style="display:none;position:fixed;inset:0;background:#000;z-index:98"><iframe id="ytf" style="width:100%;height:100%;border:0" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div>
+<div id="ytw" style="display:none;position:fixed;top:0;right:0;bottom:0;left:0;background:#000;z-index:98"><iframe id="ytf" style="width:100%;height:100%;border:0" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div>
 <div id="player"><video id="pv" playsinline></video><div id="pmsg"></div></div>
 <div class="top"><h1 id="ttl">Моё <span>ТВ</span></h1><div id="clock"></div></div>
 <div id="home" class="row folders">
