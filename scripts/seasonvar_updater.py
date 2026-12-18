@@ -100,8 +100,7 @@ def wanted() -> Dict[str, List[tuple]]:
     for f in sorted(glob.glob(os.path.join(DATA, "show-*-s*.json"))):
         m = re.search(r"show-(.+)-s(\d+)\.json$", f)
         slug, season = m.group(1), int(m.group(2))
-        if on_screen is not None and slug not in on_screen:
-            continue
+        # берём все сериалы, у которых есть страницы сезонов, — даже если их плитки сейчас нет в списке
         for it in json.load(open(f, encoding="utf-8")).get("items", []):
             a, t = it.get("action", ""), it.get("title", "")
             r = re.match(r"link:(\S+?)#rewind=(\d+)_seriya", a)
