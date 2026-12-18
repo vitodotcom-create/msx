@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 17:45",
+   "titleFooter": "Все матчи · обновлено 17:47",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Хапоэль Иерусалим — Хапоэль Петах-Тиква",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 86′ · 0 : 1",
+   "titleFooter": "● LIVE 88′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,11 +26,20 @@
   {
    "title": "Аль-Халидж — Аль-Дирия",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 44′ · 0 : 3",
+   "titleFooter": "● LIVE 45′ · 0 : 3",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1603112#player_block"
+  },
+  {
+   "title": "Маккаби Бней-Рейне — Кирьят-Ям",
+   "titleHeader": "Лига Леумит",
+   "titleFooter": "● LIVE Перерыв · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/382.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1555241#player_block"
   },
   {
    "title": "Хапоэль Акко — Кафр-Касем",
@@ -40,6 +49,15 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1555235#player_block"
+  },
+  {
+   "title": "Хапоэль Афула — Маккаби Ахи Назарет",
+   "titleHeader": "Лига Леумит",
+   "titleFooter": "● LIVE 45′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/382.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1555236#player_block"
   },
   {
    "title": "Хапоэль Ришон-Ле-Цион — Кирьят Гат",
@@ -58,24 +76,6 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1555239#player_block"
-  },
-  {
-   "title": "Маккаби Бней-Рейне — Кирьят-Ям",
-   "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE 45′ · 0 : 0",
-   "image": "https://img.balllive.icu/football/leagues/382.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1555241#player_block"
-  },
-  {
-   "title": "Хапоэль Афула — Маккаби Ахи Назарет",
-   "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE 44′ · 0 : 0",
-   "image": "https://img.balllive.icu/football/leagues/382.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1555236#player_block"
   },
   {
    "title": "АБС — Ретро",
