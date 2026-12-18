@@ -105,7 +105,7 @@ def wanted() -> Dict[str, List[tuple]]:
         for it in json.load(open(f, encoding="utf-8")).get("items", []):
             a, t = it.get("action", ""), it.get("title", "")
             r = re.match(r"link:(\S+?)#rewind=(\d+)_seriya", a)
-            if r and (not t.startswith("✓") or re.match(r"w\d+$", slug)):
+            if r:  # просмотренные серии (✓) тоже получают ссылки
                 need.setdefault(r.group(1), []).append((slug, season, int(r.group(2))))
     return need
 
