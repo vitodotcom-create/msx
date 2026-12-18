@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:59",
+   "titleFooter": "Все матчи · обновлено 22:01",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -80,7 +80,7 @@
   {
    "title": "Фрозиноне — Лацио",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 27′ · 0 : 0",
+   "titleFooter": "● LIVE 29′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +89,7 @@
   {
    "title": "Энерги — Хольштайн",
    "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE 29′ · 0 : 0",
+   "titleFooter": "● LIVE 31′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/79.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +98,7 @@
   {
    "title": "Нюрнберг — Оснабрюк",
    "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE 29′ · 0 : 0",
+   "titleFooter": "● LIVE 31′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/79.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,11 +107,20 @@
   {
    "title": "Айнтрахт (жен) — Фрайбург (жен)",
    "titleHeader": "Женская Бундеслига",
-   "titleFooter": "● LIVE 29′ · 1 : 0",
+   "titleFooter": "● LIVE 31′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/82.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1593192#player_block"
+  },
+  {
+   "title": "Виктория — Вальдхоф",
+   "titleHeader": "Третья лига",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/80.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1584122#player_block"
   },
   {
    "title": "Генгам — Кан",
@@ -121,15 +130,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1659600#player_block"
-  },
-  {
-   "title": "Виктория — Вальдхоф",
-   "titleHeader": "Третья лига",
-   "titleFooter": "18.12 · 22:00",
-   "image": "https://img.balllive.icu/football/leagues/80.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1584122#player_block"
   },
   {
    "title": "ЧФР Клуж — Хунедоара",
