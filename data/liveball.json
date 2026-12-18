@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 17:56",
+   "titleFooter": "Все матчи · обновлено 18:03",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -22,6 +22,15 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1603112#player_block"
+  },
+  {
+   "title": "Маккаби Бней-Рейне — Кирьят-Ям",
+   "titleHeader": "Лига Леумит",
+   "titleFooter": "● LIVE 46′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/382.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1555241#player_block"
   },
   {
    "title": "Хапоэль Акко — Кафр-Касем",
@@ -58,15 +67,6 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1555239#player_block"
-  },
-  {
-   "title": "Маккаби Бней-Рейне — Кирьят-Ям",
-   "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE Перерыв · 0 : 0",
-   "image": "https://img.balllive.icu/football/leagues/382.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1555241#player_block"
   },
   {
    "title": "АБС — Ретро",
