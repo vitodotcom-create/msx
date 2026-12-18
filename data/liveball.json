@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:48",
+   "titleFooter": "Все матчи · обновлено 20:50",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Фарул — Арджеш",
    "titleHeader": "Лига I",
-   "titleFooter": "● LIVE 87′ · 3 : 1",
+   "titleFooter": "● LIVE 89′ · 3 : 1",
    "image": "https://img.balllive.icu/football/leagues/283.png",
    "imageFiller": "smart",
    "color": "msx-red",
