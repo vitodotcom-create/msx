@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:15",
+   "titleFooter": "Все матчи · обновлено 18:17",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Аль-Халидж — Аль-Дирия",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 54′ · 1 : 3",
+   "titleFooter": "● LIVE 56′ · 1 : 3",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Маккаби Бней-Рейне — Кирьят-Ям",
    "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE 59′ · 0 : 0",
+   "titleFooter": "● LIVE 61′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/382.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Хапоэль Раанана — Маккаби Герцлия",
    "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE 58′ · 0 : 0",
+   "titleFooter": "● LIVE 60′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/382.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Хапоэль Акко — Кафр-Касем",
    "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE 57′ · 2 : 3",
+   "titleFooter": "● LIVE 59′ · 2 : 3",
    "image": "https://img.balllive.icu/football/leagues/382.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "Хапоэль Ришон-Ле-Цион — Кирьят Гат",
    "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE 56′ · 0 : 2",
+   "titleFooter": "● LIVE 58′ · 1 : 2",
    "image": "https://img.balllive.icu/football/leagues/382.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Хапоэль Афула — Маккаби Ахи Назарет",
    "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE 55′ · 0 : 0",
+   "titleFooter": "● LIVE 57′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/382.png",
    "imageFiller": "smart",
    "color": "msx-red",
