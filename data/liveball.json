@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 14:28",
+   "titleFooter": "Все матчи · обновлено 14:30",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Сидней — Перт Глори",
    "titleHeader": "A-Лига",
-   "titleFooter": "● LIVE 88′ · 1 : 1",
+   "titleFooter": "● LIVE 90′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/188.png",
    "imageFiller": "smart",
    "color": "msx-red",
