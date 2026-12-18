@@ -9,33 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:54",
+   "titleFooter": "Все матчи · обновлено 18:56",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Аль-Халидж — Аль-Дирия",
-   "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 90′ · 1 : 5",
-   "image": "https://cdn.lbnet.top/football/leagues/307.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1603112#player_block"
-  },
-  {
-   "title": "Хапоэль Афула — Маккаби Ахи Назарет",
-   "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE 90′ · 1 : 0",
-   "image": "https://img.balllive.icu/football/leagues/382.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1555236#player_block"
-  },
-  {
    "title": "Аль-Таавун — Аль-Фейсали",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 9′ · 0 : 0",
+   "titleFooter": "● LIVE 11′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
