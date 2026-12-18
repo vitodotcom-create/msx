@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:32",
+   "titleFooter": "Все матчи · обновлено 21:34",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Пирамидс — Аль-Хилал Омдурман",
    "titleHeader": "Лига чемпионов КАФ",
-   "titleFooter": "● LIVE 74′ · 1 : 1",
+   "titleFooter": "● LIVE 76′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/12.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Ницца — Тулуза",
    "titleHeader": "Кубок Франции",
-   "titleFooter": "● LIVE 32′ · 0 : 0",
+   "titleFooter": "● LIVE 34′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/66.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Реймс — Руан",
    "titleHeader": "Кубок Франции",
-   "titleFooter": "● LIVE 32′ · 0 : 1",
+   "titleFooter": "● LIVE 34′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/66.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Ним — Канн",
    "titleHeader": "Кубок Франции",
-   "titleFooter": "● LIVE 28′ · 1 : 0",
+   "titleFooter": "● LIVE 30′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/66.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "Амедспор — Гёзтепе",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 31′ · 3 : 0",
+   "titleFooter": "● LIVE 33′ · 3 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/203.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Касымпаша — Фенербахче",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 30′ · 0 : 0",
+   "titleFooter": "● LIVE 32′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/203.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +71,7 @@
   {
    "title": "Бурсаспор — Умраниеспор",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 31′ · 0 : 0",
+   "titleFooter": "● LIVE 33′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,16 +80,25 @@
   {
    "title": "Истра — Осиек",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 32′ · 0 : 0",
+   "titleFooter": "● LIVE 34′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/210.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1548583#player_block"
   },
   {
+   "title": "Фрозиноне — Лацио",
+   "titleHeader": "Серия А",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/135.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1550241#player_block"
+  },
+  {
    "title": "Энерги — Хольштайн",
    "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "titleFooter": "● LIVE 4′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/79.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +107,7 @@
   {
    "title": "Нюрнберг — Оснабрюк",
    "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "titleFooter": "● LIVE 4′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/79.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,7 +116,7 @@
   {
    "title": "Айнтрахт (жен) — Фрайбург (жен)",
    "titleHeader": "Женская Бундеслига",
-   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "titleFooter": "● LIVE 4′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/82.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -121,15 +130,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1659600#player_block"
-  },
-  {
-   "title": "Фрозиноне — Лацио",
-   "titleHeader": "Серия А",
-   "titleFooter": "18.12 · 21:30",
-   "image": "https://cdn.lbnet.top/football/leagues/135.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1550241#player_block"
   },
   {
    "title": "Виктория — Вальдхоф",
