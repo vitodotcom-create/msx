@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 11:15",
+   "titleFooter": "Все матчи · обновлено 11:17",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Ависпа Фукуока — Симидзу С-Палс",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 86′ · 1 : 1",
+   "titleFooter": "● LIVE 87′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "В-Варен Нагасаки — Урава Редс",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 85′ · 1 : 1",
+   "titleFooter": "● LIVE 86′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Виссел Кобе — Иокогама Ф. Маринос",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 55′ · 2 : 1",
+   "titleFooter": "● LIVE 56′ · 2 : 1",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Касима Антлерс — Токио Верди",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 54′ · 2 : 0",
+   "titleFooter": "● LIVE 55′ · 2 : 0",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Гамба Осака — Матида Зельвия",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 12′ · 0 : 0",
+   "titleFooter": "● LIVE 13′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +71,7 @@
   {
    "title": "Кавасаки Фронтале — Касива Рейсол",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 12′ · 0 : 0",
+   "titleFooter": "● LIVE 13′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
