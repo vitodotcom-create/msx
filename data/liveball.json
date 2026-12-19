@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 10:53",
+   "titleFooter": "Все матчи · обновлено 10:55",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Мито Холлихок — Токио",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 88′ · 0 : 0",
+   "titleFooter": "● LIVE 90′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Нагоя Грампус — Санфречче Хиросима",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 87′ · 0 : 4",
+   "titleFooter": "● LIVE 89′ · 0 : 4",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Ависпа Фукуока — Симидзу С-Палс",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 63′ · 0 : 0",
+   "titleFooter": "● LIVE 65′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "В-Варен Нагасаки — Урава Редс",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 62′ · 0 : 1",
+   "titleFooter": "● LIVE 64′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
