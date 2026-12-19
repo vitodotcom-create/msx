@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 11:23",
+   "titleFooter": "Все матчи · обновлено 11:25",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Ависпа Фукуока — Симидзу С-Палс",
-   "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 90′ · 1 : 1",
-   "image": "https://img.balllive.icu/football/leagues/98.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1556191#player_block"
   },
   {
    "title": "В-Варен Нагасаки — Урава Редс",
@@ -35,7 +26,7 @@
   {
    "title": "Виссел Кобе — Иокогама Ф. Маринос",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 63′ · 2 : 1",
+   "titleFooter": "● LIVE 65′ · 2 : 1",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +35,7 @@
   {
    "title": "Касима Антлерс — Токио Верди",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 62′ · 2 : 0",
+   "titleFooter": "● LIVE 64′ · 2 : 0",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +44,7 @@
   {
    "title": "Брисбен Роар — Уэстерн Сидней Уондерерс",
    "titleHeader": "A-Лига",
-   "titleFooter": "● LIVE 65′ · 0 : 2",
+   "titleFooter": "● LIVE 67′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/188.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +53,7 @@
   {
    "title": "Гамба Осака — Матида Зельвия",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 20′ · 0 : 0",
+   "titleFooter": "● LIVE 22′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +62,7 @@
   {
    "title": "Кавасаки Фронтале — Касива Рейсол",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 20′ · 0 : 0",
+   "titleFooter": "● LIVE 22′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -553,6 +544,15 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1575259#player_block"
+  },
+  {
+   "title": "Аугсбург — Падерборн 07",
+   "titleHeader": "Бундеслига",
+   "titleFooter": "19.12 · 18:30",
+   "image": "https://cdn.lbnet.top/football/leagues/78.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1575261#player_block"
   }
  ]
 }
