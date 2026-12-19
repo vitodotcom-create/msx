@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:05",
+   "titleFooter": "Все матчи · обновлено 23:06",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Ливерпуль — Тоттенхэм",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 78′ · 1 : 1",
+   "titleFooter": "● LIVE 79′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Осасуна — Вильярреал",
    "titleHeader": "Ла Лига",
-   "titleFooter": "● LIVE 71′ · 1 : 3",
+   "titleFooter": "● LIVE 72′ · 1 : 3",
    "image": "https://cdn.lbnet.top/football/leagues/140.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "РБ Лейпциг — Боруссия Д",
    "titleHeader": "Бундеслига",
-   "titleFooter": "● LIVE 74′ · 1 : 0",
+   "titleFooter": "● LIVE 75′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/78.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "Астерас — ПАОК",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 77′ · 0 : 1",
+   "titleFooter": "● LIVE 78′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/197.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Бургос — Жирона",
    "titleHeader": "Сегунда",
-   "titleFooter": "● LIVE 77′ · 2 : 1",
+   "titleFooter": "● LIVE 78′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/141.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +71,7 @@
   {
    "title": "Реал Сосьедад (Б) — Кордоба",
    "titleHeader": "Сегунда",
-   "titleFooter": "● LIVE 76′ · 1 : 2",
+   "titleFooter": "● LIVE 77′ · 1 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/141.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +80,7 @@
   {
    "title": "Уйпешт — Ференцварош",
    "titleHeader": "Высшая лига",
-   "titleFooter": "● LIVE 75′ · 0 : 1",
+   "titleFooter": "● LIVE 76′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/271.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +89,7 @@
   {
    "title": "Маккаби Нетания — Бейтар",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 70′ · 1 : 1",
+   "titleFooter": "● LIVE 71′ · 2 : 1",
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +98,7 @@
   {
    "title": "Фортуна Ситтард — Спарта Роттердам",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 62′ · 1 : 0",
+   "titleFooter": "● LIVE 63′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -125,7 +125,7 @@
   {
    "title": "Асколи — Модена",
    "titleHeader": "Серия В",
-   "titleFooter": "● LIVE 30′ · 0 : 2",
+   "titleFooter": "● LIVE 31′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/136.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -134,7 +134,7 @@
   {
    "title": "Ренессанс Беркан — Симба",
    "titleHeader": "Лига чемпионов КАФ",
-   "titleFooter": "● LIVE 5′ · 0 : 0",
+   "titleFooter": "● LIVE 6′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/12.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -143,7 +143,7 @@
   {
    "title": "Магреб Фес — Хоройя",
    "titleHeader": "Лига чемпионов КАФ",
-   "titleFooter": "● LIVE 5′ · 1 : 0",
+   "titleFooter": "● LIVE 6′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/12.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -152,7 +152,7 @@
   {
    "title": "ФАР — Азам",
    "titleHeader": "Кубок Конфедерации КАФ",
-   "titleFooter": "● LIVE 5′ · 0 : 0",
+   "titleFooter": "● LIVE 6′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/20.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -161,7 +161,7 @@
   {
    "title": "Дурбан Сити — Аль-Ахли Триполи",
    "titleHeader": "Кубок Конфедерации КАФ",
-   "titleFooter": "● LIVE 4′ · 0 : 0",
+   "titleFooter": "● LIVE 5′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/20.png",
    "imageFiller": "smart",
    "color": "msx-red",
