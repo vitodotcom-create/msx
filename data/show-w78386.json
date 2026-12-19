@@ -19,8 +19,8 @@
    "image": "https://cdn.svstat.net/oblojka/41264.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "открыть на seasonvar",
-   "action": "link:https://seasonvar.ru/serial-41264-Dobro_pozhalovat__v_Derri_psmgwsb.html"
+   "titleFooter": "✓ 8 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w78386-s1.json"
   },
   {
    "title": "2 сезон",
