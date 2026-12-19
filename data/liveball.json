@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 11:52",
+   "titleFooter": "Все матчи · обновлено 11:57",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Касима Антлерс — Токио Верди",
-   "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 90′ · 2 : 1",
-   "image": "https://img.balllive.icu/football/leagues/98.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1556194#player_block"
   },
   {
    "title": "Виссел Кобе — Иокогама Ф. Маринос",
@@ -31,15 +22,6 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1556199#player_block"
-  },
-  {
-   "title": "Брисбен Роар — Уэстерн Сидней Уондерерс",
-   "titleHeader": "A-Лига",
-   "titleFooter": "● LIVE 90′ · 0 : 3",
-   "image": "https://cdn.lbnet.top/football/leagues/188.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1593722#player_block"
   },
   {
    "title": "Гамба Осака — Матида Зельвия",
@@ -553,6 +535,24 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1575264#player_block"
+  },
+  {
+   "title": "Майнц 05 — Кёльн",
+   "titleHeader": "Бундеслига",
+   "titleFooter": "19.12 · 18:30",
+   "image": "https://cdn.lbnet.top/football/leagues/78.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1575265#player_block"
+  },
+  {
+   "title": "Шамбли — Эпиналь",
+   "titleHeader": "Кубок Франции",
+   "titleFooter": "19.12 · 18:30",
+   "image": "https://img.balllive.icu/football/leagues/66.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1653651#player_block"
   }
  ]
 }
