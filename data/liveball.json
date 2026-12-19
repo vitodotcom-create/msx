@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:00",
+   "titleFooter": "Все матчи · обновлено 21:02",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -24,33 +24,6 @@
    "action": "link:https://liveball.sx/match/1557522#player_block"
   },
   {
-   "title": "Манчестер Сити — Халл Сити",
-   "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 90′ · 3 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/39.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1557524#player_block"
-  },
-  {
-   "title": "Бромли — Брэдфорд",
-   "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 90′ · 0 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/41.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1564466#player_block"
-  },
-  {
-   "title": "Уиком Уондерерс — Донкастер Роверс",
-   "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 90′ · 0 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/41.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1564474#player_block"
-  },
-  {
    "title": "Кармиотисса — Омония 29 Мая",
    "titleHeader": "Первый дивизион",
    "titleFooter": "● LIVE 90′ · 2 : 0",
@@ -62,7 +35,7 @@
   {
    "title": "Валенсия — Эспаньол",
    "titleHeader": "Ла Лига",
-   "titleFooter": "● LIVE 82′ · 0 : 2",
+   "titleFooter": "● LIVE 85′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/140.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +44,7 @@
   {
    "title": "Сеута — Эйбар",
    "titleHeader": "Сегунда",
-   "titleFooter": "● LIVE 81′ · 0 : 2",
+   "titleFooter": "● LIVE 83′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/141.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +53,7 @@
   {
    "title": "Эксельсиор — АЗ",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 71′ · 1 : 2",
+   "titleFooter": "● LIVE 74′ · 1 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +62,7 @@
   {
    "title": "Меппен — Ингольштадт 04",
    "titleHeader": "Третья лига",
-   "titleFooter": "● LIVE 70′ · 0 : 2",
+   "titleFooter": "● LIVE 73′ · 0 : 2",
    "image": "https://img.balllive.icu/football/leagues/80.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -125,7 +98,7 @@
   {
    "title": "Клуб Африкен — МК Алжир",
    "titleHeader": "Лига чемпионов КАФ",
-   "titleFooter": "● LIVE 39′ · 0 : 0",
+   "titleFooter": "● LIVE 41′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/12.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -170,25 +143,16 @@
   {
    "title": "Эмполи — Сампдория",
    "titleHeader": "Серия В",
-   "titleFooter": "● LIVE 42′ · 1 : 0",
+   "titleFooter": "● LIVE 45′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/136.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1601667#player_block"
   },
   {
-   "title": "Кампобассо — Реджана",
-   "titleHeader": "Серия C - Группа B",
-   "titleFooter": "● LIVE 28′ · 0 : 0",
-   "image": "https://media.api-sports.io/football/leagues/942.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1608791#player_block"
-  },
-  {
    "title": "Ливорно — Губбио",
    "titleHeader": "Серия C - Группа B",
-   "titleFooter": "● LIVE 28′ · 1 : 0",
+   "titleFooter": "● LIVE 30′ · 1 : 0",
    "image": "https://media.api-sports.io/football/leagues/942.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -197,7 +161,7 @@
   {
    "title": "Пескара — Латина",
    "titleHeader": "Серия C - Группа B",
-   "titleFooter": "● LIVE 28′ · 0 : 1",
+   "titleFooter": "● LIVE 30′ · 0 : 1",
    "image": "https://media.api-sports.io/football/leagues/942.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -206,16 +170,25 @@
   {
    "title": "Вадо — Пинето",
    "titleHeader": "Серия C - Группа B",
-   "titleFooter": "● LIVE 28′ · 0 : 0",
+   "titleFooter": "● LIVE 30′ · 0 : 0",
    "image": "https://media.api-sports.io/football/leagues/942.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1608800#player_block"
   },
   {
+   "title": "Кампобассо — Реджана",
+   "titleHeader": "Серия C - Группа B",
+   "titleFooter": "● LIVE 29′ · 0 : 0",
+   "image": "https://media.api-sports.io/football/leagues/942.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1608791#player_block"
+  },
+  {
    "title": "Аудаче Чериньола — Бари",
    "titleHeader": "Серия C - Группа C",
-   "titleFooter": "● LIVE 28′ · 1 : 0",
+   "titleFooter": "● LIVE 30′ · 1 : 0",
    "image": "https://media.api-sports.io/football/leagues/943.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -224,11 +197,20 @@
   {
    "title": "Казертана — Кротоне",
    "titleHeader": "Серия C - Группа C",
-   "titleFooter": "● LIVE 28′ · 2 : 0",
+   "titleFooter": "● LIVE 30′ · 2 : 0",
    "image": "https://media.api-sports.io/football/leagues/943.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1609173#player_block"
+  },
+  {
+   "title": "Риека — Славен",
+   "titleHeader": "Первая лига",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/210.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1548584#player_block"
   },
   {
    "title": "ЭсПа — РиПС",
@@ -310,15 +292,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1555451#player_block"
-  },
-  {
-   "title": "Риека — Славен",
-   "titleHeader": "Первая лига",
-   "titleFooter": "19.12 · 21:00",
-   "image": "https://cdn.lbnet.top/football/leagues/210.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1548584#player_block"
   },
   {
    "title": "Ботошани — ФКСБ",
@@ -553,6 +526,24 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1550238#player_block"
+  },
+  {
+   "title": "Шарлеруа — Генк",
+   "titleHeader": "Жюпилер Про-Лига",
+   "titleFooter": "19.12 · 23:45",
+   "image": "https://cdn.lbnet.top/football/leagues/144.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1558710#player_block"
+  },
+  {
+   "title": "Ломмел — РААЛ Ла-Лувьер",
+   "titleHeader": "Жюпилер Про-Лига",
+   "titleFooter": "19.12 · 23:45",
+   "image": "https://cdn.lbnet.top/football/leagues/144.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1558711#player_block"
   }
  ]
 }
