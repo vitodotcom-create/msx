@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 16:57",
+   "titleFooter": "Все матчи · обновлено 16:59",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Рудеш — Горица",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 62′ · 1 : 1",
+   "titleFooter": "● LIVE 64′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/210.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Сепси — Чиксереда",
    "titleHeader": "Лига I",
-   "titleFooter": "● LIVE 68′ · 2 : 1",
+   "titleFooter": "● LIVE 71′ · 3 : 1",
    "image": "https://img.balllive.icu/football/leagues/283.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +80,7 @@
   {
    "title": "Брентфорд — Ньюкасл",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 27′ · 1 : 0",
+   "titleFooter": "● LIVE 29′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +89,7 @@
   {
    "title": "Бирмингем Сити — Вест Хэм",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 27′ · 0 : 0",
+   "titleFooter": "● LIVE 29′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +98,7 @@
   {
    "title": "Бристоль Сити — Кардифф",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 27′ · 0 : 1",
+   "titleFooter": "● LIVE 29′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,7 +107,7 @@
   {
    "title": "Миллуолл — Чарльтон",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 27′ · 1 : 1",
+   "titleFooter": "● LIVE 29′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -116,7 +116,7 @@
   {
    "title": "Суонси — Престон",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 27′ · 0 : 0",
+   "titleFooter": "● LIVE 29′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -125,7 +125,7 @@
   {
    "title": "Уотфорд — Болтон",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 27′ · 2 : 0",
+   "titleFooter": "● LIVE 29′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -134,7 +134,7 @@
   {
    "title": "Барнсли — Хаддерсфилд",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 27′ · 2 : 0",
+   "titleFooter": "● LIVE 29′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -143,7 +143,7 @@
   {
    "title": "Шеффилд Уэнсдей — Лутон",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 25′ · 0 : 0",
+   "titleFooter": "● LIVE 27′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -152,7 +152,7 @@
   {
    "title": "Ньиредьхаза — Вашаш",
    "titleHeader": "Высшая лига",
-   "titleFooter": "● LIVE 27′ · 0 : 0",
+   "titleFooter": "● LIVE 29′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/271.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -161,7 +161,7 @@
   {
    "title": "Брайтон (жен) — Челси (жен)",
    "titleHeader": "Женская Суперлига",
-   "titleFooter": "● LIVE 12′ · 0 : 0",
+   "titleFooter": "● LIVE 14′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/44.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -170,7 +170,7 @@
   {
    "title": "Астон Вилла (жен) — Лондон-Сити Лайонессес",
    "titleHeader": "Женская Суперлига",
-   "titleFooter": "● LIVE 12′ · 0 : 0",
+   "titleFooter": "● LIVE 14′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/44.png",
    "imageFiller": "smart",
    "color": "msx-red",
