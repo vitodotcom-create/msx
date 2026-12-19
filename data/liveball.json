@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:45",
+   "titleFooter": "Все матчи · обновлено 23:47",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Кифисиа — Атромитос",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 82′ · 1 : 1",
+   "titleFooter": "● LIVE 84′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/197.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Алверка — Жил Висенте",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 79′ · 0 : 0",
+   "titleFooter": "● LIVE 81′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Асколи — Модена",
    "titleHeader": "Серия В",
-   "titleFooter": "● LIVE 53′ · 0 : 2",
+   "titleFooter": "● LIVE 55′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/136.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -60,6 +60,15 @@
    "action": "link:https://liveball.sx/match/1647691#player_block"
   },
   {
+   "title": "Дурбан Сити — Аль-Ахли Триполи",
+   "titleHeader": "Кубок Конфедерации КАФ",
+   "titleFooter": "● LIVE 45′ · 0 : 2",
+   "image": "https://img.balllive.icu/football/leagues/20.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1647734#player_block"
+  },
+  {
    "title": "ФАР — Азам",
    "titleHeader": "Кубок Конфедерации КАФ",
    "titleFooter": "● LIVE 45′ · 0 : 0",
@@ -69,18 +78,9 @@
    "action": "link:https://liveball.sx/match/1647735#player_block"
   },
   {
-   "title": "Дурбан Сити — Аль-Ахли Триполи",
-   "titleHeader": "Кубок Конфедерации КАФ",
-   "titleFooter": "● LIVE 44′ · 0 : 2",
-   "image": "https://img.balllive.icu/football/leagues/20.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1647734#player_block"
-  },
-  {
    "title": "Бохум — Магдебург",
    "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE 15′ · 0 : 0",
+   "titleFooter": "● LIVE 17′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/79.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,11 +89,38 @@
   {
    "title": "Базель — Цюрих",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 11′ · 1 : 0",
+   "titleFooter": "● LIVE 13′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/207.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1555449#player_block"
+  },
+  {
+   "title": "Рома — Ювентус",
+   "titleHeader": "Серия А",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/135.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1550238#player_block"
+  },
+  {
+   "title": "Шарлеруа — Генк",
+   "titleHeader": "Жюпилер Про-Лига",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/144.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1558710#player_block"
+  },
+  {
+   "title": "Ломмел — РААЛ Ла-Лувьер",
+   "titleHeader": "Жюпилер Про-Лига",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/144.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1558711#player_block"
   },
   {
    "title": "Гама — УРТ",
@@ -130,33 +157,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1657486#player_block"
-  },
-  {
-   "title": "Рома — Ювентус",
-   "titleHeader": "Серия А",
-   "titleFooter": "19.12 · 23:45",
-   "image": "https://cdn.lbnet.top/football/leagues/135.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1550238#player_block"
-  },
-  {
-   "title": "Шарлеруа — Генк",
-   "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "19.12 · 23:45",
-   "image": "https://cdn.lbnet.top/football/leagues/144.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1558710#player_block"
-  },
-  {
-   "title": "Ломмел — РААЛ Ла-Лувьер",
-   "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "19.12 · 23:45",
-   "image": "https://cdn.lbnet.top/football/leagues/144.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1558711#player_block"
   }
  ]
 }
