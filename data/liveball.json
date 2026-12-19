@@ -9,24 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 10:59",
+   "titleFooter": "Все матчи · обновлено 11:01",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Мито Холлихок — Токио",
-   "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 90′ · 0 : 0",
-   "image": "https://img.balllive.icu/football/leagues/98.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1556197#player_block"
-  },
-  {
    "title": "Ависпа Фукуока — Симидзу С-Палс",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 70′ · 0 : 0",
+   "titleFooter": "● LIVE 72′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +26,7 @@
   {
    "title": "В-Варен Нагасаки — Урава Редс",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 69′ · 1 : 1",
+   "titleFooter": "● LIVE 71′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -553,6 +544,15 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1565339#player_block"
+  },
+  {
+   "title": "Байер — Айнтрахт",
+   "titleHeader": "Бундеслига",
+   "titleFooter": "19.12 · 18:30",
+   "image": "https://cdn.lbnet.top/football/leagues/78.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1575259#player_block"
   }
  ]
 }
