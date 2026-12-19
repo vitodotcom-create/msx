@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 17:54",
+   "titleFooter": "Все матчи · обновлено 17:55",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -24,18 +24,9 @@
    "action": "link:https://liveball.sx/match/1653657#player_block"
   },
   {
-   "title": "Санкт-Паули — Герта",
-   "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE 90′ · 1 : 4",
-   "image": "https://cdn.lbnet.top/football/leagues/79.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1576276#player_block"
-  },
-  {
    "title": "Брентфорд — Ньюкасл",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 64′ · 1 : 4",
+   "titleFooter": "● LIVE 65′ · 1 : 4",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +35,7 @@
   {
    "title": "Бристоль Сити — Кардифф",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 66′ · 1 : 3",
+   "titleFooter": "● LIVE 68′ · 1 : 3",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +44,7 @@
   {
    "title": "Миллуолл — Чарльтон",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 66′ · 1 : 1",
+   "titleFooter": "● LIVE 68′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +53,7 @@
   {
    "title": "Суонси — Престон",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 66′ · 1 : 1",
+   "titleFooter": "● LIVE 67′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +62,7 @@
   {
    "title": "Уотфорд — Болтон",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 66′ · 3 : 2",
+   "titleFooter": "● LIVE 67′ · 3 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +71,7 @@
   {
    "title": "Бирмингем Сити — Вест Хэм",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 64′ · 0 : 2",
+   "titleFooter": "● LIVE 66′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +80,7 @@
   {
    "title": "Шеффилд Уэнсдей — Лутон",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 63′ · 1 : 1",
+   "titleFooter": "● LIVE 65′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +89,7 @@
   {
    "title": "Барнсли — Хаддерсфилд",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 60′ · 2 : 3",
+   "titleFooter": "● LIVE 62′ · 2 : 3",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,7 +98,7 @@
   {
    "title": "Ньиредьхаза — Вашаш",
    "titleHeader": "Высшая лига",
-   "titleFooter": "● LIVE 66′ · 0 : 0",
+   "titleFooter": "● LIVE 67′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/271.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -116,7 +107,7 @@
   {
    "title": "Брайтон (жен) — Челси (жен)",
    "titleHeader": "Женская Суперлига",
-   "titleFooter": "● LIVE 53′ · 1 : 1",
+   "titleFooter": "● LIVE 54′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/44.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -125,7 +116,7 @@
   {
    "title": "Астон Вилла (жен) — Лондон-Сити Лайонессес",
    "titleHeader": "Женская Суперлига",
-   "titleFooter": "● LIVE 51′ · 0 : 0",
+   "titleFooter": "● LIVE 52′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/44.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -251,7 +242,7 @@
   {
    "title": "Альчоне — Ювентус (U-23)",
    "titleHeader": "Серия C - Группа A",
-   "titleFooter": "● LIVE 22′ · 0 : 0",
+   "titleFooter": "● LIVE 23′ · 0 : 0",
    "image": "https://media.api-sports.io/football/leagues/138.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -260,7 +251,7 @@
   {
    "title": "Тренто — Новара",
    "titleHeader": "Серия C - Группа A",
-   "titleFooter": "● LIVE 22′ · 0 : 0",
+   "titleFooter": "● LIVE 23′ · 0 : 0",
    "image": "https://media.api-sports.io/football/leagues/138.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -269,7 +260,7 @@
   {
    "title": "Пьянезе — Специя",
    "titleHeader": "Серия C - Группа B",
-   "titleFooter": "● LIVE 23′ · 1 : 0",
+   "titleFooter": "● LIVE 24′ · 1 : 0",
    "image": "https://media.api-sports.io/football/leagues/942.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -278,7 +269,7 @@
   {
    "title": "Торрес — Вис Пезаро",
    "titleHeader": "Серия C - Группа B",
-   "titleFooter": "● LIVE 23′ · 0 : 0",
+   "titleFooter": "● LIVE 24′ · 0 : 0",
    "image": "https://media.api-sports.io/football/leagues/942.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -287,7 +278,7 @@
   {
    "title": "Сорренто — Потенца",
    "titleHeader": "Серия C - Группа C",
-   "titleFooter": "● LIVE 23′ · 0 : 0",
+   "titleFooter": "● LIVE 24′ · 0 : 0",
    "image": "https://media.api-sports.io/football/leagues/943.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -296,7 +287,7 @@
   {
    "title": "Козенца — Барлетта",
    "titleHeader": "Серия C - Группа C",
-   "titleFooter": "● LIVE 22′ · 0 : 2",
+   "titleFooter": "● LIVE 23′ · 0 : 2",
    "image": "https://media.api-sports.io/football/leagues/943.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -553,6 +544,15 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1558708#player_block"
+  },
+  {
+   "title": "Бернли — Сток Сити",
+   "titleHeader": "Чемпионшип",
+   "titleFooter": "19.12 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/40.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1563337#player_block"
   }
  ]
 }
