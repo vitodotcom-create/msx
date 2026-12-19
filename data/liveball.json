@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 11:01",
+   "titleFooter": "Все матчи · обновлено 11:03",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Ависпа Фукуока — Симидзу С-Палс",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 72′ · 0 : 0",
+   "titleFooter": "● LIVE 74′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "В-Варен Нагасаки — Урава Редс",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 71′ · 1 : 1",
+   "titleFooter": "● LIVE 73′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
