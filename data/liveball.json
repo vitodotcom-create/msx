@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 00:51",
+   "titleFooter": "Все матчи · обновлено 00:52",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -33,15 +33,6 @@
    "action": "link:https://liveball.sx/match/1647691#player_block"
   },
   {
-   "title": "Дурбан Сити — Аль-Ахли Триполи",
-   "titleHeader": "Кубок Конфедерации КАФ",
-   "titleFooter": "● LIVE 90′ · 0 : 5",
-   "image": "https://img.balllive.icu/football/leagues/20.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1647734#player_block"
-  },
-  {
    "title": "ФАР — Азам",
    "titleHeader": "Кубок Конфедерации КАФ",
    "titleFooter": "● LIVE 90′ · 0 : 0",
@@ -53,7 +44,7 @@
   {
    "title": "Бохум — Магдебург",
    "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE 60′ · 1 : 1",
+   "titleFooter": "● LIVE 61′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/79.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +53,7 @@
   {
    "title": "Рома — Ювентус",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE Перерыв · 0 : 2",
+   "titleFooter": "● LIVE 46′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +62,7 @@
   {
    "title": "Шарлеруа — Генк",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 47′ · 1 : 1",
+   "titleFooter": "● LIVE 48′ · 1 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +71,7 @@
   {
    "title": "Ломмел — РААЛ Ла-Лувьер",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 47′ · 1 : 1",
+   "titleFooter": "● LIVE 48′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,7 +98,7 @@
   {
    "title": "АСА — Академика Витория",
    "titleHeader": "Товарищеский матч",
-   "titleFooter": "● LIVE 37′ · 0 : 0",
+   "titleFooter": "● LIVE 38′ · 0 : 0",
    "image": "https://cdn.lbnet.top/liveball/img/ball.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -134,7 +125,7 @@
   {
    "title": "Арока — Каза Пия",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 18′ · 1 : 1",
+   "titleFooter": "● LIVE 19′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -553,6 +544,15 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1557526#player_block"
+  },
+  {
+   "title": "Торино — Кальяри",
+   "titleHeader": "Серия А",
+   "titleFooter": "20.12 · 18:00",
+   "image": "https://cdn.lbnet.top/football/leagues/135.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1550245#player_block"
   }
  ]
 }
