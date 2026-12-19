@@ -9,24 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 00:00",
+   "titleFooter": "Все матчи · обновлено 00:02",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Алверка — Жил Висенте",
-   "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 90′ · 0 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/94.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1575572#player_block"
-  },
-  {
    "title": "Асколи — Модена",
    "titleHeader": "Серия В",
-   "titleFooter": "● LIVE 67′ · 0 : 2",
+   "titleFooter": "● LIVE 70′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/136.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +62,7 @@
   {
    "title": "Бохум — Магдебург",
    "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE 29′ · 0 : 0",
+   "titleFooter": "● LIVE 33′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/79.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,29 +71,47 @@
   {
    "title": "Рома — Ювентус",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 13′ · 0 : 0",
+   "titleFooter": "● LIVE 17′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1550238#player_block"
   },
   {
+   "title": "Ломмел — РААЛ Ла-Лувьер",
+   "titleHeader": "Жюпилер Про-Лига",
+   "titleFooter": "● LIVE 18′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/144.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1558711#player_block"
+  },
+  {
    "title": "Шарлеруа — Генк",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 14′ · 0 : 0",
+   "titleFooter": "● LIVE 17′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1558710#player_block"
   },
   {
-   "title": "Ломмел — РААЛ Ла-Лувьер",
-   "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 14′ · 0 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/144.png",
+   "title": "Сен-Пьер-Милизак — ПСЖ",
+   "titleHeader": "Кубок Франции",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/66.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1558711#player_block"
+   "action": "link:https://liveball.sx/match/1653661#player_block"
+  },
+  {
+   "title": "Альмерия — Вальядолид",
+   "titleHeader": "Сегунда",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/141.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1570070#player_block"
   },
   {
    "title": "Барселона — Реал Сосьедад",
@@ -112,15 +121,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1570495#player_block"
-  },
-  {
-   "title": "Сен-Пьер-Милизак — ПСЖ",
-   "titleHeader": "Кубок Франции",
-   "titleFooter": "20.12 · 00:00",
-   "image": "https://img.balllive.icu/football/leagues/66.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1653661#player_block"
   },
   {
    "title": "АСА — Академика Витория",
@@ -139,15 +139,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1552269#player_block"
-  },
-  {
-   "title": "Альмерия — Вальядолид",
-   "titleHeader": "Сегунда",
-   "titleFooter": "20.12 · 00:00",
-   "image": "https://cdn.lbnet.top/football/leagues/141.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1570070#player_block"
   },
   {
    "title": "Арока — Каза Пия",
@@ -553,6 +544,15 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1557520#player_block"
+  },
+  {
+   "title": "Ноттингем Форест — Эвертон",
+   "titleHeader": "АПЛ",
+   "titleFooter": "20.12 · 18:00",
+   "image": "https://cdn.lbnet.top/football/leagues/39.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1557525#player_block"
   }
  ]
 }
