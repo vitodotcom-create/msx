@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:52",
+   "titleFooter": "Все матчи · обновлено 20:54",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Лидс Юнайтед — Фулхэм",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 89′ · 2 : 0",
+   "titleFooter": "● LIVE 90′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,20 +35,11 @@
   {
    "title": "Манчестер Сити — Халл Сити",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 89′ · 2 : 1",
+   "titleFooter": "● LIVE 90′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1557524#player_block"
-  },
-  {
-   "title": "Волос — Левадиакос",
-   "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 90′ · 2 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/197.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1593393#player_block"
   },
   {
    "title": "Данди Юнайтед — Килмарнок",
@@ -62,7 +53,7 @@
   {
    "title": "Хиберниан — Сент-Джонстон",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 90′ · 2 : 1",
+   "titleFooter": "● LIVE 90′ · 2 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -76,15 +67,6 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1556739#player_block"
-  },
-  {
-   "title": "Сент-Миррен — Фалкирк",
-   "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 90′ · 2 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/179.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1556741#player_block"
   },
   {
    "title": "Бернли — Сток Сити",
@@ -132,24 +114,6 @@
    "action": "link:https://liveball.sx/match/1563342#player_block"
   },
   {
-   "title": "Рексем — КПР",
-   "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 90′ · 2 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/40.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1563346#player_block"
-  },
-  {
-   "title": "Уимблдон — Оксфорд Юнайтед",
-   "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 90′ · 0 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/41.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1564463#player_block"
-  },
-  {
    "title": "Блэкпул — Бертон Альбион",
    "titleHeader": "Первая лига",
    "titleFooter": "● LIVE 90′ · 0 : 1",
@@ -166,15 +130,6 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1564466#player_block"
-  },
-  {
-   "title": "Лейтон Ориент — Ноттс Каунти",
-   "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 90′ · 0 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/41.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1564468#player_block"
   },
   {
    "title": "Рединг — Лестер",
@@ -224,7 +179,7 @@
   {
    "title": "Дебрецен — Пакш",
    "titleHeader": "Высшая лига",
-   "titleFooter": "● LIVE 90′ · 2 : 3",
+   "titleFooter": "● LIVE 90′ · 3 : 3",
    "image": "https://cdn.lbnet.top/football/leagues/271.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -233,7 +188,7 @@
   {
    "title": "Кармиотисса — Омония 29 Мая",
    "titleHeader": "Первый дивизион",
-   "titleFooter": "● LIVE 85′ · 2 : 0",
+   "titleFooter": "● LIVE 86′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/318.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -242,7 +197,7 @@
   {
    "title": "Валенсия — Эспаньол",
    "titleHeader": "Ла Лига",
-   "titleFooter": "● LIVE 75′ · 0 : 2",
+   "titleFooter": "● LIVE 76′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/140.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -251,7 +206,7 @@
   {
    "title": "Сеута — Эйбар",
    "titleHeader": "Сегунда",
-   "titleFooter": "● LIVE 74′ · 0 : 2",
+   "titleFooter": "● LIVE 75′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/141.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -260,7 +215,7 @@
   {
    "title": "Эксельсиор — АЗ",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 64′ · 1 : 1",
+   "titleFooter": "● LIVE 65′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -269,7 +224,7 @@
   {
    "title": "Меппен — Ингольштадт 04",
    "titleHeader": "Третья лига",
-   "titleFooter": "● LIVE 63′ · 0 : 2",
+   "titleFooter": "● LIVE 64′ · 0 : 2",
    "image": "https://img.balllive.icu/football/leagues/80.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -305,7 +260,7 @@
   {
    "title": "Клуб Африкен — МК Алжир",
    "titleHeader": "Лига чемпионов КАФ",
-   "titleFooter": "● LIVE 32′ · 0 : 0",
+   "titleFooter": "● LIVE 33′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/12.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -350,11 +305,38 @@
   {
    "title": "Эмполи — Сампдория",
    "titleHeader": "Серия В",
-   "titleFooter": "● LIVE 35′ · 1 : 0",
+   "titleFooter": "● LIVE 36′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/136.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1601667#player_block"
+  },
+  {
+   "title": "Кампобассо — Реджана",
+   "titleHeader": "Серия C - Группа B",
+   "titleFooter": "● LIVE 22′ · 0 : 0",
+   "image": "https://media.api-sports.io/football/leagues/942.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1608791#player_block"
+  },
+  {
+   "title": "Ливорно — Губбио",
+   "titleHeader": "Серия C - Группа B",
+   "titleFooter": "● LIVE 22′ · 1 : 0",
+   "image": "https://media.api-sports.io/football/leagues/942.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1608794#player_block"
+  },
+  {
+   "title": "Пескара — Латина",
+   "titleHeader": "Серия C - Группа B",
+   "titleFooter": "● LIVE 22′ · 0 : 1",
+   "image": "https://media.api-sports.io/football/leagues/942.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1608796#player_block"
   },
   {
    "title": "Вадо — Пинето",
@@ -366,31 +348,13 @@
    "action": "link:https://liveball.sx/match/1608800#player_block"
   },
   {
-   "title": "Кампобассо — Реджана",
-   "titleHeader": "Серия C - Группа B",
-   "titleFooter": "● LIVE 21′ · 0 : 0",
-   "image": "https://media.api-sports.io/football/leagues/942.png",
+   "title": "Аудаче Чериньола — Бари",
+   "titleHeader": "Серия C - Группа C",
+   "titleFooter": "● LIVE 22′ · 1 : 0",
+   "image": "https://media.api-sports.io/football/leagues/943.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1608791#player_block"
-  },
-  {
-   "title": "Ливорно — Губбио",
-   "titleHeader": "Серия C - Группа B",
-   "titleFooter": "● LIVE 21′ · 1 : 0",
-   "image": "https://media.api-sports.io/football/leagues/942.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1608794#player_block"
-  },
-  {
-   "title": "Пескара — Латина",
-   "titleHeader": "Серия C - Группа B",
-   "titleFooter": "● LIVE 21′ · 0 : 1",
-   "image": "https://media.api-sports.io/football/leagues/942.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1608796#player_block"
+   "action": "link:https://liveball.sx/match/1609172#player_block"
   },
   {
    "title": "Казертана — Кротоне",
@@ -400,15 +364,6 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1609173#player_block"
-  },
-  {
-   "title": "Аудаче Чериньола — Бари",
-   "titleHeader": "Серия C - Группа C",
-   "titleFooter": "● LIVE 21′ · 1 : 0",
-   "image": "https://media.api-sports.io/football/leagues/943.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1609172#player_block"
   },
   {
    "title": "ЭсПа — РиПС",
@@ -553,6 +508,51 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1575258#player_block"
+  },
+  {
+   "title": "Астерас — ПАОК",
+   "titleHeader": "Суперлига",
+   "titleFooter": "19.12 · 21:30",
+   "image": "https://cdn.lbnet.top/football/leagues/197.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1593388#player_block"
+  },
+  {
+   "title": "Бургос — Жирона",
+   "titleHeader": "Сегунда",
+   "titleFooter": "19.12 · 21:30",
+   "image": "https://cdn.lbnet.top/football/leagues/141.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1570072#player_block"
+  },
+  {
+   "title": "Реал Сосьедад (Б) — Кордоба",
+   "titleHeader": "Сегунда",
+   "titleFooter": "19.12 · 21:30",
+   "image": "https://cdn.lbnet.top/football/leagues/141.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1570077#player_block"
+  },
+  {
+   "title": "Уйпешт — Ференцварош",
+   "titleHeader": "Высшая лига",
+   "titleFooter": "19.12 · 21:30",
+   "image": "https://cdn.lbnet.top/football/leagues/271.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1560308#player_block"
+  },
+  {
+   "title": "Маккаби Нетания — Бейтар",
+   "titleHeader": "Премьер-лига",
+   "titleFooter": "19.12 · 21:30",
+   "image": "https://img.balllive.icu/football/leagues/383.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1555583#player_block"
   }
  ]
 }
