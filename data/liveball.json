@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 10:57",
+   "titleFooter": "Все матчи · обновлено 10:59",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -24,18 +24,9 @@
    "action": "link:https://liveball.sx/match/1556197#player_block"
   },
   {
-   "title": "Нагоя Грампус — Санфречче Хиросима",
-   "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 90′ · 0 : 4",
-   "image": "https://img.balllive.icu/football/leagues/98.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1556198#player_block"
-  },
-  {
    "title": "Ависпа Фукуока — Симидзу С-Палс",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 68′ · 0 : 0",
+   "titleFooter": "● LIVE 70′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +35,7 @@
   {
    "title": "В-Варен Нагасаки — Урава Редс",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 67′ · 1 : 1",
+   "titleFooter": "● LIVE 69′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -553,6 +544,15 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1548586#player_block"
+  },
+  {
+   "title": "Петролул — Волунтари",
+   "titleHeader": "Лига I",
+   "titleFooter": "19.12 · 18:00",
+   "image": "https://img.balllive.icu/football/leagues/283.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1565339#player_block"
   }
  ]
 }
