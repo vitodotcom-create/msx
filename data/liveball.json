@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 12:59",
+   "titleFooter": "Все матчи · обновлено 13:01",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Мельбурн Сити — Мельбурн Виктори",
    "titleHeader": "A-Лига",
-   "titleFooter": "● LIVE 13′ · 0 : 0",
+   "titleFooter": "● LIVE 15′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/188.png",
    "imageFiller": "smart",
    "color": "msx-red",
