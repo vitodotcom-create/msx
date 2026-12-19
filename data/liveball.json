@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 12:20",
+   "titleFooter": "Все матчи · обновлено 12:22",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Гамба Осака — Матида Зельвия",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 59′ · 0 : 0",
+   "titleFooter": "● LIVE 61′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Кавасаки Фронтале — Касива Рейсол",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 58′ · 2 : 0",
+   "titleFooter": "● LIVE 60′ · 3 : 0",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
