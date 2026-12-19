@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:25",
+   "titleFooter": "Все матчи · обновлено 23:27",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Уйпешт — Ференцварош",
    "titleHeader": "Высшая лига",
-   "titleFooter": "● LIVE 90′ · 0 : 1",
+   "titleFooter": "● LIVE 90′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/271.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Маккаби Нетания — Бейтар",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 90′ · 2 : 1",
+   "titleFooter": "● LIVE 90′ · 3 : 1",
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Фортуна Ситтард — Спарта Роттердам",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 82′ · 1 : 2",
+   "titleFooter": "● LIVE 84′ · 1 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "Кифисиа — Атромитос",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 62′ · 1 : 1",
+   "titleFooter": "● LIVE 64′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/197.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Алверка — Жил Висенте",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 59′ · 0 : 0",
+   "titleFooter": "● LIVE 61′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +80,7 @@
   {
    "title": "Ренессанс Беркан — Симба",
    "titleHeader": "Лига чемпионов КАФ",
-   "titleFooter": "● LIVE 25′ · 0 : 0",
+   "titleFooter": "● LIVE 27′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/12.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +89,7 @@
   {
    "title": "Магреб Фес — Хоройя",
    "titleHeader": "Лига чемпионов КАФ",
-   "titleFooter": "● LIVE 25′ · 1 : 0",
+   "titleFooter": "● LIVE 27′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/12.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +98,7 @@
   {
    "title": "ФАР — Азам",
    "titleHeader": "Кубок Конфедерации КАФ",
-   "titleFooter": "● LIVE 25′ · 0 : 0",
+   "titleFooter": "● LIVE 27′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/20.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,7 +107,7 @@
   {
    "title": "Дурбан Сити — Аль-Ахли Триполи",
    "titleHeader": "Кубок Конфедерации КАФ",
-   "titleFooter": "● LIVE 24′ · 0 : 1",
+   "titleFooter": "● LIVE 26′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/20.png",
    "imageFiller": "smart",
    "color": "msx-red",
