@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 12:37",
+   "titleFooter": "Все матчи · обновлено 12:39",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Гамба Осака — Матида Зельвия",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 77′ · 0 : 0",
+   "titleFooter": "● LIVE 79′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Кавасаки Фронтале — Касива Рейсол",
    "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 76′ · 3 : 0",
+   "titleFooter": "● LIVE 78′ · 3 : 0",
    "image": "https://img.balllive.icu/football/leagues/98.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -249,15 +249,6 @@
    "action": "link:https://liveball.sx/match/1570501#player_block"
   },
   {
-   "title": "Йиппо — МП",
-   "titleHeader": "Товарищеский матч",
-   "titleFooter": "19.12 · 17:00",
-   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1654236#player_block"
-  },
-  {
    "title": "Истанбул Башакшехир — Эрзурумспор",
    "titleHeader": "Суперлига",
    "titleFooter": "19.12 · 17:00",
@@ -364,6 +355,15 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1555578#player_block"
+  },
+  {
+   "title": "Йиппо — МП",
+   "titleHeader": "Товарищеский матч",
+   "titleFooter": "19.12 · 17:15",
+   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654236#player_block"
   },
   {
    "title": "Альчоне — Ювентус (U-23)",
