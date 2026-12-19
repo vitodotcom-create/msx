@@ -33,25 +33,28 @@
    "color": "msx-gray"
   },
   {
-   "title": "▶ Серия 4",
-   "titleFooter": "Следующая",
+   "title": "✓ Серия 4",
+   "titleFooter": "просмотрено",
    "action": "video:https://data11-cdn.11cdn.org/fi2lm/07d91d0f5effc6b7b5a619aeb97163ec/7f_House.of.the.Dragon.S02E04.1080p.WEB-DL.RGzsRutracker.v1a1.16.07.24.mp4",
+   "color": "msx-gray"
+  },
+  {
+   "title": "✓ Серия 5",
+   "titleFooter": "просмотрено",
+   "action": "video:https://data11-cdn.11cdn.org/fi2lm/07d91d0f5effc6b7b5a619aeb97163ec/7f_House.of.the.Dragon.S02E05.Regent.2160p.MAX.WEB-DL.DDP5.1.DV.HDR.H.265-FLUX-RGzsRutracker.v1a1.24.07.24.mp4",
+   "color": "msx-gray"
+  },
+  {
+   "title": "✓ Серия 6",
+   "titleFooter": "просмотрено",
+   "action": "video:https://data01-cdn.11cdn.org/fi2lm/07d91d0f5effc6b7b5a619aeb97163ec/7f_House.of.the.Dragon.S02E06.1080p.WEB-DL.RGzsRutracker.v1a1.14.08.24.mp4",
+   "color": "msx-gray"
+  },
+  {
+   "title": "▶ Серия 7",
+   "titleFooter": "Следующая",
+   "action": "video:https://data04-cdn.11cdn.org/fi2lm/07d91d0f5effc6b7b5a619aeb97163ec/7f_House.of.the.Dragon.S02E07.The.Red.Sowing.2160p.MAX.WEB-DL.DDP5.1.DV.HDR.H.265-FLUX-RGzsRutracker.v1a1.05.08.24.mp4",
    "color": "msx-green"
-  },
-  {
-   "title": "Серия 5",
-   "titleFooter": "15.07.2024",
-   "action": "video:https://data11-cdn.11cdn.org/fi2lm/07d91d0f5effc6b7b5a619aeb97163ec/7f_House.of.the.Dragon.S02E05.Regent.2160p.MAX.WEB-DL.DDP5.1.DV.HDR.H.265-FLUX-RGzsRutracker.v1a1.24.07.24.mp4"
-  },
-  {
-   "title": "Серия 6",
-   "titleFooter": "22.07.2024",
-   "action": "video:https://data01-cdn.11cdn.org/fi2lm/07d91d0f5effc6b7b5a619aeb97163ec/7f_House.of.the.Dragon.S02E06.1080p.WEB-DL.RGzsRutracker.v1a1.14.08.24.mp4"
-  },
-  {
-   "title": "Серия 7",
-   "titleFooter": "29.07.2024",
-   "action": "video:https://data04-cdn.11cdn.org/fi2lm/07d91d0f5effc6b7b5a619aeb97163ec/7f_House.of.the.Dragon.S02E07.The.Red.Sowing.2160p.MAX.WEB-DL.DDP5.1.DV.HDR.H.265-FLUX-RGzsRutracker.v1a1.05.08.24.mp4"
   },
   {
    "title": "Серия 8",
