@@ -9,33 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 12:56",
+   "titleFooter": "Все матчи · обновлено 12:58",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Гамба Осака — Матида Зельвия",
-   "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 90′ · 1 : 0",
-   "image": "https://img.balllive.icu/football/leagues/98.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1556193#player_block"
-  },
-  {
-   "title": "Кавасаки Фронтале — Касива Рейсол",
-   "titleHeader": "J-Лига",
-   "titleFooter": "● LIVE 90′ · 4 : 0",
-   "image": "https://img.balllive.icu/football/leagues/98.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1556195#player_block"
-  },
-  {
    "title": "Мельбурн Сити — Мельбурн Виктори",
    "titleHeader": "A-Лига",
-   "titleFooter": "● LIVE 10′ · 0 : 0",
+   "titleFooter": "● LIVE 12′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/188.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -105,6 +87,15 @@
    "action": "link:https://liveball.sx/match/1653657#player_block"
   },
   {
+   "title": "Лахти — КооТееПее",
+   "titleHeader": "Товарищеский матч",
+   "titleFooter": "19.12 · 16:00",
+   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1655910#player_block"
+  },
+  {
    "title": "Карлсруэ — Динамо Дрезден",
    "titleHeader": "Вторая Бундеслига",
    "titleFooter": "19.12 · 16:00",
@@ -130,15 +121,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1576277#player_block"
-  },
-  {
-   "title": "Лахти — КооТееПее",
-   "titleHeader": "Товарищеский матч",
-   "titleFooter": "19.12 · 16:15",
-   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1655910#player_block"
   },
   {
    "title": "Брентфорд — Ньюкасл",
@@ -553,6 +535,24 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1653658#player_block"
+  },
+  {
+   "title": "Сен-Приве Сент-Илер — Орлеан",
+   "titleHeader": "Кубок Франции",
+   "titleFooter": "19.12 · 18:30",
+   "image": "https://img.balllive.icu/football/leagues/66.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1653674#player_block"
+  },
+  {
+   "title": "Монпелье — Тампоннез",
+   "titleHeader": "Кубок Франции",
+   "titleFooter": "19.12 · 18:30",
+   "image": "https://img.balllive.icu/football/leagues/66.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1653676#player_block"
   }
  ]
 }
