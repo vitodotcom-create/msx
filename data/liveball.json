@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:25",
+   "titleFooter": "Все матчи · обновлено 21:26",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -44,7 +44,7 @@
   {
    "title": "Гоу Эхед Иглс — Аякс",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 80′ · 0 : 0",
+   "titleFooter": "● LIVE 81′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "Аль-Наср — Аль-Холуд",
    "titleHeader": "Суперкубок",
-   "titleFooter": "● LIVE 64′ · 2 : 0",
+   "titleFooter": "● LIVE 66′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/826.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Бешикташ — Ризеспор",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 66′ · 2 : 0",
+   "titleFooter": "● LIVE 67′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/203.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +71,7 @@
   {
    "title": "Вильете — Нуадибу",
    "titleHeader": "Лига чемпионов КАФ",
-   "titleFooter": "● LIVE 67′ · 0 : 0",
+   "titleFooter": "● LIVE 68′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/12.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +80,7 @@
   {
    "title": "Коломб Спортив — Орландо Пайретс",
    "titleHeader": "Лига чемпионов КАФ",
-   "titleFooter": "● LIVE 64′ · 0 : 1",
+   "titleFooter": "● LIVE 65′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/12.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +89,7 @@
   {
    "title": "Реал Бамако — Блэк Буллз",
    "titleHeader": "Кубок Конфедерации КАФ",
-   "titleFooter": "● LIVE 62′ · 1 : 2",
+   "titleFooter": "● LIVE 63′ · 1 : 2",
    "image": "https://img.balllive.icu/football/leagues/20.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +98,7 @@
   {
    "title": "Аль-Ахли — Раджа Касабланка",
    "titleHeader": "Кубок Конфедерации КАФ",
-   "titleFooter": "● LIVE 60′ · 0 : 0",
+   "titleFooter": "● LIVE 61′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/20.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,7 +107,7 @@
   {
    "title": "Мугласпор — Кечиоренгюджю",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 58′ · 0 : 1",
+   "titleFooter": "● LIVE 59′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -116,7 +116,7 @@
   {
    "title": "Палермо — Виртус Энтелла",
    "titleHeader": "Серия В",
-   "titleFooter": "● LIVE 48′ · 3 : 0",
+   "titleFooter": "● LIVE 49′ · 3 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/136.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -242,7 +242,7 @@
   {
    "title": "Дженоа — Удинезе",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 23′ · 0 : 0",
+   "titleFooter": "● LIVE 24′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -251,7 +251,7 @@
   {
    "title": "АЕЛ — АПОЭЛ",
    "titleHeader": "Первый дивизион",
-   "titleFooter": "● LIVE 21′ · 2 : 0",
+   "titleFooter": "● LIVE 23′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/318.png",
    "imageFiller": "smart",
    "color": "msx-red",
