@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 14:40",
+   "titleFooter": "Все матчи · обновлено 14:41",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Генчлербирлиги — Чорум",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 8′ · 0 : 0",
+   "titleFooter": "● LIVE 9′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/203.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Истанбулспор — Сивасспор",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 9′ · 0 : 0",
+   "titleFooter": "● LIVE 10′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
