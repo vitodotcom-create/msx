@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 16:00",
+   "titleFooter": "Все матчи · обновлено 16:02",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Генчлербирлиги — Чорум",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 69′ · 2 : 1",
+   "titleFooter": "● LIVE 71′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/203.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Истанбулспор — Сивасспор",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 71′ · 2 : 0",
+   "titleFooter": "● LIVE 73′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "НЕК — Ден Хааг",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 43′ · 1 : 0",
+   "titleFooter": "● LIVE 45′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Фиорентина — Болонья",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 28′ · 1 : 0",
+   "titleFooter": "● LIVE 30′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +71,7 @@
   {
    "title": "Desenzano Calvina — Читтаделла",
    "titleHeader": "Серия C - Группа A",
-   "titleFooter": "● LIVE 29′ · 0 : 0",
+   "titleFooter": "● LIVE 30′ · 0 : 0",
    "image": "https://media.api-sports.io/football/leagues/138.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +80,7 @@
   {
    "title": "Доломити Беллунези — Пергокрема",
    "titleHeader": "Серия C - Группа A",
-   "titleFooter": "● LIVE 19′ · 0 : 0",
+   "titleFooter": "● LIVE 21′ · 0 : 0",
    "image": "https://media.api-sports.io/football/leagues/138.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +89,7 @@
   {
    "title": "Inter U23 — Casarano",
    "titleHeader": "Серия C - Группа C",
-   "titleFooter": "● LIVE 29′ · 0 : 0",
+   "titleFooter": "● LIVE 30′ · 0 : 0",
    "image": "https://media.api-sports.io/football/leagues/943.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,11 +98,29 @@
   {
    "title": "Абердин — Селтик",
    "titleHeader": "Премьершип",
-   "titleFooter": "20.12 · 16:00",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1556736#player_block"
+  },
+  {
+   "title": "Манчестер Сити (жен) — Эвертон (жен)",
+   "titleHeader": "Женская Суперлига",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/44.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1607752#player_block"
+  },
+  {
+   "title": "Гонвед — Дьёр",
+   "titleHeader": "Высшая лига",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/271.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1560304#player_block"
   },
   {
    "title": "Чарльтон Атлетик (жен) — Арсенал (жен)",
@@ -112,24 +130,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1607748#player_block"
-  },
-  {
-   "title": "Манчестер Сити (жен) — Эвертон (жен)",
-   "titleHeader": "Женская Суперлига",
-   "titleFooter": "20.12 · 16:00",
-   "image": "https://img.balllive.icu/football/leagues/44.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1607752#player_block"
-  },
-  {
-   "title": "Гонвед — Дьёр",
-   "titleHeader": "Высшая лига",
-   "titleFooter": "20.12 · 16:00",
-   "image": "https://cdn.lbnet.top/football/leagues/271.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1560304#player_block"
   },
   {
    "title": "Вележ — Борац",
