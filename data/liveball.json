@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 16:51",
+   "titleFooter": "Все матчи · обновлено 16:53",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Визела — Пенафиел",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 82′ · 2 : 1",
+   "titleFooter": "● LIVE 83′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Зиря — Туран",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 87′ · 2 : 0",
+   "titleFooter": "● LIVE 88′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/419.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "НЕК — Ден Хааг",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 77′ · 3 : 0",
+   "titleFooter": "● LIVE 78′ · 3 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Фиорентина — Болонья",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 58′ · 1 : 1",
+   "titleFooter": "● LIVE 59′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "Desenzano Calvina — Читтаделла",
    "titleHeader": "Серия C - Группа A",
-   "titleFooter": "● LIVE 60′ · 0 : 0",
+   "titleFooter": "● LIVE 61′ · 0 : 1",
    "image": "https://media.api-sports.io/football/leagues/138.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Доломити Беллунези — Пергокрема",
    "titleHeader": "Серия C - Группа A",
-   "titleFooter": "● LIVE 52′ · 0 : 0",
+   "titleFooter": "● LIVE 53′ · 0 : 0",
    "image": "https://media.api-sports.io/football/leagues/138.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +71,7 @@
   {
    "title": "Inter U23 — Casarano",
    "titleHeader": "Серия C - Группа C",
-   "titleFooter": "● LIVE 60′ · 3 : 0",
+   "titleFooter": "● LIVE 61′ · 3 : 0",
    "image": "https://media.api-sports.io/football/leagues/943.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +98,7 @@
   {
    "title": "Манчестер Сити (жен) — Эвертон (жен)",
    "titleHeader": "Женская Суперлига",
-   "titleFooter": "● LIVE 45′ · 1 : 1",
+   "titleFooter": "● LIVE Перерыв · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/44.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -125,7 +125,7 @@
   {
    "title": "Стандард — Андерлехт",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 18′ · 0 : 0",
+   "titleFooter": "● LIVE 19′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -134,7 +134,7 @@
   {
    "title": "Дармштадт 98 — Гройтер",
    "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE 21′ · 2 : 0",
+   "titleFooter": "● LIVE 22′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/79.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -143,7 +143,7 @@
   {
    "title": "Ганновер 96 — Кайзерслаутерн",
    "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE 21′ · 1 : 0",
+   "titleFooter": "● LIVE 22′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/79.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -152,7 +152,7 @@
   {
    "title": "Хайденхайм — Айнтрахт Брауншвейг",
    "titleHeader": "Вторая Бундеслига",
-   "titleFooter": "● LIVE 18′ · 0 : 0",
+   "titleFooter": "● LIVE 19′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/79.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -161,7 +161,7 @@
   {
    "title": "Штутгарт II — Саарбрюккен",
    "titleHeader": "Третья лига",
-   "titleFooter": "● LIVE 21′ · 0 : 1",
+   "titleFooter": "● LIVE 22′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/80.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -170,7 +170,7 @@
   {
    "title": "Tampere United — TPV",
    "titleHeader": "Товарищеский матч",
-   "titleFooter": "● LIVE 4′ · 0 : 0",
+   "titleFooter": "● LIVE 5′ · 0 : 0",
    "image": "https://cdn.lbnet.top/liveball/img/ball.png",
    "imageFiller": "smart",
    "color": "msx-red",
