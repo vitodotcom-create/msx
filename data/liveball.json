@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 15:31",
+   "titleFooter": "Все матчи · обновлено 15:32",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -35,7 +35,7 @@
   {
    "title": "Визела — Пенафиел",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 27′ · 1 : 1",
+   "titleFooter": "● LIVE 29′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Зиря — Туран",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 26′ · 0 : 0",
+   "titleFooter": "● LIVE 28′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/419.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "НЕК — Ден Хааг",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 13′ · 0 : 0",
+   "titleFooter": "● LIVE 15′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
