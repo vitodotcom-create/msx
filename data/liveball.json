@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:00",
+   "titleFooter": "Все матчи · обновлено 23:01",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Алавес — Эльче",
    "titleHeader": "Ла Лига",
-   "titleFooter": "● LIVE 72′ · 2 : 0",
+   "titleFooter": "● LIVE 73′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/140.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Хетафе — Леванте",
    "titleHeader": "Ла Лига",
-   "titleFooter": "● LIVE 69′ · 0 : 0",
+   "titleFooter": "● LIVE 70′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/140.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Арис Салоники — АЕК Афины",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 69′ · 0 : 0",
+   "titleFooter": "● LIVE 70′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/197.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "Юнион — Брюгге",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 68′ · 2 : 1",
+   "titleFooter": "● LIVE 69′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Спортинг Хихон — Леганес",
    "titleHeader": "Сегунда",
-   "titleFooter": "● LIVE 72′ · 3 : 0",
+   "titleFooter": "● LIVE 73′ · 3 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/141.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +71,7 @@
   {
    "title": "Андорра — Кадис",
    "titleHeader": "Сегунда",
-   "titleFooter": "● LIVE 71′ · 1 : 0",
+   "titleFooter": "● LIVE 72′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/141.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +80,7 @@
   {
    "title": "Майнц 05 (жен) — Байер (жен)",
    "titleHeader": "Женская Бундеслига",
-   "titleFooter": "● LIVE 73′ · 1 : 1",
+   "titleFooter": "● LIVE 74′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/82.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -116,7 +116,7 @@
   {
    "title": "Вестерло — Гент",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 44′ · 2 : 0",
+   "titleFooter": "● LIVE 45′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -125,7 +125,7 @@
   {
    "title": "Хапоэль Беэр-Шева — Хапоэль Рамат-Ган",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 42′ · 1 : 1",
+   "titleFooter": "● LIVE 43′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -134,7 +134,7 @@
   {
    "title": "Шальке 04 — Боруссия М",
    "titleHeader": "Бундеслига",
-   "titleFooter": "● LIVE 30′ · 1 : 0",
+   "titleFooter": "● LIVE 31′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/78.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -143,11 +143,20 @@
   {
    "title": "Фортуна Дюссельдорф — Рот-Вайсс Эссен",
    "titleHeader": "Третья лига",
-   "titleFooter": "● LIVE 30′ · 1 : 1",
+   "titleFooter": "● LIVE 31′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/80.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1584115#player_block"
+  },
+  {
+   "title": "УСМ Алжир — Сфаксьен",
+   "titleHeader": "Кубок Конфедерации КАФ",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/20.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1647739#player_block"
   },
   {
    "title": "ПСВ — Зволле",
@@ -157,15 +166,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1552266#player_block"
-  },
-  {
-   "title": "УСМ Алжир — Сфаксьен",
-   "titleHeader": "Кубок Конфедерации КАФ",
-   "titleFooter": "20.12 · 23:00",
-   "image": "https://img.balllive.icu/football/leagues/20.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1647739#player_block"
   },
   {
    "title": "Аталанта — Наполи",
