@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:09",
+   "titleFooter": "Все матчи · обновлено 21:10",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Панатинаикос — Ираклис",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 78′ · 2 : 0",
+   "titleFooter": "● LIVE 80′ · 3 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/197.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Насьонал — Морейренсе",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 76′ · 1 : 1",
+   "titleFooter": "● LIVE 77′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Ферль — Хавелсе",
    "titleHeader": "Третья лига",
-   "titleFooter": "● LIVE 77′ · 4 : 2",
+   "titleFooter": "● LIVE 79′ · 4 : 2",
    "image": "https://img.balllive.icu/football/leagues/80.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "Тун — Сьон",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 80′ · 0 : 1",
+   "titleFooter": "● LIVE 82′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/207.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Серветт — Янг Бойз",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 78′ · 1 : 2",
+   "titleFooter": "● LIVE 80′ · 1 : 2",
    "image": "https://img.balllive.icu/football/leagues/207.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +71,7 @@
   {
    "title": "Гоу Эхед Иглс — Аякс",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 64′ · 0 : 0",
+   "titleFooter": "● LIVE 66′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +80,7 @@
   {
    "title": "Аль-Наср — Аль-Холуд",
    "titleHeader": "Суперкубок",
-   "titleFooter": "● LIVE 49′ · 2 : 0",
+   "titleFooter": "● LIVE 50′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/826.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +89,7 @@
   {
    "title": "Бешикташ — Ризеспор",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 50′ · 1 : 0",
+   "titleFooter": "● LIVE 52′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/203.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +98,7 @@
   {
    "title": "Вильете — Нуадибу",
    "titleHeader": "Лига чемпионов КАФ",
-   "titleFooter": "● LIVE 51′ · 0 : 0",
+   "titleFooter": "● LIVE 53′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/12.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,7 +107,7 @@
   {
    "title": "Коломб Спортив — Орландо Пайретс",
    "titleHeader": "Лига чемпионов КАФ",
-   "titleFooter": "● LIVE 49′ · 0 : 0",
+   "titleFooter": "● LIVE 50′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/12.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -116,7 +116,7 @@
   {
    "title": "Реал Бамако — Блэк Буллз",
    "titleHeader": "Кубок Конфедерации КАФ",
-   "titleFooter": "● LIVE 46′ · 0 : 2",
+   "titleFooter": "● LIVE 48′ · 0 : 2",
    "image": "https://img.balllive.icu/football/leagues/20.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -152,7 +152,7 @@
   {
    "title": "Арсенал — Манчестер Юнайтед",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 38′ · 2 : 0",
+   "titleFooter": "● LIVE 40′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -161,7 +161,7 @@
   {
    "title": "Унион — Хоффенхайм",
    "titleHeader": "Бундеслига",
-   "titleFooter": "● LIVE 38′ · 0 : 2",
+   "titleFooter": "● LIVE 40′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/78.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -170,79 +170,79 @@
   {
    "title": "Брессюир — Англет Жене",
    "titleHeader": "Кубок Франции",
-   "titleFooter": "● LIVE 37′ · 0 : 1",
+   "titleFooter": "● LIVE 39′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/66.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1653650#player_block"
   },
   {
-   "title": "Флери 91 — Конкарно",
-   "titleHeader": "Кубок Франции",
-   "titleFooter": "● LIVE 37′ · 0 : 1",
-   "image": "https://img.balllive.icu/football/leagues/66.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1653655#player_block"
-  },
-  {
-   "title": "Ривьера — Монако",
-   "titleHeader": "Кубок Франции",
-   "titleFooter": "● LIVE 37′ · 0 : 3",
-   "image": "https://img.balllive.icu/football/leagues/66.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1653670#player_block"
-  },
-  {
    "title": "Сен-Омер — Расинг Безансон",
    "titleHeader": "Кубок Франции",
-   "titleFooter": "● LIVE 37′ · 0 : 2",
+   "titleFooter": "● LIVE 39′ · 0 : 2",
    "image": "https://img.balllive.icu/football/leagues/66.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1653672#player_block"
   },
   {
+   "title": "Флери 91 — Конкарно",
+   "titleHeader": "Кубок Франции",
+   "titleFooter": "● LIVE 38′ · 0 : 1",
+   "image": "https://img.balllive.icu/football/leagues/66.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1653655#player_block"
+  },
+  {
    "title": "Марсель Эндум — Бур-ан-Бресс",
    "titleHeader": "Кубок Франции",
-   "titleFooter": "● LIVE 36′ · 0 : 0",
+   "titleFooter": "● LIVE 38′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/66.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1653660#player_block"
   },
   {
+   "title": "Ривьера — Монако",
+   "titleHeader": "Кубок Франции",
+   "titleFooter": "● LIVE 38′ · 0 : 4",
+   "image": "https://img.balllive.icu/football/leagues/66.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1653670#player_block"
+  },
+  {
    "title": "ОФИ — Каламата",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 38′ · 0 : 0",
+   "titleFooter": "● LIVE 40′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/197.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1593390#player_block"
   },
   {
-   "title": "Тревизо — Athletic Carpi",
-   "titleHeader": "Серия C - Группа A",
-   "titleFooter": "● LIVE 38′ · 0 : 1",
-   "image": "https://media.api-sports.io/football/leagues/138.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1608420#player_block"
-  },
-  {
    "title": "Лекко — Renate",
    "titleHeader": "Серия C - Группа A",
-   "titleFooter": "● LIVE 37′ · 1 : 0",
+   "titleFooter": "● LIVE 39′ · 1 : 0",
    "image": "https://media.api-sports.io/football/leagues/138.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1608417#player_block"
   },
   {
+   "title": "Тревизо — Athletic Carpi",
+   "titleHeader": "Серия C - Группа A",
+   "titleFooter": "● LIVE 39′ · 0 : 1",
+   "image": "https://media.api-sports.io/football/leagues/138.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1608420#player_block"
+  },
+  {
    "title": "Пушкаш-Академия — Залаэгерсег",
    "titleHeader": "Высшая лига",
-   "titleFooter": "● LIVE 37′ · 0 : 0",
+   "titleFooter": "● LIVE 39′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/271.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -251,7 +251,7 @@
   {
    "title": "Монтерози — Равенна",
    "titleHeader": "Серия C - Группа B",
-   "titleFooter": "● LIVE 37′ · 0 : 0",
+   "titleFooter": "● LIVE 39′ · 0 : 0",
    "image": "https://media.api-sports.io/football/leagues/942.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -260,7 +260,7 @@
   {
    "title": "Джульяно — Кавезе 1919",
    "titleHeader": "Серия C - Группа C",
-   "titleFooter": "● LIVE 37′ · 0 : 0",
+   "titleFooter": "● LIVE 39′ · 1 : 0",
    "image": "https://media.api-sports.io/football/leagues/943.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -269,7 +269,7 @@
   {
    "title": "Дженоа — Удинезе",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 7′ · 0 : 0",
+   "titleFooter": "● LIVE 9′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -278,7 +278,7 @@
   {
    "title": "АЕЛ — АПОЭЛ",
    "titleHeader": "Первый дивизион",
-   "titleFooter": "● LIVE 6′ · 0 : 0",
+   "titleFooter": "● LIVE 8′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/318.png",
    "imageFiller": "smart",
    "color": "msx-red",
