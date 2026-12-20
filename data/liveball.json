@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 19:51",
+   "titleFooter": "Все матчи · обновлено 19:52",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Лион — Нанси",
-   "titleHeader": "Кубок Франции",
-   "titleFooter": "● LIVE Пенальти · 2 : 2",
-   "image": "https://img.balllive.icu/football/leagues/66.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1653659#player_block"
   },
   {
    "title": "Брайтон — Ипсвич Таун",
@@ -44,7 +35,7 @@
   {
    "title": "Ноттингем Форест — Эвертон",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 86′ · 2 : 1",
+   "titleFooter": "● LIVE 88′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -78,15 +69,6 @@
    "action": "link:https://liveball.sx/match/1601666#player_block"
   },
   {
-   "title": "Ливерпуль (жен) — Кристал Пэлас (жен)",
-   "titleHeader": "Женская Суперлига",
-   "titleFooter": "● LIVE 90′ · 1 : 1",
-   "image": "https://img.balllive.icu/football/leagues/44.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1607751#player_block"
-  },
-  {
    "title": "Вест Хэм (жен) — Бирмингем (жен)",
    "titleHeader": "Женская Суперлига",
    "titleFooter": "● LIVE 90′ · 1 : 2",
@@ -98,7 +80,7 @@
   {
    "title": "Лейшойнш — Фаренсе",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 90′ · 0 : 0",
+   "titleFooter": "● LIVE 90′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,7 +89,7 @@
   {
    "title": "Динамо Загреб — Хайдук",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 88′ · 2 : 1",
+   "titleFooter": "● LIVE 89′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/210.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -116,7 +98,7 @@
   {
    "title": "Кишварда — МТК",
    "titleHeader": "Высшая лига",
-   "titleFooter": "● LIVE 77′ · 0 : 2",
+   "titleFooter": "● LIVE 78′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/271.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -125,7 +107,7 @@
   {
    "title": "Фрайбург — Штутгарт",
    "titleHeader": "Бундеслига",
-   "titleFooter": "● LIVE 60′ · 1 : 1",
+   "titleFooter": "● LIVE 62′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/78.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -134,7 +116,7 @@
   {
    "title": "Рейнджерс — Хартс",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 61′ · 4 : 0",
+   "titleFooter": "● LIVE 62′ · 4 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -143,7 +125,7 @@
   {
    "title": "Манчестер Юнайтед (жен) — Тоттенхэм (жен)",
    "titleHeader": "Женская Суперлига",
-   "titleFooter": "● LIVE 64′ · 0 : 1",
+   "titleFooter": "● LIVE 66′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/44.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -179,7 +161,7 @@
   {
    "title": "УТА Арад — Университатя Клуж",
    "titleHeader": "Лига I",
-   "titleFooter": "● LIVE 45′ · 0 : 2",
+   "titleFooter": "● LIVE Перерыв · 0 : 2",
    "image": "https://img.balllive.icu/football/leagues/283.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -188,7 +170,7 @@
   {
    "title": "Омония — Арис",
    "titleHeader": "Первый дивизион",
-   "titleFooter": "● LIVE 45′ · 3 : 0",
+   "titleFooter": "● LIVE Перерыв · 3 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/318.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -197,7 +179,7 @@
   {
    "title": "Сельта — Атлетико Мадрид",
    "titleHeader": "Ла Лига",
-   "titleFooter": "● LIVE 35′ · 0 : 0",
+   "titleFooter": "● LIVE 37′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/140.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -206,7 +188,7 @@
   {
    "title": "Тенерифе — Реал Овьедо",
    "titleHeader": "Сегунда",
-   "titleFooter": "● LIVE 34′ · 0 : 0",
+   "titleFooter": "● LIVE 36′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/141.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -215,7 +197,7 @@
   {
    "title": "Панатинаикос — Ираклис",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 19′ · 1 : 0",
+   "titleFooter": "● LIVE 21′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/197.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -224,7 +206,7 @@
   {
    "title": "Насьонал — Морейренсе",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 19′ · 0 : 1",
+   "titleFooter": "● LIVE 21′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -233,7 +215,7 @@
   {
    "title": "Ферль — Хавелсе",
    "titleHeader": "Третья лига",
-   "titleFooter": "● LIVE 20′ · 1 : 2",
+   "titleFooter": "● LIVE 22′ · 1 : 2",
    "image": "https://img.balllive.icu/football/leagues/80.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -242,7 +224,7 @@
   {
    "title": "Серветт — Янг Бойз",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 20′ · 0 : 0",
+   "titleFooter": "● LIVE 22′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/207.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -251,7 +233,7 @@
   {
    "title": "Тун — Сьон",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 20′ · 0 : 0",
+   "titleFooter": "● LIVE 22′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/207.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -260,7 +242,7 @@
   {
    "title": "Гоу Эхед Иглс — Аякс",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 4′ · 0 : 0",
+   "titleFooter": "● LIVE 6′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -553,6 +535,24 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1576573#player_block"
+  },
+  {
+   "title": "Динамо Бухарест — Рапид Бухарест",
+   "titleHeader": "Лига I",
+   "titleFooter": "20.12 · 22:00",
+   "image": "https://img.balllive.icu/football/leagues/283.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1565336#player_block"
+  },
+  {
+   "title": "Вестерло — Гент",
+   "titleHeader": "Жюпилер Про-Лига",
+   "titleFooter": "20.12 · 22:15",
+   "image": "https://cdn.lbnet.top/football/leagues/144.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1558715#player_block"
   }
  ]
 }
