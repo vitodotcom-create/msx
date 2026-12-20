@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:19",
+   "titleFooter": "Все матчи · обновлено 23:20",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Хетафе — Леванте",
    "titleHeader": "Ла Лига",
-   "titleFooter": "● LIVE 88′ · 0 : 0",
+   "titleFooter": "● LIVE 89′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/140.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Арис Салоники — АЕК Афины",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 88′ · 0 : 0",
+   "titleFooter": "● LIVE 89′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/197.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Юнион — Брюгге",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 87′ · 2 : 2",
+   "titleFooter": "● LIVE 88′ · 2 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +80,7 @@
   {
    "title": "Эштрела — Маритиму",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 56′ · 1 : 1",
+   "titleFooter": "● LIVE 57′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +89,7 @@
   {
    "title": "Торренси — Фейренсе",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 60′ · 0 : 0",
+   "titleFooter": "● LIVE 61′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +98,7 @@
   {
    "title": "Динамо Бухарест — Рапид Бухарест",
    "titleHeader": "Лига I",
-   "titleFooter": "● LIVE 58′ · 0 : 2",
+   "titleFooter": "● LIVE 59′ · 0 : 2",
    "image": "https://img.balllive.icu/football/leagues/283.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -134,7 +134,7 @@
   {
    "title": "Фортуна Дюссельдорф — Рот-Вайсс Эссен",
    "titleHeader": "Третья лига",
-   "titleFooter": "● LIVE 45′ · 1 : 1",
+   "titleFooter": "● LIVE Перерыв · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/80.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -143,7 +143,7 @@
   {
    "title": "ПСВ — Зволле",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 16′ · 0 : 0",
+   "titleFooter": "● LIVE 17′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -152,7 +152,7 @@
   {
    "title": "УСМ Алжир — Сфаксьен",
    "titleHeader": "Кубок Конфедерации КАФ",
-   "titleFooter": "● LIVE 19′ · 0 : 0",
+   "titleFooter": "● LIVE 20′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/20.png",
    "imageFiller": "smart",
    "color": "msx-red",
