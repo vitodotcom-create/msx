@@ -9,28 +9,28 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 14:33",
+   "titleFooter": "Все матчи · обновлено 14:35",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
+   "title": "Генчлербирлиги — Чорум",
+   "titleHeader": "Суперлига",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/203.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1584506#player_block"
+  },
+  {
    "title": "Истанбулспор — Сивасспор",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "titleFooter": "● LIVE 3′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1585873#player_block"
-  },
-  {
-   "title": "Генчлербирлиги — Чорум",
-   "titleHeader": "Суперлига",
-   "titleFooter": "20.12 · 14:30",
-   "image": "https://cdn.lbnet.top/football/leagues/203.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1584506#player_block"
   },
   {
    "title": "Визела — Пенафиел",
