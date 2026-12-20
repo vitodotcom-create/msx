@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 16:28",
+   "titleFooter": "Все матчи · обновлено 16:29",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Визела — Пенафиел",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 59′ · 2 : 1",
+   "titleFooter": "● LIVE 60′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Зиря — Туран",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 64′ · 2 : 0",
+   "titleFooter": "● LIVE 65′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/419.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "НЕК — Ден Хааг",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 54′ · 1 : 0",
+   "titleFooter": "● LIVE 55′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +80,7 @@
   {
    "title": "Абердин — Селтик",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 28′ · 0 : 0",
+   "titleFooter": "● LIVE 29′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +89,7 @@
   {
    "title": "Манчестер Сити (жен) — Эвертон (жен)",
    "titleHeader": "Женская Суперлига",
-   "titleFooter": "● LIVE 28′ · 1 : 0",
+   "titleFooter": "● LIVE 29′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/44.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,7 +107,7 @@
   {
    "title": "Гонвед — Дьёр",
    "titleHeader": "Высшая лига",
-   "titleFooter": "● LIVE 27′ · 0 : 0",
+   "titleFooter": "● LIVE 28′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/271.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -116,7 +116,7 @@
   {
    "title": "Вележ — Борац",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 26′ · 0 : 1",
+   "titleFooter": "● LIVE 28′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/315.png",
    "imageFiller": "smart",
    "color": "msx-red",
