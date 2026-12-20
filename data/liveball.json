@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:24",
+   "titleFooter": "Все матчи · обновлено 23:26",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -33,18 +33,9 @@
    "action": "link:https://liveball.sx/match/1593387#player_block"
   },
   {
-   "title": "Юнион — Брюгге",
-   "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 90′ · 2 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/144.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1558712#player_block"
-  },
-  {
    "title": "Эштрела — Маритиму",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 61′ · 1 : 1",
+   "titleFooter": "● LIVE 62′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +44,7 @@
   {
    "title": "Торренси — Фейренсе",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 65′ · 0 : 0",
+   "titleFooter": "● LIVE 66′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +53,7 @@
   {
    "title": "Динамо Бухарест — Рапид Бухарест",
    "titleHeader": "Лига I",
-   "titleFooter": "● LIVE 62′ · 0 : 2",
+   "titleFooter": "● LIVE 64′ · 0 : 2",
    "image": "https://img.balllive.icu/football/leagues/283.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +62,7 @@
   {
    "title": "Вестерло — Гент",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 49′ · 2 : 0",
+   "titleFooter": "● LIVE 50′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +71,7 @@
   {
    "title": "Хапоэль Беэр-Шева — Хапоэль Рамат-Ган",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 46′ · 1 : 2",
+   "titleFooter": "● LIVE 47′ · 1 : 2",
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,7 +98,7 @@
   {
    "title": "ПСВ — Зволле",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 21′ · 0 : 0",
+   "titleFooter": "● LIVE 22′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -116,7 +107,7 @@
   {
    "title": "УСМ Алжир — Сфаксьен",
    "titleHeader": "Кубок Конфедерации КАФ",
-   "titleFooter": "● LIVE 24′ · 0 : 0",
+   "titleFooter": "● LIVE 25′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/20.png",
    "imageFiller": "smart",
    "color": "msx-red",
