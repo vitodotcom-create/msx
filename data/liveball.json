@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 00:09",
+   "titleFooter": "Все матчи · обновлено 00:10",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Вестерло — Гент",
-   "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 90′ · 3 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/144.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1558715#player_block"
   },
   {
    "title": "Хапоэль Беэр-Шева — Хапоэль Рамат-Ган",
@@ -35,7 +26,7 @@
   {
    "title": "Шальке 04 — Боруссия М",
    "titleHeader": "Бундеслига",
-   "titleFooter": "● LIVE 81′ · 1 : 1",
+   "titleFooter": "● LIVE 82′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/78.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +35,7 @@
   {
    "title": "Фортуна Дюссельдорф — Рот-Вайсс Эссен",
    "titleHeader": "Третья лига",
-   "titleFooter": "● LIVE 80′ · 2 : 1",
+   "titleFooter": "● LIVE 81′ · 2 : 1",
    "image": "https://img.balllive.icu/football/leagues/80.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +44,7 @@
   {
    "title": "ПСВ — Зволле",
    "titleHeader": "Эредивизи",
-   "titleFooter": "● LIVE 49′ · 0 : 0",
+   "titleFooter": "● LIVE 50′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/88.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +53,7 @@
   {
    "title": "УСМ Алжир — Сфаксьен",
    "titleHeader": "Кубок Конфедерации КАФ",
-   "titleFooter": "● LIVE 50′ · 0 : 0",
+   "titleFooter": "● LIVE 51′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/20.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +62,7 @@
   {
    "title": "Аталанта — Наполи",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 24′ · 0 : 1",
+   "titleFooter": "● LIVE 25′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +71,7 @@
   {
    "title": "Депортиво Ла-Корунья — Реал Мадрид",
    "titleHeader": "Ла Лига",
-   "titleFooter": "● LIVE 9′ · 0 : 0",
+   "titleFooter": "● LIVE 10′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/140.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +80,7 @@
   {
    "title": "Ланс — Рейпертсвиллер",
    "titleHeader": "Кубок Франции",
-   "titleFooter": "● LIVE 9′ · 0 : 0",
+   "titleFooter": "● LIVE 10′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/66.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +89,7 @@
   {
    "title": "Кастельон — Гранада",
    "titleHeader": "Сегунда",
-   "titleFooter": "● LIVE 8′ · 0 : 0",
+   "titleFooter": "● LIVE 9′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/141.png",
    "imageFiller": "smart",
    "color": "msx-red",
