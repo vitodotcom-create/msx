@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:01",
+   "titleFooter": "Все матчи · обновлено 22:02",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -80,7 +80,7 @@
   {
    "title": "Ирони Модиин — Хапоэль Кфар-Саба",
    "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE 46′ · 0 : 1",
+   "titleFooter": "● LIVE 47′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/382.png",
    "imageFiller": "smart",
    "color": "msx-red",
