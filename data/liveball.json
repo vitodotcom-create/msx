@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:35",
+   "titleFooter": "Все матчи · обновлено 22:37",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Аль-Иттихад — Аш-Шабаб",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 73′ · 2 : 3",
+   "titleFooter": "● LIVE 74′ · 2 : 3",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Трабзонспор — Коджаэлиспор",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 78′ · 0 : 0",
+   "titleFooter": "● LIVE 80′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/203.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Вольфсбург (жен) — Унион (жен)",
    "titleHeader": "Женская Бундеслига",
-   "titleFooter": "● LIVE 78′ · 3 : 1",
+   "titleFooter": "● LIVE 80′ · 3 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/82.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Хам-Кам — Kongsvinger",
    "titleHeader": "Элитсерия",
-   "titleFooter": "● LIVE 73′ · 1 : 0",
+   "titleFooter": "● LIVE 75′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/103.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "Маниса ББ — Сариер",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 76′ · 4 : 1",
+   "titleFooter": "● LIVE 78′ · 4 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Красава — Омония Арадипу",
    "titleHeader": "Первый дивизион",
-   "titleFooter": "● LIVE 77′ · 1 : 0",
+   "titleFooter": "● LIVE 79′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/318.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +71,7 @@
   {
    "title": "Олимпиакос — Пафос",
    "titleHeader": "Первый дивизион",
-   "titleFooter": "● LIVE 77′ · 1 : 1",
+   "titleFooter": "● LIVE 79′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/318.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,34 +80,34 @@
   {
    "title": "Ирони Модиин — Хапоэль Кфар-Саба",
    "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE 81′ · 1 : 1",
+   "titleFooter": "● LIVE 83′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/382.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1555240#player_block"
   },
   {
-   "title": "Маккаби Кабилио Яффа — Ашдод",
-   "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE 77′ · 1 : 1",
-   "image": "https://img.balllive.icu/football/leagues/382.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1555242#player_block"
-  },
-  {
    "title": "Хапоэль Кфар-Шалем — Бней Иегуда",
    "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE 76′ · 2 : 3",
+   "titleFooter": "● LIVE 78′ · 2 : 3",
    "image": "https://img.balllive.icu/football/leagues/382.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1555237#player_block"
   },
   {
+   "title": "Маккаби Кабилио Яффа — Ашдод",
+   "titleHeader": "Лига Леумит",
+   "titleFooter": "● LIVE 78′ · 1 : 2",
+   "image": "https://img.balllive.icu/football/leagues/382.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1555242#player_block"
+  },
+  {
    "title": "Университатя Крайова — Оцелул",
    "titleHeader": "Лига I",
-   "titleFooter": "● LIVE 33′ · 0 : 0",
+   "titleFooter": "● LIVE 35′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/283.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -116,7 +116,7 @@
   {
    "title": "Маккаби Хайфа — Маккаби Тель-Авив",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 4′ · 0 : 0",
+   "titleFooter": "● LIVE 6′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
    "color": "msx-red",
