@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:59",
+   "titleFooter": "Все матчи · обновлено 23:00",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Маккаби Хайфа — Маккаби Тель-Авив",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 28′ · 0 : 1",
+   "titleFooter": "● LIVE 29′ · 0 : 2",
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Риу Аве — Бенфика",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 12′ · 1 : 0",
+   "titleFooter": "● LIVE 14′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
