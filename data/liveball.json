@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:51",
+   "titleFooter": "Все матчи · обновлено 21:52",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Аль-Иттихад — Аш-Шабаб",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 45′ · 2 : 3",
+   "titleFooter": "● LIVE Перерыв · 2 : 3",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Хам-Кам — Kongsvinger",
    "titleHeader": "Элитсерия",
-   "titleFooter": "● LIVE 45′ · 1 : 0",
+   "titleFooter": "● LIVE Перерыв · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/103.png",
    "imageFiller": "smart",
    "color": "msx-red",
