@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 19:21",
+   "titleFooter": "Все матчи · обновлено 19:23",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Мардин — Пендикспор",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 64′ · 0 : 1",
+   "titleFooter": "● LIVE 66′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Шафа Баку — Карабах",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 62′ · 2 : 1",
+   "titleFooter": "● LIVE 64′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/419.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Аль-Рияд — Аль-Хиляль",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 34′ · 0 : 1",
+   "titleFooter": "● LIVE 36′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
