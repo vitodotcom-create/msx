@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:03",
+   "titleFooter": "Все матчи · обновлено 23:05",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Маккаби Хайфа — Маккаби Тель-Авив",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 32′ · 0 : 1",
+   "titleFooter": "● LIVE 33′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Риу Аве — Бенфика",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 16′ · 1 : 0",
+   "titleFooter": "● LIVE 17′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Ноттингем Форест (U-21) — Боруссия Дортмунд II",
    "titleHeader": "Международный кубок Премьер-лиги",
-   "titleFooter": "● LIVE 3′ · 0 : 0",
+   "titleFooter": "● LIVE 4′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/1039.png",
    "imageFiller": "smart",
    "color": "msx-red",
