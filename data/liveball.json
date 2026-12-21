@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 02:06",
+   "titleFooter": "Все матчи · обновлено 02:08",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Фамаликан — Порту",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 58′ · 2 : 3",
+   "titleFooter": "● LIVE 59′ · 2 : 3",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
