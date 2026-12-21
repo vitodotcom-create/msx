@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 14:49",
+   "titleFooter": "Все матчи · обновлено 14:51",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Имишли — Сабах",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 17′ · 0 : 0",
+   "titleFooter": "● LIVE 18′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/419.png",
    "imageFiller": "smart",
    "color": "msx-red",
