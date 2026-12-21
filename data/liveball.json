@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:02",
+   "titleFooter": "Все матчи · обновлено 22:04",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Трабзонспор — Коджаэлиспор",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE Перерыв · 0 : 0",
+   "titleFooter": "● LIVE 47′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/203.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Вольфсбург (жен) — Унион (жен)",
    "titleHeader": "Женская Бундеслига",
-   "titleFooter": "● LIVE Перерыв · 1 : 0",
+   "titleFooter": "● LIVE 47′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/82.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Красава — Омония Арадипу",
    "titleHeader": "Первый дивизион",
-   "titleFooter": "● LIVE Перерыв · 1 : 0",
+   "titleFooter": "● LIVE 47′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/318.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +71,7 @@
   {
    "title": "Олимпиакос — Пафос",
    "titleHeader": "Первый дивизион",
-   "titleFooter": "● LIVE Перерыв · 1 : 1",
+   "titleFooter": "● LIVE 46′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/318.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,11 +80,20 @@
   {
    "title": "Ирони Модиин — Хапоэль Кфар-Саба",
    "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE 47′ · 0 : 1",
+   "titleFooter": "● LIVE 50′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/382.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1555240#player_block"
+  },
+  {
+   "title": "Маккаби Кабилио Яффа — Ашдод",
+   "titleHeader": "Лига Леумит",
+   "titleFooter": "● LIVE 46′ · 0 : 1",
+   "image": "https://img.balllive.icu/football/leagues/382.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1555242#player_block"
   },
   {
    "title": "Хапоэль Кфар-Шалем — Бней Иегуда",
@@ -96,21 +105,12 @@
    "action": "link:https://liveball.sx/match/1555237#player_block"
   },
   {
-   "title": "Маккаби Кабилио Яффа — Ашдод",
-   "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE Перерыв · 0 : 1",
-   "image": "https://img.balllive.icu/football/leagues/382.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1555242#player_block"
-  },
-  {
    "title": "Университатя Крайова — Оцелул",
    "titleHeader": "Лига I",
-   "titleFooter": "21.12 · 22:00",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/283.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1565341#player_block"
   },
   {
