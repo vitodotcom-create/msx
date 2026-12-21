@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 17:58",
+   "titleFooter": "Все матчи · обновлено 18:01",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,19 +17,19 @@
   {
    "title": "Мардин — Пендикспор",
    "titleHeader": "Первая лига",
-   "titleFooter": "21.12 · 18:00",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1585877#player_block"
   },
   {
    "title": "Шафа Баку — Карабах",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "21.12 · 18:00",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/419.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1601960#player_block"
   },
   {
