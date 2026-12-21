@@ -9,10 +9,19 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:59",
+   "titleFooter": "Все матчи · обновлено 21:00",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
+  },
+  {
+   "title": "Олимпиакос — Пафос",
+   "titleHeader": "Первый дивизион",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/318.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1603646#player_block"
   },
   {
    "title": "Аль-Иттихад — Аш-Шабаб",
@@ -67,15 +76,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1603645#player_block"
-  },
-  {
-   "title": "Олимпиакос — Пафос",
-   "titleHeader": "Первый дивизион",
-   "titleFooter": "21.12 · 21:00",
-   "image": "https://cdn.lbnet.top/football/leagues/318.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1603646#player_block"
   },
   {
    "title": "Хапоэль Кфар-Шалем — Бней Иегуда",
