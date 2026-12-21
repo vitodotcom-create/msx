@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 08:01",
+   "titleFooter": "Все матчи · обновлено 12:49",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,10 +17,10 @@
   {
    "title": "Макартур — Сентрал Кост Маринерс",
    "titleHeader": "A-Лига",
-   "titleFooter": "21.12 · 12:00",
+   "titleFooter": "● LIVE Перерыв · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/188.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1593725#player_block"
   },
   {
