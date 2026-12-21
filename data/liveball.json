@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:11",
+   "titleFooter": "Все матчи · обновлено 22:12",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Аль-Иттихад — Аш-Шабаб",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 48′ · 2 : 3",
+   "titleFooter": "● LIVE 49′ · 2 : 3",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Трабзонспор — Коджаэлиспор",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 54′ · 0 : 0",
+   "titleFooter": "● LIVE 55′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/203.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Вольфсбург (жен) — Унион (жен)",
    "titleHeader": "Женская Бундеслига",
-   "titleFooter": "● LIVE 54′ · 1 : 0",
+   "titleFooter": "● LIVE 55′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/82.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Хам-Кам — Kongsvinger",
    "titleHeader": "Элитсерия",
-   "titleFooter": "● LIVE 49′ · 1 : 0",
+   "titleFooter": "● LIVE 50′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/103.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "Маниса ББ — Сариер",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 52′ · 3 : 1",
+   "titleFooter": "● LIVE 53′ · 3 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/204.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Красава — Омония Арадипу",
    "titleHeader": "Первый дивизион",
-   "titleFooter": "● LIVE 53′ · 1 : 0",
+   "titleFooter": "● LIVE 54′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/318.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +71,7 @@
   {
    "title": "Олимпиакос — Пафос",
    "titleHeader": "Первый дивизион",
-   "titleFooter": "● LIVE 53′ · 1 : 1",
+   "titleFooter": "● LIVE 54′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/318.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +89,7 @@
   {
    "title": "Хапоэль Кфар-Шалем — Бней Иегуда",
    "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE 52′ · 1 : 2",
+   "titleFooter": "● LIVE 53′ · 1 : 2",
    "image": "https://img.balllive.icu/football/leagues/382.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +98,7 @@
   {
    "title": "Маккаби Кабилио Яффа — Ашдод",
    "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE 52′ · 0 : 1",
+   "titleFooter": "● LIVE 53′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/382.png",
    "imageFiller": "smart",
    "color": "msx-red",
