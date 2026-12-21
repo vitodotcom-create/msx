@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 02:38",
+   "titleFooter": "Все матчи · обновлено 02:44",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Фамаликан — Порту",
-   "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 90′ · 3 : 4",
-   "image": "https://cdn.lbnet.top/football/leagues/94.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1575576#player_block"
   },
   {
    "title": "Коньяспор — Умраниеспор",
