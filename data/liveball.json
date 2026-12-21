@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:32",
+   "titleFooter": "Все матчи · обновлено 23:35",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Университатя Крайова — Оцелул",
    "titleHeader": "Лига I",
-   "titleFooter": "● LIVE 67′ · 4 : 0",
+   "titleFooter": "● LIVE 70′ · 4 : 0",
    "image": "https://img.balllive.icu/football/leagues/283.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Риу Аве — Бенфика",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 44′ · 1 : 2",
+   "titleFooter": "● LIVE Перерыв · 1 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Ноттингем Форест (U-21) — Боруссия Дортмунд II",
    "titleHeader": "Международный кубок Премьер-лиги",
-   "titleFooter": "● LIVE 31′ · 2 : 0",
+   "titleFooter": "● LIVE 34′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/1039.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,10 +53,10 @@
   {
    "title": "Сельта Фортуна — Эльденсе",
    "titleHeader": "Сегунда",
-   "titleFooter": "21.12 · 23:30",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/141.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1570074#player_block"
   }
  ]
