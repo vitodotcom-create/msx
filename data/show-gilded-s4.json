@@ -45,15 +45,22 @@
    "color": "msx-gray"
   },
   {
-   "title": "▶ Серия 6",
-   "titleFooter": "Следующая",
+   "title": "✓ Серия 6",
+   "titleFooter": "просмотрено",
    "action": "video:https://data11-cdn.11cdn.org/fi2lm/873223c1760534d0ed242888b0b13ca8/7f_The.Gilded.Age.s04e06.HD1080p.WEBRip.Rus.RuDub.tv.v2a1.07.12.26.mp4",
-   "color": "msx-green"
+   "color": "msx-gray"
   },
   {
-   "title": "Серия 7",
-   "titleFooter": "13.12.2026",
-   "action": "link:https://seasonvar.ru/serial-50214-Pozolochennyj_vek-4-season.html#rewind=7_seriya_na_0_minute_1_sekunde"
+   "title": "✓ Серия 7",
+   "titleFooter": "просмотрено",
+   "action": "video:https://data11-cdn.11cdn.org/fi2lm/e1641288b405704767aef81831204f54/7f_The.Gilded.Age.s04e07.HD1080p.WEBRip.Rus.RuDub.tv.v2a1.14.12.26.mp4",
+   "color": "msx-gray"
+  },
+  {
+   "title": "▶ Серия 8",
+   "titleFooter": "Следующая",
+   "action": "link:https://seasonvar.ru/serial-50214-Pozolochennyj_vek-4-season.html#rewind=8_seriya_na_0_minute_1_sekunde",
+   "color": "msx-green"
   },
   {
    "title": "Весь сезон",
