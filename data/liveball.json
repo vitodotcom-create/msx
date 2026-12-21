@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:31",
+   "titleFooter": "Все матчи · обновлено 01:32",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Челси — Астон Вилла",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 72′ · 0 : 2",
+   "titleFooter": "● LIVE 74′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Атлетик — Реал Бетис",
    "titleHeader": "Ла Лига",
-   "titleFooter": "● LIVE 67′ · 2 : 1",
+   "titleFooter": "● LIVE 69′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/140.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Фамаликан — Порту",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 42′ · 1 : 2",
+   "titleFooter": "● LIVE 44′ · 1 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
