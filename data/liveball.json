@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 19:51",
+   "titleFooter": "Все матчи · обновлено 19:53",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Шафа Баку — Карабах",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 90′ · 2 : 1",
+   "titleFooter": "● LIVE 90′ · 2 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/419.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Аль-Рияд — Аль-Хиляль",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE Перерыв · 0 : 6",
+   "titleFooter": "● LIVE Перерыв · 0 : 3",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
