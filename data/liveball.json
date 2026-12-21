@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 16:20",
+   "titleFooter": "Все матчи · обновлено 16:22",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Имишли — Сабах",
-   "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 90′ · 0 : 5",
-   "image": "https://cdn.lbnet.top/football/leagues/419.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1601958#player_block"
   },
   {
    "title": "Мардин — Пендикспор",
