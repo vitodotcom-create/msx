@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:58",
+   "titleFooter": "Все матчи · обновлено 00:00",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Маккаби Хайфа — Маккаби Тель-Авив",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 68′ · 0 : 1",
+   "titleFooter": "● LIVE 70′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Риу Аве — Бенфика",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 52′ · 1 : 2",
+   "titleFooter": "● LIVE 54′ · 1 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,11 +44,173 @@
   {
    "title": "Сельта Фортуна — Эльденсе",
    "titleHeader": "Сегунда",
-   "titleFooter": "● LIVE 25′ · 0 : 0",
+   "titleFooter": "● LIVE 27′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/141.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1570074#player_block"
+  },
+  {
+   "title": "Челси — Астон Вилла",
+   "titleHeader": "АПЛ",
+   "titleFooter": "22.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/39.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1557521#player_block"
+  },
+  {
+   "title": "Атлетик — Реал Бетис",
+   "titleHeader": "Ла Лига",
+   "titleFooter": "22.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/140.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1570494#player_block"
+  },
+  {
+   "title": "Фамаликан — Порту",
+   "titleHeader": "Примейра Лига",
+   "titleFooter": "22.12 · 00:45",
+   "image": "https://cdn.lbnet.top/football/leagues/94.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1575576#player_block"
+  },
+  {
+   "title": "Коньяспор — Умраниеспор",
+   "titleHeader": "Кубок",
+   "titleFooter": "22.12 · 15:30",
+   "image": "https://cdn.lbnet.top/football/leagues/206.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654408#player_block"
+  },
+  {
+   "title": "Касымпаша — Малатья",
+   "titleHeader": "Кубок",
+   "titleFooter": "22.12 · 17:30",
+   "image": "https://cdn.lbnet.top/football/leagues/206.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654406#player_block"
+  },
+  {
+   "title": "Тигрес — Хуарес",
+   "titleHeader": "Товарищеский матч",
+   "titleFooter": "22.12 · 18:00",
+   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1660705#player_block"
+  },
+  {
+   "title": "Адана — Амедспор",
+   "titleHeader": "Кубок",
+   "titleFooter": "22.12 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/206.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654395#player_block"
+  },
+  {
+   "title": "Сумгаит — Кяпаз",
+   "titleHeader": "Премьер-лига",
+   "titleFooter": "22.12 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/419.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1601961#player_block"
+  },
+  {
+   "title": "Истанбул Башакшехир — Бурсаспор",
+   "titleHeader": "Кубок",
+   "titleFooter": "22.12 · 19:30",
+   "image": "https://cdn.lbnet.top/football/leagues/206.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654398#player_block"
+  },
+  {
+   "title": "Фенербахче — 24 Эрзинджанспор",
+   "titleHeader": "Кубок",
+   "titleFooter": "22.12 · 21:30",
+   "image": "https://cdn.lbnet.top/football/leagues/206.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654401#player_block"
+  },
+  {
+   "title": "Порту (Б) — Спортинг (Б)",
+   "titleHeader": "Сегунда лига",
+   "titleFooter": "22.12 · 22:00",
+   "image": "https://cdn.lbnet.top/football/leagues/95.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1576568#player_block"
+  },
+  {
+   "title": "Униан Лейрия — Фелгейраш",
+   "titleHeader": "Сегунда лига",
+   "titleFooter": "22.12 · 22:00",
+   "image": "https://cdn.lbnet.top/football/leagues/95.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1576569#player_block"
+  },
+  {
+   "title": "Брага — Академико Визеу",
+   "titleHeader": "Примейра Лига",
+   "titleFooter": "22.12 · 22:45",
+   "image": "https://cdn.lbnet.top/football/leagues/94.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1575574#player_block"
+  },
+  {
+   "title": "Барнет — Лестер",
+   "titleHeader": "Трофей футбольной лиги",
+   "titleFooter": "22.12 · 23:00",
+   "image": "https://img.balllive.icu/football/leagues/46.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1652069#player_block"
+  },
+  {
+   "title": "Лутон — Crystal Palace U21",
+   "titleHeader": "Трофей футбольной лиги",
+   "titleFooter": "22.12 · 23:00",
+   "image": "https://img.balllive.icu/football/leagues/46.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1652075#player_block"
+  },
+  {
+   "title": "Ноттс Каунти — Блэкпул",
+   "titleHeader": "Трофей футбольной лиги",
+   "titleFooter": "22.12 · 23:00",
+   "image": "https://img.balllive.icu/football/leagues/46.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1652077#player_block"
+  },
+  {
+   "title": "Уиком Уондерерс — Arsenal U21",
+   "titleHeader": "Трофей футбольной лиги",
+   "titleFooter": "22.12 · 23:00",
+   "image": "https://img.balllive.icu/football/leagues/46.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1652083#player_block"
+  },
+  {
+   "title": "Мансфилд Таун — Лейтон Ориент",
+   "titleHeader": "Первая лига",
+   "titleFooter": "22.12 · 23:45",
+   "image": "https://cdn.lbnet.top/football/leagues/41.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1564324#player_block"
   }
  ]
 }
