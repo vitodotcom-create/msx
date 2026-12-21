@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 13:50",
+   "titleFooter": "Все матчи · обновлено 13:55",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Макартур — Сентрал Кост Маринерс",
-   "titleHeader": "A-Лига",
-   "titleFooter": "● LIVE 90′ · 2 : 3",
-   "image": "https://cdn.lbnet.top/football/leagues/188.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1593725#player_block"
   },
   {
    "title": "Имишли — Сабах",
