@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 19:55",
+   "titleFooter": "Все матчи · обновлено 19:56",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Аль-Рияд — Аль-Хиляль",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 49′ · 0 : 3",
+   "titleFooter": "● LIVE 50′ · 0 : 3",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
