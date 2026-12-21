@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:56",
+   "titleFooter": "Все матчи · обновлено 22:58",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Аль-Иттихад — Аш-Шабаб",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 90′ · 3 : 4",
+   "titleFooter": "● LIVE 90′ · 4 : 4",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -33,15 +33,6 @@
    "action": "link:https://liveball.sx/match/1657302#player_block"
   },
   {
-   "title": "Хапоэль Кфар-Шалем — Бней Иегуда",
-   "titleHeader": "Лига Леумит",
-   "titleFooter": "● LIVE 90′ · 2 : 3",
-   "image": "https://img.balllive.icu/football/leagues/382.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1555237#player_block"
-  },
-  {
    "title": "Университатя Крайова — Оцелул",
    "titleHeader": "Лига I",
    "titleFooter": "● LIVE Перерыв · 1 : 0",
@@ -53,7 +44,7 @@
   {
    "title": "Маккаби Хайфа — Маккаби Тель-Авив",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 24′ · 0 : 1",
+   "titleFooter": "● LIVE 27′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +53,7 @@
   {
    "title": "Риу Аве — Бенфика",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 8′ · 0 : 0",
+   "titleFooter": "● LIVE 11′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
