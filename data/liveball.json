@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:50",
+   "titleFooter": "Все матчи · обновлено 22:52",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Аль-Иттихад — Аш-Шабаб",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 87′ · 2 : 3",
+   "titleFooter": "● LIVE 89′ · 3 : 3",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -33,18 +33,9 @@
    "action": "link:https://liveball.sx/match/1584510#player_block"
   },
   {
-   "title": "Вольфсбург (жен) — Унион (жен)",
-   "titleHeader": "Женская Бундеслига",
-   "titleFooter": "● LIVE 90′ · 4 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/82.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1593197#player_block"
-  },
-  {
    "title": "Хам-Кам — Kongsvinger",
    "titleHeader": "Элитсерия",
-   "titleFooter": "● LIVE 88′ · 1 : 0",
+   "titleFooter": "● LIVE 90′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/103.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,7 +98,7 @@
   {
    "title": "Маккаби Хайфа — Маккаби Тель-Авив",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 19′ · 0 : 1",
+   "titleFooter": "● LIVE 21′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -116,7 +107,7 @@
   {
    "title": "Риу Аве — Бенфика",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 3′ · 0 : 0",
+   "titleFooter": "● LIVE 5′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
