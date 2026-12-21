@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:36",
+   "titleFooter": "Все матчи · обновлено 20:39",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Аль-Рияд — Аль-Хиляль",
-   "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 90′ · 0 : 4",
-   "image": "https://cdn.lbnet.top/football/leagues/307.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1603051#player_block"
   },
   {
    "title": "Аль-Иттихад — Аш-Шабаб",
