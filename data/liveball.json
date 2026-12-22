@@ -9,24 +9,24 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 00:50",
+   "titleFooter": "Все матчи · обновлено 00:52",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Барнет — Лестер",
+   "title": "Лутон — Crystal Palace U21",
    "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "● LIVE 90′ · 1 : 5",
+   "titleFooter": "● LIVE 90′ · 5 : 1",
    "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1652069#player_block"
+   "action": "link:https://liveball.sx/match/1652075#player_block"
   },
   {
    "title": "Ноттс Каунти — Блэкпул",
    "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "● LIVE 90′ · 1 : 2",
+   "titleFooter": "● LIVE 90′ · 2 : 2",
    "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -42,18 +42,9 @@
    "action": "link:https://liveball.sx/match/1652083#player_block"
   },
   {
-   "title": "Лутон — Crystal Palace U21",
-   "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "● LIVE 89′ · 4 : 1",
-   "image": "https://img.balllive.icu/football/leagues/46.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1652075#player_block"
-  },
-  {
    "title": "Мансфилд Таун — Лейтон Ориент",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 49′ · 1 : 0",
+   "titleFooter": "● LIVE 51′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,10 +62,10 @@
   {
    "title": "Спортинг — Эшторил-Прая",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "23.12 · 00:45",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1575580#player_block"
   },
   {
