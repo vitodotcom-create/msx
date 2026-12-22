@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:03",
+   "titleFooter": "Все матчи · обновлено 21:05",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Истанбул Башакшехир — Бурсаспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 74′ · 2 : 0",
+   "titleFooter": "● LIVE 77′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
