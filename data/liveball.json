@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:01",
+   "titleFooter": "Все матчи · обновлено 23:02",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Фенербахче — 24 Эрзинджанспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 69′ · 5 : 1",
+   "titleFooter": "● LIVE 70′ · 6 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Брага — Академико Визеу",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 15′ · 0 : 0",
+   "titleFooter": "● LIVE 17′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -51,6 +51,15 @@
    "action": "link:https://liveball.sx/match/1652069#player_block"
   },
   {
+   "title": "Лутон — Crystal Palace U21",
+   "titleHeader": "Трофей футбольной лиги",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/46.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1652075#player_block"
+  },
+  {
    "title": "Ноттс Каунти — Блэкпул",
    "titleHeader": "Трофей футбольной лиги",
    "titleFooter": "● LIVE 1′ · 0 : 0",
@@ -60,21 +69,12 @@
    "action": "link:https://liveball.sx/match/1652077#player_block"
   },
   {
-   "title": "Лутон — Crystal Palace U21",
-   "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "22.12 · 23:00",
-   "image": "https://img.balllive.icu/football/leagues/46.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1652075#player_block"
-  },
-  {
    "title": "Уиком Уондерерс — Arsenal U21",
    "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "22.12 · 23:00",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1652083#player_block"
   },
   {
