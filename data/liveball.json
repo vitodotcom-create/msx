@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:09",
+   "titleFooter": "Все матчи · обновлено 01:10",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Мансфилд Таун — Лейтон Ориент",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 67′ · 1 : 1",
+   "titleFooter": "● LIVE 68′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Интер — Лацио",
    "titleHeader": "Суперкубок Италии",
-   "titleFooter": "● LIVE 47′ · 0 : 1",
+   "titleFooter": "● LIVE 48′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/547.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Спортинг — Эшторил-Прая",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 18′ · 0 : 0",
+   "titleFooter": "● LIVE 19′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
