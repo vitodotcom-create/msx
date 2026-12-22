@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:43",
+   "titleFooter": "Все матчи · обновлено 22:45",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Фенербахче — 24 Эрзинджанспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 52′ · 4 : 1",
+   "titleFooter": "● LIVE 55′ · 4 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Порту (Б) — Спортинг (Б)",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 40′ · 0 : 0",
+   "titleFooter": "● LIVE 43′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,10 +35,10 @@
   {
    "title": "Брага — Академико Визеу",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "22.12 · 22:45",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1575574#player_block"
   },
   {
