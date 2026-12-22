@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:35",
+   "titleFooter": "Все матчи · обновлено 23:37",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Порту (Б) — Спортинг (Б)",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 66′ · 0 : 0",
+   "titleFooter": "● LIVE 68′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Барнет — Лестер",
    "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "● LIVE 35′ · 0 : 1",
+   "titleFooter": "● LIVE 37′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Ноттс Каунти — Блэкпул",
    "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "● LIVE 35′ · 1 : 0",
+   "titleFooter": "● LIVE 37′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "Лутон — Crystal Palace U21",
    "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "● LIVE 34′ · 2 : 0",
+   "titleFooter": "● LIVE 36′ · 2 : 0",
    "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Уиком Уондерерс — Arsenal U21",
    "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "● LIVE 34′ · 1 : 0",
+   "titleFooter": "● LIVE 36′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
    "color": "msx-red",
