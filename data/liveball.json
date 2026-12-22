@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 03:57",
+   "titleFooter": "Все матчи · обновлено 04:02",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -85,15 +85,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1576568#player_block"
-  },
-  {
-   "title": "Униан Лейрия — Фелгейраш",
-   "titleHeader": "Сегунда лига",
-   "titleFooter": "22.12 · 22:00",
-   "image": "https://cdn.lbnet.top/football/leagues/95.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1576569#player_block"
   },
   {
    "title": "Брага — Академико Визеу",
