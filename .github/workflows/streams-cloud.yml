@@ -5,6 +5,8 @@ name: Stream links (Firecrawl)
 # Откат на компьютер: в tools/worker.js вернуть wf: "main.yml".
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "4,19,34,49 * * * *"   # каждые 15 минут: пометки «нет трансляции» и поиск ссылок без компьютера
 
 permissions:
   contents: write
@@ -25,6 +27,4 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A index.m3u8 streams
-          git commit -q -m "Update stream links (Firecrawl)" || exit 0
-          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 3; done
+          python3 tools/fc_commit.py

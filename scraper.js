@@ -218,6 +218,11 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       if (!r.ok) return;
       for (const [id, u] of Object.entries(await r.json())) if (typeof u === 'string' && stillValid(u) && known[id] !== u) { known[id] = u; const f = ctx && ctx.found.find(x => String(x.id) === id); if (f) f.url = u; console.log(`  ${id}: ссылка добавлена вручную — беру`); }
     } catch (e) {}
+    // пометки «нет трансляции» ставит облачная проверка (tools/fc_streams.py) — берём свежие, чтобы не затереть их старой копией
+    try {
+      const r = await fetch(`https://raw.githubusercontent.com/${repo}/main/streams/none.json?t=${Date.now()}`, { signal: AbortSignal.timeout(15000) });
+      if (r.ok) { const n = await r.json(); for (const k of Object.keys(noLink)) if (!(k in n)) delete noLink[k]; Object.assign(noLink, n); }
+    } catch (e) {}
   }
 
   // ---- Поиск ссылки на одной странице матча ----
