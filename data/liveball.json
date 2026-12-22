@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 02:48",
+   "titleFooter": "Все матчи · обновлено 02:53",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Спортинг — Эшторил-Прая",
-   "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 90′ · 3 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/94.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1575580#player_block"
   },
   {
    "title": "Бандырмаспор — Генчлербирлиги",
