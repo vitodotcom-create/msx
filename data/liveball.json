@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:59",
+   "titleFooter": "Все матчи · обновлено 00:01",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Брага — Академико Визеу",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 57′ · 1 : 0",
+   "titleFooter": "● LIVE 59′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,11 +71,191 @@
   {
    "title": "Мансфилд Таун — Лейтон Ориент",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 14′ · 0 : 0",
+   "titleFooter": "● LIVE 16′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1564324#player_block"
+  },
+  {
+   "title": "Интер — Лацио",
+   "titleHeader": "Суперкубок Италии",
+   "titleFooter": "23.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/547.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1643514#player_block"
+  },
+  {
+   "title": "Спортинг — Эшторил-Прая",
+   "titleHeader": "Примейра Лига",
+   "titleFooter": "23.12 · 00:45",
+   "image": "https://cdn.lbnet.top/football/leagues/94.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1575580#player_block"
+  },
+  {
+   "title": "Бандырмаспор — Генчлербирлиги",
+   "titleHeader": "Кубок",
+   "titleFooter": "23.12 · 14:00",
+   "image": "https://cdn.lbnet.top/football/leagues/206.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654397#player_block"
+  },
+  {
+   "title": "Сивасспор — Самсунспор",
+   "titleHeader": "Кубок",
+   "titleFooter": "23.12 · 16:00",
+   "image": "https://cdn.lbnet.top/football/leagues/206.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654409#player_block"
+  },
+  {
+   "title": "Ретро — АБС",
+   "titleHeader": "Товарищеский матч",
+   "titleFooter": "23.12 · 16:00",
+   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1658928#player_block"
+  },
+  {
+   "title": "Эрзурумспор — Антальяспор",
+   "titleHeader": "Кубок",
+   "titleFooter": "23.12 · 17:00",
+   "image": "https://cdn.lbnet.top/football/leagues/206.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654400#player_block"
+  },
+  {
+   "title": "Маринга — Grêmio Prudente",
+   "titleHeader": "Товарищеский матч",
+   "titleFooter": "23.12 · 17:00",
+   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1660706#player_block"
+  },
+  {
+   "title": "Арис Салоники — Ники Волос",
+   "titleHeader": "Кубок Греции",
+   "titleFooter": "23.12 · 17:00",
+   "image": "https://cdn.lbnet.top/football/leagues/199.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654180#player_block"
+  },
+  {
+   "title": "Карагюмрюк — Ризеспор",
+   "titleHeader": "Кубок",
+   "titleFooter": "23.12 · 18:00",
+   "image": "https://cdn.lbnet.top/football/leagues/206.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654405#player_block"
+  },
+  {
+   "title": "Кифисиа — Каламата",
+   "titleHeader": "Кубок Греции",
+   "titleFooter": "23.12 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/199.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654181#player_block"
+  },
+  {
+   "title": "ОФИ — Астерас",
+   "titleHeader": "Кубок Греции",
+   "titleFooter": "23.12 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/199.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654182#player_block"
+  },
+  {
+   "title": "Аланьяспор — Хекимоглу Трабзон",
+   "titleHeader": "Кубок",
+   "titleFooter": "23.12 · 20:00",
+   "image": "https://cdn.lbnet.top/football/leagues/206.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654396#player_block"
+  },
+  {
+   "title": "Аль-Наср — Аль-Ахли Джидда",
+   "titleHeader": "Суперкубок",
+   "titleFooter": "23.12 · 20:00",
+   "image": "https://cdn.lbnet.top/football/leagues/826.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1660710#player_block"
+  },
+  {
+   "title": "ПАОК — Лариса",
+   "titleHeader": "Кубок Греции",
+   "titleFooter": "23.12 · 21:00",
+   "image": "https://cdn.lbnet.top/football/leagues/199.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654183#player_block"
+  },
+  {
+   "title": "Галатасарай — Мус Мендерессспор",
+   "titleHeader": "Кубок",
+   "titleFooter": "23.12 · 21:30",
+   "image": "https://cdn.lbnet.top/football/leagues/206.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1654402#player_block"
+  },
+  {
+   "title": "Олимпиакос — АЕК Афины",
+   "titleHeader": "Суперлига",
+   "titleFooter": "23.12 · 22:00",
+   "image": "https://cdn.lbnet.top/football/leagues/197.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1593376#player_block"
+  },
+  {
+   "title": "Портимоненси — Лузитания",
+   "titleHeader": "Сегунда лига",
+   "titleFooter": "23.12 · 22:00",
+   "image": "https://cdn.lbnet.top/football/leagues/95.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1576571#player_block"
+  },
+  {
+   "title": "Ботафого ПБ — QFC",
+   "titleHeader": "Товарищеский матч",
+   "titleFooter": "23.12 · 22:30",
+   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1659601#player_block"
+  },
+  {
+   "title": "Арброт — Инвернесс",
+   "titleHeader": "Чемпионшип",
+   "titleFooter": "23.12 · 23:30",
+   "image": "https://img.balllive.icu/football/leagues/180.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1556921#player_block"
+  },
+  {
+   "title": "Эр Юнайтед — Гринок Мортон",
+   "titleHeader": "Чемпионшип",
+   "titleFooter": "23.12 · 23:45",
+   "image": "https://img.balllive.icu/football/leagues/180.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1556922#player_block"
   }
  ]
 }
