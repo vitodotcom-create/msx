@@ -21,7 +21,8 @@ os.makedirs(OUT, exist_ok=True)
 
 CLICK = r"""(function(){var b=document.querySelector('#player .lb-play')||document.querySelector('#player');if(b)b.click();return !!b;})()"""
 JS = r"""(function(){var f=[];performance.getEntriesByType('resource').forEach(function(e){if(/play\.m3u8/.test(e.name)&&/sha=1/.test(e.name))f.push(e.name);});
-return JSON.stringify({found:f,player:!!document.querySelector('#player')});})()"""
+var t=(document.body&&document.body.innerText)||'';
+return JSON.stringify({found:f,player:!!document.querySelector('#player'),nostream:/не найдено ни одной трансляции/i.test(t)});})()"""
 
 
 def load(p, default):
@@ -68,12 +69,16 @@ def fetch_stream(mid):
     except Exception:
         js = {}
     found = js.get("found") or []
-    return found[0] if found else ""
+    if found:
+        return found[0]
+    return "NOSTREAM" if js.get("nostream") else ""
 
 
 known = load(f"{OUT}/list.json", {})
 known = known if isinstance(known, dict) else {}
 none = load(f"{OUT}/none.json", {})
+# {номер: время} или {номер: {"t": время, "noPlayer": true}} — noPlayer: сайт пишет «не найдено ни одной трансляции»
+nt = lambda v: v.get("t", v.get("first", 0) / 1000) if isinstance(v, dict) else (v or 0)
 live = live_matches()
 print("Матчей в эфире:", len(live))
 result, used = {}, 0
@@ -82,17 +87,20 @@ for mid, title in live.items():
         result[mid] = known[mid]
         print(f"  {mid} {title}: ссылка уже есть")
         continue
-    if time.time() - none.get(mid, 0) < RETRY_NONE:
+    if time.time() - nt(none.get(mid)) < RETRY_NONE:
         print(f"  {mid} {title}: трансляции не было, проверю позже")
         continue
     used += 1
     url = fetch_stream(mid)
-    if url:
+    if url and url != "NOSTREAM":
         result[mid] = url
         none.pop(mid, None)
         print(f"  {mid} {title}: ссылка найдена")
+    elif url == "NOSTREAM":
+        none[mid] = {"t": time.time(), "noPlayer": True}
+        print(f"  {mid} {title}: на сайте «не найдено ни одной трансляции»")
     elif url == "":
-        none[mid] = time.time()
+        none[mid] = {"t": time.time()}
         print(f"  {mid} {title}: трансляции нет")
 print(f"Ссылок: {len(result)} из {len(live)}, страниц через Firecrawl: {used}")
 

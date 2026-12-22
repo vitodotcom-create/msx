@@ -256,7 +256,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   // Один запуск — 24 минуты (дальше продолжит следующий). Каждые ~20 секунд проверяем главную:
   // только что начавшийся матч ищется сразу, первым; ненайденные — повтор не чаще раза в 2 минуты.
   for (const [id, v] of Object.entries(noLink)) if (typeof v === 'number') noLink[id] = { first: v };
-  if (process.env.SEARCH !== '1') for (const id of Object.keys(noLink)) delete noLink[id]; // поиск выключен — пометок «ищу ссылку» нет
+  // поиск выключен: пометки «нет трансляции» ставит облачный поиск (tools/fc_streams.py) — их не стираем
   const E = process.env; // переопределения — только для проверочного теста
   const GIVE_UP = +E.GIVE_UP_MS || 15 * 60 * 1000, RETRY = +E.RETRY_MS || 2 * 60 * 1000, LIMIT = +E.LIMIT_MS || 24 * 60 * 1000,
     // Сайт отдаёт автоматическому Chrome только P2P, поэтому сам поиск ссылок выключен (включить: SEARCH=1).
