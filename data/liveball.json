@@ -9,24 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 00:38",
+   "titleFooter": "Все матчи · обновлено 00:39",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Брага — Академико Визеу",
-   "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 90′ · 3 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/94.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1575574#player_block"
-  },
-  {
    "title": "Барнет — Лестер",
    "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "● LIVE 81′ · 1 : 5",
+   "titleFooter": "● LIVE 82′ · 1 : 5",
    "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +26,7 @@
   {
    "title": "Ноттс Каунти — Блэкпул",
    "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "● LIVE 81′ · 1 : 2",
+   "titleFooter": "● LIVE 82′ · 1 : 2",
    "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +35,7 @@
   {
    "title": "Уиком Уондерерс — Arsenal U21",
    "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "● LIVE 80′ · 3 : 1",
+   "titleFooter": "● LIVE 81′ · 3 : 1",
    "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +44,7 @@
   {
    "title": "Лутон — Crystal Palace U21",
    "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "● LIVE 77′ · 4 : 0",
+   "titleFooter": "● LIVE 78′ · 4 : 0",
    "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +62,7 @@
   {
    "title": "Интер — Лацио",
    "titleHeader": "Суперкубок Италии",
-   "titleFooter": "● LIVE 35′ · 0 : 1",
+   "titleFooter": "● LIVE 36′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/547.png",
    "imageFiller": "smart",
    "color": "msx-red",
