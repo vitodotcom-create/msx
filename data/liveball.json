@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 00:12",
+   "titleFooter": "Все матчи · обновлено 00:13",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Брага — Академико Визеу",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 70′ · 1 : 1",
+   "titleFooter": "● LIVE 71′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Барнет — Лестер",
    "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "● LIVE 55′ · 1 : 3",
+   "titleFooter": "● LIVE 56′ · 1 : 4",
    "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Ноттс Каунти — Блэкпул",
    "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "● LIVE 55′ · 1 : 1",
+   "titleFooter": "● LIVE 56′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Уиком Уондерерс — Arsenal U21",
    "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "● LIVE 54′ · 3 : 0",
+   "titleFooter": "● LIVE 55′ · 3 : 0",
    "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "Лутон — Crystal Palace U21",
    "titleHeader": "Трофей футбольной лиги",
-   "titleFooter": "● LIVE 51′ · 2 : 0",
+   "titleFooter": "● LIVE 52′ · 2 : 0",
    "image": "https://img.balllive.icu/football/leagues/46.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Мансфилд Таун — Лейтон Ориент",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 27′ · 0 : 0",
+   "titleFooter": "● LIVE 28′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +71,7 @@
   {
    "title": "Интер — Лацио",
    "titleHeader": "Суперкубок Италии",
-   "titleFooter": "● LIVE 9′ · 0 : 0",
+   "titleFooter": "● LIVE 10′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/547.png",
    "imageFiller": "smart",
    "color": "msx-red",
