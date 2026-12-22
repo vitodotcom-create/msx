@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:38",
+   "titleFooter": "Все матчи · обновлено 01:40",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Интер — Лацио",
    "titleHeader": "Суперкубок Италии",
-   "titleFooter": "● LIVE 77′ · 1 : 2",
+   "titleFooter": "● LIVE 79′ · 1 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/547.png",
    "imageFiller": "smart",
    "color": "msx-red",
