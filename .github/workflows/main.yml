@@ -56,6 +56,7 @@ jobs:
         env:
           MATCH_ID: ${{ github.event.inputs.match_id }}
           HEADED: ${{ github.event.inputs.headed }}
+          SEARCH: "1"
 
       - name: Commit and Push changes
         run: |
