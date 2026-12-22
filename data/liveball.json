@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:45",
+   "titleFooter": "Все матчи · обновлено 20:46",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Адана — Амедспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 85′ · 1 : 2",
+   "titleFooter": "● LIVE 86′ · 1 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Сумгаит — Кяпаз",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 85′ · 2 : 0",
+   "titleFooter": "● LIVE 86′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/419.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Истанбул Башакшехир — Бурсаспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 57′ · 2 : 0",
+   "titleFooter": "● LIVE 58′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
