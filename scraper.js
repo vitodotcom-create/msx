@@ -142,7 +142,13 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     context = await (headed ? chromium.launchPersistentContext(profile, { ...opts, channel: 'chrome' }) : Promise.reject())
       .catch(() => chromium.launchPersistentContext(headed ? profile : profile + '-hl', opts));
     page = context.pages()[0] || await context.newPage();
-    // окно Chrome не прячем: владелец хочет его видеть
+    // окно Chrome не прячем: владелец хочет его видеть — ставим по центру экрана
+    if (headed) try {
+      const cdp = await context.newCDPSession(page); const { windowId } = await cdp.send('Browser.getWindowForTarget');
+      const sc = await page.evaluate(() => ({ w: screen.availWidth, h: screen.availHeight, x: screen.availLeft || 0, y: screen.availTop || 0 }));
+      const w = Math.min(1280, sc.w), h = Math.min(900, sc.h);
+      await cdp.send('Browser.setWindowBounds', { windowId, bounds: { windowState: 'normal', left: sc.x + Math.round((sc.w - w) / 2), top: sc.y + Math.round((sc.h - h) / 2), width: w, height: h } });
+    } catch (e) {}
     apiSeen = false; searchedInSession = 0;
     page.on('response', async r => {
       if (!r.url().includes('/api/c/')) return;
