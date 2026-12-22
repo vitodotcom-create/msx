@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:00",
+   "titleFooter": "Все матчи · обновлено 21:02",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,20 +17,11 @@
   {
    "title": "Истанбул Башакшехир — Бурсаспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 71′ · 2 : 0",
+   "titleFooter": "● LIVE 73′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1654398#player_block"
-  },
-  {
-   "title": "Тигрес — Хуарес",
-   "titleHeader": "Товарищеский матч",
-   "titleFooter": "22.12 · 18:00",
-   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1660705#player_block"
   },
   {
    "title": "Фенербахче — 24 Эрзинджанспор",
