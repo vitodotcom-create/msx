@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:37",
+   "titleFooter": "Все матчи · обновлено 22:39",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Фенербахче — 24 Эрзинджанспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 46′ · 3 : 1",
+   "titleFooter": "● LIVE 48′ · 4 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Порту (Б) — Спортинг (Б)",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 34′ · 0 : 0",
+   "titleFooter": "● LIVE 36′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
