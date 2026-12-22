@@ -19,16 +19,16 @@
    "image": "https://cdn.svstat.net/oblojka/16042.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 10 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w52794-s1.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-16042-Ohotnik_za_razumom_psemdjp.html"
   },
   {
    "title": "2 сезон",
    "image": "https://cdn.svstat.net/oblojka/22924.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 9 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w52794-s2.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-22924-Ohotnik_za_razumom_psiwrks-2-season.html"
   }
  ]
 }
