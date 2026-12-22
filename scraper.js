@@ -129,8 +129,8 @@ function publish() {
 const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`;
 
 (async () => {
-  let headed = process.env.HEADED === '1' || (process.env.SEARCH === '1' && process.env.HEADED !== '0');
-  const argsHeaded = ['--mute-audio', '--window-position=-32000,-32000', '--disable-background-timer-throttling',
+  let headed = process.env.HEADED !== '0'; // по просьбе владельца Chrome раннера видно на экране (HEADED=0 — без окна)
+  const argsHeaded = ['--mute-audio', '--disable-background-timer-throttling',
     '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows', '--no-first-run', '--no-default-browser-check'];
   const profile = path.join(require('os').homedir(), 'liveball-chrome-profile2');
   const optsFor = () => ({ headless: !headed, args: headed ? argsHeaded : ['--mute-audio'], locale: 'ru-RU', viewport: { width: 1280, height: 900 }, ...(headed ? {} : { userAgent: UA }) });
@@ -142,7 +142,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     context = await (headed ? chromium.launchPersistentContext(profile, { ...opts, channel: 'chrome' }) : Promise.reject())
       .catch(() => chromium.launchPersistentContext(headed ? profile : profile + '-hl', opts));
     page = context.pages()[0] || await context.newPage();
-    if (headed) { hideWindows(); setTimeout(hideWindows, 3000); }
+    // окно Chrome не прячем: владелец хочет его видеть
     apiSeen = false; searchedInSession = 0;
     page.on('response', async r => {
       if (!r.url().includes('/api/c/')) return;
