@@ -9,8 +9,7 @@ const OUT_DIR = 'streams';
 const MAX_MATCHES = 20;
 const WAIT_SEC = +process.env.WAIT_SEC || 45;
 
-// Поиск ссылок выключен по умолчанию (сайт отдаёт автоматическому Chrome только P2P).
-// Включается только если явно передан SEARCH=1 в окружении.
+// Поиск ссылок выключен по умолчанию.
 const SEARCH = process.env.SEARCH === '1';
 
 const wanted = (process.argv.slice(2).join(',') || process.env.MATCH_ID || '')
@@ -24,7 +23,6 @@ const stillValid = url => { const m = url.match(/\.(\d{10})\.(\d{10})\./); retur
 
 let ctx = null;
 function writeOut(final) {
-  // Поиск ссылок выключен — папку streams/ не трогаем вообще.
   if (!SEARCH) return false;
   if (!ctx) return false;
   const { found, matches } = ctx;
@@ -109,7 +107,6 @@ $ids = @(Get-CimInstance Win32_Process -Filter "Name='chrome.exe'" | Where-Objec
 }
 
 function publish() {
-  // Поиск ссылок выключен — ничего не публикуем в streams/.
   if (!SEARCH) return;
   try {
     const tok = process.env.GH_TOKEN;
@@ -129,59 +126,36 @@ function publish() {
 const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`;
 
 (async () => {
-  let headed = process.env.HEADED !== '0'; // по просьбе владельца Chrome раннера видно на экране (HEADED=0 — без окна)
-  const argsHeaded = ['--mute-audio', '--disable-background-timer-throttling',
-    '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows', '--no-first-run', '--no-default-browser-check'];
+  let headed = process.env.HEADED === '1' || (process.env.SEARCH === '1' && process.env.HEADED !== '0');
+  const argsHeaded = ['--mute-audio', '--window-position=-32000,-32000', '--disable-background-timer-throttling',
+    '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows', '--no-first-run', '--no-default-browser-check',
+    '--disable-blink-features=AutomationControlled'];
   const profile = path.join(require('os').homedir(), 'liveball-chrome-profile2');
   const optsFor = () => ({ headless: !headed, args: headed ? argsHeaded : ['--mute-audio'], locale: 'ru-RU', viewport: { width: 1280, height: 900 }, ...(headed ? {} : { userAgent: UA }) });
 
   let context = null, page = null, apiLogged = 0, apiSeen = false, apiCount = 0, searchedInSession = 0;
-  // Видимый Chrome живёт между запусками: раннер запускает его один раз отдельным процессом
-  // (с обычной пометкой автоматизации --enable-automation) и каждый раз подключается к нему.
-  // При завершении запуска окно не закрывается.
-  const PORT = 9333;
-  const chromeExe = () => ['C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
-    'C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe'].find(f => fs.existsSync(f)) || chromium.executablePath();
-  let attached = false;
-  async function attachChrome() {
-    const b = await chromium.connectOverCDP(`http://127.0.0.1:${PORT}`, { timeout: 5000 });
-    context = b.contexts()[0] || await b.newContext();
-    page = context.pages().find(p => !p.url().startsWith('devtools')) || await context.newPage();
-    attached = true;
-  }
   async function openBrowser() {
     if (context) return;
-    if (headed) {
-      try { await attachChrome(); } catch (e) {
-        const args = [`--remote-debugging-port=${PORT}`, '--remote-debugging-address=127.0.0.1', `--user-data-dir=${profile}`,
-          '--enable-automation', ...argsHeaded, 'about:blank'];
-        // RUNNER_TRACKING_ID пустой — чтобы раннер не закрыл Chrome в конце задания
-        require('child_process').spawn(chromeExe(), args, { detached: true, stdio: 'ignore', env: { ...process.env, RUNNER_TRACKING_ID: '' } }).unref();
-        for (let i = 0; i < 20 && !attached; i++) { await new Promise(r => setTimeout(r, 1000)); await attachChrome().catch(() => {}); }
-        if (!attached) throw new Error('Chrome не запустился');
-        // новое окно — по центру экрана
-        try {
-          const cdp = await context.newCDPSession(page); const { windowId } = await cdp.send('Browser.getWindowForTarget');
-          const sc = await page.evaluate(() => ({ w: screen.availWidth, h: screen.availHeight, x: screen.availLeft || 0, y: screen.availTop || 0 }));
-          const w = Math.min(1280, sc.w), h = Math.min(900, sc.h);
-          await cdp.send('Browser.setWindowBounds', { windowId, bounds: { windowState: 'normal', left: sc.x + Math.round((sc.w - w) / 2), top: sc.y + Math.round((sc.h - h) / 2), width: w, height: h } });
-        } catch (e2) {}
-      }
-    } else {
-      context = await chromium.launchPersistentContext(profile + '-hl', optsFor());
-      page = context.pages()[0] || await context.newPage();
-    }
+    const opts = optsFor();
+    context = await (headed ? chromium.launchPersistentContext(profile, { ...opts, channel: 'chrome' }) : Promise.reject())
+      .catch(() => chromium.launchPersistentContext(headed ? profile : profile + '-hl', opts));
+    page = context.pages()[0] || await context.newPage();
+    // Anti-detection script
+    await page.addInitScript(() => {
+      Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
+      if (!window.chrome) window.chrome = { runtime: {} };
+    }).catch(() => {});
+    if (headed) { hideWindows(); setTimeout(hideWindows, 3000); }
     apiSeen = false; searchedInSession = 0;
     page.on('response', async r => {
       if (!r.url().includes('/api/c/')) return;
       apiSeen = true; apiCount++;
       if (apiLogged < 6) { apiLogged++; const body = await r.text().catch(() => ''); console.log(`  [api] ${r.status()} ${r.url().split('?')[0]} → ${body.slice(0, 120).replace(/\s+/g, ' ')}`); }
     });
-    console.log(`  (браузер: ${headed ? 'видимый Chrome на экране' : 'невидимый'})`);
+    console.log(`  (браузер открыт: ${headed ? 'видимый за экраном' : 'невидимый'})`);
   }
   async function closeBrowser() {
     if (!context) return;
-    if (attached) { page.removeAllListeners('response'); context = null; page = null; attached = false; console.log('  (Chrome оставлен открытым)'); return; } // видимый Chrome не закрываем
     await context.close().catch(() => {});
     context = null; page = null;
     if (searchedInSession >= 2 && !apiSeen) {
@@ -326,5 +300,4 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
 
   writeOut(true);
   console.log(`Готово: ${found.length} из ${live.length} матчей.`);
-  setTimeout(() => process.exit(0), 500); // отключаемся от Chrome (он остаётся открытым) и выходим
 })();
