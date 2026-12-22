@@ -5,9 +5,7 @@ name: Stream links (Firecrawl)
 # Откат на компьютер: в tools/worker.js вернуть wf: "main.yml".
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "4,19,34,49 * * * *"   # каждые 15 минут: пометки «нет трансляции» и поиск ссылок без компьютера
-
+ 
 permissions:
   contents: write
 
