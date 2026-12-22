@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:45",
+   "titleFooter": "Все матчи · обновлено 21:47",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Фенербахче — 24 Эрзинджанспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 14′ · 1 : 0",
+   "titleFooter": "● LIVE 16′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
