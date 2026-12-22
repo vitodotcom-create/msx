@@ -18,7 +18,7 @@ permissions:
   contents: write # нужно, чтобы бот мог делать git push
 
 concurrency:
-  group: liveball-tiles # своя очередь, чтобы не отменять запуски liveball
+  group: liveball-tiles # отдельная очередь для плиток, чтобы не тормозить Firecrawl
   cancel-in-progress: false
 
 # Работает на компьютере в Ереване (self-hosted runner).
