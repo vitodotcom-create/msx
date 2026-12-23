@@ -9,24 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:29",
+   "titleFooter": "Все матчи · обновлено 01:38",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Эр Юнайтед — Гринок Мортон",
-   "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 86′ · 1 : 0",
-   "image": "https://img.balllive.icu/football/leagues/180.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1556922#player_block"
-  },
-  {
    "title": "Тондела — Бенфика (Б)",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 53′ · 1 : 1",
+   "titleFooter": "● LIVE 62′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
