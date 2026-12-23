@@ -127,17 +127,15 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
 (async () => {
   let headed = process.env.HEADED === '1' || (process.env.SEARCH === '1' && process.env.HEADED !== '0');
 
-  // ВАЖНО: profile — это корень User Data, а конкретный профиль задаётся --profile-directory
-  const profile = 'C:\\Users\\Vito0\\AppData\\Local\\Google\\Chrome\\User Data';
-  const profileDir = 'Profile 1';
+  // Копия профиля Profile 1 — отдельная папка, Playwright подхватывает её напрямую.
+  const profile = 'C:\\Users\\Vito0\\liveball-profile1';
 
   const argsHeaded = ['--mute-audio', '--window-position=80,80',
     '--disable-background-timer-throttling',
     '--disable-renderer-backgrounding',
     '--disable-backgrounding-occluded-windows',
     '--no-first-run', '--no-default-browser-check',
-    '--disable-blink-features=AutomationControlled',
-    `--profile-directory=${profileDir}`];
+    '--disable-blink-features=AutomationControlled'];
 
   const optsFor = () => ({
     headless: !headed,
@@ -167,14 +165,13 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       apiSeen = true; apiCount++;
       if (apiLogged < 6) { apiLogged++; const body = await r.text().catch(() => ''); console.log(`  [api] ${r.status()} ${r.url().split('?')[0]} → ${body.slice(0, 120).replace(/\s+/g, ' ')}`); }
     });
-    console.log(`  (браузер открыт: ${headed ? 'видимый' : 'невидимый'}, профиль ${profileDir})`);
+    console.log(`  (браузер открыт: ${headed ? 'видимый' : 'невидимый'}, профиль ${profile})`);
   }
 
   async function closeBrowser() {
     if (!context) return;
     await context.close().catch(() => {});
     context = null; page = null;
-    // профиль не удаляем
     console.log('  (браузер закрыт)');
   }
 
