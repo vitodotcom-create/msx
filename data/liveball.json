@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:36",
+   "titleFooter": "Все матчи · обновлено 23:39",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Олимпиакос — АЕК Афины",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 76′ · 1 : 0",
+   "titleFooter": "● LIVE 80′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/197.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Портимоненси — Лузитания",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 78′ · 1 : 0",
+   "titleFooter": "● LIVE 82′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Ботафого ПБ — QFC",
    "titleHeader": "Товарищеский матч",
-   "titleFooter": "● LIVE 67′ · 0 : 1",
+   "titleFooter": "● LIVE 71′ · 0 : 1",
    "image": "https://cdn.lbnet.top/liveball/img/ball.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Арброт — Инвернесс",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 4′ · 0 : 0",
+   "titleFooter": "● LIVE 8′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/180.png",
    "imageFiller": "smart",
    "color": "msx-red",
