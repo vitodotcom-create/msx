@@ -267,6 +267,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
 
     const onRequest = r => {
       const u = r.url();
+      if (/p2p|pugovka|\/api\/c\/|m3u8|skibid/.test(u)) console.log('    [req] ' + u.slice(0, 160));
       if (/p2p|pugovka|\/api\/c\//.test(u)) hasPlayer = true;
       if (/\.m3u8/.test(u) && u.includes('sha=1') && /pugovka|\/t\/v2\.|\/live\//.test(u)) {
         if (!streamUrl || u.includes('play.m3u8')) streamUrl = u;
@@ -288,19 +289,23 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
           }
         } catch (e) {}
 
-        // 2) Ждём рекламу ~15 сек БЕЗ кликов по рекламе
-        await page.waitForTimeout(15000);
+        // 2) Ждём появления «Пропустить» до 30 сек (проверка каждые 500 мс) и нажимаем один раз
+        let skipClicked = false;
+        const skipDeadline = Date.now() + 30000;
+        while (Date.now() < skipDeadline && !streamUrl && !skipClicked) {
+          await page.waitForTimeout(500);
+          try {
+            const skip = await page.$("button:has-text('Пропустить'), button:has-text('Skip'), [role='button']:has-text('Пропустить'), [class*=skip], [class*=Skip]");
+            if (skip) {
+              await skip.click({ timeout: 2000 });
+              skipClicked = true;
+              console.log('    (нажал «Пропустить»)');
+            }
+          } catch (e) {}
+        }
+        if (!skipClicked) console.log('    («Пропустить» не появилась)');
 
-        // 3) После рекламы — один раз пробуем «Пропустить», если появилась
-        try {
-          const skip = await page.$("button:has-text('Пропустить'), button:has-text('Skip'), [role='button']:has-text('Пропустить')");
-          if (skip) {
-            await skip.click({ timeout: 2000 });
-            console.log('    (нажал «Пропустить»)');
-          }
-        } catch (e) {}
-
-        // 4) Ждём m3u8 до 60 сек
+        // 3) Ждём m3u8 до 60 сек (если ещё не поймали)
         const deadline = Date.now() + 60000;
         while (Date.now() < deadline && !streamUrl) {
           await page.waitForTimeout(500);
