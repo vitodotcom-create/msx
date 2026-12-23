@@ -22,6 +22,9 @@ a.card:focus{outline:none;box-shadow:0 0 0 4px #ffcc00,0 8px 24px #0008}
 .t{font-size:22px;font-weight:700;line-height:1.15}
 .f{font-size:19px;color:#8a93ad;margin-top:4px}
 a.match{width:360px;padding:16px 18px;display:flex;align-items:center}a.match>*+*{margin-left:14px}
+.match-wrap{width:360px}
+.match-link{display:block;margin-top:8px;padding:10px 14px;border:3px solid transparent;border-radius:12px;background:#1f3b78;color:#fff;text-align:center;text-decoration:none;font-size:20px;font-weight:700}
+.match-link:hover,.match-link:focus{border-color:#ffd400;outline:none}
 a.match img{width:56px;height:56px;object-fit:contain;flex:none}
 a.match .h{font-size:18px;color:#8a93ad}
 a.live{background:#5a1a20}
@@ -206,7 +209,7 @@ function matches(d,el){var h='';sortMatches(d.items).forEach(function(i,n){
  var id=((i.action||'').match(/\/match\/(?:[a-z0-9-]*-)?(\d+)/i)||[])[1];
  if(id&&!SL[id]&&live&&NL[id]&&(NL[id].noPlayer||NL[id].gaveUp))card=card.replace('<div class="f">','<div class="f"><span class="nolink">'+(NL[id].noPlayer?'нет трансляции на сайте':'⏳ ищу ссылку')+' · </span>');
  if(id&&SL[id]){PM[SL[id]]=url(i.action);card=card.replace(/href="[^"]*"/,'href="'+esc('#play='+encodeURIComponent(SL[id]))+'"');}
- h+=card;});
+ h+='<div class="match-wrap">'+card+'<a class="match-link" href="'+esc(url(i.action))+'">Открыть на LiveBall →</a></div>';});
  lbPaint(el,h);}
 // Без «прыжков»: если набор и порядок плиток тот же — меняем только содержимое плиток (счёт, минута, ссылка),
 // сами плитки остаются на месте; если набор изменился — перерисовываем, сохранив прокрутку и выбранную плитку.
