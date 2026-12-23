@@ -2,6 +2,7 @@ const { execFileSync } = require('child_process');
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
+const os = require('os');
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36';
 const SITE = 'https://liveball.sx';
@@ -149,10 +150,22 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   async function openBrowser() {
     if (context) return;
     const opts = optsFor();
-    context = await (headed
-      ? chromium.launchPersistentContext(profile, { ...opts, channel: 'chrome' })
-      : Promise.reject()
-    ).catch(() => chromium.launchPersistentContext(headed ? profile : profile + '-hl', opts));
+    try {
+      context = await (headed
+        ? chromium.launchPersistentContext(profile, { ...opts, channel: 'chrome' })
+        : chromium.launchPersistentContext(profile + '-hl', opts));
+    } catch (err) {
+      if (!/existing browser session|profile/i.test(err.message || '')) throw err;
+      const fallbackProfile = path.join(os.tmpdir(), `msx-liveball-${process.pid}-${Date.now()}`);
+      fs.mkdirSync(fallbackProfile, { recursive: true });
+      console.log('  профиль занят — использую временный браузер');
+      context = await chromium.launchPersistentContext(fallbackProfile, {
+        ...opts,
+        headless: true,
+        channel: undefined,
+        args: ['--mute-audio']
+      });
+    }
     page = context.pages()[0] || await context.newPage();
     await page.addInitScript(() => {
       Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
