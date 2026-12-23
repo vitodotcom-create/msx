@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 19:04",
+   "titleFooter": "Все матчи · обновлено 19:05",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Карагюмрюк — Ризеспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE Перерыв · 2 : 3",
+   "titleFooter": "● LIVE 47′ · 2 : 3",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "ОФИ — Астерас",
    "titleHeader": "Кубок Греции",
-   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "titleFooter": "● LIVE 4′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/199.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Кифисиа — Каламата",
    "titleHeader": "Кубок Греции",
-   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "titleFooter": "● LIVE 3′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/199.png",
    "imageFiller": "smart",
    "color": "msx-red",
