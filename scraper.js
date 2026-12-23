@@ -9,7 +9,6 @@ const OUT_DIR = 'streams';
 const MAX_MATCHES = 20;
 const WAIT_SEC = +process.env.WAIT_SEC || 45;
 
-// Поиск ссылок выключен по умолчанию.
 const SEARCH = process.env.SEARCH === '1';
 
 const wanted = (process.argv.slice(2).join(',') || process.env.MATCH_ID || '')
@@ -127,10 +126,10 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
 
 (async () => {
   let headed = process.env.HEADED === '1' || (process.env.SEARCH === '1' && process.env.HEADED !== '0');
-  const argsHeaded = ['--mute-audio', '--window-position=-32000,-32000', '--disable-background-timer-throttling',
+  const argsHeaded = ['--mute-audio', '--window-position=80,80', '--disable-background-timer-throttling',
     '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows', '--no-first-run', '--no-default-browser-check',
-    '--disable-blink-features=AutomationControlled'];
-  const profile = 'C:\\Users\\Vito0\\AppData\\Local\\Google\\Chrome\\User Data\\Profile 12';
+    '--disable-blink-features=AutomationControlled', '--profile-directory=Profile 1'];
+  const profile = 'C:\\Users\\Vito0\\AppData\\Local\\Google\\Chrome\\User Data';
   const optsFor = () => ({ headless: !headed, args: headed ? argsHeaded : ['--mute-audio'], locale: 'ru-RU', viewport: { width: 1280, height: 900 }, ...(headed ? {} : { userAgent: UA }) });
 
   let context = null, page = null, apiLogged = 0, apiSeen = false, apiCount = 0, searchedInSession = 0;
@@ -140,12 +139,11 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     context = await (headed ? chromium.launchPersistentContext(profile, { ...opts, channel: 'chrome' }) : Promise.reject())
       .catch(() => chromium.launchPersistentContext(headed ? profile : profile + '-hl', opts));
     page = context.pages()[0] || await context.newPage();
-    // Anti-detection script
     await page.addInitScript(() => {
       Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
       if (!window.chrome) window.chrome = { runtime: {} };
     }).catch(() => {});
-    if (headed) { hideWindows(); setTimeout(hideWindows, 3000); }
+    // if (headed) { hideWindows(); setTimeout(hideWindows, 3000); } // ОТКЛЮЧЕНО: окно видно для отладки
     apiSeen = false; searchedInSession = 0;
     page.on('response', async r => {
       if (!r.url().includes('/api/c/')) return;
@@ -158,9 +156,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     if (!context) return;
     await context.close().catch(() => {});
     context = null; page = null;
-    if (searchedInSession >= 2 && !apiSeen) {
-      try { fs.rmSync(profile, { recursive: true, force: true }); console.log('  Плеер не запускался — профиль Chrome сброшен'); } catch (e) {}
-    }
+    // профиль не удаляем (используется личный Profile 1)
     console.log('  (браузер закрыт)');
   }
 
