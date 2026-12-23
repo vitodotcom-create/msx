@@ -228,32 +228,54 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       if (r.ok) { const n = await r.json(); for (const k of Object.keys(noLink)) if (!(k in n)) delete noLink[k]; Object.assign(noLink, n); }
     } catch (e) {}
   }
-
   const search = async (m, attempts) => {
     await openBrowser();
-    let streamUrl = '', dbgN = 0, hasPlayer = false;
-    const api0 = apiCount;
-    const onDbg = r => { const u = r.url(); if (/p2p|pugovka|\/api\/c\//.test(u)) hasPlayer = true; if (dbgN < 6 && /m3u8|pugovka|p2p|\/t\/v2/.test(u)) { dbgN++; console.log('    [req] ' + u.slice(0, 140)); } };
-    const onRequest = r => { const u = r.url(); if (/\.m3u8/.test(u) && u.includes('sha=1') && /pugovka|\/t\/v2\.|\/live\//.test(u)) { if (!streamUrl || u.includes('play.m3u8')) streamUrl = u; } };
-    context.on('request', onDbg); context.on('request', onRequest);
+    let streamUrl = '';
+    const onRequest = r => {
+      const u = r.url();
+      if (/\.m3u8/.test(u) && u.includes('sha=1') && /pugovka|\/t\/v2\.|\/live\//.test(u)) {
+        if (!streamUrl || u.includes('play.m3u8')) streamUrl = u;
+      }
+    };
+    context.on('request', onRequest);
     try {
       for (let attempt = 1; attempt <= attempts && !streamUrl; attempt++) {
         if (attempt > 1) console.log(`  ${m.id}: повторная попытка`);
         await page.goto(`${SITE}/match/${m.id}`, { waitUntil: 'domcontentloaded', timeout: 45000 });
-        for (let i = 0; i < WAIT_SEC && !streamUrl; i++) {
-          await page.waitForTimeout(1000);
-          if (i === 4 || i === 14 || i === 26) await page.evaluate(() => { const b = document.querySelector('button[data-p2o="0"]'); if (b) b.click(); }).catch(() => {});
-          if (i >= 6 && i % 8 === 6 && !streamUrl) await page.click('#player .lb-play, #player, button[class*=skip], [class*=skip]', { timeout: 2000 }).catch(() => {});
+
+        // 1) Play — один раз (если есть)
+        try {
+          const play = page.locator('#player .lb-play, #player, button[class*=play], [class*=play]').first();
+          if (await play.count() > 0 && await play.isVisible()) {
+            await play.click(timeout: 2000);
+            console.log('    (клик: play)');
+          }
+        } catch (e) {}
+
+        // 2) Ждём рекламу ~12 сек БЕЗ кликов по рекламе
+        await page.waitForTimeout(12000);
+
+        // 3) После рекламы — один раз пробуем «Пропустить», если появилась
+        try {
+          const skip = page.locator("button:has-text('Пропустить'), button:has-text('Skip'), [role='button']:has-text('Пропустить')").first();
+          if (await skip.count() > 0 && await skip.isVisible()) {
+            await skip.click(timeout: 2000);
+            console.log('    (нажал «Пропустить»)');
+          }
+        } catch (e) {}
+
+        // 4) Ждём m3u8 до 40 сек
+        const deadline = Date.now() + 40000;
+        while (Date.now() < deadline && !streamUrl) {
+          await page.waitForTimeout(500);
         }
       }
     } catch (err) {
       console.log(`  ${m.id}: ошибка — ${err.message.split('\n')[0]}`);
-      if (/closed|crash|Target page/i.test(err.message)) { context = null; page = null; }
+      if (/closed|crash|Target page/i.test(err.message)) { try { await closeBrowser(); } catch (e2) {} }
     }
-    if (page && !streamUrl && !hasPlayer) hasPlayer = await page.$('#player').then(x => !!x).catch(() => false);
-    if (hasPlayer || streamUrl) searchedInSession++;
-    if (context) { context.off('request', onRequest); context.off('request', onDbg); }
-    m.noPlayer = !streamUrl && !hasPlayer && apiCount === api0;
+    if (context) context.off('request', onRequest);
+    m.noPlayer = !streamUrl;
     return streamUrl;
   };
 
@@ -302,7 +324,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       }
       const m = ready[0];
       const n = tries[m.id] = (tries[m.id] || 0) + 1;
-      const url = await search(m, 1);
+      const url = await search(m, n <= 2 ? 2 : 1);
       if (url) {
         found.push({ ...m, url });
         delete noLink[m.id];
