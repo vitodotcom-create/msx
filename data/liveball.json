@@ -9,10 +9,19 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:50",
+   "titleFooter": "Все матчи · обновлено 20:52",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
+  },
+  {
+   "title": "Кифисиа — Каламата",
+   "titleHeader": "Кубок Греции",
+   "titleFooter": "● LIVE 90′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/199.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1654181#player_block"
   },
   {
    "title": "ОФИ — Астерас",
@@ -22,15 +31,6 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1654182#player_block"
-  },
-  {
-   "title": "Кифисиа — Каламата",
-   "titleHeader": "Кубок Греции",
-   "titleFooter": "● LIVE 89′ · 0 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/199.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1654181#player_block"
   },
   {
    "title": "Аланьяспор — Хекимоглу Трабзон",
