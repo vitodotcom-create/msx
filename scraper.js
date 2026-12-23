@@ -291,6 +291,17 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         if (attempt > 1) console.log(`  ${m.id}: повторная попытка`);
         await page.goto(`${SITE}/match/${m.id}`, { waitUntil: 'domcontentloaded', timeout: 45000 });
 
+        // 0) «Плеер 1» — обычный поток со ссылкой index.m3u8. «Плеер 2» — P2P (запросы /k/… без ссылки),
+        //    и профиль браузера может запомнить его выбор, поэтому явно выбираем «Плеер 1».
+        const pickPlayer1 = async () => {
+          try {
+            const p1 = await page.$('button[data-p2o="0"]');
+            if (p1) { await p1.click({ timeout: 2000 }); console.log('    (выбран «Плеер 1»)'); return true; }
+          } catch (e) {}
+          return false;
+        };
+        if (await pickPlayer1()) await page.waitForTimeout(1500);
+
         // 1) Play — один раз (если есть)
         try {
           const play = await page.$('#player .lb-play') || await page.$('#player');
@@ -316,10 +327,18 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         }
         if (!skipClicked) console.log('    («Пропустить» не появилась)');
 
-        // 3) Ждём m3u8 до 60 сек
+        // 3) Ждём m3u8 до 60 сек; через 15 сек без ссылки ещё раз «Плеер 1» и Play
         const deadline = Date.now() + 60000;
+        let replayed = false;
         while (Date.now() < deadline && !streamUrl) {
           await page.waitForTimeout(500);
+          if (!replayed && deadline - Date.now() < 45000) {
+            replayed = true;
+            if (await pickPlayer1()) {
+              await page.waitForTimeout(1500);
+              try { const play = await page.$('#player .lb-play'); if (play) { await play.click({ timeout: 2000 }); console.log('    (клик: play после «Плеер 1»)'); } } catch (e) {}
+            }
+          }
         }
       }
     } catch (err) {
