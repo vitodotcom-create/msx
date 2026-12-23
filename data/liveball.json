@@ -9,24 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:54",
+   "titleFooter": "Все матчи · обновлено 22:56",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "ПАОК — Лариса",
-   "titleHeader": "Кубок Греции",
-   "titleFooter": "● LIVE 90′ · 4 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/199.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1654183#player_block"
-  },
-  {
    "title": "Галатасарай — Мус Мендерессспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 63′ · 5 : 0",
+   "titleFooter": "● LIVE 64′ · 5 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +44,7 @@
   {
    "title": "Ботафого ПБ — QFC",
    "titleHeader": "Товарищеский матч",
-   "titleFooter": "● LIVE 37′ · 0 : 0",
+   "titleFooter": "● LIVE 38′ · 0 : 0",
    "image": "https://cdn.lbnet.top/liveball/img/ball.png",
    "imageFiller": "smart",
    "color": "msx-red",
