@@ -2,7 +2,6 @@ const { execFileSync } = require('child_process');
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
-const os = require('os');
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36';
 const SITE = 'https://liveball.sx';
@@ -34,7 +33,11 @@ function writeOut(final) {
   }
   fs.rmSync(OUT_DIR, { recursive: true, force: true });
   fs.mkdirSync(OUT_DIR, { recursive: true });
-  for (const [id, u] of Object.entries(known)) if (!found.some(m => String(m.id) === id) && stillValid(u)) found.push({ id, title: `Матч ${id}`, url: u });
+  for (const [id, u] of Object.entries(known)) {
+    if (!found.some(m => String(m.id) === String(id)) && stillValid(u)) {
+      found.push({ id, title: `Матч ${id}`, url: u });
+    }
+  }
   const liveIds = new Set(matches.map(m => String(m.id)));
   for (const id of Object.keys(noLink)) if (!wanted.length && !liveIds.has(id)) delete noLink[id];
   fs.writeFileSync(path.join(OUT_DIR, 'none.json'), JSON.stringify(noLink));
@@ -54,22 +57,33 @@ function buildLiveball(h) {
   const yer = ts => new Date(ts * 1000 + 4 * 3600e3);
   const items = [];
   for (const g of h.split('<div class="lb-card lb-card--clip home-group').slice(1)) {
-    const lg = g.match(/class="home-group__name[^"]*"><a[^>]*>([\s\S]*?)<\/a>/), logo = g.match(/class="home-group__logo" src="([^"]+)"/);
+    const lg = g.match(/class="home-group__name[^"]*"><a[^>]*>([\s\S]*?)<\/a>/);
+    const logo = g.match(/class="home-group__logo" src="([^"]+)"/);
     for (const m of g.matchAll(/<a class="lb-fixture" href="([^"]+)" data-st="(\w+)" data-ts="(\d+)"[\s\S]*?<\/a>/g)) {
       const [block, url, st] = m, ts = +m[3];
-      const home = block.match(/lb-fixture__home"><span>([\s\S]*?)<\/span>/), away = block.match(/lb-fixture__away">[\s\S]*?<span>([\s\S]*?)<\/span>/);
-      const score = block.match(/lb-fixture__score[^>]*>([\s\S]*?)<\/span>/), minute = block.match(/lb-fixture__time is-live">([\s\S]*?)<\/span>\s*\n/);
+      const home = block.match(/lb-fixture__home"><span>([\s\S]*?)<\/span>/);
+      const away = block.match(/lb-fixture__away">[\s\S]*?<span>([\s\S]*?)<\/span>/);
+      const score = block.match(/lb-fixture__score[^>]*>([\s\S]*?)<\/span>/);
+      const minute = block.match(/lb-fixture__time is-live">([\s\S]*?)<\/span>\s*\n/);
       if (!home || !away || ['ft', 'end', 'fin'].includes(st)) continue;
       const live = st === 'live', d = yer(ts);
       const when = live ? '● LIVE ' + (minute ? text(minute[1]) + ' · ' : '') + (score ? text(score[1]) : '')
         : `${pad(d.getUTCDate())}.${pad(d.getUTCMonth() + 1)} · ${pad(d.getUTCHours())}:${pad(d.getUTCMinutes())}`;
-      items.push([live ? 0 : 1, ts, { title: `${text(home[1])} — ${text(away[1])}`, titleHeader: lg ? text(lg[1]) : '', titleFooter: when,
-        image: logo ? logo[1] : null, imageFiller: 'smart', color: live ? 'msx-red' : 'msx-glass', action: 'link:' + new URL(url, SITE + '/').href + '#player_block' }]);
+      items.push([live ? 0 : 1, ts, {
+        title: `${text(home[1])} — ${text(away[1])}`,
+        titleHeader: lg ? text(lg[1]) : '',
+        titleFooter: when,
+        image: logo ? logo[1] : null,
+        imageFiller: 'smart',
+        color: live ? 'msx-red' : 'msx-glass',
+        action: 'link:' + new URL(url, SITE + '/').href + '#player_block',
+      }]);
     }
   }
   items.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
   return items.map(x => x[2]).slice(0, 60);
 }
+
 async function pushLiveballJson(h) {
   const tok = process.env.GH_TOKEN, repo = process.env.GITHUB_REPOSITORY;
   if (!tok || !repo) return;
@@ -78,32 +92,42 @@ async function pushLiveballJson(h) {
   const key = JSON.stringify(items);
   if (key === lbLastItems && Date.now() - lbLastPush < 10 * 60e3) return;
   if (Date.now() - lbLastPush < 60e3) return;
-  const now = new Date(Date.now() + 4 * 3600e3), stamp = `${String(now.getUTCHours()).padStart(2, '0')}:${String(now.getUTCMinutes()).padStart(2, '0')}`;
-  const data = { type: 'list', headline: 'LiveBall · футбол', template: { type: 'separate', layout: '0,0,3,2', color: 'msx-glass' },
-    items: [{ title: 'LiveBall', titleFooter: 'Все матчи · обновлено ' + stamp, icon: 'sports-soccer', color: 'msx-blue', action: 'link:' + SITE + '/' }, ...items] };
+  const now = new Date(Date.now() + 4 * 3600e3);
+  const stamp = `${String(now.getUTCHours()).padStart(2, '0')}:${String(now.getUTCMinutes()).padStart(2, '0')}`;
+  const data = {
+    type: 'list',
+    headline: 'LiveBall · футбол',
+    template: { type: 'separate', layout: '0,0,3,2', color: 'msx-glass' },
+    items: [
+      { title: 'LiveBall', titleFooter: 'Все матчи · обновлено ' + stamp, icon: 'sports-soccer', color: 'msx-blue', action: 'link:' + SITE + '/' },
+      ...items,
+    ],
+  };
   const api = `https://api.github.com/repos/${repo}/contents/data/liveball.json`;
   const hdr = { Authorization: 'Bearer ' + tok, Accept: 'application/vnd.github+json', 'User-Agent': 'msx-scraper' };
   for (let i = 0; i < 2; i++) {
     if (!lbSha) lbSha = (await (await fetch(`${api}?ref=${encodeURIComponent(PAGES_BRANCH)}`, { headers: hdr })).json()).sha;
-    const r = await fetch(api, { method: 'PUT', headers: hdr, body: JSON.stringify({ message: 'liveball: update (home PC)', branch: PAGES_BRANCH,
-      sha: lbSha, content: Buffer.from(JSON.stringify(data, null, 1)).toString('base64'), committer: { name: 'msx-bot', email: 'msx-bot@users.noreply.github.com' } }) });
-    if (r.ok) { lbSha = (await r.json()).content.sha; lbLastItems = key; lbLastPush = Date.now(); console.log(`  плитки матчей обновлены (${items.length})`); return; }
+    const r = await fetch(api, {
+      method: 'PUT',
+      headers: hdr,
+      body: JSON.stringify({
+        message: 'liveball: update (home PC)',
+        branch: PAGES_BRANCH,
+        sha: lbSha,
+        content: Buffer.from(JSON.stringify(data, null, 1)).toString('base64'),
+        committer: { name: 'msx-bot', email: 'msx-bot@users.noreply.github.com' },
+      }),
+    });
+    if (r.ok) {
+      lbSha = (await r.json()).content.sha;
+      lbLastItems = key;
+      lbLastPush = Date.now();
+      console.log(`  плитки матчей обновлены (${items.length})`);
+      return;
+    }
     lbSha = null;
     if (i) console.log('  liveball.json: HTTP ' + r.status);
   }
-}
-
-function hideWindows() {
-  if (process.platform !== 'win32') return;
-  const ps = `
-Add-Type -Namespace W -Name U -MemberDefinition '[DllImport("user32.dll")] public static extern bool ShowWindow(System.IntPtr h, int c);
-[DllImport("user32.dll")] public static extern bool EnumWindows(EnumProc f, System.IntPtr p);
-[DllImport("user32.dll")] public static extern uint GetWindowThreadProcessId(System.IntPtr h, out uint pid);
-[DllImport("user32.dll")] public static extern bool IsWindowVisible(System.IntPtr h);
-public delegate bool EnumProc(System.IntPtr h, System.IntPtr p);'
-$ids = @(Get-CimInstance Win32_Process -Filter "Name='chrome.exe'" | Where-Object { $_.CommandLine -like '*liveball-chrome-profile*' } | ForEach-Object { [uint32]$_.ProcessId })
-[W.U]::EnumWindows({ param($h, $p) $id = 0; [void][W.U]::GetWindowThreadProcessId($h, [ref]$id); if ($ids -contains $id -and [W.U]::IsWindowVisible($h)) { [void][W.U]::ShowWindow($h, 0) }; $true }, [System.IntPtr]::Zero) | Out-Null`;
-  try { require('child_process').execFileSync('powershell', ['-NoProfile', '-NonInteractive', '-Command', ps], { stdio: 'ignore', timeout: 20000, windowsHide: true }); } catch (e) {}
 }
 
 function publish() {
@@ -114,81 +138,72 @@ function publish() {
     const auth = 'AUTHORIZATION: basic ' + Buffer.from('x-access-token:' + tok).toString('base64');
     const g = (...a) => execFileSync('git', a, { stdio: 'pipe' }).toString();
     g('add', '-A', 'index.m3u8', OUT_DIR);
-    try { g('-c', 'user.name=github-actions[bot]', '-c', 'user.email=github-actions[bot]@users.noreply.github.com', 'commit', '-q', '-m', 'Update stream links'); } catch (e) { return; }
+    try {
+      g('-c', 'user.name=github-actions[bot]',
+        '-c', 'user.email=github-actions[bot]@users.noreply.github.com',
+        'commit', '-q', '-m', 'Update stream links');
+    } catch (e) { return; }
     for (let i = 0; i < 3; i++) {
-      try { g('-c', 'http.extraheader=' + auth, 'pull', '-q', '--rebase', '-X', 'theirs', 'origin', 'main'); g('-c', 'http.extraheader=' + auth, 'push', '-q', 'origin', 'HEAD:main'); console.log('  → отправлено на GitHub'); return; }
-      catch (e) { try { g('rebase', '--abort'); } catch (e2) {} }
+      try {
+        g('-c', 'http.extraheader=' + auth, 'pull', '-q', '--rebase', '-X', 'theirs', 'origin', 'main');
+        g('-c', 'http.extraheader=' + auth, 'push', '-q', 'origin', 'HEAD:main');
+        console.log('  → отправлено на GitHub');
+        return;
+      } catch (e) {
+        try { g('rebase', '--abort'); } catch (e2) {}
+      }
     }
     console.log('  publish: не удалось отправить, отправлю в следующий раз');
-  } catch (e) { console.log('  publish:', e.message.split('\n')[0]); }
+  } catch (e) {
+    console.log('  publish:', e.message.split('\n')[0]);
+  }
 }
 
 const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`;
 
 (async () => {
   let headed = process.env.HEADED === '1' || (process.env.SEARCH === '1' && process.env.HEADED !== '0');
-
-  // Копия профиля Profile 1 — отдельная папка, Playwright подхватывает её напрямую.
-  const profile = 'C:\\Users\\Vito0\\liveball-profile1';
-
   const argsHeaded = ['--mute-audio', '--window-position=80,80',
     '--disable-background-timer-throttling',
     '--disable-renderer-backgrounding',
     '--disable-backgrounding-occluded-windows',
     '--no-first-run', '--no-default-browser-check',
     '--disable-blink-features=AutomationControlled'];
-
+  const profile = 'C:\\Users\\Vito0\\liveball-profile1';
   const optsFor = () => ({
     headless: !headed,
     args: headed ? argsHeaded : ['--mute-audio'],
     locale: 'ru-RU',
     viewport: { width: 1280, height: 900 },
-    ...(headed ? {} : { userAgent: UA })
+    ...(headed ? {} : { userAgent: UA }),
   });
 
-  let context = null, page = null, apiLogged = 0, apiSeen = false, apiCount = 0, searchedInSession = 0;
+  let context = null, page = null;
   async function openBrowser() {
     if (context) return;
     const opts = optsFor();
-    try {
-      context = await (headed
-        ? chromium.launchPersistentContext(profile, { ...opts, channel: 'chrome' })
-        : chromium.launchPersistentContext(profile + '-hl', opts));
-    } catch (err) {
-      if (!/existing browser session|profile/i.test(err.message || '')) throw err;
-      const fallbackProfile = path.join(os.tmpdir(), `msx-liveball-${process.pid}-${Date.now()}`);
-      fs.mkdirSync(fallbackProfile, { recursive: true });
-      console.log('  профиль занят — использую временный браузер');
-      context = await chromium.launchPersistentContext(fallbackProfile, {
-        ...opts,
-        headless: true,
-        channel: undefined,
-        args: ['--mute-audio']
-      });
-    }
+    context = await (headed
+      ? chromium.launchPersistentContext(profile, { ...opts, channel: 'chrome' })
+      : chromium.launchPersistentContext(profile + '-hl', opts)
+    ).catch(() => chromium.launchPersistentContext(profile + '-hl', opts));
     page = context.pages()[0] || await context.newPage();
     await page.addInitScript(() => {
       Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
       if (!window.chrome) window.chrome = { runtime: {} };
     }).catch(() => {});
-    // if (headed) { hideWindows(); setTimeout(hideWindows, 3000); } // окно видно для отладки
-    apiSeen = false; searchedInSession = 0;
-    page.on('response', async r => {
-      if (!r.url().includes('/api/c/')) return;
-      apiSeen = true; apiCount++;
-      if (apiLogged < 6) { apiLogged++; const body = await r.text().catch(() => ''); console.log(`  [api] ${r.status()} ${r.url().split('?')[0]} → ${body.slice(0, 120).replace(/\s+/g, ' ')}`); }
-    });
     console.log(`  (браузер открыт: ${headed ? 'видимый' : 'невидимый'}, профиль ${profile})`);
   }
 
   async function closeBrowser() {
     if (!context) return;
     await context.close().catch(() => {});
-    context = null; page = null;
+    context = null;
+    page = null;
     console.log('  (браузер закрыт)');
   }
 
   const decode = s => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').trim();
+
   async function fetchLive() {
     const r = await fetch(SITE + '/', { headers: { 'User-Agent': UA, 'Accept-Language': 'ru-RU,ru;q=0.9' }, signal: AbortSignal.timeout(25000) });
     const h = await r.text();
@@ -202,35 +217,48 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     if (!all.length) throw new Error(`на главной нет матчей (HTTP ${r.status}, ${h.length} байт)`);
     return all.filter((m, i, a) => m.id && m.st === 'live' && a.findIndex(x => x.id === m.id) === i).slice(0, MAX_MATCHES);
   }
+
   async function browserLive() {
     await openBrowser();
     await page.goto(SITE + '/', { waitUntil: 'domcontentloaded', timeout: 45000 });
     const ok = await page.waitForSelector('a.lb-fixture', { timeout: 20000 }).then(() => true).catch(() => false);
-    if (!ok && !headed) { console.log('  главная: невидимый браузер не пустили — перехожу на Chrome'); await closeBrowser(); headed = true; return browserLive(); }
+    if (!ok && !headed) {
+      console.log('  главная: невидимый браузер не пустили — перехожу на Chrome');
+      await closeBrowser();
+      headed = true;
+      return browserLive();
+    }
     pushLiveballJson(await page.content()).catch(e => console.log('  liveball.json:', e.message));
     const l = await page.$$eval('a.lb-fixture[data-st="live"]', links => links.map(a => {
       const t = s => (a.querySelector(s)?.textContent || '').trim();
-      const home = t('.lb-fixture__home span'), away = t('.lb-fixture__away span');
+      const home = t('.lb-fixture__home span');
+      const away = t('.lb-fixture__away span');
       return { id: a.getAttribute('href').split('/').pop(), ts: +a.getAttribute('data-ts') || 0, title: home && away ? `${home} — ${away}` : '' };
     }));
     return l.filter((m, i, a) => m.id && a.findIndex(x => x.id === m.id) === i).slice(0, MAX_MATCHES);
   }
 
   async function refreshKnown() {
-    const repo = process.env.GITHUB_REPOSITORY; if (!repo) return;
+    const repo = process.env.GITHUB_REPOSITORY;
+    if (!repo) return;
     try {
       const r = await fetch(`https://raw.githubusercontent.com/${repo}/main/streams/list.json?t=${Date.now()}`, { signal: AbortSignal.timeout(15000) });
       if (!r.ok) return;
-      for (const [id, u] of Object.entries(await r.json())) if (typeof u === 'string' && stillValid(u) && known[id] !== u) { known[id] = u; const f = ctx && ctx.found.find(x => String(x.id) === id); if (f) f.url = u; console.log(`  ${id}: ссылка добавлена вручную — беру`); }
-    } catch (e) {}
-    try {
-      const r = await fetch(`https://raw.githubusercontent.com/${repo}/main/streams/none.json?t=${Date.now()}`, { signal: AbortSignal.timeout(15000) });
-      if (r.ok) { const n = await r.json(); for (const k of Object.keys(noLink)) if (!(k in n)) delete noLink[k]; Object.assign(noLink, n); }
+      for (const [id, u] of Object.entries(await r.json())) {
+        if (typeof u === 'string' && stillValid(u) && known[id] !== u) {
+          known[id] = u;
+          const f = ctx && ctx.found.find(x => String(x.id) === String(id));
+          if (f) f.url = u;
+          console.log(`  ${id}: ссылка добавлена вручную — беру`);
+        }
+      }
     } catch (e) {}
   }
+
   const search = async (m, attempts) => {
     await openBrowser();
     let streamUrl = '';
+
     const onRequest = r => {
       const u = r.url();
       if (/\.m3u8/.test(u) && u.includes('sha=1') && /pugovka|\/t\/v2\.|\/live\//.test(u)) {
@@ -238,6 +266,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       }
     };
     context.on('request', onRequest);
+
     try {
       for (let attempt = 1; attempt <= attempts && !streamUrl; attempt++) {
         if (attempt > 1) console.log(`  ${m.id}: повторная попытка`);
@@ -245,9 +274,9 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
 
         // 1) Play — один раз (если есть)
         try {
-          const play = page.locator('#player .lb-play, #player, button[class*=play], [class*=play]').first();
-          if (await play.count() > 0 && await play.isVisible()) {
-            await play.click(timeout: 2000);
+          const play = await page.$('#player .lb-play') || await page.$('#player');
+          if (play) {
+            await play.click({ timeout: 2000 });
             console.log('    (клик: play)');
           }
         } catch (e) {}
@@ -257,9 +286,9 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
 
         // 3) После рекламы — один раз пробуем «Пропустить», если появилась
         try {
-          const skip = page.locator("button:has-text('Пропустить'), button:has-text('Skip'), [role='button']:has-text('Пропустить')").first();
-          if (await skip.count() > 0 && await skip.isVisible()) {
-            await skip.click(timeout: 2000);
+          const skip = await page.$("button:has-text('Пропустить'), button:has-text('Skip'), [role='button']:has-text('Пропустить')");
+          if (skip) {
+            await skip.click({ timeout: 2000 });
             console.log('    (нажал «Пропустить»)');
           }
         } catch (e) {}
@@ -272,8 +301,11 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       }
     } catch (err) {
       console.log(`  ${m.id}: ошибка — ${err.message.split('\n')[0]}`);
-      if (/closed|crash|Target page/i.test(err.message)) { try { await closeBrowser(); } catch (e2) {} }
+      if (/closed|crash|Target page/i.test(err.message)) {
+        try { await closeBrowser(); } catch (e2) {}
+      }
     }
+
     if (context) context.off('request', onRequest);
     m.noPlayer = !streamUrl;
     return streamUrl;
@@ -281,21 +313,27 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
 
   for (const [id, v] of Object.entries(noLink)) if (typeof v === 'number') noLink[id] = { first: v };
   const E = process.env;
-  const GIVE_UP = +E.GIVE_UP_MS || 15 * 60 * 1000, RETRY = +E.RETRY_MS || 2 * 60 * 1000, LIMIT = +E.LIMIT_MS || 24 * 60 * 1000,
-    CHECK = +E.CHECK_MS || (SEARCH ? 20000 : 60000), IDLE = +E.IDLE_MS || 10000, runStart = Date.now();
+  const GIVE_UP = +E.GIVE_UP_MS || 15 * 60 * 1000;
+  const RETRY = +E.RETRY_MS || 2 * 60 * 1000;
+  const LIMIT = +E.LIMIT_MS || 24 * 60 * 1000;
+  const CHECK = +E.CHECK_MS || (SEARCH ? 20000 : 60000);
+  const IDLE = +E.IDLE_MS || 10000;
+  const runStart = Date.now();
   const found = [], tries = {}, nextTry = {};
   let live = wanted.map(id => ({ id, ts: 0, title: `Матч ${id}` }));
   ctx = { found, matches: live };
-  let homeByBrowser = false, lastCheck = 0, lastNonePublish = Date.now(), noneDirty = false;
-  console.log(wanted.length ? `Ищу матчи: ${wanted.join(', ')}` : 'Ищу ссылки на текущие live-матчи один раз');
+  let homeByBrowser = false, lastCheck = 0;
+  console.log(wanted.length ? `Ищу матчи: ${wanted.join(', ')}` : 'Слежу за матчами в прямом эфире 24 минуты');
 
   try {
-    scan:
     while (Date.now() - runStart < LIMIT) {
       if (!wanted.length && Date.now() - lastCheck > CHECK) {
         lastCheck = Date.now();
         let l = null;
-        try { l = await fetchLive(); homeByBrowser = false; } catch (e) {
+        try {
+          l = await fetchLive();
+          homeByBrowser = false;
+        } catch (e) {
           homeByBrowser = true;
           console.log('  главная (запрос):', e.message.split('\n')[0]);
           try { l = await browserLive(); } catch (e2) { console.log('  главная (браузер):', e2.message.split('\n')[0]); }
@@ -304,24 +342,35 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         if (l) {
           const before = new Set(live.map(m => String(m.id)));
           for (const m of l) if (!before.has(String(m.id))) console.log(`  ${m.id} ${m.title}: в эфире`);
-          live = l; ctx.matches = live;
-          for (let i = found.length - 1; i >= 0; i--) if (!live.some(m => String(m.id) === String(found[i].id))) found.splice(i, 1);
+          live = l;
+          ctx.matches = live;
+          for (let i = found.length - 1; i >= 0; i--) {
+            if (!live.some(m => String(m.id) === String(found[i].id))) found.splice(i, 1);
+          }
         }
       }
+
       for (const m of live) {
         if (found.some(f => String(f.id) === String(m.id))) continue;
-        if (known[m.id] && stillValid(known[m.id])) { found.push({ ...m, url: known[m.id] }); console.log(`  ${m.id} ${m.title}: ссылка уже есть, не трогаю`); }
+        if (known[m.id] && stillValid(known[m.id])) {
+          found.push({ ...m, url: known[m.id] });
+          console.log(`  ${m.id} ${m.title}: ссылка уже есть, не трогаю`);
+        }
       }
+
       const pending = live.filter(m => !found.some(f => String(f.id) === String(m.id)));
       if (wanted.length && !pending.length) break;
-      const ready = !SEARCH ? [] : pending.filter(m => (nextTry[m.id] || 0) <= Date.now())
+
+      const ready = !SEARCH ? [] : pending
+        .filter(m => (nextTry[m.id] || 0) <= Date.now())
         .sort((a, b) => (tries[a.id] || 0) - (tries[b.id] || 0) || b.ts - a.ts);
+
       if (!ready.length) {
         if ((!pending.length || !SEARCH) && !homeByBrowser) await closeBrowser();
-        if (noneDirty && Date.now() - lastNonePublish > 5 * 60 * 1000) { noneDirty = false; lastNonePublish = Date.now(); writeOut(false); publish(); }
         await new Promise(r => setTimeout(r, IDLE));
         continue;
       }
+
       const m = ready[0];
       const n = tries[m.id] = (tries[m.id] || 0) + 1;
       const url = await search(m, n <= 2 ? 2 : 1);
@@ -331,12 +380,11 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         console.log(`  ${m.id} ${m.title}: ссылка найдена`);
         if (writeOut(false)) publish();
       } else {
+        nextTry[m.id] = Date.now() + RETRY;
         const nl = noLink[m.id] = noLink[m.id] || { first: Date.now() };
         if (Date.now() - nl.first >= GIVE_UP) nl.gaveUp = true;
         if (m.noPlayer) nl.noPlayer = true; else delete nl.noPlayer;
-        noneDirty = true;
-        console.log(`  ${m.id} ${m.title}: ссылки нет${m.noPlayer ? ' (на сайте нет плеера)' : ''}. Останавливаю сборку.`);
-        break scan;
+        console.log(`  ${m.id} ${m.title}: ссылки нет${m.noPlayer ? ' (на сайте нет плеера)' : ''} (попытка ${n}), повторю через 2 минуты`);
       }
     }
   } catch (err) {
