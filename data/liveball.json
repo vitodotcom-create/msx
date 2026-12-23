@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:58",
+   "titleFooter": "Все матчи · обновлено 22:00",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Галатасарай — Мус Мендерессспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 29′ · 2 : 0",
+   "titleFooter": "● LIVE 31′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
