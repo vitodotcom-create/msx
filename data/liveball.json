@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:01",
+   "titleFooter": "Все матчи · обновлено 20:03",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -33,22 +33,22 @@
    "action": "link:https://liveball.sx/match/1654182#player_block"
   },
   {
+   "title": "Аланьяспор — Хекимоглу Трабзон",
+   "titleHeader": "Кубок",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/206.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1654396#player_block"
+  },
+  {
    "title": "Аль-Ахли Джидда — Аль-Наср",
    "titleHeader": "Суперкубок",
-   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/826.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1660710#player_block"
-  },
-  {
-   "title": "Аланьяспор — Хекимоглу Трабзон",
-   "titleHeader": "Кубок",
-   "titleFooter": "23.12 · 20:00",
-   "image": "https://cdn.lbnet.top/football/leagues/206.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1654396#player_block"
   },
   {
    "title": "ПАОК — Лариса",
