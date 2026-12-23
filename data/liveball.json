@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 17:38",
+   "titleFooter": "Все матчи · обновлено 17:39",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Сивасспор — Самсунспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 79′ · 0 : 2",
+   "titleFooter": "● LIVE 82′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Эрзурумспор — Антальяспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 37′ · 3 : 0",
+   "titleFooter": "● LIVE 39′ · 3 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Арис Салоники — Ники Волос",
    "titleHeader": "Кубок Греции",
-   "titleFooter": "● LIVE 35′ · 2 : 0",
+   "titleFooter": "● LIVE 37′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/199.png",
    "imageFiller": "smart",
    "color": "msx-red",
