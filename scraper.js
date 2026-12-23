@@ -175,10 +175,11 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     args: headed ? argsHeaded : ['--mute-audio'],
     locale: 'ru-RU',
     viewport: { width: 1280, height: 900 },
+    extraHTTPHeaders: { Referer: 'https://liveball.sx/' },
     ...(headed ? {} : { userAgent: UA }),
   });
 
-  let context = null, page = null;
+  let context = null, page = null, apiCount = 0;
   async function openBrowser() {
     if (context) return;
     const opts = optsFor();
@@ -191,6 +192,9 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
       if (!window.chrome) window.chrome = { runtime: {} };
     }).catch(() => {});
+    page.on('response', r => {
+      if (r.url().includes('/api/c/')) apiCount++;
+    });
     console.log(`  (браузер открыт: ${headed ? 'видимый' : 'невидимый'}, профиль ${profile})`);
   }
 
@@ -258,9 +262,12 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   const search = async (m, attempts) => {
     await openBrowser();
     let streamUrl = '';
+    let hasPlayer = false;
+    const api0 = apiCount;
 
     const onRequest = r => {
       const u = r.url();
+      if (/p2p|pugovka|\/api\/c\//.test(u)) hasPlayer = true;
       if (/\.m3u8/.test(u) && u.includes('sha=1') && /pugovka|\/t\/v2\.|\/live\//.test(u)) {
         if (!streamUrl || u.includes('play.m3u8')) streamUrl = u;
       }
@@ -281,8 +288,8 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
           }
         } catch (e) {}
 
-        // 2) Ждём рекламу ~12 сек БЕЗ кликов по рекламе
-        await page.waitForTimeout(12000);
+        // 2) Ждём рекламу ~15 сек БЕЗ кликов по рекламе
+        await page.waitForTimeout(15000);
 
         // 3) После рекламы — один раз пробуем «Пропустить», если появилась
         try {
@@ -293,8 +300,8 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
           }
         } catch (e) {}
 
-        // 4) Ждём m3u8 до 40 сек
-        const deadline = Date.now() + 40000;
+        // 4) Ждём m3u8 до 60 сек
+        const deadline = Date.now() + 60000;
         while (Date.now() < deadline && !streamUrl) {
           await page.waitForTimeout(500);
         }
@@ -307,7 +314,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     }
 
     if (context) context.off('request', onRequest);
-    m.noPlayer = !streamUrl;
+    m.noPlayer = !streamUrl && !hasPlayer && apiCount === api0;
     return streamUrl;
   };
 
