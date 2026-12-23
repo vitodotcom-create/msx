@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:31",
+   "titleFooter": "Все матчи · обновлено 20:32",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "ОФИ — Астерас",
    "titleHeader": "Кубок Греции",
-   "titleFooter": "● LIVE 72′ · 0 : 2",
+   "titleFooter": "● LIVE 73′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/199.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Кифисиа — Каламата",
    "titleHeader": "Кубок Греции",
-   "titleFooter": "● LIVE 70′ · 0 : 0",
+   "titleFooter": "● LIVE 71′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/199.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Аланьяспор — Хекимоглу Трабзон",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 29′ · 0 : 1",
+   "titleFooter": "● LIVE 30′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Аль-Ахли Джидда — Аль-Наср",
    "titleHeader": "Суперкубок",
-   "titleFooter": "● LIVE 30′ · 0 : 1",
+   "titleFooter": "● LIVE 31′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/826.png",
    "imageFiller": "smart",
    "color": "msx-red",
