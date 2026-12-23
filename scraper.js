@@ -265,9 +265,10 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   let live = wanted.map(id => ({ id, ts: 0, title: `Матч ${id}` }));
   ctx = { found, matches: live };
   let homeByBrowser = false, lastCheck = 0, lastNonePublish = Date.now(), noneDirty = false;
-  console.log(wanted.length ? `Ищу матчи: ${wanted.join(', ')}` : 'Слежу за матчами в прямом эфире 24 минуты');
+  console.log(wanted.length ? `Ищу матчи: ${wanted.join(', ')}` : 'Ищу ссылки на текущие live-матчи один раз');
 
   try {
+    scan:
     while (Date.now() - runStart < LIMIT) {
       if (!wanted.length && Date.now() - lastCheck > CHECK) {
         lastCheck = Date.now();
@@ -301,19 +302,19 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       }
       const m = ready[0];
       const n = tries[m.id] = (tries[m.id] || 0) + 1;
-      const url = await search(m, n <= 2 ? 2 : 1);
+      const url = await search(m, 1);
       if (url) {
         found.push({ ...m, url });
         delete noLink[m.id];
         console.log(`  ${m.id} ${m.title}: ссылка найдена`);
         if (writeOut(false)) publish();
       } else {
-        nextTry[m.id] = Date.now() + RETRY;
         const nl = noLink[m.id] = noLink[m.id] || { first: Date.now() };
         if (Date.now() - nl.first >= GIVE_UP) nl.gaveUp = true;
         if (m.noPlayer) nl.noPlayer = true; else delete nl.noPlayer;
         noneDirty = true;
-        console.log(`  ${m.id} ${m.title}: ссылки нет${m.noPlayer ? ' (на сайте нет плеера)' : ''} (попытка ${n}), повторю через 2 минуты`);
+        console.log(`  ${m.id} ${m.title}: ссылки нет${m.noPlayer ? ' (на сайте нет плеера)' : ''}. Останавливаю сборку.`);
+        break scan;
       }
     }
   } catch (err) {
