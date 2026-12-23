@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 03:07",
+   "titleFooter": "Все матчи · обновлено 11:43",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -105,7 +105,7 @@
    "action": "link:https://liveball.sx/match/1654396#player_block"
   },
   {
-   "title": "Аль-Наср — Аль-Ахли Джидда",
+   "title": "Аль-Ахли Джидда — Аль-Наср",
    "titleHeader": "Суперкубок",
    "titleFooter": "23.12 · 20:00",
    "image": "https://cdn.lbnet.top/football/leagues/826.png",
