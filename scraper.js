@@ -174,7 +174,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     headless: !headed,
     args: headed ? argsHeaded : ['--mute-audio'],
     locale: 'ru-RU',
-    viewport: { width: 1280, height: 900 },
+    viewport: null,                       // как в stream_links.py: без фиксированного viewport
     extraHTTPHeaders: { Referer: 'https://liveball.sx/' },
     ...(headed ? {} : { userAgent: UA }),
   });
@@ -183,10 +183,21 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   async function openBrowser() {
     if (context) return;
     const opts = optsFor();
-    context = await (headed
-      ? chromium.launchPersistentContext(profile, { ...opts, channel: 'chrome' })
-      : chromium.launchPersistentContext(profile + '-hl', opts)
-    ).catch(() => chromium.launchPersistentContext(profile + '-hl', opts));
+    try {
+      context = await chromium.launchPersistentContext(profile, {
+        ...opts,
+        channel: 'chrome',
+        chromiumSandbox: true,            // как в stream_links.py: без --no-sandbox
+      });
+    } catch (err) {
+      // fallback: если Chrome с профилем занят — пробуем обычный chromium (без входа)
+      context = await chromium.launchPersistentContext(profile + '-hl', {
+        ...opts,
+        headless: true,
+        args: ['--mute-audio'],
+      });
+      headed = false;
+    }
     page = context.pages()[0] || await context.newPage();
     await page.addInitScript(() => {
       Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
@@ -289,7 +300,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
           }
         } catch (e) {}
 
-        // 2) Ждём появления «Пропустить» до 30 сек (проверка каждые 500 мс) и нажимаем один раз
+        // 2) Ждём появления «Пропустить» до 30 сек, клик один раз
         let skipClicked = false;
         const skipDeadline = Date.now() + 30000;
         while (Date.now() < skipDeadline && !streamUrl && !skipClicked) {
@@ -305,7 +316,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         }
         if (!skipClicked) console.log('    («Пропустить» не появилась)');
 
-        // 3) Ждём m3u8 до 60 сек (если ещё не поймали)
+        // 3) Ждём m3u8 до 60 сек
         const deadline = Date.now() + 60000;
         while (Date.now() < deadline && !streamUrl) {
           await page.waitForTimeout(500);
