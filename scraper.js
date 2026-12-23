@@ -130,7 +130,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   const argsHeaded = ['--mute-audio', '--window-position=-32000,-32000', '--disable-background-timer-throttling',
     '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows', '--no-first-run', '--no-default-browser-check',
     '--disable-blink-features=AutomationControlled'];
-  const profile = path.join(require('os').homedir(), 'liveball-chrome-profile2');
+  const profile = 'C:\\Users\\Vito0\\AppData\\Local\\Google\\Chrome\\User Data\\Profile 12';
   const optsFor = () => ({ headless: !headed, args: headed ? argsHeaded : ['--mute-audio'], locale: 'ru-RU', viewport: { width: 1280, height: 900 }, ...(headed ? {} : { userAgent: UA }) });
 
   let context = null, page = null, apiLogged = 0, apiSeen = false, apiCount = 0, searchedInSession = 0;
