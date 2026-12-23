@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 13:56",
+   "titleFooter": "Все матчи · обновлено 14:01",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,10 +17,10 @@
   {
    "title": "Бандырмаспор — Генчлербирлиги",
    "titleHeader": "Кубок",
-   "titleFooter": "23.12 · 14:00",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1654397#player_block"
   },
   {
