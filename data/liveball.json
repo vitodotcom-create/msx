@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 00:38",
+   "titleFooter": "Все матчи · обновлено 00:48",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Арброт — Инвернесс",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 51′ · 0 : 0",
+   "titleFooter": "● LIVE 62′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/180.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Тондела — Бенфика (Б)",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 21′ · 1 : 1",
+   "titleFooter": "● LIVE 32′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -67,15 +67,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1658929#player_block"
-  },
-  {
-   "title": "Сантос Лагуна — Cruz Azul Hidalgo",
-   "titleHeader": "Товарищеский матч",
-   "titleFooter": "24.12 · 01:00",
-   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1659602#player_block"
   },
   {
    "title": "Пуэбла — Некакса",
