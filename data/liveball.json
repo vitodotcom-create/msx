@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:49",
+   "titleFooter": "Все матчи · обновлено 18:50",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Арис Салоники — Ники Волос",
    "titleHeader": "Кубок Греции",
-   "titleFooter": "● LIVE 87′ · 2 : 0",
+   "titleFooter": "● LIVE 88′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/199.png",
    "imageFiller": "smart",
    "color": "msx-red",
