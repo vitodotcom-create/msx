@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:11",
+   "titleFooter": "Все матчи · обновлено 23:12",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Галатасарай — Мус Мендерессспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 79′ · 6 : 0",
+   "titleFooter": "● LIVE 80′ · 6 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Олимпиакос — АЕК Афины",
    "titleHeader": "Суперлига",
-   "titleFooter": "● LIVE 51′ · 1 : 0",
+   "titleFooter": "● LIVE 52′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/197.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Портимоненси — Лузитания",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 53′ · 0 : 0",
+   "titleFooter": "● LIVE 54′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
