@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:00",
+   "titleFooter": "Все матчи · обновлено 18:02",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -33,6 +33,15 @@
    "action": "link:https://liveball.sx/match/1654180#player_block"
   },
   {
+   "title": "Карагюмрюк — Ризеспор",
+   "titleHeader": "Кубок",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/206.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1654405#player_block"
+  },
+  {
    "title": "Ретро — АБС",
    "titleHeader": "Товарищеский матч",
    "titleFooter": "23.12 · 16:00",
@@ -49,15 +58,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1660706#player_block"
-  },
-  {
-   "title": "Карагюмрюк — Ризеспор",
-   "titleHeader": "Кубок",
-   "titleFooter": "23.12 · 18:00",
-   "image": "https://cdn.lbnet.top/football/leagues/206.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1654405#player_block"
   },
   {
    "title": "Кифисиа — Каламата",
