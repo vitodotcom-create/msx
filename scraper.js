@@ -381,7 +381,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
           homeByBrowser = true;
           try { l = await browserLive(); } catch (e2) { console.log('  главная (браузер):', e2.message.split('\n')[0]); }
         }
-        if (l && !wanted.length) { if (!l.length && !global.__empty) console.log('  в эфире сейчас нет матчей, жду'); global.__empty = l && !l.length; }
+        if (l && !wanted.length && !l.length) { console.log('  в эфире сейчас нет матчей — завершаю запуск'); break; }
         await refreshKnown();
         if (l) {
           const before = new Set(live.map(m => String(m.id)));
