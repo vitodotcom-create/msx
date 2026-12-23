@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:17",
+   "titleFooter": "Все матчи · обновлено 21:18",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Аланьяспор — Хекимоглу Трабзон",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 58′ · 1 : 1",
+   "titleFooter": "● LIVE 59′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Аль-Ахли Джидда — Аль-Наср",
    "titleHeader": "Суперкубок",
-   "titleFooter": "● LIVE 58′ · 0 : 1",
+   "titleFooter": "● LIVE 59′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/826.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "ПАОК — Лариса",
    "titleHeader": "Кубок Греции",
-   "titleFooter": "● LIVE 13′ · 1 : 0",
+   "titleFooter": "● LIVE 14′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/199.png",
    "imageFiller": "smart",
    "color": "msx-red",
