@@ -126,37 +126,55 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
 
 (async () => {
   let headed = process.env.HEADED === '1' || (process.env.SEARCH === '1' && process.env.HEADED !== '0');
-  const argsHeaded = ['--mute-audio', '--window-position=80,80', '--disable-background-timer-throttling',
-    '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows', '--no-first-run', '--no-default-browser-check',
-    '--disable-blink-features=AutomationControlled', '--profile-directory=Profile 1'];
+
+  // ВАЖНО: profile — это корень User Data, а конкретный профиль задаётся --profile-directory
   const profile = 'C:\\Users\\Vito0\\AppData\\Local\\Google\\Chrome\\User Data';
-  const optsFor = () => ({ headless: !headed, args: headed ? argsHeaded : ['--mute-audio'], locale: 'ru-RU', viewport: { width: 1280, height: 900 }, ...(headed ? {} : { userAgent: UA }) });
+  const profileDir = 'Profile 1';
+
+  const argsHeaded = ['--mute-audio', '--window-position=80,80',
+    '--disable-background-timer-throttling',
+    '--disable-renderer-backgrounding',
+    '--disable-backgrounding-occluded-windows',
+    '--no-first-run', '--no-default-browser-check',
+    '--disable-blink-features=AutomationControlled',
+    `--profile-directory=${profileDir}`];
+
+  const optsFor = () => ({
+    headless: !headed,
+    args: headed ? argsHeaded : ['--mute-audio'],
+    locale: 'ru-RU',
+    viewport: { width: 1280, height: 900 },
+    ...(headed ? {} : { userAgent: UA })
+  });
 
   let context = null, page = null, apiLogged = 0, apiSeen = false, apiCount = 0, searchedInSession = 0;
   async function openBrowser() {
     if (context) return;
     const opts = optsFor();
-    context = await (headed ? chromium.launchPersistentContext(profile, { ...opts, channel: 'chrome' }) : Promise.reject())
-      .catch(() => chromium.launchPersistentContext(headed ? profile : profile + '-hl', opts));
+    context = await (headed
+      ? chromium.launchPersistentContext(profile, { ...opts, channel: 'chrome' })
+      : Promise.reject()
+    ).catch(() => chromium.launchPersistentContext(headed ? profile : profile + '-hl', opts));
     page = context.pages()[0] || await context.newPage();
     await page.addInitScript(() => {
       Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
       if (!window.chrome) window.chrome = { runtime: {} };
     }).catch(() => {});
-    // if (headed) { hideWindows(); setTimeout(hideWindows, 3000); } // ОТКЛЮЧЕНО: окно видно для отладки
+    // if (headed) { hideWindows(); setTimeout(hideWindows, 3000); } // окно видно для отладки
     apiSeen = false; searchedInSession = 0;
     page.on('response', async r => {
       if (!r.url().includes('/api/c/')) return;
       apiSeen = true; apiCount++;
       if (apiLogged < 6) { apiLogged++; const body = await r.text().catch(() => ''); console.log(`  [api] ${r.status()} ${r.url().split('?')[0]} → ${body.slice(0, 120).replace(/\s+/g, ' ')}`); }
     });
-    console.log(`  (браузер открыт: ${headed ? 'видимый за экраном' : 'невидимый'})`);
+    console.log(`  (браузер открыт: ${headed ? 'видимый' : 'невидимый'}, профиль ${profileDir})`);
   }
+
   async function closeBrowser() {
     if (!context) return;
     await context.close().catch(() => {});
     context = null; page = null;
-    // профиль не удаляем (используется личный Profile 1)
+    // профиль не удаляем
     console.log('  (браузер закрыт)');
   }
 
@@ -178,7 +196,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     await openBrowser();
     await page.goto(SITE + '/', { waitUntil: 'domcontentloaded', timeout: 45000 });
     const ok = await page.waitForSelector('a.lb-fixture', { timeout: 20000 }).then(() => true).catch(() => false);
-    if (!ok && !headed) { console.log('  главная: невидимый браузер не пустили — перехожу на Chrome за экраном'); await closeBrowser(); headed = true; return browserLive(); }
+    if (!ok && !headed) { console.log('  главная: невидимый браузер не пустили — перехожу на Chrome'); await closeBrowser(); headed = true; return browserLive(); }
     pushLiveballJson(await page.content()).catch(e => console.log('  liveball.json:', e.message));
     const l = await page.$$eval('a.lb-fixture[data-st="live"]', links => links.map(a => {
       const t = s => (a.querySelector(s)?.textContent || '').trim();
