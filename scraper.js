@@ -374,13 +374,14 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         lastCheck = Date.now();
         let l = null;
         try {
+          if (homeByBrowser) throw new Error('skip');   // сайт уже не отдал главную простым запросом — до конца запуска сразу браузер
           l = await fetchLive();
-          homeByBrowser = false;
         } catch (e) {
+          if (!homeByBrowser) console.log('  главная (запрос):', e.message.split('\n')[0], '— дальше беру главную через браузер');
           homeByBrowser = true;
-          console.log('  главная (запрос):', e.message.split('\n')[0]);
           try { l = await browserLive(); } catch (e2) { console.log('  главная (браузер):', e2.message.split('\n')[0]); }
         }
+        if (l && !l.length && !wanted.length) console.log('  в эфире сейчас нет матчей');
         await refreshKnown();
         if (l) {
           const before = new Set(live.map(m => String(m.id)));
