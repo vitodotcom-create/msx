@@ -19,40 +19,40 @@
    "image": "https://cdn.svstat.net/oblojka/6037.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 4 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w19809-s1.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-6037-Lyubov_Nenavist__psnsrtl-1-season.html"
   },
   {
    "title": "2 сезон",
    "image": "https://cdn.svstat.net/oblojka/6338.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 6 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w19809-s2.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-6338-Lyubov_Nenavist__psnktcl-2-season.html"
   },
   {
    "title": "3 сезон",
    "image": "https://cdn.svstat.net/oblojka/10713.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 6 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w19809-s3.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-10713-Lyubov_Nenavist__psywzdb-3-season.html"
   },
   {
    "title": "4 сезон",
    "image": "https://cdn.svstat.net/oblojka/11302.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 6 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w19809-s4.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-11302-Lyubov_Nenavist__psabrgm-4-season.html"
   },
   {
    "title": "5 сезон",
    "image": "https://cdn.svstat.net/oblojka/11303.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 6 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w19809-s5.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-11303-Lyubov_Nenavist__pszxjad-5-season.html"
   }
  ]
 }
