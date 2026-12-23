@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:59",
+   "titleFooter": "Все матчи · обновлено 23:02",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Галатасарай — Мус Мендерессспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 67′ · 5 : 0",
+   "titleFooter": "● LIVE 70′ · 6 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Ботафого ПБ — QFC",
    "titleHeader": "Товарищеский матч",
-   "titleFooter": "● LIVE 41′ · 0 : 0",
+   "titleFooter": "● LIVE Перерыв · 0 : 0",
    "image": "https://cdn.lbnet.top/liveball/img/ball.png",
    "imageFiller": "smart",
    "color": "msx-red",
