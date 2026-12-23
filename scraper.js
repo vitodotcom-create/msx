@@ -360,6 +360,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   const LIMIT = +E.LIMIT_MS || 24 * 60 * 1000;
   const CHECK = +E.CHECK_MS || (SEARCH ? 20000 : 60000);
   const IDLE = +E.IDLE_MS || 10000;
+  const MAX_TRIES = +E.MAX_TRIES || 2;   // за один запуск ищем каждый матч не больше 2 раз
   const runStart = Date.now();
   const found = [], tries = {}, nextTry = {};
   let live = wanted.map(id => ({ id, ts: 0, title: `Матч ${id}` }));
@@ -404,7 +405,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       if (wanted.length && !pending.length) break;
 
       const ready = !SEARCH ? [] : pending
-        .filter(m => (nextTry[m.id] || 0) <= Date.now())
+        .filter(m => (tries[m.id] || 0) < MAX_TRIES && (nextTry[m.id] || 0) <= Date.now())
         .sort((a, b) => (tries[a.id] || 0) - (tries[b.id] || 0) || b.ts - a.ts);
 
       if (!ready.length) {
@@ -415,7 +416,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
 
       const m = ready[0];
       const n = tries[m.id] = (tries[m.id] || 0) + 1;
-      const url = await search(m, n <= 2 ? 2 : 1);
+      const url = await search(m, 1);
       if (url) {
         found.push({ ...m, url });
         delete noLink[m.id];
@@ -426,7 +427,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         const nl = noLink[m.id] = noLink[m.id] || { first: Date.now() };
         if (Date.now() - nl.first >= GIVE_UP) nl.gaveUp = true;
         if (m.noPlayer) nl.noPlayer = true; else delete nl.noPlayer;
-        console.log(`  ${m.id} ${m.title}: ссылки нет${m.noPlayer ? ' (на сайте нет плеера)' : ''} (попытка ${n}), повторю через 2 минуты`);
+        console.log(`  ${m.id} ${m.title}: ссылки нет${m.noPlayer ? ' (на сайте нет плеера)' : ''} (попытка ${n}), ${n < MAX_TRIES ? 'повторю через 2 минуты' : 'больше в этом запуске не ищу'}`);
       }
     }
   } catch (err) {
