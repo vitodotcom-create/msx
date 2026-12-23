@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:53",
+   "titleFooter": "Все матчи · обновлено 20:58",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Кифисиа — Каламата",
    "titleHeader": "Кубок Греции",
-   "titleFooter": "● LIVE 90′ · 0 : 0",
+   "titleFooter": "● LIVE 90′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/199.png",
    "imageFiller": "smart",
    "color": "msx-red",
