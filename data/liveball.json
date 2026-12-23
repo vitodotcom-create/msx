@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 16:25",
+   "titleFooter": "Все матчи · обновлено 16:26",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Сивасспор — Самсунспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 25′ · 0 : 0",
+   "titleFooter": "● LIVE 26′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
