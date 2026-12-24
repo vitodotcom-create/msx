@@ -19,24 +19,24 @@
    "image": "https://cdn.svstat.net/oblojka/31292.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 8 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w73438-s1.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-31292-Vikingi_Val_halla_pskhzto.html"
   },
   {
    "title": "2 сезон",
    "image": "https://cdn.svstat.net/oblojka/34754.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 8 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w73438-s2.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-34754-Vikingi_Val_halla_psuqpbn-2-season.html"
   },
   {
    "title": "3 сезон",
    "image": "https://cdn.svstat.net/oblojka/35690.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 8 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w73438-s3.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-35690-Vikingi_Val_halla_psnvaew-3-season.html"
   }
  ]
 }
