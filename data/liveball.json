@@ -9,46 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 02:56",
+   "titleFooter": "Все матчи · обновлено 11:50",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Goiatuba EC — Anapolina",
-   "titleHeader": "Товарищеский матч",
-   "titleFooter": "24.12 · 00:00",
-   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1660990#player_block"
-  },
-  {
-   "title": "Керетаро — Atlante FC",
-   "titleHeader": "Товарищеский матч",
-   "titleFooter": "24.12 · 01:00",
-   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1658927#player_block"
-  },
-  {
-   "title": "Кашиас — Муссон",
-   "titleHeader": "Товарищеский матч",
-   "titleFooter": "24.12 · 01:00",
-   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1658929#player_block"
-  },
-  {
-   "title": "Venados FC — Америка",
-   "titleHeader": "Товарищеский матч",
-   "titleFooter": "24.12 · 05:00",
-   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1659604#player_block"
   },
   {
    "title": "Газиантеп — Балыкесирспор",
