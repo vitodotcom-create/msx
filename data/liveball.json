@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 19:55",
+   "titleFooter": "Все матчи · обновлено 20:00",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,10 +26,10 @@
   {
    "title": "Трабзонспор — Себат Генчликспор",
    "titleHeader": "Кубок",
-   "titleFooter": "24.12 · 20:00",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1654410#player_block"
   },
   {
