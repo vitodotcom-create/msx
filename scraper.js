@@ -179,7 +179,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     ...(headed ? {} : { userAgent: UA }),
   });
 
-  let context = null, page = null, apiCount = 0;
+  let context = null, page = null, apiCount = 0, nextKick = Infinity;
   async function openBrowser() {
     if (context) return;
     const opts = optsFor();
@@ -230,6 +230,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       all.push({ id: m[1].split('/').pop(), st: m[2], ts: +m[3] || 0, title: home && away ? `${home} — ${away}` : '' });
     }
     if (!all.length) throw new Error(`на главной нет матчей (HTTP ${r.status}, ${h.length} байт)`);
+    nextKick = Math.min(...all.filter(m => m.st !== 'live' && m.ts * 1000 > Date.now() - 5 * 60e3).map(m => m.ts * 1000), Infinity);
     return all.filter((m, i, a) => m.id && m.st === 'live' && a.findIndex(x => x.id === m.id) === i).slice(0, MAX_MATCHES);
   }
 
@@ -244,6 +245,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       return browserLive();
     }
     pushLiveballJson(await page.content()).catch(e => console.log('  liveball.json:', e.message));
+    nextKick = Math.min(Infinity, ...(await page.$$eval('a.lb-fixture:not([data-st="live"])', ls => ls.map(a => +a.getAttribute('data-ts') * 1000).filter(Boolean))).filter(t => t > Date.now() - 5 * 60e3));
     const l = await page.$$eval('a.lb-fixture[data-st="live"]', links => links.map(a => {
       const t = s => (a.querySelector(s)?.textContent || '').trim();
       const home = t('.lb-fixture__home span');
@@ -381,7 +383,11 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
           homeByBrowser = true;
           try { l = await browserLive(); } catch (e2) { console.log('  главная (браузер):', e2.message.split('\n')[0]); }
         }
-        if (l && !wanted.length && !l.length) { console.log('  в эфире сейчас нет матчей — завершаю запуск'); break; }
+        if (l && !wanted.length && !l.length) {
+          // ждём только если ближайший матч начнётся до конца этого запуска, иначе выходим (следующий запуск подхватит)
+          if (nextKick - Date.now() > LIMIT - (Date.now() - runStart)) { console.log('  в эфире сейчас нет матчей — завершаю запуск'); break; }
+          if (!global.__waitMsg) { global.__waitMsg = 1; console.log(`  в эфире нет матчей, ближайший начнётся через ${Math.max(0, Math.round((nextKick - Date.now()) / 60e3))} мин — жду`); }
+        }
         await refreshKnown();
         if (l) {
           const before = new Set(live.map(m => String(m.id)));
