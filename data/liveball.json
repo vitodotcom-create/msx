@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:39",
+   "titleFooter": "Все матчи · обновлено 21:40",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Трабзонспор — Себат Генчликспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 80′ · 3 : 0",
+   "titleFooter": "● LIVE 82′ · 3 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Хапоэль Акко — Маккаби Ахи Назарет",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 38′ · 0 : 0",
+   "titleFooter": "● LIVE 40′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Ironi Nesher — Маккаби Бней-Рейне",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 38′ · 2 : 1",
+   "titleFooter": "● LIVE 40′ · 2 : 2",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Hapoel Azor — Кирьят Гат",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 37′ · 1 : 1",
+   "titleFooter": "● LIVE 39′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "Maccabi Kiryat Malachi — Ирони Тверия",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 37′ · 0 : 1",
+   "titleFooter": "● LIVE 39′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Маккаби Явне — Маккаби Герцлия",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 36′ · 0 : 1",
+   "titleFooter": "● LIVE 38′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +71,7 @@
   {
    "title": "Бешикташ — Эскишехирспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 8′ · 0 : 0",
+   "titleFooter": "● LIVE 10′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
