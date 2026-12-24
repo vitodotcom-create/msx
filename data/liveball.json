@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 15:13",
+   "titleFooter": "Все матчи · обновлено 15:14",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Газиантеп — Балыкесирспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 54′ · 4 : 0",
+   "titleFooter": "● LIVE 55′ · 4 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
