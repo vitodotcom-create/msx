@@ -9,60 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:48",
+   "titleFooter": "Все матчи · обновлено 22:57",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Хапоэль Акко — Маккаби Ахи Назарет",
-   "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 90′ · 2 : 1",
-   "image": "https://img.balllive.icu/football/leagues/384.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1648061#player_block"
-  },
-  {
-   "title": "Hapoel Azor — Кирьят Гат",
-   "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 90′ · 1 : 1",
-   "image": "https://img.balllive.icu/football/leagues/384.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1648062#player_block"
-  },
-  {
-   "title": "Ironi Nesher — Маккаби Бней-Рейне",
-   "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 90′ · 2 : 5",
-   "image": "https://img.balllive.icu/football/leagues/384.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1648068#player_block"
-  },
-  {
-   "title": "Maccabi Kiryat Malachi — Ирони Тверия",
-   "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 90′ · 2 : 2",
-   "image": "https://img.balllive.icu/football/leagues/384.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1648072#player_block"
-  },
-  {
-   "title": "Маккаби Явне — Маккаби Герцлия",
-   "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 88′ · 0 : 1",
-   "image": "https://img.balllive.icu/football/leagues/384.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1648071#player_block"
-  },
-  {
    "title": "Бешикташ — Эскишехирспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 60′ · 2 : 0",
+   "titleFooter": "● LIVE 68′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
