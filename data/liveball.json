@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:54",
+   "titleFooter": "Все матчи · обновлено 21:55",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -71,7 +71,7 @@
   {
    "title": "Бешикташ — Эскишехирспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 24′ · 0 : 0",
+   "titleFooter": "● LIVE 25′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
