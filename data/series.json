@@ -17,7 +17,7 @@
   },
   {
    "title": "Шершни",
-   "titleFooter": "Осталось 5 · след. 4×1",
+   "titleFooter": "Осталось 6 · след. 4×1",
    "image": "https://cdn.svstat.net/oblojka/50132.jpg",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-yellowjackets.json",
    "color": "msx-green"
@@ -66,7 +66,7 @@
   },
   {
    "title": "Дом дракона",
-   "titleFooter": "Осталось 4 · след. 3×5",
+   "titleFooter": "Осталось 2 · след. 3×7",
    "image": "https://cdn.svstat.net/oblojka/48070.jpg",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms64915.json",
    "color": "msx-green"
