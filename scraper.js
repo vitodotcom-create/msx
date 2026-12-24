@@ -1,5 +1,5 @@
 const { execFileSync } = require('child_process');
-const { chromium } = require('playwright');
+const { chrome } = require('playwright');
 const fs = require('fs');
 const path = require('path');
 
