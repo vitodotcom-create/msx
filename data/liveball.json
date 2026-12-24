@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 19:39",
+   "titleFooter": "Все матчи · обновлено 19:40",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Гёзтепе — Чорум",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 75′ · 0 : 0",
+   "titleFooter": "● LIVE 76′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
