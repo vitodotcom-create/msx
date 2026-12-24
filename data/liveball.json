@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:37",
+   "titleFooter": "Все матчи · обновлено 20:38",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Гёзтепе — Чорум",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 119′ · 0 : 1",
+   "titleFooter": "● LIVE 120′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Трабзонспор — Себат Генчликспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 37′ · 2 : 0",
+   "titleFooter": "● LIVE 38′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
