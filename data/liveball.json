@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:55",
+   "titleFooter": "Все матчи · обновлено 21:56",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Трабзонспор — Себат Генчликспор",
-   "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 90′ · 4 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/206.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1654410#player_block"
   },
   {
    "title": "Хапоэль Акко — Маккаби Ахи Назарет",
@@ -71,7 +62,7 @@
   {
    "title": "Бешикташ — Эскишехирспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 25′ · 1 : 0",
+   "titleFooter": "● LIVE 26′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
