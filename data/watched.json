@@ -329,8 +329,8 @@
   {
    "title": "Задача трёх тел",
    "titleFooter": "✓ просмотрено · 30 серий",
-   "image": "https://media.myshows.me/shows/small/7/7b/77b38716566df66bc84fbf82bda647b6.jpg",
-   "action": "link:https://myshows.me/view/81629/"
+   "image": "https://cdn.svstat.net/oblojka/51778.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w81629.json"
   },
   {
    "title": "Захваченный рейс",
