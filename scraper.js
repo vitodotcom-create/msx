@@ -285,7 +285,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       if (/p2p|pugovka|\/api\/c\//.test(u)) hasPlayer = true;
       if (!p2pSeg && /^https:\/\/[a-z0-9]+\.pugovka\.cc(?::\d+)?\/k\/k1\.[^/]+\/[a-z0-9]+\/\d+\/[^/?]+$/i.test(u)) p2pSeg = u;
       if (/\.m3u8/.test(u) && u.includes('sha=1') && /pugovka|\/t\/v2\.|\/live\//.test(u)) {
-        if (!streamUrl || u.includes('play.m3u8')) streamUrl = u;
+        if (!streamUrl || u.includes('play.m3u8')) { streamUrl = u; m.via = 'способ 1: «Плеер 1» (обычная ссылка)'; }
       }
     };
     context.on('request', onRequest);
@@ -361,7 +361,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
           const r = await fetch(cand, { headers: { Referer: SITE + '/', 'User-Agent': UA }, signal: AbortSignal.timeout(15000) });
           const body = r.ok ? await r.text() : '';
           console.log(`    (P2P: ${name} → HTTP ${r.status}${body.startsWith('#EXTM3U') ? ', плейлист есть' : ''})`);
-          if (body.startsWith('#EXTM3U')) { streamUrl = cand; break; }
+          if (body.startsWith('#EXTM3U')) { streamUrl = cand; m.via = `способ 2: P2P-плейлист (${name})`; break; }
         } catch (e) { console.log(`    (P2P: ${name} → ${e.message})`); }
       }
     }
@@ -441,7 +441,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       if (url) {
         found.push({ ...m, url });
         delete noLink[m.id];
-        console.log(`  ${m.id} ${m.title}: ссылка найдена`);
+        console.log(`  ${m.id} ${m.title}: ссылка найдена — ${m.via || 'способ не определён'}`);
         if (writeOut(false)) publish();
       } else {
         nextTry[m.id] = Date.now() + RETRY;
