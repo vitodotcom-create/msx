@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:45",
+   "titleFooter": "Все матчи · обновлено 22:46",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Хапоэль Акко — Маккаби Ахи Назарет",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 88′ · 2 : 1",
+   "titleFooter": "● LIVE 90′ · 2 : 1",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Maccabi Kiryat Malachi — Ирони Тверия",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 87′ · 2 : 2",
+   "titleFooter": "● LIVE 89′ · 2 : 2",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Hapoel Azor — Кирьят Гат",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 86′ · 1 : 1",
+   "titleFooter": "● LIVE 88′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Ironi Nesher — Маккаби Бней-Рейне",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 86′ · 2 : 5",
+   "titleFooter": "● LIVE 88′ · 2 : 5",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "Маккаби Явне — Маккаби Герцлия",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 84′ · 0 : 1",
+   "titleFooter": "● LIVE 86′ · 0 : 1",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Бешикташ — Эскишехирспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 56′ · 2 : 0",
+   "titleFooter": "● LIVE 58′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
