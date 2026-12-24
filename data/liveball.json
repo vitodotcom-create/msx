@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 15:49",
+   "titleFooter": "Все матчи · обновлено 15:52",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Газиантеп — Балыкесирспор",
-   "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 90′ · 5 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/206.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1654403#player_block"
   },
   {
    "title": "Кечиоренгюджю — Коджаэлиспор",
