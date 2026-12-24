@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:16",
+   "titleFooter": "Все матчи · обновлено 23:18",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Maccabi Kiryat Malachi — Ирони Тверия",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE Перерыв · 2 : 2",
+   "titleFooter": "● LIVE 106′ · 2 : 2",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Бешикташ — Эскишехирспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 88′ · 4 : 0",
+   "titleFooter": "● LIVE 89′ · 4 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
