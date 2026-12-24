@@ -276,14 +276,12 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     await openBrowser();
     let streamUrl = '';
     let hasPlayer = false;
-    let p2pSeg = '';   // кусок видео P2P-плеера: https://<сервер>.pugovka.cc/k/<токен>/<канал>/0/<кусок>
     const api0 = apiCount;
 
     const onRequest = r => {
       const u = r.url();
       if (/p2p|pugovka|\/api\/c\/|m3u8|skibid/.test(u)) console.log('    [req] ' + u.slice(0, 160));
       if (/p2p|pugovka|\/api\/c\//.test(u)) hasPlayer = true;
-      if (!p2pSeg && /^https:\/\/[a-z0-9]+\.pugovka\.cc(?::\d+)?\/k\/k1\.[^/]+\/[a-z0-9]+\/\d+\/[^/?]+$/i.test(u)) p2pSeg = u;
       if (/\.m3u8/.test(u) && u.includes('sha=1') && /pugovka|\/t\/v2\.|\/live\//.test(u)) {
         if (!streamUrl || u.includes('play.m3u8')) { streamUrl = u; m.via = 'способ 1: «Плеер 1» (обычная ссылка)'; }
       }
@@ -353,18 +351,6 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     }
 
     if (context) context.off('request', onRequest);
-    if (!streamUrl && p2pSeg) {
-      // «Плеера 1» нет, видео идёт через P2P: пробуем плейлист в той же папке, что и куски видео
-      for (const name of ['index.m3u8', 'play.m3u8', 'playlist.m3u8']) {
-        const cand = p2pSeg.replace(/\/[^/]+$/, '/' + name);
-        try {
-          const r = await fetch(cand, { headers: { Referer: SITE + '/', 'User-Agent': UA }, signal: AbortSignal.timeout(15000) });
-          const body = r.ok ? await r.text() : '';
-          console.log(`    (P2P: ${name} → HTTP ${r.status}${body.startsWith('#EXTM3U') ? ', плейлист есть' : ''})`);
-          if (body.startsWith('#EXTM3U')) { streamUrl = cand; m.via = `способ 2: P2P-плейлист (${name})`; break; }
-        } catch (e) { console.log(`    (P2P: ${name} → ${e.message})`); }
-      }
-    }
     m.noPlayer = !streamUrl && !hasPlayer && apiCount === api0;
     return streamUrl;
   };
