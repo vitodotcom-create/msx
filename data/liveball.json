@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:01",
+   "titleFooter": "Все матчи · обновлено 21:02",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Хапоэль Акко — Маккаби Ахи Назарет",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Ironi Nesher — Маккаби Бней-Рейне",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "titleFooter": "● LIVE 2′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,11 +44,20 @@
   {
    "title": "Hapoel Azor — Кирьят Гат",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "24.12 · 21:00",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1648062#player_block"
+  },
+  {
+   "title": "Maccabi Kiryat Malachi — Ирони Тверия",
+   "titleHeader": "Кубок Израиля",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/384.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1648072#player_block"
   },
   {
    "title": "Маккаби Явне — Маккаби Герцлия",
@@ -58,15 +67,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1648071#player_block"
-  },
-  {
-   "title": "Maccabi Kiryat Malachi — Ирони Тверия",
-   "titleHeader": "Кубок Израиля",
-   "titleFooter": "24.12 · 21:00",
-   "image": "https://img.balllive.icu/football/leagues/384.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1648072#player_block"
   },
   {
    "title": "Бешикташ — Эскишехирспор",
