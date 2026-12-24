@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 17:04",
+   "titleFooter": "Все матчи · обновлено 17:05",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Кечиоренгюджю — Коджаэлиспор",
    "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 46′ · 1 : 3",
+   "titleFooter": "● LIVE 47′ · 1 : 3",
    "image": "https://cdn.lbnet.top/football/leagues/206.png",
    "imageFiller": "smart",
    "color": "msx-red",
