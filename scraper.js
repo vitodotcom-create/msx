@@ -169,7 +169,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     '--disable-backgrounding-occluded-windows',
     '--no-first-run', '--no-default-browser-check',
     '--disable-blink-features=AutomationControlled'];
-  const profile = 'C:\\Users\\Vito0\\liveball-profile1';
+  const profile = 'C:\Users\Vito0\AppData\Local\Google\Chrome\User Data\Profile 12';
   const optsFor = () => ({
     headless: !headed,
     args: headed ? argsHeaded : ['--mute-audio'],
