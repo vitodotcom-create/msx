@@ -168,19 +168,13 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     '--disable-renderer-backgrounding',
     '--disable-backgrounding-occluded-windows',
     '--no-first-run', '--no-default-browser-check',
-    '--disable-blink-features=AutomationControlled',
-    '--disable-features=IsolateOrigins,site-per-process',
-    '--disable-site-isolation-trials'];
+    '--disable-blink-features=AutomationControlled'];
   const profile = 'C:\\Users\\Vito0\\liveball-profile1';
   const optsFor = () => ({
     headless: !headed,
-    args: headed ? argsHeaded : ['--mute-audio', '--disable-blink-features=AutomationControlled'],
+    args: headed ? argsHeaded : ['--mute-audio'],
     locale: 'ru-RU',
-    timezoneId: 'Asia/Yerevan',
     viewport: null,                       // как в stream_links.py: без фиксированного viewport
-    colorScheme: 'light',
-    deviceScaleFactor: 1,
-    hasTouch: false,
     extraHTTPHeaders: { Referer: 'https://liveball.sx/' },
     ...(headed ? {} : { userAgent: UA }),
   });
@@ -206,41 +200,8 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     }
     page = context.pages()[0] || await context.newPage();
     await page.addInitScript(() => {
-      // STEALTH
       Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
-
-      if (!window.chrome) {
-        window.chrome = {
-          runtime: {},
-          loadTimes: function() {},
-          csi: function() {},
-          app: {},
-        };
-      }
-
-      Object.defineProperty(navigator, 'languages', {
-        get: () => ['ru-RU', 'ru', 'en-US', 'en'],
-      });
-
-      Object.defineProperty(navigator, 'plugins', {
-        get: () => [
-          { name: 'Chrome PDF Plugin', filename: 'internal-pdf-viewer', description: 'Portable Document Format' },
-          { name: 'Chrome PDF Viewer', filename: 'mhjfbmdgcfjbbpaeojofohoefgiehjai', description: '' },
-          { name: 'Native Client', filename: 'internal-nacl-plugin', description: '' },
-        ],
-      });
-
-      Object.defineProperty(navigator, 'hardwareConcurrency', { get: () => 8 });
-      Object.defineProperty(navigator, 'deviceMemory', { get: () => 8 });
-
-      const originalQuery = window.navigator.permissions.query;
-      window.navigator.permissions.query = (parameters) =>
-        parameters.name === 'notifications'
-          ? Promise.resolve({ state: Notification.permission })
-          : originalQuery(parameters);
-
-      delete window.__playwright;
-      delete window.__pwInitScripts;
+      if (!window.chrome) window.chrome = { runtime: {} };
     }).catch(() => {});
     page.on('response', r => {
       if (r.url().includes('/api/c/')) apiCount++;
@@ -311,28 +272,6 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     } catch (e) {}
   }
 
-  // STEALTH — человеческое поведение
-  async function humanDelay(min = 500, max = 1400) {
-    await page.waitForTimeout(min + Math.random() * (max - min));
-  }
-
-  async function humanMouseMove() {
-    try {
-      const x = 80 + Math.random() * 900;
-      const y = 80 + Math.random() * 500;
-      await page.mouse.move(x, y, { steps: 6 + Math.floor(Math.random() * 12) });
-    } catch (e) {}
-  }
-
-  async function humanScroll() {
-    try {
-      await page.evaluate(() => {
-        window.scrollBy(0, 80 + Math.random() * 200);
-      });
-      await page.waitForTimeout(200 + Math.random() * 400);
-    } catch (e) {}
-  }
-
   const search = async (m, attempts) => {
     await openBrowser();
     let streamUrl = '';
@@ -354,11 +293,6 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         if (attempt > 1) console.log(`  ${m.id}: повторная попытка`);
         await page.goto(`${SITE}/match/${m.id}`, { waitUntil: 'domcontentloaded', timeout: 45000 });
 
-        // STEALTH
-        await humanDelay(800, 1800);
-        await humanScroll();
-        await humanMouseMove();
-
         // 0) «Плеер 1» — обычный поток со ссылкой index.m3u8. «Плеер 2» — P2P (запросы /k/… без ссылки),
         //    и профиль браузера может запомнить его выбор, поэтому явно выбираем «Плеер 1».
         const pickPlayer1 = async () => {
@@ -368,18 +302,12 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
           } catch (e) {}
           return false;
         };
-        if (await pickPlayer1()) {
-          await humanDelay(600, 1200);
-          await humanMouseMove();
-          await page.waitForTimeout(1500);
-        }
+        if (await pickPlayer1()) await page.waitForTimeout(1500);
 
         // 1) Play — один раз (если есть)
         try {
           const play = await page.$('#player .lb-play') || await page.$('#player');
           if (play) {
-            await humanMouseMove();
-            await humanDelay(300, 800);
             await play.click({ timeout: 2000 });
             console.log('    (клик: play)');
           }
@@ -393,8 +321,6 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
           try {
             const skip = await page.$("button:has-text('Пропустить'), button:has-text('Skip'), [role='button']:has-text('Пропустить'), [class*=skip], [class*=Skip]");
             if (skip) {
-              await humanMouseMove();
-              await humanDelay(200, 600);
               await skip.click({ timeout: 2000 });
               skipClicked = true;
               console.log('    (нажал «Пропустить»)');
