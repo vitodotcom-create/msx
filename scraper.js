@@ -276,12 +276,19 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     await openBrowser();
     let streamUrl = '';
     let hasPlayer = false;
+    let p2pChan = '', p2pTok = '', pugHost = '';
     const api0 = apiCount;
 
     const onRequest = r => {
       const u = r.url();
       if (/p2p|pugovka|\/api\/c\/|m3u8|skibid/.test(u)) console.log('    [req] ' + u.slice(0, 160));
       if (/p2p|pugovka|\/api\/c\//.test(u)) hasPlayer = true;
+      // P2P-плеер («Плеер 2»): …skibid.im/enter/<канал>?t=<токен>. У того же канала есть обычный поток
+      // https://<сервер>.pugovka.cc/live/<канал>/play.m3u8?t=<токен> — запоминаем, чтобы собрать ссылку.
+      const en = u.match(/\/enter\/([a-z0-9]+)\?t=(v2\.[^&#]+)/i);
+      if (en) { p2pChan = en[1]; p2pTok = en[2]; }
+      const ph = u.match(/^https:\/\/([a-z0-9]+\.pugovka\.cc(?::\d+)?)\//i);
+      if (ph) pugHost = ph[1];
       if (/\.m3u8/.test(u) && u.includes('sha=1') && /pugovka|\/t\/v2\.|\/live\//.test(u)) {
         if (!streamUrl || u.includes('play.m3u8')) streamUrl = u;
       }
@@ -351,6 +358,19 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     }
 
     if (context) context.off('request', onRequest);
+    if (!streamUrl && p2pChan && p2pTok) {
+      // «Плеера 1» на странице нет — собираем обычную ссылку того же канала и проверяем, что поток отвечает
+      const hosts = [...new Set([pugHost, ...Object.values(known).map(v => (String(v).match(/^https:\/\/([^/]+\.pugovka\.cc(?::\d+)?)\//) || [])[1])].filter(Boolean))].slice(0, 5);
+      for (const h of hosts) {
+        const cand = `https://${h}/live/${p2pChan}/play.m3u8?t=${p2pTok}`;
+        try {
+          const r = await fetch(cand, { headers: { Referer: SITE + '/', 'User-Agent': UA }, signal: AbortSignal.timeout(15000) });
+          const body = r.ok ? await r.text() : '';
+          if (body.startsWith('#EXTM3U')) { streamUrl = cand; console.log(`    (ссылка собрана по каналу ${p2pChan} P2P-плеера)`); break; }
+        } catch (e) {}
+      }
+      if (!streamUrl) console.log(`    (канал ${p2pChan}: собранная ссылка не ответила)`);
+    }
     m.noPlayer = !streamUrl && !hasPlayer && apiCount === api0;
     return streamUrl;
   };
