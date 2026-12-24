@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 17:52",
+   "titleFooter": "Все матчи · обновлено 17:54",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Кечиоренгюджю — Коджаэлиспор",
-   "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 90′ · 2 : 4",
-   "image": "https://cdn.lbnet.top/football/leagues/206.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1654407#player_block"
   },
   {
    "title": "Гёзтепе — Чорум",
