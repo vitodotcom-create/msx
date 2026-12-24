@@ -9,10 +9,19 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:31",
+   "titleFooter": "Все матчи · обновлено 23:32",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
+  },
+  {
+   "title": "Maccabi Kiryat Malachi — Ирони Тверия",
+   "titleHeader": "Кубок Израиля",
+   "titleFooter": "● LIVE Пенальти · 2 : 2",
+   "image": "https://img.balllive.icu/football/leagues/384.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1648072#player_block"
   },
   {
    "title": "Hapoel Azor — Кирьят Гат",
@@ -22,15 +31,6 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1648062#player_block"
-  },
-  {
-   "title": "Maccabi Kiryat Malachi — Ирони Тверия",
-   "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 120′ · 2 : 2",
-   "image": "https://img.balllive.icu/football/leagues/384.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1648072#player_block"
   }
  ]
 }
