@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:57",
+   "titleFooter": "Все матчи · обновлено 21:01",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,11 +26,20 @@
   {
    "title": "Хапоэль Акко — Маккаби Ахи Назарет",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "24.12 · 21:00",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1648061#player_block"
+  },
+  {
+   "title": "Ironi Nesher — Маккаби Бней-Рейне",
+   "titleHeader": "Кубок Израиля",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/384.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1648068#player_block"
   },
   {
    "title": "Hapoel Azor — Кирьят Гат",
@@ -40,15 +49,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1648062#player_block"
-  },
-  {
-   "title": "Ironi Nesher — Маккаби Бней-Рейне",
-   "titleHeader": "Кубок Израиля",
-   "titleFooter": "24.12 · 21:00",
-   "image": "https://img.balllive.icu/football/leagues/384.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1648068#player_block"
   },
   {
    "title": "Маккаби Явне — Маккаби Герцлия",
