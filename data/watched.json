@@ -219,6 +219,12 @@
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-w93470.json"
   },
   {
+   "title": "Гарри Поттер",
+   "titleFooter": "✓ просмотрено · 2 серий",
+   "image": "https://cdn.svstat.net/oblojka/51203.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w84840.json"
+  },
+  {
    "title": "Герои",
    "titleFooter": "✓ просмотрено · 78 серий",
    "image": "https://cdn.svstat.net/oblojka/392.jpg",
