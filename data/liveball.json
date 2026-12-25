@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 17:50",
+   "titleFooter": "Все матчи · обновлено 17:51",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -44,7 +44,7 @@
   {
    "title": "Маккаби Нетания — Хапоэль Кфар-Саба",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 89′ · 3 : 1",
+   "titleFooter": "● LIVE 90′ · 3 : 1",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +53,7 @@
   {
    "title": "Хапоэль Иерусалим — Хапоэль Хайфа",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 88′ · 1 : 1",
+   "titleFooter": "● LIVE 89′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Хапоэль Кфар-Шалем — Хапоэль Афула",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 87′ · 0 : 0",
+   "titleFooter": "● LIVE 88′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
