@@ -303,6 +303,12 @@
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-w73298.json"
   },
   {
+   "title": "Дом дракона",
+   "titleFooter": "✓ просмотрено · 26 серий",
+   "image": "https://cdn.svstat.net/oblojka/48070.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w64915.json"
+  },
+  {
    "title": "Дон Корлеоне",
    "titleFooter": "✓ просмотрено · 6 серий",
    "image": "https://cdn.svstat.net/oblojka/685.jpg",

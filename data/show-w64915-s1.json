@@ -1,0 +1,84 @@
+{
+ "type": "list",
+ "headline": "Дом дракона · 1 сезон",
+ "template": {
+  "type": "separate",
+  "layout": "0,0,2,2",
+  "color": "msx-blue"
+ },
+ "items": [
+  {
+   "title": "← Назад",
+   "titleFooter": "к предыдущему экрану",
+   "icon": "arrow-back",
+   "color": "msx-gray",
+   "action": "back"
+  },
+  {
+   "title": "✓ Серия 1",
+   "titleFooter": "22.08.2022",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-31288-Dom_drakona_psibclu.html#rewind=1_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 2",
+   "titleFooter": "29.08.2022",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-31288-Dom_drakona_psibclu.html#rewind=2_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 3",
+   "titleFooter": "05.09.2022",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-31288-Dom_drakona_psibclu.html#rewind=3_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 4",
+   "titleFooter": "12.09.2022",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-31288-Dom_drakona_psibclu.html#rewind=4_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 5",
+   "titleFooter": "19.09.2022",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-31288-Dom_drakona_psibclu.html#rewind=5_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 6",
+   "titleFooter": "26.09.2022",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-31288-Dom_drakona_psibclu.html#rewind=6_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 7",
+   "titleFooter": "03.10.2022",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-31288-Dom_drakona_psibclu.html#rewind=7_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 8",
+   "titleFooter": "10.10.2022",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-31288-Dom_drakona_psibclu.html#rewind=8_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 9",
+   "titleFooter": "17.10.2022",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-31288-Dom_drakona_psibclu.html#rewind=9_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "✓ Серия 10",
+   "titleFooter": "24.10.2022",
+   "color": "msx-gray",
+   "action": "link:https://seasonvar.ru/serial-31288-Dom_drakona_psibclu.html#rewind=10_seriya_na_0_minute_1_sekunde"
+  },
+  {
+   "title": "Весь сезон",
+   "titleFooter": "страница на seasonvar",
+   "color": "msx-glass",
+   "action": "link:https://seasonvar.ru/serial-31288-Dom_drakona_psibclu.html"
+  }
+ ]
+}

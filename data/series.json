@@ -72,13 +72,6 @@
    "color": "msx-green"
   },
   {
-   "title": "Дом дракона",
-   "titleFooter": "Осталось 1 · след. 3×8",
-   "image": "https://cdn.svstat.net/oblojka/48070.jpg",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms64915.json",
-   "color": "msx-green"
-  },
-  {
    "title": "Подразделение",
    "titleFooter": "Осталось 18 · след. 1×1",
    "image": "https://cdn.svstat.net/oblojka/35663.jpg",
