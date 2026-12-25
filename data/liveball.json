@@ -9,15 +9,24 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 16:20",
+   "titleFooter": "Все матчи · обновлено 16:21",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
+   "title": "Кафр-Касем — Маккаби Петах-Тиква",
+   "titleHeader": "Кубок Израиля",
+   "titleFooter": "● LIVE 22′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/384.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1648073#player_block"
+  },
+  {
    "title": "Хапоэль Ришон-Ле-Цион — Хапоэль Петах-Тиква",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 19′ · 2 : 0",
+   "titleFooter": "● LIVE 21′ · 2 : 0",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +35,7 @@
   {
    "title": "Кирьят-Ям — Хапоэль Кирьят-Шмона",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 19′ · 0 : 0",
+   "titleFooter": "● LIVE 21′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +44,7 @@
   {
    "title": "Хапоэль Иерусалим — Хапоэль Хайфа",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 18′ · 0 : 0",
+   "titleFooter": "● LIVE 20′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,25 +53,16 @@
   {
    "title": "Ирони Модиин — Хапоэль Рамат-Ган",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 18′ · 0 : 0",
+   "titleFooter": "● LIVE 20′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1648067#player_block"
   },
   {
-   "title": "Кафр-Касем — Маккаби Петах-Тиква",
-   "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 18′ · 0 : 0",
-   "image": "https://img.balllive.icu/football/leagues/384.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1648073#player_block"
-  },
-  {
    "title": "Хапоэль Кфар-Шалем — Хапоэль Афула",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 17′ · 0 : 0",
+   "titleFooter": "● LIVE 19′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +71,7 @@
   {
    "title": "Маккаби Нетания — Хапоэль Кфар-Саба",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 16′ · 0 : 0",
+   "titleFooter": "● LIVE 18′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
