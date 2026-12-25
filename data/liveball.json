@@ -9,10 +9,19 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 17:56",
+   "titleFooter": "Все матчи · обновлено 17:57",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
+  },
+  {
+   "title": "Кирьят-Ям — Хапоэль Кирьят-Шмона",
+   "titleHeader": "Кубок Израиля",
+   "titleFooter": "● LIVE 92′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/384.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1648069#player_block"
   },
   {
    "title": "Хапоэль Иерусалим — Хапоэль Хайфа",
