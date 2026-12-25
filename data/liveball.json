@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 17:04",
+   "titleFooter": "Все матчи · обновлено 17:05",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,11 +17,29 @@
   {
    "title": "Кирьят-Ям — Хапоэль Кирьят-Шмона",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 46′ · 0 : 0",
+   "titleFooter": "● LIVE 48′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1648069#player_block"
+  },
+  {
+   "title": "Кафр-Касем — Маккаби Петах-Тиква",
+   "titleHeader": "Кубок Израиля",
+   "titleFooter": "● LIVE 47′ · 0 : 1",
+   "image": "https://img.balllive.icu/football/leagues/384.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1648073#player_block"
+  },
+  {
+   "title": "Ирони Модиин — Хапоэль Рамат-Ган",
+   "titleHeader": "Кубок Израиля",
+   "titleFooter": "● LIVE 46′ · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/384.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1648067#player_block"
   },
   {
    "title": "Хапоэль Иерусалим — Хапоэль Хайфа",
@@ -49,24 +67,6 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1648066#player_block"
-  },
-  {
-   "title": "Ирони Модиин — Хапоэль Рамат-Ган",
-   "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE Перерыв · 0 : 0",
-   "image": "https://img.balllive.icu/football/leagues/384.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1648067#player_block"
-  },
-  {
-   "title": "Кафр-Касем — Маккаби Петах-Тиква",
-   "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE Перерыв · 0 : 1",
-   "image": "https://img.balllive.icu/football/leagues/384.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1648073#player_block"
   },
   {
    "title": "Маккаби Нетания — Хапоэль Кфар-Саба",
