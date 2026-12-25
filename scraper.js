@@ -50,7 +50,7 @@ function writeOut(final) {
 }
 
 const PAGES_BRANCH = 'claude/focused-ritchie-npbods';
-let lbSha = null, lbLastItems = '', lbLastPush = 0;
+let lbSha = null, lbLastItems = '', lbLastPush = 0, lbPending = null;
 function buildLiveball(h) {
   const text = x => x.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ').trim();
   const pad = n => String(n).padStart(2, '0');
@@ -87,8 +87,13 @@ function buildLiveball(h) {
 async function pushLiveballJson(h) {
   const tok = process.env.GH_TOKEN, repo = process.env.GITHUB_REPOSITORY;
   if (!tok || !repo) return;
-  const items = buildLiveball(h);
-  if (!items.length) return;
+  let items = buildLiveball(h);
+  if (!items.length) {
+    // матчей для плиток нет (все завершены / сегодня не играют) — показываем это, а не старый список.
+    // Но только если это настоящая главная со списком матчей, а не страница-заглушка сайта.
+    if (!/class="lb-fixture"/.test(h)) return;
+    items = [{ title: 'Сейчас матчей нет', titleFooter: 'Новые появятся, когда сайт их выставит', icon: 'event-busy', color: 'msx-glass', action: 'link:' + SITE + '/' }];
+  }
   const key = JSON.stringify(items);
   if (key === lbLastItems && Date.now() - lbLastPush < 10 * 60e3) return;
   if (Date.now() - lbLastPush < 60e3) return;
@@ -222,7 +227,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   async function fetchLive() {
     const r = await fetch(SITE + '/', { headers: { 'User-Agent': UA, 'Accept-Language': 'ru-RU,ru;q=0.9' }, signal: AbortSignal.timeout(25000) });
     const h = await r.text();
-    if (r.status === 200) pushLiveballJson(h).catch(e => console.log('  liveball.json:', e.message));
+    if (r.status === 200) lbPending = pushLiveballJson(h).catch(e => console.log('  liveball.json:', e.message));
     const all = [];
     for (const m of h.matchAll(/<a class="lb-fixture" href="([^"]+)" data-st="(\w+)"(?: data-ts="(\d+)")?([\s\S]*?)<\/a>/g)) {
       const home = decode((m[4].match(/lb-fixture__home"><span>([\s\S]*?)<\/span>/) || [])[1] || '');
@@ -244,7 +249,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       headed = true;
       return browserLive();
     }
-    pushLiveballJson(await page.content()).catch(e => console.log('  liveball.json:', e.message));
+    lbPending = pushLiveballJson(await page.content()).catch(e => console.log('  liveball.json:', e.message));
     nextKick = Math.min(Infinity, ...(await page.$$eval('a.lb-fixture:not([data-st="live"])', ls => ls.map(a => +a.getAttribute('data-ts') * 1000).filter(Boolean))).filter(t => t > Date.now() - 5 * 60e3));
     const l = await page.$$eval('a.lb-fixture[data-st="live"]', links => links.map(a => {
       const t = s => (a.querySelector(s)?.textContent || '').trim();
@@ -440,6 +445,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   } catch (err) {
     console.error('Ошибка:', err);
   } finally {
+    try { await lbPending; } catch (e) {}   // плитки успевают отправиться до выхода
     await closeBrowser();
   }
 
