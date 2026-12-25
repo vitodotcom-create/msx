@@ -16,24 +16,10 @@
   },
   {
    "title": "1 сезон",
-   "image": "https://cdn.svstat.net/oblojka/31679.jpg",
+   "image": "https://cdn.svstat.net/oblojka/48464.jpg",
    "imageFiller": "cover",
    "titleFooter": "осталось 2 из 2",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms84840-s1.json"
-  },
-  {
-   "title": "2 сезон",
-   "image": "https://cdn.svstat.net/oblojka/46499.jpg",
-   "imageFiller": "cover",
-   "titleFooter": "открыть на seasonvar",
-   "action": "link:https://seasonvar.ru/serial-46499-Garri_Potter_Volshebniki_vypechki-2-season.html"
-  },
-  {
-   "title": "3 сезон",
-   "image": "https://cdn.svstat.net/oblojka/51203.jpg",
-   "imageFiller": "cover",
-   "titleFooter": "открыть на seasonvar",
-   "action": "link:https://seasonvar.ru/serial-51203-Garri_Potter_Volshebniki_vypechki-3-season.html"
   }
  ]
 }
