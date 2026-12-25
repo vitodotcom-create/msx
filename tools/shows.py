@@ -176,6 +176,11 @@ def eps_myshows(sid):
             res.setdefault(n, []).append({"number": k, "airdate": (e.get("airDate") or "")[:10] or "0000-00-00"})
     return res
 
+# Ручные поправки поиска на seasonvar для сериалов из MyShows (если название там другое)
+SV_FIX = {
+    84840: {"query": "Гарри Поттер и философский камень", "match": "философский камень"},  # HBO, сезон 1 на seasonvar
+}
+
 def main():
     shows = json.load(open("tools/shows.json", encoding="utf-8"))
     series_items = []
@@ -186,6 +191,7 @@ def main():
             shows.append({"slug": f"ms{sid}", "title": show["title"].strip(), "footer": "", "query": show["title"].strip(),
                           "match": "^" + re.escape(show["title"].strip()) + r"( /| \(|$)", "myshows": sid,
                           "alt": show.get("titleOriginal"), "auto": True})
+            shows[-1].update(SV_FIX.get(sid, {}))
     videos = load_links(shows)
     for sh in shows:
         pr = myshows_progress(sh, watched)
