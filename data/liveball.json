@@ -9,19 +9,17 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:46",
+   "titleFooter": "Все матчи · обновлено 20:50",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Кирьят-Ям — Хапоэль Кирьят-Шмона",
-   "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE Пенальти · 1 : 1",
-   "image": "https://img.balllive.icu/football/leagues/384.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1648069#player_block"
+   "title": "Сейчас матчей нет",
+   "titleFooter": "Новые появятся, когда сайт их выставит",
+   "icon": "event-busy",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/"
   }
  ]
 }
