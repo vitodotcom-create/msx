@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:06",
+   "titleFooter": "Все матчи · обновлено 18:07",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Кирьят-Ям — Хапоэль Кирьят-Шмона",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 101′ · 1 : 0",
+   "titleFooter": "● LIVE 102′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
