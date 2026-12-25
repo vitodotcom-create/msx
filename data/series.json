@@ -9,52 +9,171 @@
  },
  "items": [
   {
-   "title": "Вавилон-Берлин",
-   "titleFooter": "5 сезон · с 7 серии",
-   "image": "https://cdn.svstat.net/oblojka/50124.jpg",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-babylon.json"
-  },
-  {
    "title": "Позолоченный век",
-   "titleFooter": "4 сезон · 6 новых серий",
+   "titleFooter": "Осталось 1 · след. 4×8",
    "image": "https://cdn.svstat.net/oblojka/50214.jpg",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-gilded.json"
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-gilded.json",
+   "color": "msx-green"
   },
   {
    "title": "Шершни",
-   "titleFooter": "4 сезон · 3 новые серии",
+   "titleFooter": "Осталось 6 · след. 4×1",
    "image": "https://cdn.svstat.net/oblojka/50132.jpg",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-yellowjackets.json"
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-yellowjackets.json",
+   "color": "msx-green"
   },
   {
-   "title": "Каштановый человечек",
-   "titleFooter": "2 сезон · 6 серий",
-   "image": "https://cdn.svstat.net/oblojka/48907.jpg",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-chestnut.json"
+   "title": "Мессия",
+   "titleFooter": "Осталось 10 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/24390.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-messiah.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Решала",
+   "titleFooter": "Осталось 26 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/29769.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-reshala.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Интервью с вампиром",
+   "titleFooter": "Осталось 15 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/41165.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms74266.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Магазин для киллеров",
+   "titleFooter": "Осталось 6 · след. 2×3",
+   "image": "https://cdn.svstat.net/oblojka/49404.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms87795.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Сто лет одиночества",
+   "titleFooter": "Осталось 8 · след. 2×1",
+   "image": "https://cdn.svstat.net/oblojka/49304.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms74859.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Цитадель",
+   "titleFooter": "Осталось 7 · след. 2×1",
+   "image": "https://cdn.svstat.net/oblojka/48896.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms74866.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Гарри Поттер",
+   "titleFooter": "Осталось 2 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/51203.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms84840.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Дом дракона",
+   "titleFooter": "Осталось 1 · след. 3×8",
+   "image": "https://cdn.svstat.net/oblojka/48070.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms64915.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Подразделение",
+   "titleFooter": "Осталось 18 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/35663.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms66982.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Невидимый — Похищение Маттео Мессины Денаро",
+   "titleFooter": "Осталось 4 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/47784.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms98456.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Укрытие",
+   "titleFooter": "Осталось 10 · след. 3×1",
+   "image": "https://cdn.svstat.net/oblojka/39952.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms73604.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Медленные лошади",
+   "titleFooter": "Осталось 17 · след. 4×2",
+   "image": "https://cdn.svstat.net/oblojka/50047.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms73977.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Паук-Нуар",
+   "titleFooter": "Осталось 8 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/44335.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms89037.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Бороуз",
+   "titleFooter": "Осталось 8 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/49053.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms91266.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Властелин колец: Кольца власти",
+   "titleFooter": "Осталось 8 · след. 3×1",
+   "image": "https://cdn.svstat.net/oblojka/49897.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms60904.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Этот город — наш",
+   "titleFooter": "Осталось 8 · след. 2×1",
+   "image": "https://cdn.svstat.net/oblojka/50995.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms93639.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Король Талсы",
+   "titleFooter": "Осталось 10 · след. 4×1",
+   "image": "https://cdn.svstat.net/oblojka/50241.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms76891.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Дети перемен",
+   "titleFooter": "Осталось 16 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/46526.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms90374.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Лихие",
+   "titleFooter": "Осталось 16 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/45675.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms90732.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "Черный двор",
+   "titleFooter": "Осталось 10 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/49152.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms84772.json",
+   "color": "msx-green"
+  },
+  {
+   "title": "ЮЗЗЗ",
+   "titleFooter": "Осталось 8 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/32986.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms78800.json",
+   "color": "msx-green"
   },
   {
    "title": "Утраченный символ",
    "titleFooter": "10 серий",
    "image": "https://cdn.svstat.net/oblojka/29944.jpg",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-lostsymbol.json"
-  },
-  {
-   "title": "Ученица Мессинга",
-   "titleFooter": "16 серий",
-   "image": "https://cdn.svstat.net/oblojka/24695.jpg",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-messing.json"
-  },
-  {
-   "title": "Мессия",
-   "titleFooter": "10 серий",
-   "image": "https://cdn.svstat.net/oblojka/24390.jpg",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-messiah.json"
-  },
-  {
-   "title": "Решала",
-   "titleFooter": "3 сезона · 26 серий",
-   "image": "https://cdn.svstat.net/oblojka/29769.jpg",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-reshala.json"
   }
  ]
 }
