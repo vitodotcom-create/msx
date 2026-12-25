@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:38",
+   "titleFooter": "Все матчи · обновлено 18:42",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -22,15 +22,6 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1648069#player_block"
-  },
-  {
-   "title": "Хапоэль Кфар-Шалем — Хапоэль Афула",
-   "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE Перерыв · 0 : 2",
-   "image": "https://img.balllive.icu/football/leagues/384.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1648064#player_block"
   }
  ]
 }
