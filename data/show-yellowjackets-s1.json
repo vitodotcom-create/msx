@@ -15,64 +15,54 @@
    "action": "back"
   },
   {
-   "title": "✓ Серия 1",
-   "titleFooter": "просмотрено",
-   "action": "video:https://data04-cdn.11cdn.org/fi2lm/9fcd8fb3ec862c762984b46145aa1dee/7f_Yellowjackets.S01E01.1080p.rus.LostFilm.TV.v1a1.18.02.25.mp4",
-   "color": "msx-gray"
+   "title": "Серия 1",
+   "titleFooter": "14.11.2021",
+   "action": "video:https://data04-cdn.11cdn.org/fi2lm/9fcd8fb3ec862c762984b46145aa1dee/7f_Yellowjackets.S01E01.1080p.rus.LostFilm.TV.v1a1.18.02.25.mp4"
   },
   {
-   "title": "✓ Серия 2",
-   "titleFooter": "просмотрено",
-   "action": "video:https://data05-cdn.11cdn.org/fi2lm/9fcd8fb3ec862c762984b46145aa1dee/7f_Yellowjackets.S01E02.1080p.rus.LostFilm.TV.v1a1.18.02.25.mp4",
-   "color": "msx-gray"
+   "title": "Серия 2",
+   "titleFooter": "21.11.2021",
+   "action": "video:https://data05-cdn.11cdn.org/fi2lm/9fcd8fb3ec862c762984b46145aa1dee/7f_Yellowjackets.S01E02.1080p.rus.LostFilm.TV.v1a1.18.02.25.mp4"
   },
   {
-   "title": "✓ Серия 3",
-   "titleFooter": "просмотрено",
-   "action": "video:https://data08-cdn.11cdn.org/fi2lm/9fcd8fb3ec862c762984b46145aa1dee/7f_Yellowjackets.S01E03.1080p.rus.LostFilm.TV.v1a1.18.02.25.mp4",
-   "color": "msx-gray"
+   "title": "Серия 3",
+   "titleFooter": "28.11.2021",
+   "action": "video:https://data08-cdn.11cdn.org/fi2lm/9fcd8fb3ec862c762984b46145aa1dee/7f_Yellowjackets.S01E03.1080p.rus.LostFilm.TV.v1a1.18.02.25.mp4"
   },
   {
-   "title": "✓ Серия 4",
-   "titleFooter": "просмотрено",
-   "action": "video:https://data01-cdn.11cdn.org/fi2lm/9fcd8fb3ec862c762984b46145aa1dee/7f_Yellowjackets.S01E04.1080p.rus.LostFilm.TV.v1a1.18.02.25.mp4",
-   "color": "msx-gray"
+   "title": "Серия 4",
+   "titleFooter": "05.12.2021",
+   "action": "video:https://data01-cdn.11cdn.org/fi2lm/9fcd8fb3ec862c762984b46145aa1dee/7f_Yellowjackets.S01E04.1080p.rus.LostFilm.TV.v1a1.18.02.25.mp4"
   },
   {
-   "title": "✓ Серия 5",
-   "titleFooter": "просмотрено",
-   "action": "video:https://data11-cdn.11cdn.org/fi2lm/9fcd8fb3ec862c762984b46145aa1dee/7f_Yellowjackets.S01E05.1080p.rus.LostFilm.TV.v1a1.18.02.25.mp4",
-   "color": "msx-gray"
+   "title": "Серия 5",
+   "titleFooter": "12.12.2021",
+   "action": "video:https://data11-cdn.11cdn.org/fi2lm/9fcd8fb3ec862c762984b46145aa1dee/7f_Yellowjackets.S01E05.1080p.rus.LostFilm.TV.v1a1.18.02.25.mp4"
   },
   {
-   "title": "✓ Серия 6",
-   "titleFooter": "просмотрено",
-   "action": "video:https://data01-cdn.11cdn.org/fi2lm/9fcd8fb3ec862c762984b46145aa1dee/7f_Yellowjackets.S01E06.1080p.rus.LostFilm.TV.v1a1.18.02.25.mp4",
-   "color": "msx-gray"
+   "title": "Серия 6",
+   "titleFooter": "19.12.2021",
+   "action": "video:https://data01-cdn.11cdn.org/fi2lm/9fcd8fb3ec862c762984b46145aa1dee/7f_Yellowjackets.S01E06.1080p.rus.LostFilm.TV.v1a1.18.02.25.mp4"
   },
   {
-   "title": "✓ Серия 7",
-   "titleFooter": "просмотрено",
-   "action": "video:https://data05-cdn.11cdn.org/fi2lm/9fcd8fb3ec862c762984b46145aa1dee/7f_Yellowjackets.S01E07.1080p.rus.LostFilm.TV.v1a1.18.02.25.mp4",
-   "color": "msx-gray"
+   "title": "Серия 7",
+   "titleFooter": "26.12.2021",
+   "action": "video:https://data05-cdn.11cdn.org/fi2lm/9fcd8fb3ec862c762984b46145aa1dee/7f_Yellowjackets.S01E07.1080p.rus.LostFilm.TV.v1a1.18.02.25.mp4"
   },
   {
-   "title": "✓ Серия 8",
-   "titleFooter": "просмотрено",
-   "action": "video:https://data01-cdn.11cdn.org/fi2lm/9fcd8fb3ec862c762984b46145aa1dee/7f_Yellowjackets.S01E08.1080p.rus.LostFilm.TV.v1a1.18.02.25.mp4",
-   "color": "msx-gray"
+   "title": "Серия 8",
+   "titleFooter": "02.01.2022",
+   "action": "video:https://data01-cdn.11cdn.org/fi2lm/9fcd8fb3ec862c762984b46145aa1dee/7f_Yellowjackets.S01E08.1080p.rus.LostFilm.TV.v1a1.18.02.25.mp4"
   },
   {
-   "title": "✓ Серия 9",
-   "titleFooter": "просмотрено",
-   "action": "video:https://data01-cdn.11cdn.org/fi2lm/9fcd8fb3ec862c762984b46145aa1dee/7f_Yellowjackets.S01E09.1080p.rus.LostFilm.TV.v1a1.18.02.25.mp4",
-   "color": "msx-gray"
+   "title": "Серия 9",
+   "titleFooter": "09.01.2022",
+   "action": "video:https://data01-cdn.11cdn.org/fi2lm/9fcd8fb3ec862c762984b46145aa1dee/7f_Yellowjackets.S01E09.1080p.rus.LostFilm.TV.v1a1.18.02.25.mp4"
   },
   {
-   "title": "✓ Серия 10",
-   "titleFooter": "просмотрено",
-   "action": "video:https://data01-cdn.11cdn.org/fi2lm/9fcd8fb3ec862c762984b46145aa1dee/7f_Yellowjackets.S01E10.1080p.rus.LostFilm.TV.v1a1.18.02.25.mp4",
-   "color": "msx-gray"
+   "title": "Серия 10",
+   "titleFooter": "16.01.2022",
+   "action": "video:https://data01-cdn.11cdn.org/fi2lm/9fcd8fb3ec862c762984b46145aa1dee/7f_Yellowjackets.S01E10.1080p.rus.LostFilm.TV.v1a1.18.02.25.mp4"
   },
   {
    "title": "Весь сезон",

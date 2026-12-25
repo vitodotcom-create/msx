@@ -18,21 +18,21 @@
    "title": "1 сезон",
    "image": "https://cdn.svstat.net/oblojka/19862.jpg",
    "imageFiller": "cover",
-   "titleFooter": "осталось 6 из 6",
+   "titleFooter": "6 серий",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-reshala-s1.json"
   },
   {
    "title": "2 сезон",
    "image": "https://cdn.svstat.net/oblojka/23006.jpg",
    "imageFiller": "cover",
-   "titleFooter": "осталось 11 из 11",
+   "titleFooter": "11 серий",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-reshala-s2.json"
   },
   {
    "title": "3 сезон",
    "image": "https://cdn.svstat.net/oblojka/29769.jpg",
    "imageFiller": "cover",
-   "titleFooter": "осталось 9 из 9",
+   "titleFooter": "9 серий",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-reshala-s3.json"
   }
  ]

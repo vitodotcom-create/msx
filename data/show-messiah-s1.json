@@ -15,10 +15,9 @@
    "action": "back"
   },
   {
-   "title": "▶ Серия 1",
-   "titleFooter": "Следующая",
-   "action": "video:https://data01-cdn.11cdn.org/fi2lm/4c6280a0f4a046a794c200959efaa3bb/7f_Messiah.S01E01.1080p.NF.WEB-DL.x264-EniaHD.a1.01.01.20.mp4",
-   "color": "msx-green"
+   "title": "Серия 1",
+   "titleFooter": "01.01.2020",
+   "action": "video:https://data01-cdn.11cdn.org/fi2lm/4c6280a0f4a046a794c200959efaa3bb/7f_Messiah.S01E01.1080p.NF.WEB-DL.x264-EniaHD.a1.01.01.20.mp4"
   },
   {
    "title": "Серия 2",

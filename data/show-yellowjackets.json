@@ -18,31 +18,28 @@
    "title": "1 сезон",
    "image": "https://cdn.svstat.net/oblojka/30765.jpg",
    "imageFiller": "cover",
-   "titleFooter": "✓ просмотрен",
-   "color": "msx-gray",
+   "titleFooter": "10 серий",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-yellowjackets-s1.json"
   },
   {
    "title": "2 сезон",
    "image": "https://cdn.svstat.net/oblojka/34670.jpg",
    "imageFiller": "cover",
-   "titleFooter": "✓ просмотрен",
-   "color": "msx-gray",
+   "titleFooter": "9 серий",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-yellowjackets-s2.json"
   },
   {
    "title": "3 сезон",
    "image": "https://cdn.svstat.net/oblojka/42358.jpg",
    "imageFiller": "cover",
-   "titleFooter": "✓ просмотрен",
-   "color": "msx-gray",
+   "titleFooter": "10 серий",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-yellowjackets-s3.json"
   },
   {
    "title": "4 сезон",
    "image": "https://cdn.svstat.net/oblojka/50132.jpg",
    "imageFiller": "cover",
-   "titleFooter": "осталось 6 из 6",
+   "titleFooter": "6 серий",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-yellowjackets-s4.json"
   }
  ]
