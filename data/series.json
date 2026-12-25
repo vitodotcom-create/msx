@@ -65,6 +65,13 @@
    "color": "msx-green"
   },
   {
+   "title": "Гарри Поттер",
+   "titleFooter": "Осталось 2 · след. 1×1",
+   "image": "https://cdn.svstat.net/oblojka/51203.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-ms84840.json",
+   "color": "msx-green"
+  },
+  {
    "title": "Дом дракона",
    "titleFooter": "Осталось 1 · след. 3×8",
    "image": "https://cdn.svstat.net/oblojka/48070.jpg",
