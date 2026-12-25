@@ -101,8 +101,15 @@ def wanted() -> Dict[str, List[tuple]]:
         m = re.search(r"show-(.+)-s(\d+)\.json$", f)
         slug, season = m.group(1), int(m.group(2))
         # берём все сериалы, у которых есть страницы сезонов, — даже если их плитки сейчас нет в списке
-        for it in json.load(open(f, encoding="utf-8")).get("items", []):
+        items = json.load(open(f, encoding="utf-8")).get("items", [])
+        page = next((re.match(r"link:(https://seasonvar\S+?\.html)$", i.get("action", "")).group(1) for i in items
+                     if re.match(r"link:(https://seasonvar\S+?\.html)$", i.get("action", ""))), None)
+        for it in items:
             a, t = it.get("action", ""), it.get("title", "")
+            # временная ссылка (temp-cdn) — серия ещё обрабатывается на seasonvar: перезапрашиваем постоянную
+            n = re.search(r"Серия (\d+)", t)
+            if page and n and a.startswith("video:") and "temp-cdn" in a:
+                need.setdefault(page, []).append((slug, season, int(n.group(1))))
             r = re.match(r"link:(\S+?)#rewind=(\d+)_seriya", a)
             if r:  # просмотренные серии (✓) тоже получают ссылки
                 need.setdefault(r.group(1), []).append((slug, season, int(r.group(2))))

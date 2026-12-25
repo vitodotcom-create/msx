@@ -137,7 +137,10 @@ def load_links(shows, path="links.txt"):
         ln = ln.strip()
         t = re.match(r"^\[(\S+) (\d+)x(\d+)\]\s+(https?://\S+)", ln)
         if t:  # [slug 1x3] url — метка от scripts/seasonvar_updater.py
-            res.setdefault(t.group(1), {}).setdefault((int(t.group(2)), int(t.group(3))), (t.group(4), ""))
+            # самая свежая ссылка главнее; временная (temp-cdn) не заменяет постоянную
+            d, k, u = res.setdefault(t.group(1), {}), (int(t.group(2)), int(t.group(3))), t.group(4)
+            if k not in d or "temp-cdn" not in u or "temp-cdn" in d[k][0]:
+                d[k] = (u, "")
             continue
         if not ln.startswith("http"):
             continue
