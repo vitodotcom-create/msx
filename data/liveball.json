@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:44",
+   "titleFooter": "Все матчи · обновлено 23:45",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Бейтар — Ашдод",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 82′ · 2 : 0",
+   "titleFooter": "● LIVE 83′ · 2 : 0",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
