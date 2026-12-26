@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:00",
+   "titleFooter": "Все матчи · обновлено 22:01",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Авеллино — Юве Стабия",
    "titleHeader": "Серия В",
-   "titleFooter": "● LIVE 83′ · 5 : 0",
+   "titleFooter": "● LIVE 84′ · 5 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/136.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Ауд-Хеверле Лёвен — Вестерло",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 41′ · 0 : 0",
+   "titleFooter": "● LIVE 42′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Халл Сити — Ливерпуль",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 29′ · 0 : 0",
+   "titleFooter": "● LIVE 30′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Килмарнок — Рейнджерс",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 13′ · 0 : 1",
+   "titleFooter": "● LIVE 14′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
