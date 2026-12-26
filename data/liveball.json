@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:18",
+   "titleFooter": "Все матчи · обновлено 01:20",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "РААЛ Ла-Лувьер — Васланд-Беверен",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 77′ · 0 : 1",
+   "titleFooter": "● LIVE 78′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Стандард — Юнион",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 76′ · 0 : 0",
+   "titleFooter": "● LIVE 77′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Ньюкасл — Манчестер Сити",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 58′ · 1 : 2",
+   "titleFooter": "● LIVE 59′ · 1 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
