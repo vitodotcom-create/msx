@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 19:53",
+   "titleFooter": "Все матчи · обновлено 19:55",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -294,6 +294,15 @@
    "action": "link:https://liveball.sx/match/1564486#player_block"
   },
   {
+   "title": "Данфермлин Атлетик — Рэйт Роверс",
+   "titleHeader": "Чемпионшип",
+   "titleFooter": "● LIVE Перерыв · 0 : 0",
+   "image": "https://img.balllive.icu/football/leagues/180.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1556923#player_block"
+  },
+  {
    "title": "Ливингстон — Стенхаусмюир",
    "titleHeader": "Чемпионшип",
    "titleFooter": "● LIVE Перерыв · 2 : 2",
@@ -312,18 +321,9 @@
    "action": "link:https://liveball.sx/match/1556925#player_block"
   },
   {
-   "title": "Данфермлин Атлетик — Рэйт Роверс",
-   "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 45′ · 0 : 0",
-   "image": "https://img.balllive.icu/football/leagues/180.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1556923#player_block"
-  },
-  {
    "title": "Маккаби Хайфа — Хапоэль Раанана",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 22′ · 0 : 0",
+   "titleFooter": "● LIVE 23′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
