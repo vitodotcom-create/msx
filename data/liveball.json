@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:22",
+   "titleFooter": "Все матчи · обновлено 18:23",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Астон Вилла — Лидс Юнайтед",
-   "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 90′ · 2 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/39.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1557527#player_block"
   },
   {
    "title": "Брюгге — Шарлеруа",
@@ -33,18 +24,9 @@
    "action": "link:https://liveball.sx/match/1558717#player_block"
   },
   {
-   "title": "Болтон — Бернли",
-   "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 90′ · 2 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/40.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1563348#player_block"
-  },
-  {
    "title": "Бней-Сахнин — Хапоэль Беэр-Шева",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 62′ · 1 : 1",
+   "titleFooter": "● LIVE 63′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
