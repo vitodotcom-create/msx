@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:31",
+   "titleFooter": "Все матчи · обновлено 21:33",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Авеллино — Юве Стабия",
    "titleHeader": "Серия В",
-   "titleFooter": "● LIVE 54′ · 3 : 0",
+   "titleFooter": "● LIVE 57′ · 3 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/136.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Ауд-Хеверле Лёвен — Вестерло",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 12′ · 0 : 0",
+   "titleFooter": "● LIVE 15′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,10 +35,10 @@
   {
    "title": "Халл Сити — Ливерпуль",
    "titleHeader": "АПЛ",
-   "titleFooter": "26.12 · 21:30",
+   "titleFooter": "● LIVE 3′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1557532#player_block"
   },
   {
