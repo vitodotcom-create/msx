@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:19",
+   "titleFooter": "Все матчи · обновлено 22:20",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -35,7 +35,7 @@
   {
    "title": "Килмарнок — Рейнджерс",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 33′ · 0 : 2",
+   "titleFooter": "● LIVE 34′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Бейтар — Ашдод",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 17′ · 0 : 0",
+   "titleFooter": "● LIVE 18′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
