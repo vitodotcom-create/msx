@@ -6880,3 +6880,11 @@ https://data11-cdn.11cdn.org/fi2lm/6528dd6db70026ce82c98ec311b81cee/7f_08..YuZZZ
 [w81629 1x2] https://temp-cdn.11cdn.org/fi2lm/bed5e287c7b5bdfeff4e4c697416ad50/7f_Three-Body.Animated.Anthology.Parallel.Realms.ANISTAR.s1.ep02.v2a1.24.12.26.mp4
 [w84840 1x1] https://data05-cdn.11cdn.org/fi2lm/bed5e287c7b5bdfeff4e4c697416ad50/7f_Harry.Potter.Hogwarts.Tournament..of.Houses.s01e01.HD1080p.WEBRip.Rus.BaibaKo.tv.a1.30.11.21.mp4
 [w84840 1x2] https://data00-cdn.11cdn.org/fi2lm/bed5e287c7b5bdfeff4e4c697416ad50/7f_Harry.Potter.Hogwarts.Tournament..of.Houses.s01e02.HD1080p.WEBRip.Rus.BaibaKo.tv.a1.07.12.21.mp4
+
+# авто: seasonvar 26.12.2026 11:31
+[ms84840 1x1] https://temp-cdn.11cdn.org/fi2lm/e1641288b405704767aef81831204f54/7f_Harry.Potter.and.the.Philosophers.Stone.S01E01.The.Boy.Who.Lived.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-AtotIK.v2a1.25.12.26.mp4
+[ms84840 1x2] https://temp-cdn.11cdn.org/fi2lm/e1641288b405704767aef81831204f54/7f_Harry.Potter.and.the.Philosophers.Stone.S01E02.The.Sorting.Hat..1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-AtotIK.v2a1.25.12.26.mp4
+[w71072 4x8] https://data05-cdn.11cdn.org/fi2lm/e1641288b405704767aef81831204f54/7f_The.Gilded.Age.s04e08.HD1080p.WEBRip.Rus.RuDub.tv.v2a1.21.12.26.mp4
+[w81629 1x1] https://temp-cdn.11cdn.org/fi2lm/e1641288b405704767aef81831204f54/7f_Three-Body.Animated.Anthology.Parallel.Realms.ANISTAR.s1.ep01.v2a1.24.12.26.mp4
+[w81629 1x2] https://temp-cdn.11cdn.org/fi2lm/e1641288b405704767aef81831204f54/7f_Three-Body.Animated.Anthology.Parallel.Realms.ANISTAR.s1.ep02.v2a1.24.12.26.mp4
+[yellowjackets 4x6] https://temp-cdn.11cdn.org/fi2lm/e1641288b405704767aef81831204f54/7f_Yellowjackets.s04e06.HD1080p.WEBRip.Rus.RuDub.tv.v2a1.26.12.26.mp4
