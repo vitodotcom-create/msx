@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 19:52",
+   "titleFooter": "Все матчи · обновлено 19:53",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -80,7 +80,7 @@
   {
    "title": "Сент-Джонстон — Абердин",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 45′ · 2 : 1",
+   "titleFooter": "● LIVE Перерыв · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +89,7 @@
   {
    "title": "Кортрейк — Серкль Брюгге",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 45′ · 0 : 0",
+   "titleFooter": "● LIVE Перерыв · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -204,6 +204,15 @@
    "action": "link:https://liveball.sx/match/1564476#player_block"
   },
   {
+   "title": "Донкастер Роверс — Уиган Атлетик",
+   "titleHeader": "Первая лига",
+   "titleFooter": "● LIVE Перерыв · 1 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/41.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1564477#player_block"
+  },
+  {
    "title": "Хаддерсфилд — Блэкпул",
    "titleHeader": "Первая лига",
    "titleFooter": "● LIVE Перерыв · 0 : 1",
@@ -238,6 +247,15 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1564481#player_block"
+  },
+  {
+   "title": "Милтон Кинс Донс — Лейтон Ориент",
+   "titleHeader": "Первая лига",
+   "titleFooter": "● LIVE Перерыв · 1 : 1",
+   "image": "https://cdn.lbnet.top/football/leagues/41.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1564482#player_block"
   },
   {
    "title": "Ноттс Каунти — Кембридж Юнайтед",
@@ -276,24 +294,6 @@
    "action": "link:https://liveball.sx/match/1564486#player_block"
   },
   {
-   "title": "Донкастер Роверс — Уиган Атлетик",
-   "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 45′ · 1 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/41.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1564477#player_block"
-  },
-  {
-   "title": "Милтон Кинс Донс — Лейтон Ориент",
-   "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 45′ · 1 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/41.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1564482#player_block"
-  },
-  {
    "title": "Ливингстон — Стенхаусмюир",
    "titleHeader": "Чемпионшип",
    "titleFooter": "● LIVE Перерыв · 2 : 2",
@@ -323,7 +323,7 @@
   {
    "title": "Маккаби Хайфа — Хапоэль Раанана",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 20′ · 0 : 0",
+   "titleFooter": "● LIVE 22′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
