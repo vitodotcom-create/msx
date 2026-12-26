@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:59",
+   "titleFooter": "Все матчи · обновлено 00:01",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "РААЛ Ла-Лувьер — Васланд-Беверен",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 13′ · 0 : 0",
+   "titleFooter": "● LIVE 15′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,11 +26,245 @@
   {
    "title": "Стандард — Юнион",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 12′ · 0 : 0",
+   "titleFooter": "● LIVE 14′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1558724#player_block"
+  },
+  {
+   "title": "Ньюкасл — Манчестер Сити",
+   "titleHeader": "АПЛ",
+   "titleFooter": "27.12 · 00:00",
+   "image": "https://cdn.lbnet.top/football/leagues/39.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1557535#player_block"
+  },
+  {
+   "title": "Мельбурн Сити — Окленд",
+   "titleHeader": "A-Лига",
+   "titleFooter": "27.12 · 11:00",
+   "image": "https://cdn.lbnet.top/football/leagues/188.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1593727#player_block"
+  },
+  {
+   "title": "Аделаида Юнайтед — Сентрал Кост Маринерс",
+   "titleHeader": "A-Лига",
+   "titleFooter": "27.12 · 13:00",
+   "image": "https://cdn.lbnet.top/football/leagues/188.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1593728#player_block"
+  },
+  {
+   "title": "Шавеш — Торренси",
+   "titleHeader": "Сегунда лига",
+   "titleFooter": "27.12 · 15:00",
+   "image": "https://cdn.lbnet.top/football/leagues/95.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1576577#player_block"
+  },
+  {
+   "title": "Модена — Палермо",
+   "titleHeader": "Серия В",
+   "titleFooter": "27.12 · 15:30",
+   "image": "https://cdn.lbnet.top/football/leagues/136.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1601680#player_block"
+  },
+  {
+   "title": "Хартс — Хиберниан",
+   "titleHeader": "Премьершип",
+   "titleFooter": "27.12 · 16:00",
+   "image": "https://cdn.lbnet.top/football/leagues/179.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1556745#player_block"
+  },
+  {
+   "title": "Андерлехт — Сент-Трюйден",
+   "titleHeader": "Жюпилер Про-Лига",
+   "titleFooter": "27.12 · 16:30",
+   "image": "https://cdn.lbnet.top/football/leagues/144.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1558716#player_block"
+  },
+  {
+   "title": "Ковентри Сити — Челси",
+   "titleHeader": "АПЛ",
+   "titleFooter": "27.12 · 18:00",
+   "image": "https://cdn.lbnet.top/football/leagues/39.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1557528#player_block"
+  },
+  {
+   "title": "Ареццо — Виченца",
+   "titleHeader": "Серия В",
+   "titleFooter": "27.12 · 18:00",
+   "image": "https://cdn.lbnet.top/football/leagues/136.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1601673#player_block"
+  },
+  {
+   "title": "Катандзаро — Эмполи",
+   "titleHeader": "Серия В",
+   "titleFooter": "27.12 · 18:00",
+   "image": "https://cdn.lbnet.top/football/leagues/136.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1601675#player_block"
+  },
+  {
+   "title": "Кремонезе — Асколи",
+   "titleHeader": "Серия В",
+   "titleFooter": "27.12 · 18:00",
+   "image": "https://cdn.lbnet.top/football/leagues/136.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1601677#player_block"
+  },
+  {
+   "title": "Виртус Энтелла — Беневенто",
+   "titleHeader": "Серия В",
+   "titleFooter": "27.12 · 18:00",
+   "image": "https://cdn.lbnet.top/football/leagues/136.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1601678#player_block"
+  },
+  {
+   "title": "Мантова — Падова",
+   "titleHeader": "Серия В",
+   "titleFooter": "27.12 · 18:00",
+   "image": "https://cdn.lbnet.top/football/leagues/136.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1601679#player_block"
+  },
+  {
+   "title": "Зюйдтироль — Каррарезе",
+   "titleHeader": "Серия В",
+   "titleFooter": "27.12 · 18:00",
+   "image": "https://cdn.lbnet.top/football/leagues/136.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1601682#player_block"
+  },
+  {
+   "title": "АВС — Порту (Б)",
+   "titleHeader": "Сегунда лига",
+   "titleFooter": "27.12 · 18:00",
+   "image": "https://cdn.lbnet.top/football/leagues/95.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1576575#player_block"
+  },
+  {
+   "title": "Генк — Ломмел",
+   "titleHeader": "Жюпилер Про-Лига",
+   "titleFooter": "27.12 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/144.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1558718#player_block"
+  },
+  {
+   "title": "Санта-Клара — Эштрела",
+   "titleHeader": "Примейра Лига",
+   "titleFooter": "27.12 · 19:30",
+   "image": "https://cdn.lbnet.top/football/leagues/94.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1575588#player_block"
+  },
+  {
+   "title": "Аль-Наср — Аль-Васл",
+   "titleHeader": "Лига чемпионов Азии",
+   "titleFooter": "27.12 · 20:00",
+   "image": "https://cdn.lbnet.top/football/leagues/17.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1629946#player_block"
+  },
+  {
+   "title": "Чезена — Пиза",
+   "titleHeader": "Серия В",
+   "titleFooter": "27.12 · 20:15",
+   "image": "https://cdn.lbnet.top/football/leagues/136.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1601676#player_block"
+  },
+  {
+   "title": "Манчестер Юнайтед — Ноттингем Форест",
+   "titleHeader": "АПЛ",
+   "titleFooter": "27.12 · 20:30",
+   "image": "https://cdn.lbnet.top/football/leagues/39.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1557534#player_block"
+  },
+  {
+   "title": "Гент — Антверпен",
+   "titleHeader": "Жюпилер Про-Лига",
+   "titleFooter": "27.12 · 21:30",
+   "image": "https://cdn.lbnet.top/football/leagues/144.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1558719#player_block"
+  },
+  {
+   "title": "Фелгейраш — Академика",
+   "titleHeader": "Сегунда лига",
+   "titleFooter": "27.12 · 22:00",
+   "image": "https://cdn.lbnet.top/football/leagues/95.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1576579#player_block"
+  },
+  {
+   "title": "Хапоэль Тель-Авив — Маккаби Тель-Авив",
+   "titleHeader": "Кубок Израиля",
+   "titleFooter": "27.12 · 22:00",
+   "image": "https://img.balllive.icu/football/leagues/384.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1648065#player_block"
+  },
+  {
+   "title": "Мехелен — Зюлте Варегем",
+   "titleHeader": "Жюпилер Про-Лига",
+   "titleFooter": "27.12 · 22:15",
+   "image": "https://cdn.lbnet.top/football/leagues/144.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1558721#player_block"
+  },
+  {
+   "title": "Сампдория — Верона",
+   "titleHeader": "Серия В",
+   "titleFooter": "27.12 · 22:30",
+   "image": "https://cdn.lbnet.top/football/leagues/136.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1601681#player_block"
+  },
+  {
+   "title": "Кристал Пэлас — Арсенал",
+   "titleHeader": "АПЛ",
+   "titleFooter": "27.12 · 23:00",
+   "image": "https://cdn.lbnet.top/football/leagues/39.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1557529#player_block"
   }
  ]
 }
