@@ -9,24 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:24",
+   "titleFooter": "Все матчи · обновлено 23:25",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Халл Сити — Ливерпуль",
-   "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 90′ · 1 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/39.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1557532#player_block"
-  },
-  {
    "title": "Килмарнок — Рейнджерс",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 80′ · 1 : 4",
+   "titleFooter": "● LIVE 81′ · 1 : 4",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +26,7 @@
   {
    "title": "Бейтар — Ашдод",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 62′ · 2 : 0",
+   "titleFooter": "● LIVE 63′ · 2 : 0",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
