@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:28",
+   "titleFooter": "Все матчи · обновлено 18:29",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Бней-Сахнин — Хапоэль Беэр-Шева",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 67′ · 1 : 1",
+   "titleFooter": "● LIVE 68′ · 1 : 1",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
