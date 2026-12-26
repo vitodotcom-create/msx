@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:18",
+   "titleFooter": "Все матчи · обновлено 21:20",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Маккаби Хайфа — Хапоэль Раанана",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 88′ · 2 : 0",
+   "titleFooter": "● LIVE 90′ · 2 : 0",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,10 +35,10 @@
   {
    "title": "Ауд-Хеверле Лёвен — Вестерло",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "26.12 · 21:15",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1558722#player_block"
   },
   {
