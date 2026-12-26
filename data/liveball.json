@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:47",
+   "titleFooter": "Все матчи · обновлено 01:48",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Ньюкасл — Манчестер Сити",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 86′ · 1 : 2",
+   "titleFooter": "● LIVE 87′ · 1 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
