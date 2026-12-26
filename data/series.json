@@ -153,6 +153,12 @@
    "titleFooter": "10 серий",
    "image": "https://cdn.svstat.net/oblojka/29944.jpg",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-lostsymbol.json"
+  },
+  {
+   "title": "Ученица Мессинга",
+   "titleFooter": "16 серий",
+   "image": "https://cdn.svstat.net/oblojka/24695.jpg",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-messing.json"
   }
  ]
 }
