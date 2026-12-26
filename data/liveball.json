@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 19:55",
+   "titleFooter": "Все матчи · обновлено 19:56",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -323,7 +323,7 @@
   {
    "title": "Маккаби Хайфа — Хапоэль Раанана",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 23′ · 0 : 0",
+   "titleFooter": "● LIVE 24′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
