@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:33",
+   "titleFooter": "Все матчи · обновлено 23:34",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Килмарнок — Рейнджерс",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 89′ · 1 : 4",
+   "titleFooter": "● LIVE 90′ · 1 : 4",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
