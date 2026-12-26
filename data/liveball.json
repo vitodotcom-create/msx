@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:36",
+   "titleFooter": "Все матчи · обновлено 01:37",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -24,18 +24,9 @@
    "action": "link:https://liveball.sx/match/1558723#player_block"
   },
   {
-   "title": "Стандард — Юнион",
-   "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 90′ · 0 : 3",
-   "image": "https://cdn.lbnet.top/football/leagues/144.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1558724#player_block"
-  },
-  {
    "title": "Ньюкасл — Манчестер Сити",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 75′ · 1 : 2",
+   "titleFooter": "● LIVE 76′ · 1 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
