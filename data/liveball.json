@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 10:50",
+   "titleFooter": "Все матчи · обновлено 14:33",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,10 +17,10 @@
   {
    "title": "Уэстерн Сидней Уондерерс — Ньюкасл Джетс",
    "titleHeader": "A-Лига",
-   "titleFooter": "26.12 · 12:40",
+   "titleFooter": "● LIVE 90′ · 4 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/188.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1593726#player_block"
   },
   {
