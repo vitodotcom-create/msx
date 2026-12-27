@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:02",
+   "titleFooter": "Все матчи · обновлено 18:04",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Андерлехт — Сент-Трюйден",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 70′ · 2 : 1",
+   "titleFooter": "● LIVE 72′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,73 +26,73 @@
   {
    "title": "Ковентри Сити — Челси",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "titleFooter": "● LIVE 3′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1557528#player_block"
   },
   {
+   "title": "Катандзаро — Эмполи",
+   "titleHeader": "Серия В",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/136.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1601675#player_block"
+  },
+  {
+   "title": "Кремонезе — Асколи",
+   "titleHeader": "Серия В",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/136.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1601677#player_block"
+  },
+  {
    "title": "Виртус Энтелла — Беневенто",
    "titleHeader": "Серия В",
-   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/136.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1601678#player_block"
   },
   {
+   "title": "Зюйдтироль — Каррарезе",
+   "titleHeader": "Серия В",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/136.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1601682#player_block"
+  },
+  {
    "title": "Ареццо — Виченца",
    "titleHeader": "Серия В",
-   "titleFooter": "27.12 · 18:00",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/136.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1601673#player_block"
-  },
-  {
-   "title": "Катандзаро — Эмполи",
-   "titleHeader": "Серия В",
-   "titleFooter": "27.12 · 18:00",
-   "image": "https://cdn.lbnet.top/football/leagues/136.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1601675#player_block"
-  },
-  {
-   "title": "Кремонезе — Асколи",
-   "titleHeader": "Серия В",
-   "titleFooter": "27.12 · 18:00",
-   "image": "https://cdn.lbnet.top/football/leagues/136.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1601677#player_block"
   },
   {
    "title": "Мантова — Падова",
    "titleHeader": "Серия В",
-   "titleFooter": "27.12 · 18:00",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/136.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1601679#player_block"
-  },
-  {
-   "title": "Зюйдтироль — Каррарезе",
-   "titleHeader": "Серия В",
-   "titleFooter": "27.12 · 18:00",
-   "image": "https://cdn.lbnet.top/football/leagues/136.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1601682#player_block"
   },
   {
    "title": "АВС — Порту (Б)",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "27.12 · 18:00",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1576575#player_block"
   },
   {
