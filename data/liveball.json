@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:00",
+   "titleFooter": "Все матчи · обновлено 18:02",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Андерлехт — Сент-Трюйден",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 69′ · 2 : 1",
+   "titleFooter": "● LIVE 70′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,11 +26,20 @@
   {
    "title": "Ковентри Сити — Челси",
    "titleHeader": "АПЛ",
-   "titleFooter": "27.12 · 18:00",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1557528#player_block"
+  },
+  {
+   "title": "Виртус Энтелла — Беневенто",
+   "titleHeader": "Серия В",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/136.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1601678#player_block"
   },
   {
    "title": "Ареццо — Виченца",
@@ -58,15 +67,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1601677#player_block"
-  },
-  {
-   "title": "Виртус Энтелла — Беневенто",
-   "titleHeader": "Серия В",
-   "titleFooter": "27.12 · 18:00",
-   "image": "https://cdn.lbnet.top/football/leagues/136.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1601678#player_block"
   },
   {
    "title": "Мантова — Падова",
