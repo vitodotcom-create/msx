@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 14:48",
+   "titleFooter": "Все матчи · обновлено 14:53",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Аделаида Юнайтед — Сентрал Кост Маринерс",
-   "titleHeader": "A-Лига",
-   "titleFooter": "● LIVE 90′ · 3 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/188.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1593728#player_block"
   },
   {
    "title": "Шавеш — Торренси",
