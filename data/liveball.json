@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:47",
+   "titleFooter": "Все матчи · обновлено 18:49",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,11 +17,38 @@
   {
    "title": "Ковентри Сити — Челси",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 45′ · 0 : 1",
+   "titleFooter": "● LIVE Перерыв · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1557528#player_block"
+  },
+  {
+   "title": "Кремонезе — Асколи",
+   "titleHeader": "Серия В",
+   "titleFooter": "● LIVE Перерыв · 0 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/136.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1601677#player_block"
+  },
+  {
+   "title": "Виртус Энтелла — Беневенто",
+   "titleHeader": "Серия В",
+   "titleFooter": "● LIVE Перерыв · 1 : 0",
+   "image": "https://cdn.lbnet.top/football/leagues/136.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1601678#player_block"
+  },
+  {
+   "title": "Ареццо — Виченца",
+   "titleHeader": "Серия В",
+   "titleFooter": "● LIVE 45′ · 1 : 1",
+   "image": "https://cdn.lbnet.top/football/leagues/136.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1601673#player_block"
   },
   {
    "title": "Катандзаро — Эмполи",
@@ -33,22 +60,13 @@
    "action": "link:https://liveball.sx/match/1601675#player_block"
   },
   {
-   "title": "Кремонезе — Асколи",
+   "title": "Мантова — Падова",
    "titleHeader": "Серия В",
    "titleFooter": "● LIVE 45′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/136.png",
    "imageFiller": "smart",
    "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1601677#player_block"
-  },
-  {
-   "title": "Виртус Энтелла — Беневенто",
-   "titleHeader": "Серия В",
-   "titleFooter": "● LIVE 45′ · 1 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/136.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1601678#player_block"
+   "action": "link:https://liveball.sx/match/1601679#player_block"
   },
   {
    "title": "Зюйдтироль — Каррарезе",
@@ -60,27 +78,9 @@
    "action": "link:https://liveball.sx/match/1601682#player_block"
   },
   {
-   "title": "Ареццо — Виченца",
-   "titleHeader": "Серия В",
-   "titleFooter": "● LIVE 44′ · 1 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/136.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1601673#player_block"
-  },
-  {
-   "title": "Мантова — Падова",
-   "titleHeader": "Серия В",
-   "titleFooter": "● LIVE 44′ · 0 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/136.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1601679#player_block"
-  },
-  {
    "title": "АВС — Порту (Б)",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 44′ · 1 : 1",
+   "titleFooter": "● LIVE 45′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
