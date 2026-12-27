@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:59",
+   "titleFooter": "Все матчи · обновлено 00:01",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -49,6 +49,42 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1557529#player_block"
+  },
+  {
+   "title": "Фаренсе — Портимоненси",
+   "titleHeader": "Сегунда лига",
+   "titleFooter": "28.12 · 00:30",
+   "image": "https://cdn.lbnet.top/football/leagues/95.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1576582#player_block"
+  },
+  {
+   "title": "Сидней — Макартур",
+   "titleHeader": "A-Лига",
+   "titleFooter": "28.12 · 12:00",
+   "image": "https://cdn.lbnet.top/football/leagues/188.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1593729#player_block"
+  },
+  {
+   "title": "Маритиму — Брага",
+   "titleHeader": "Примейра Лига",
+   "titleFooter": "28.12 · 22:00",
+   "image": "https://cdn.lbnet.top/football/leagues/94.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1575586#player_block"
+  },
+  {
+   "title": "Жил Висенте — Арока",
+   "titleHeader": "Примейра Лига",
+   "titleFooter": "28.12 · 22:45",
+   "image": "https://cdn.lbnet.top/football/leagues/94.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/match/1575585#player_block"
   }
  ]
 }
