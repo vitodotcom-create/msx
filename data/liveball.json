@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 11:36",
+   "titleFooter": "Все матчи · обновлено 11:37",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Мельбурн Сити — Окленд",
    "titleHeader": "A-Лига",
-   "titleFooter": "● LIVE 34′ · 1 : 0",
+   "titleFooter": "● LIVE 36′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/188.png",
    "imageFiller": "smart",
    "color": "msx-red",
