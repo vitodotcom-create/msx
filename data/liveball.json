@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 17:43",
+   "titleFooter": "Все матчи · обновлено 17:45",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Хартс — Хиберниан",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 82′ · 1 : 0",
+   "titleFooter": "● LIVE 83′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Андерлехт — Сент-Трюйден",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 52′ · 2 : 1",
+   "titleFooter": "● LIVE 53′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
