@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:57",
+   "titleFooter": "Все матчи · обновлено 21:58",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Чезена — Пиза",
    "titleHeader": "Серия В",
-   "titleFooter": "● LIVE 83′ · 2 : 0",
+   "titleFooter": "● LIVE 84′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/136.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Манчестер Юнайтед — Ноттингем Форест",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 69′ · 2 : 0",
+   "titleFooter": "● LIVE 70′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Гент — Антверпен",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 24′ · 1 : 0",
+   "titleFooter": "● LIVE 25′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
