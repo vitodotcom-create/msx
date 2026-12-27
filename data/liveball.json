@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:18",
+   "titleFooter": "Все матчи · обновлено 23:19",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Гент — Антверпен",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE 87′ · 3 : 0",
+   "titleFooter": "● LIVE 88′ · 3 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Фелгейраш — Академика",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE 57′ · 1 : 1",
+   "titleFooter": "● LIVE 58′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Хапоэль Тель-Авив — Маккаби Тель-Авив",
    "titleHeader": "Кубок Израиля",
-   "titleFooter": "● LIVE 55′ · 2 : 2",
+   "titleFooter": "● LIVE 56′ · 2 : 2",
    "image": "https://img.balllive.icu/football/leagues/384.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +44,7 @@
   {
    "title": "Мехелен — Зюлте Варегем",
    "titleHeader": "Жюпилер Про-Лига",
-   "titleFooter": "● LIVE Перерыв · 0 : 0",
+   "titleFooter": "● LIVE 46′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/144.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +62,7 @@
   {
    "title": "Кристал Пэлас — Арсенал",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 18′ · 0 : 0",
+   "titleFooter": "● LIVE 19′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
