@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 00:04",
+   "titleFooter": "Все матчи · обновлено 00:05",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Сампдория — Верона",
    "titleHeader": "Серия В",
-   "titleFooter": "● LIVE 73′ · 2 : 3",
+   "titleFooter": "● LIVE 74′ · 2 : 3",
    "image": "https://cdn.lbnet.top/football/leagues/136.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Кристал Пэлас — Арсенал",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 47′ · 0 : 0",
+   "titleFooter": "● LIVE 48′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
