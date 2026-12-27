@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 00:25",
+   "titleFooter": "Все матчи · обновлено 00:26",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,7 +26,7 @@
   {
    "title": "Кристал Пэлас — Арсенал",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 67′ · 0 : 0",
+   "titleFooter": "● LIVE 68′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
