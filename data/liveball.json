@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 17:30",
+   "titleFooter": "Все матчи · обновлено 17:31",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Хартс — Хиберниан",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 69′ · 1 : 0",
+   "titleFooter": "● LIVE 70′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
