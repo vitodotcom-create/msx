@@ -9,19 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 12:49",
+   "titleFooter": "Все матчи · обновлено 12:52",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Мельбурн Сити — Окленд",
-   "titleHeader": "A-Лига",
-   "titleFooter": "● LIVE 90′ · 3 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/188.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1593727#player_block"
   },
   {
    "title": "Аделаида Юнайтед — Сентрал Кост Маринерс",
