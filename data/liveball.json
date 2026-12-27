@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:49",
+   "titleFooter": "Все матчи · обновлено 18:50",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -42,6 +42,15 @@
    "action": "link:https://liveball.sx/match/1601678#player_block"
   },
   {
+   "title": "Зюйдтироль — Каррарезе",
+   "titleHeader": "Серия В",
+   "titleFooter": "● LIVE Перерыв · 0 : 2",
+   "image": "https://cdn.lbnet.top/football/leagues/136.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1601682#player_block"
+  },
+  {
    "title": "Ареццо — Виченца",
    "titleHeader": "Серия В",
    "titleFooter": "● LIVE 45′ · 1 : 1",
@@ -67,15 +76,6 @@
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1601679#player_block"
-  },
-  {
-   "title": "Зюйдтироль — Каррарезе",
-   "titleHeader": "Серия В",
-   "titleFooter": "● LIVE 45′ · 0 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/136.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1601682#player_block"
   },
   {
    "title": "АВС — Порту (Б)",
