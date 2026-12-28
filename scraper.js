@@ -28,6 +28,7 @@ let noLink = {};
 try { noLink = JSON.parse(fs.readFileSync(path.join(OUT_DIR, 'none.json'), 'utf8')); } catch (e) {}
 const stillValid = url => { const m = url.match(/\.(\d{10})\.(\d{10})\./); return !m || +m[2] * 1000 - Date.now() > 30 * 60 * 1000; };
 const DOWNLOAD_DIR = path.join(process.env.USERPROFILE || 'C:/Users/Vito0', 'Downloads');
+const m3u8Rank = u => /none\.m3u8/i.test(u) ? 0 : /\/live\/[^/?]+\/play\.m3u8/i.test(u) ? 4 : /play\.m3u8/i.test(u) ? 3 : /index\.m3u8/i.test(u) ? 2 : /\.m3u8/i.test(u) ? 1 : 0;
 function snapshotDownloadCSVs() {
   const snapshot = new Map();
   try {
@@ -55,7 +56,7 @@ function findNewDownloadedStream(snapshot) {
   for (const candidate of candidates) {
     try {
       const urls = fs.readFileSync(candidate.file, 'utf8').match(/https?:\/\/[^\s,;"'<>]+/g) || [];
-      const stream = urls.map(u => u.trim()).find(u => /\/live\/[^/?]+\/play\.m3u8(?:\?|$)/i.test(u));
+      const stream = urls.map(u => u.trim()).find(u => m3u8Rank(u) >= 3);
       if (stream) return stream;
     } catch (e) {}
   }
@@ -336,30 +337,43 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     let activePlayer = 'P1';
     let downloadSnapshot = snapshotDownloadCSVs();
     const takeDownloadedStream = () => {
-      if (streamUrl) return;
+      if (streamUrl && m3u8Rank(streamUrl) >= 3) return;
       const downloaded = findNewDownloadedStream(downloadSnapshot);
-      if (downloaded && !ignoredStreamUrls.has(downloaded)) { streamUrl = downloaded; m.via = "ссылка из CSV для матча " + m.id; console.log("    (CSV ссылка привязана к ID " + m.id + ")"); }
+      if (downloaded && !ignoredStreamUrls.has(downloaded) && (!streamUrl || m3u8Rank(downloaded) > m3u8Rank(streamUrl))) { streamUrl = downloaded; m.via = "ссылка из CSV для матча " + m.id; console.log("    (CSV ссылка привязана к ID " + m.id + ")"); }
     };
     let lastHiddenScan = 0;
     const scanHiddenM3u8 = async (force = false) => {
-      if (streamUrl || (!force && Date.now() - lastHiddenScan < 2500)) return;
+      if (!force && Date.now() - lastHiddenScan < 2500) return;
       lastHiddenScan = Date.now();
       try {
-        const text = await page.evaluate(() => {
-          const attrs = [...document.querySelectorAll('[href], [src], [data-src], [data-url], [data-stream]')]
-            .flatMap(el => ['href', 'src', 'data-src', 'data-url', 'data-stream'].map(k => el.getAttribute(k)).filter(Boolean));
-          const resources = performance.getEntriesByType('resource').map(x => x.name);
-          return [document.documentElement?.outerHTML || '', ...attrs, ...resources].join('\n');
-        });
-        const normalized = text.replace(/\\u0026/gi, '&').replace(/\\u003a/gi, ':').replace(/\\u002f/gi, '/').replace(/\\\//g, '/').replace(/&amp;/gi, '&');
-        const raw = normalized.match(/(?:https?:\/\/|\/)[^\s"'<>\\]*?\.m3u8(?:\?[^\s"'<>\\]*)?/gi) || [];
-        const links = [...new Set(raw.map(u => { try { return new URL(u, page.url()).href; } catch (e) { return ''; } }).filter(Boolean))];
-        const candidate = links.filter(u => !ignoredStreamUrls.has(u) && !/none\.m3u8/i.test(u)).find(u => /\/live\/[^/?]+\/play\.m3u8(?:\?|$)/i.test(u))
-          || links.filter(u => !ignoredStreamUrls.has(u) && !/none\.m3u8/i.test(u)).find(u => /pugovka|\/t\/v2\.|\/live\//i.test(u));
-        if (candidate) {
+        const sources = [];
+        for (const frame of page.frames()) {
+          try {
+            const text = await frame.evaluate(() => {
+              const attrs = [...document.querySelectorAll('[href], [src], [data-src], [data-url], [data-stream]')]
+                .flatMap(el => ['href', 'src', 'data-src', 'data-url', 'data-stream'].map(k => el.getAttribute(k)).filter(Boolean));
+              const resources = performance.getEntriesByType('resource').map(x => x.name);
+              return [document.documentElement?.outerHTML || '', ...attrs, ...resources].join('\n');
+            });
+            sources.push({ base: frame.url(), text });
+          } catch (e) {}
+        }
+        const links = new Set();
+        for (const source of sources) {
+          const normalized = source.text.replace(/\\u0026/gi, '&').replace(/\\u003a/gi, ':').replace(/\\u002f/gi, '/').replace(/\\\//g, '/').replace(/&amp;/gi, '&');
+          const raw = normalized.match(/(?:https?:\/\/|\/)[^\s"'<>\\]*?\.m3u8(?:\?[^\s"'<>\\]*)?/gi) || [];
+          for (const item of raw) {
+            try {
+              const url = new URL(item, source.base).href;
+              if (m3u8Rank(url) > 0 && !ignoredStreamUrls.has(url)) links.add(url);
+            } catch (e) {}
+          }
+        }
+        const candidate = [...links].sort((a, b) => m3u8Rank(b) - m3u8Rank(a))[0];
+        if (candidate && (!streamUrl || m3u8Rank(candidate) > m3u8Rank(streamUrl))) {
           streamUrl = candidate;
-          m.via = 'm3u8 из скрытых данных страницы';
-          console.log('    (найдена скрытая m3u8 ссылка)');
+          m.via = 'm3u8 из скрытых данных страницы или iframe';
+          console.log('    (найдена m3u8 в странице/iframe)');
         }
       } catch (e) {}
     };
@@ -370,8 +384,8 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       const u = r.url();
       if (/p2p|pugovka|\/api\/c\/|m3u8|skibid/.test(u)) console.log('    [req] ' + u.slice(0, 160));
       if (/p2p|pugovka|\/api\/c\//.test(u)) hasPlayer = true;
-      if (/\.m3u8/i.test(u) && !/none\.m3u8/i.test(u) && /pugovka|\/t\/v2\.|\/live\//i.test(u) && !ignoredStreamUrls.has(u)) {
-        if (!streamUrl || u.includes('play.m3u8')) { streamUrl = u; m.via = activePlayer === 'P2' ? 'резервный «Плеер 2»' : 'способ 1: «Плеер 1» (обычная ссылка)'; }
+      if (m3u8Rank(u) > 0 && !ignoredStreamUrls.has(u)) {
+        if (!streamUrl || m3u8Rank(u) > m3u8Rank(streamUrl)) { streamUrl = u; m.via = activePlayer === 'P2' ? 'резервный «Плеер 2»' : 'ссылка m3u8 из сетевого запроса'; }
       }
     };
     const pickPlayer2 = async () => {
