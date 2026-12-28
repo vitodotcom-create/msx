@@ -26,9 +26,9 @@ let known = {};
 try { known = JSON.parse(fs.readFileSync(path.join(OUT_DIR, 'list.json'), 'utf8')); if (Array.isArray(known)) known = {}; } catch (e) {}
 let noLink = {};
 try { noLink = JSON.parse(fs.readFileSync(path.join(OUT_DIR, 'none.json'), 'utf8')); } catch (e) {}
-const stillValid = url => { const m = url.match(/\.(\d{10})\.(\d{10})\./); return !m || +m[2] * 1000 - Date.now() > 30 * 60 * 1000; };
+const stillValid = url => { const m = url.match(/\.(\d{10})\.(\d{10})\./); return m3u8Rank(url) > 0 && (!m || +m[2] * 1000 - Date.now() > 30 * 60 * 1000); };
 const DOWNLOAD_DIR = path.join(process.env.USERPROFILE || 'C:/Users/Vito0', 'Downloads');
-const m3u8Rank = u => /none\.m3u8/i.test(u) ? 0 : /\/live\/[^/?]+\/play\.m3u8/i.test(u) ? 4 : /play\.m3u8/i.test(u) ? 3 : /index\.m3u8/i.test(u) ? 2 : /\.m3u8/i.test(u) ? 1 : 0;
+const m3u8Rank = u => /none\.m3u8|liveball\.sx\/video\/hls\/live\/index\.m3u8/i.test(u) ? 0 : /\/live\/[^/?]+\/play\.m3u8/i.test(u) ? 4 : /play\.m3u8/i.test(u) ? 3 : /index\.m3u8/i.test(u) ? 2 : /\.m3u8/i.test(u) ? 1 : 0;
 function snapshotDownloadCSVs() {
   const snapshot = new Map();
   try {
