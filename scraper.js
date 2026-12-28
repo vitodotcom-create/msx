@@ -19,6 +19,40 @@ try { known = JSON.parse(fs.readFileSync(path.join(OUT_DIR, 'list.json'), 'utf8'
 let noLink = {};
 try { noLink = JSON.parse(fs.readFileSync(path.join(OUT_DIR, 'none.json'), 'utf8')); } catch (e) {}
 const stillValid = url => { const m = url.match(/\.(\d{10})\.(\d{10})\./); return !m || +m[2] * 1000 - Date.now() > 30 * 60 * 1000; };
+const DOWNLOAD_DIR = path.join(process.env.USERPROFILE || 'C:/Users/Vito0', 'Downloads');
+function snapshotDownloadCSVs() {
+  const snapshot = new Map();
+  try {
+    for (const name of fs.readdirSync(DOWNLOAD_DIR)) {
+      if (!/^download(?: \(\d+\))?\.csv$/i.test(name)) continue;
+      const file = path.join(DOWNLOAD_DIR, name);
+      const stat = fs.statSync(file);
+      snapshot.set(name, `${stat.size}:${stat.mtimeMs}`);
+    }
+  } catch (e) {}
+  return snapshot;
+}
+function findNewDownloadedStream(snapshot) {
+  const candidates = [];
+  try {
+    for (const name of fs.readdirSync(DOWNLOAD_DIR)) {
+      if (!/^download(?: \(\d+\))?\.csv$/i.test(name)) continue;
+      const file = path.join(DOWNLOAD_DIR, name);
+      const stat = fs.statSync(file);
+      if (snapshot.get(name) === `${stat.size}:${stat.mtimeMs}`) continue;
+      candidates.push({ file, mtimeMs: stat.mtimeMs });
+    }
+  } catch (e) {}
+  candidates.sort((a, b) => b.mtimeMs - a.mtimeMs);
+  for (const candidate of candidates) {
+    try {
+      const urls = fs.readFileSync(candidate.file, 'utf8').match(/https?:\/\/[^\s,;"'<>]+/g) || [];
+      const stream = urls.map(u => u.trim()).find(u => /\/live\/[^/?]+\/play\.m3u8(?:\?|$)/i.test(u));
+      if (stream) return stream;
+    } catch (e) {}
+  }
+  return '';
+}
 
 let ctx = null;
 function writeOut(final) {
@@ -291,6 +325,12 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   const search = async (m, attempts) => {
     await openBrowser();
     let streamUrl = '';
+    const downloadSnapshot = snapshotDownloadCSVs();
+    const takeDownloadedStream = () => {
+      if (streamUrl) return;
+      const downloaded = findNewDownloadedStream(downloadSnapshot);
+      if (downloaded) { streamUrl = downloaded; m.via = "ссылка из CSV для матча " + m.id; console.log("    (CSV ссылка привязана к ID " + m.id + ")"); }
+    };
     let hasPlayer = false;
     const api0 = apiCount;
 
@@ -308,6 +348,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       for (let attempt = 1; attempt <= attempts && !streamUrl; attempt++) {
         if (attempt > 1) console.log(`  ${m.id}: повторная попытка`);
         await page.goto(`${SITE}/match/${m.id}`, { waitUntil: 'domcontentloaded', timeout: 45000 });
+        takeDownloadedStream();
 
         // 0) «Плеер 1» — обычный поток со ссылкой index.m3u8. «Плеер 2» — P2P (запросы /k/… без ссылки),
         //    и профиль браузера может запомнить его выбор, поэтому явно выбираем «Плеер 1».
@@ -333,6 +374,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         let skipClicked = false;
         const skipDeadline = Date.now() + 30000;
         while (Date.now() < skipDeadline && !streamUrl && !skipClicked) {
+          takeDownloadedStream();
           await page.waitForTimeout(500);
           try {
             const skip = await page.$("button:has-text('Пропустить'), button:has-text('Skip'), [role='button']:has-text('Пропустить'), [class*=skip], [class*=Skip]");
@@ -349,6 +391,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         const deadline = Date.now() + 60000;
         let replayed = false;
         while (Date.now() < deadline && !streamUrl) {
+          takeDownloadedStream();
           await page.waitForTimeout(500);
           if (!replayed && deadline - Date.now() < 45000) {
             replayed = true;
@@ -367,6 +410,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     }
 
     if (context) context.off('request', onRequest);
+    takeDownloadedStream();
     m.noPlayer = !streamUrl && !hasPlayer && apiCount === api0;
     return streamUrl;
   };
