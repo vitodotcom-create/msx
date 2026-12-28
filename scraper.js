@@ -331,6 +331,29 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       const downloaded = findNewDownloadedStream(downloadSnapshot);
       if (downloaded) { streamUrl = downloaded; m.via = "ссылка из CSV для матча " + m.id; console.log("    (CSV ссылка привязана к ID " + m.id + ")"); }
     };
+    let lastHiddenScan = 0;
+    const scanHiddenM3u8 = async (force = false) => {
+      if (streamUrl || (!force && Date.now() - lastHiddenScan < 2500)) return;
+      lastHiddenScan = Date.now();
+      try {
+        const text = await page.evaluate(() => {
+          const attrs = [...document.querySelectorAll('[href], [src], [data-src], [data-url], [data-stream]')]
+            .flatMap(el => ['href', 'src', 'data-src', 'data-url', 'data-stream'].map(k => el.getAttribute(k)).filter(Boolean));
+          const resources = performance.getEntriesByType('resource').map(x => x.name);
+          return [document.documentElement?.outerHTML || '', ...attrs, ...resources].join('\n');
+        });
+        const normalized = text.replace(/\\u0026/gi, '&').replace(/\\u003a/gi, ':').replace(/\\u002f/gi, '/').replace(/\\\//g, '/').replace(/&amp;/gi, '&');
+        const raw = normalized.match(/(?:https?:\/\/|\/)[^\s"'<>\\]*?\.m3u8(?:\?[^\s"'<>\\]*)?/gi) || [];
+        const links = [...new Set(raw.map(u => { try { return new URL(u, page.url()).href; } catch (e) { return ''; } }).filter(Boolean))];
+        const candidate = links.find(u => /\/live\/[^/?]+\/play\.m3u8(?:\?|$)/i.test(u) && u.includes('sha=1'))
+          || links.find(u => u.includes('sha=1') && /pugovka|\/t\/v2\.|\/live\//i.test(u));
+        if (candidate) {
+          streamUrl = candidate;
+          m.via = 'm3u8 из скрытых данных страницы';
+          console.log('    (найдена скрытая m3u8 ссылка)');
+        }
+      } catch (e) {}
+    };
     let hasPlayer = false;
     const api0 = apiCount;
 
@@ -349,6 +372,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         if (attempt > 1) console.log(`  ${m.id}: повторная попытка`);
         await page.goto(`${SITE}/match/${m.id}`, { waitUntil: 'domcontentloaded', timeout: 45000 });
         takeDownloadedStream();
+        await scanHiddenM3u8(true);
 
         // 0) «Плеер 1» — обычный поток со ссылкой index.m3u8. «Плеер 2» — P2P (запросы /k/… без ссылки),
         //    и профиль браузера может запомнить его выбор, поэтому явно выбираем «Плеер 1».
@@ -359,7 +383,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
           } catch (e) {}
           return false;
         };
-        if (await pickPlayer1()) await page.waitForTimeout(1500);
+        if (await pickPlayer1()) { await page.waitForTimeout(1500); await scanHiddenM3u8(true); }
 
         // 1) Play — один раз (если есть)
         try {
@@ -370,11 +394,13 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
           }
         } catch (e) {}
 
+        await scanHiddenM3u8(true);
         // 2) Ждём появления «Пропустить» до 30 сек, клик один раз
         let skipClicked = false;
         const skipDeadline = Date.now() + 30000;
         while (Date.now() < skipDeadline && !streamUrl && !skipClicked) {
           takeDownloadedStream();
+          await scanHiddenM3u8();
           await page.waitForTimeout(500);
           try {
             const skip = await page.$("button:has-text('Пропустить'), button:has-text('Skip'), [role='button']:has-text('Пропустить'), [class*=skip], [class*=Skip]");
@@ -392,6 +418,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         let replayed = false;
         while (Date.now() < deadline && !streamUrl) {
           takeDownloadedStream();
+          await scanHiddenM3u8();
           await page.waitForTimeout(500);
           if (!replayed && deadline - Date.now() < 45000) {
             replayed = true;
@@ -411,6 +438,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
 
     if (context) context.off('request', onRequest);
     takeDownloadedStream();
+    await scanHiddenM3u8(true);
     m.noPlayer = !streamUrl && !hasPlayer && apiCount === api0;
     return streamUrl;
   };
