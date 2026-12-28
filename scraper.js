@@ -388,12 +388,29 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         if (!streamUrl || m3u8Rank(u) > m3u8Rank(streamUrl)) { streamUrl = u; m.via = activePlayer === 'P2' ? 'резервный «Плеер 2»' : 'ссылка m3u8 из сетевого запроса'; }
       }
     };
-    const pickPlayer2 = async () => {
-      try {
-        const p2 = await page.$('[data-p2o="1"], [p2o="1"], button:has-text("Плеер 2"), button:has-text("Player 2")');
-        if (p2) { activePlayer = 'P2'; await p2.click({ timeout: 2000 }); console.log('    (переключился на «Плеер 2»)'); return true; }
-      } catch (e) {}
+    const clickPlayerSelector = async selectors => {
+      for (const frame of page.frames()) {
+        for (const selector of selectors) {
+          try {
+            const item = frame.locator(selector).first();
+            if (await item.count() && await item.isVisible()) {
+              await item.click({ timeout: 2000 });
+              return true;
+            }
+          } catch (e) {}
+        }
+      }
       return false;
+    };
+    const pickPlayer2 = async () => {
+      activePlayer = 'P2';
+      const clicked = await clickPlayerSelector([
+        '[data-p2o="1"]', '[p2o="1"]',
+        'button:has-text("Плеер 2")', 'button:has-text("Player 2")',
+      ]);
+      if (clicked) console.log('    (переключился на «Плеер 2»)');
+      else console.log('    (кнопка «Плеер 2» не найдена)');
+      return clicked;
     };
     const hasStreamError = async () => {
       try {
@@ -414,11 +431,15 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         // 0) «Плеер 1» — обычный поток со ссылкой index.m3u8. «Плеер 2» — P2P (запросы /k/… без ссылки),
         //    и профиль браузера может запомнить его выбор, поэтому явно выбираем «Плеер 1».
         const pickPlayer1 = async () => {
-          try {
-            const p1 = await page.$('[data-p1o="1"], [p1o="1"]') || await page.$('button[data-p2o="0"]');
-            if (p1) { await p1.click({ timeout: 2000 }); activePlayer = 'P1'; console.log('    (выбран «Плеер 1»)'); return true; }
-          } catch (e) {}
-          return false;
+          activePlayer = 'P1';
+          const clicked = await clickPlayerSelector([
+            '[data-p1o="1"]', '[p1o="1"]',
+            '[data-p2o="0"]', '[p2o="0"]',
+            'button:has-text("Плеер 1")', 'button:has-text("Player 1")',
+          ]);
+          if (clicked) console.log('    (выбран «Плеер 1»)');
+          else console.log('    (кнопка «Плеер 1» не найдена в доступных фреймах)');
+          return clicked;
         };
         if (await pickPlayer1()) { await page.waitForTimeout(1500); await scanHiddenM3u8(true); }
 
