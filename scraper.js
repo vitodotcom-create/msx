@@ -206,6 +206,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     const opts = optsFor();
     try {
       context = await chromium.launchPersistentContext(profile, {
+        ignoreDefaultArgs: ['--disable-extensions'],
         ...opts,
         channel: 'chrome',
         chromiumSandbox: true,
