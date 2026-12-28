@@ -9,10 +9,9 @@ const OUT_DIR = 'streams';
 const MAX_MATCHES = 20;
 const WAIT_SEC = +process.env.WAIT_SEC || 45;
 
-const SEARCH = process.env.SEARCH === '1';
-
-const wanted = (process.argv.slice(2).join(',') || process.env.MATCH_ID || '')
-  .split(/[\s,]+/).filter(Boolean);
+const requested = process.argv.slice(2).join(',') || process.env.MATCH_ID || '';
+const wanted = requested.split(/[\s,]+/).filter(Boolean);
+const SEARCH = process.env.SEARCH === '1' || wanted.length > 0;
 
 let known = {};
 try { known = JSON.parse(fs.readFileSync(path.join(OUT_DIR, 'list.json'), 'utf8')); if (Array.isArray(known)) known = {}; } catch (e) {}
@@ -378,7 +377,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         //    и профиль браузера может запомнить его выбор, поэтому явно выбираем «Плеер 1».
         const pickPlayer1 = async () => {
           try {
-            const p1 = await page.$('button[data-p1o="1"], button[p1o="1"]') || await page.$('button[data-p2o="0"]');
+            const p1 = await page.$('[data-p1o="1"], [p1o="1"]') || await page.$('button[data-p2o="0"]');
             if (p1) { await p1.click({ timeout: 2000 }); console.log('    (выбран «Плеер 1»)'); return true; }
           } catch (e) {}
           return false;
@@ -491,7 +490,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
 
       for (const m of live) {
         if (found.some(f => String(f.id) === String(m.id))) continue;
-        if (known[m.id] && stillValid(known[m.id])) {
+        if (known[m.id] && stillValid(known[m.id]) && !wanted.includes(String(m.id))) {
           found.push({ ...m, url: known[m.id] });
           console.log(`  ${m.id} ${m.title}: ссылка уже есть, не трогаю`);
         }
