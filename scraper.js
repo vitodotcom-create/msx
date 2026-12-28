@@ -208,7 +208,8 @@ const optsFor = () => ({
       headed = false;
     }
     page = context.pages()[0] || await context.newPage();
-    await page.addInitScript(() => {
+await page.goto('https://liveball.sx/', { waitUntil: 'domcontentloaded' });
+await page.addInitScript(() => {
       Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
       if (!window.chrome) window.chrome = { runtime: {} };
     }).catch(() => {});
