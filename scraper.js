@@ -354,7 +354,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         //    и профиль браузера может запомнить его выбор, поэтому явно выбираем «Плеер 1».
         const pickPlayer1 = async () => {
           try {
-            const p1 = await page.$('button[data-p2o="0"]');
+            const p1 = await page.$('button[data-p1o="1"], button[p1o="1"]') || await page.$('button[data-p2o="0"]');
             if (p1) { await p1.click({ timeout: 2000 }); console.log('    (выбран «Плеер 1»)'); return true; }
           } catch (e) {}
           return false;
