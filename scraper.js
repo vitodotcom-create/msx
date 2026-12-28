@@ -175,10 +175,11 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     '--no-first-run', '--no-default-browser-check',
     '--disable-blink-features=AutomationControlled'];
   const profile = 'C:/Users/Vito0/AppData/Local/Google/Chrome/User Data';
-  '--profile-directory=Profile 12'
+  const profileArg = '--profile-directory=Profile 12';
+  
   const optsFor = () => ({
     headless: !headed,
-    args: headed ? argsHeaded : ['--mute-audio'],
+    args: [profileArg, ...(headed ? argsHeaded : ['--mute-audio'])],
     locale: 'ru-RU',
     viewport: null,                       // как в stream_links.py: без фиксированного viewport
     extraHTTPHeaders: { Referer: 'https://liveball.sx/' },
