@@ -167,19 +167,32 @@ function publish() {
 const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`;
 
 (async () => {
-  let headed = process.env.HEADED === '1' || (process.env.SEARCH === '1' && process.env.HEADED !== '0');
+  let headed = process.env.HEADED !== '0';
   const argsHeaded = ['--mute-audio', '--window-position=80,80',
     '--disable-background-timer-throttling',
     '--disable-renderer-backgrounding',
     '--disable-backgrounding-occluded-windows',
     '--no-first-run', '--no-default-browser-check',
     '--disable-blink-features=AutomationControlled'];
-  const profile = 'C:/Users/Vito0/AppData/Local/Google/Chrome/User Data';
-  const profileArg = '--profile-directory=Profile 12';
-  
+  const sourceUserDataDir = 'C:/Users/Vito0/AppData/Local/Google/Chrome/User Data';
+  const profileDirectory = 'Profile 12';
+  const profile = path.join(process.env.LOCALAPPDATA || 'C:/Users/Vito0/AppData/Local', 'LiveballPlaywright', 'Chrome User Data');
+  const profileArg = '--profile-directory=' + profileDirectory;
+  function prepareProfileCopy() {
+    const sourceProfile = path.join(sourceUserDataDir, profileDirectory);
+    const targetProfile = path.join(profile, profileDirectory);
+    const sourceState = path.join(sourceUserDataDir, 'Local State');
+    const targetState = path.join(profile, 'Local State');
+    if (!fs.existsSync(sourceState) || !fs.existsSync(sourceProfile)) {
+      throw new Error('Не найдена папка исходного профиля Chrome: ' + sourceProfile);
+    }
+    fs.mkdirSync(profile, { recursive: true });
+    if (!fs.existsSync(targetState)) fs.copyFileSync(sourceState, targetState);
+    if (!fs.existsSync(targetProfile)) fs.cpSync(sourceProfile, targetProfile, { recursive: true });
+  }
   const optsFor = () => ({
     headless: !headed,
-    args: [profileArg, ...(headed ? argsHeaded : ['--mute-audio'])],
+    args: [...(headed ? argsHeaded : ['--mute-audio']), profileArg],
     locale: 'ru-RU',
     viewport: null,                       // как в stream_links.py: без фиксированного viewport
     extraHTTPHeaders: { Referer: 'https://liveball.sx/' },
@@ -189,21 +202,16 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   let context = null, page = null, apiCount = 0, nextKick = Infinity;
   async function openBrowser() {
     if (context) return;
+    prepareProfileCopy();
     const opts = optsFor();
     try {
       context = await chromium.launchPersistentContext(profile, {
         ...opts,
         channel: 'chrome',
-        chromiumSandbox: true,            // как в stream_links.py: без --no-sandbox
+        chromiumSandbox: true,
       });
     } catch (err) {
-      // fallback: если Chrome с профилем занят — пробуем обычный chromium (без входа)
-      context = await chromium.launchPersistentContext(profile + '-hl', {
-        ...opts,
-        headless: true,
-        args: ['--mute-audio'],
-      });
-      headed = false;
+      throw new Error('Не удалось открыть Chrome с копией ' + profileArg + '. Закройте Chrome и проверьте папку профиля. Причина: ' + err.message);
     }
     page = context.pages()[0] || await context.newPage();
     await page.addInitScript(() => {
@@ -213,7 +221,8 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     page.on('response', r => {
       if (r.url().includes('/api/c/')) apiCount++;
     });
-    console.log(`  (браузер открыт: ${headed ? 'видимый' : 'невидимый'}, профиль ${profile})`);
+    await page.goto(SITE + '/', { waitUntil: 'domcontentloaded', timeout: 45000 });
+    console.log('  (браузер открыт: ' + (headed ? 'видимый' : 'невидимый') + ', копия ' + profileDirectory + ', данные ' + profile + ')');
   }
 
   async function closeBrowser() {
@@ -243,7 +252,6 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
 
   async function browserLive() {
     await openBrowser();
-    await page.goto(SITE + '/', { waitUntil: 'domcontentloaded', timeout: 45000 });
     const ok = await page.waitForSelector('a.lb-fixture', { timeout: 20000 }).then(() => true).catch(() => false);
     if (!ok && !headed) {
       console.log('  главная: невидимый браузер не пустили — перехожу на Chrome');
@@ -378,6 +386,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   console.log(wanted.length ? `Ищу матчи: ${wanted.join(', ')}` : 'Слежу за матчами в прямом эфире 24 минуты');
 
   try {
+    await openBrowser();
     while (Date.now() - runStart < LIMIT) {
       if (!wanted.length && Date.now() - lastCheck > CHECK) {
         lastCheck = Date.now();
@@ -423,7 +432,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         .sort((a, b) => (tries[a.id] || 0) - (tries[b.id] || 0) || b.ts - a.ts);
 
       if (!ready.length) {
-        if ((!pending.length || !SEARCH) && !homeByBrowser) await closeBrowser();
+        if ((!pending.length || !SEARCH) && !homeByBrowser && process.env.HEADED === '0') await closeBrowser();
         await new Promise(r => setTimeout(r, IDLE));
         continue;
       }
