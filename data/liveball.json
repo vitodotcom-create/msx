@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:06",
+   "titleFooter": "Все матчи · обновлено 23:07",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Маритиму — Брага",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 47′ · 0 : 0",
+   "titleFooter": "● LIVE 49′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Жил Висенте — Арока",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 17′ · 0 : 1",
+   "titleFooter": "● LIVE 19′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
