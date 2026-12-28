@@ -94,10 +94,18 @@ function writeOut(final) {
 
 const PAGES_BRANCH = 'claude/focused-ritchie-npbods';
 let lbSha = null, lbLastItems = '', lbLastPush = 0, lbPending = null;
+// Замените этим блоком buildLiveball, pushLiveballJson и publish.
+// SITE, PAGES_BRANCH, OUT_DIR, SEARCH, execFileSync,
+// lbSha, lbLastItems, lbLastPush должны быть объявлены выше, как и раньше.
+
+let lbBusy = false;
+const LB_DONE = ['ft', 'end', 'fin'];
+
 function buildLiveball(h) {
-  const text = x => x.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ').trim();
+  const text = x => x.replace(/<[^>]+>/g, '').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').trim();
   const pad = n => String(n).padStart(2, '0');
   const yer = ts => new Date(ts * 1000 + 4 * 3600e3);
+  const abs = u => new URL(u, SITE + '/').href;
   const items = [];
   for (const g of h.split('<div class="lb-card lb-card--clip home-group').slice(1)) {
     const lg = g.match(/class="home-group__name[^"]*"><a[^>]*>([\s\S]*?)<\/a>/);
@@ -107,19 +115,20 @@ function buildLiveball(h) {
       const home = block.match(/lb-fixture__home"><span>([\s\S]*?)<\/span>/);
       const away = block.match(/lb-fixture__away">[\s\S]*?<span>([\s\S]*?)<\/span>/);
       const score = block.match(/lb-fixture__score[^>]*>([\s\S]*?)<\/span>/);
-      const minute = block.match(/lb-fixture__time is-live">([\s\S]*?)<\/span>\s*\n/);
-      if (!home || !away || ['ft', 'end', 'fin'].includes(st)) continue;
+      const minute = block.match(/lb-fixture__time is-live">([\s\S]*?)<\/span>\s*(?:\n|<span|<\/div>|<\/a>)/);
+      if (!home || !away || LB_DONE.includes(st)) continue;
       const live = st === 'live', d = yer(ts);
-      const when = live ? '● LIVE ' + (minute ? text(minute[1]) + ' · ' : '') + (score ? text(score[1]) : '')
+      const when = live
+        ? '● LIVE ' + (minute ? text(minute[1]) + ' · ' : '') + (score ? text(score[1]) : '')
         : `${pad(d.getUTCDate())}.${pad(d.getUTCMonth() + 1)} · ${pad(d.getUTCHours())}:${pad(d.getUTCMinutes())}`;
       items.push([live ? 0 : 1, ts, {
         title: `${text(home[1])} — ${text(away[1])}`,
         titleHeader: lg ? text(lg[1]) : '',
         titleFooter: when,
-        image: logo ? logo[1] : null,
+        image: logo ? abs(logo[1]) : null,
         imageFiller: 'smart',
         color: live ? 'msx-red' : 'msx-glass',
-        action: 'link:' + new URL(url, SITE + '/').href + '#player_block',
+        action: 'link:' + abs(url) + '#player_block',
       }]);
     }
   }
@@ -129,81 +138,110 @@ function buildLiveball(h) {
 
 async function pushLiveballJson(h) {
   const tok = process.env.GH_TOKEN, repo = process.env.GITHUB_REPOSITORY;
-  if (!tok || !repo) return;
-  let items = buildLiveball(h);
-  if (!items.length) {
-    // матчей для плиток нет (все завершены / сегодня не играют) — показываем это, а не старый список.
-    // Но только если это настоящая главная со списком матчей, а не страница-заглушка сайта.
-    if (!/class="lb-fixture"/.test(h)) return;
-    items = [{ title: 'Сейчас матчей нет', titleFooter: 'Новые появятся, когда сайт их выставит', icon: 'event-busy', color: 'msx-glass', action: 'link:' + SITE + '/' }];
-  }
-  const key = JSON.stringify(items);
-  if (key === lbLastItems && Date.now() - lbLastPush < 10 * 60e3) return;
-  if (Date.now() - lbLastPush < 60e3) return;
-  const now = new Date(Date.now() + 4 * 3600e3);
-  const stamp = `${String(now.getUTCHours()).padStart(2, '0')}:${String(now.getUTCMinutes()).padStart(2, '0')}`;
-  const data = {
-    type: 'list',
-    headline: 'LiveBall · футбол',
-    template: { type: 'separate', layout: '0,0,3,2', color: 'msx-glass' },
-    items: [
-      { title: 'LiveBall', titleFooter: 'Все матчи · обновлено ' + stamp, icon: 'sports-soccer', color: 'msx-blue', action: 'link:' + SITE + '/' },
-      ...items,
-    ],
-  };
-  const api = `https://api.github.com/repos/${repo}/contents/data/liveball.json`;
-  const hdr = { Authorization: 'Bearer ' + tok, Accept: 'application/vnd.github+json', 'User-Agent': 'msx-scraper' };
-  for (let i = 0; i < 2; i++) {
-    if (!lbSha) lbSha = (await (await fetch(`${api}?ref=${encodeURIComponent(PAGES_BRANCH)}`, { headers: hdr })).json()).sha;
-    const r = await fetch(api, {
-      method: 'PUT',
-      headers: hdr,
-      body: JSON.stringify({
-        message: 'liveball: update (home PC)',
-        branch: PAGES_BRANCH,
-        sha: lbSha,
-        content: Buffer.from(JSON.stringify(data, null, 1)).toString('base64'),
-        committer: { name: 'msx-bot', email: 'msx-bot@users.noreply.github.com' },
-      }),
-    });
-    if (r.ok) {
-      lbSha = (await r.json()).content.sha;
-      lbLastItems = key;
-      lbLastPush = Date.now();
-      console.log(`  плитки матчей обновлены (${items.length})`);
-      return;
+  if (!tok || !repo || lbBusy) return;
+  lbBusy = true;
+  try {
+    let items = buildLiveball(h);
+    if (!items.length) {
+      // «Матчей нет» только если все найденные матчи действительно завершены.
+      // Если матчей не найдено или есть незавершённые, это заглушка или новая разметка.
+      const states = [...h.matchAll(/class="lb-fixture"[^>]*?data-st="(\w+)"/g)].map(m => m[1]);
+      if (!states.length || states.some(s => !LB_DONE.includes(s))) return;
+      items = [{ title: 'Сейчас матчей нет', titleFooter: 'Новые появятся, когда сайт их выставит', icon: 'event-busy', color: 'msx-glass', action: 'link:' + SITE + '/' }];
     }
+
+    const key = JSON.stringify(items);
+    if (key === lbLastItems && Date.now() - lbLastPush < 10 * 60e3) return;
+    if (Date.now() - lbLastPush < 60e3) return;
+
+    const now = new Date(Date.now() + 4 * 3600e3);
+    const stamp = `${String(now.getUTCHours()).padStart(2, '0')}:${String(now.getUTCMinutes()).padStart(2, '0')}`;
+    const data = {
+      type: 'list',
+      headline: 'LiveBall · футбол',
+      template: { type: 'separate', layout: '0,0,3,2', color: 'msx-glass' },
+      items: [
+        { title: 'LiveBall', titleFooter: 'Все матчи · обновлено ' + stamp, icon: 'sports-soccer', color: 'msx-blue', action: 'link:' + SITE + '/' },
+        ...items,
+      ],
+    };
+
+    const api = `https://api.github.com/repos/${repo}/contents/data/liveball.json`;
+    const hdr = { Authorization: 'Bearer ' + tok, Accept: 'application/vnd.github+json', 'User-Agent': 'msx-scraper' };
+
+    for (let i = 0; i < 2; i++) {
+      if (!lbSha) {
+        const got = await fetch(`${api}?ref=${encodeURIComponent(PAGES_BRANCH)}`, { headers: hdr, signal: AbortSignal.timeout(15000) });
+        if (got.ok) lbSha = (await got.json()).sha;
+        else if (got.status !== 404) { // 404: файла ещё нет, создадим
+          console.log('  liveball.json: HTTP ' + got.status);
+          return;
+        }
+      }
+      const r = await fetch(api, {
+        method: 'PUT',
+        headers: hdr,
+        signal: AbortSignal.timeout(15000),
+        body: JSON.stringify({
+          message: 'liveball: update (home PC)',
+          branch: PAGES_BRANCH,
+          sha: lbSha || undefined,
+          content: Buffer.from(JSON.stringify(data, null, 1)).toString('base64'),
+          committer: { name: 'msx-bot', email: 'msx-bot@users.noreply.github.com' },
+        }),
+      });
+      if (r.ok) {
+        lbSha = (await r.json()).content.sha;
+        lbLastItems = key;
+        lbLastPush = Date.now();
+        console.log(`  плитки матчей обновлены (${items.length})`);
+        return;
+      }
+      lbSha = null;
+      if (i) console.log('  liveball.json: HTTP ' + r.status);
+    }
+  } catch (e) {
     lbSha = null;
-    if (i) console.log('  liveball.json: HTTP ' + r.status);
+    console.log('  liveball.json: ' + e.message);
+  } finally {
+    lbBusy = false;
   }
 }
 
 function publish() {
   if (!SEARCH) return;
+  const tok = process.env.GH_TOKEN;
+  if (!tok) return;
+  const basic = Buffer.from('x-access-token:' + tok).toString('base64');
+  const auth = ['-c', 'http.extraheader=AUTHORIZATION: basic ' + basic];
+  const id = ['-c', 'user.name=github-actions[bot]',
+    '-c', 'user.email=github-actions[bot]@users.noreply.github.com'];
+  const g = (...a) => execFileSync('git', a, { stdio: 'pipe', timeout: 60000 }).toString();
+  // в лог идёт только stderr git, без команды с токеном
+  const why = e => String(e.stderr || e.code || 'ошибка').split(basic).join('***').trim();
+
   try {
-    const tok = process.env.GH_TOKEN;
-    if (!tok) return;
-    const auth = 'AUTHORIZATION: basic ' + Buffer.from('x-access-token:' + tok).toString('base64');
-    const g = (...a) => execFileSync('git', a, { stdio: 'pipe' }).toString();
     g('add', '-A', 'index.m3u8', OUT_DIR);
-    try {
-      g('-c', 'user.name=github-actions[bot]',
-        '-c', 'user.email=github-actions[bot]@users.noreply.github.com',
-        'commit', '-q', '-m', 'Update stream links');
-    } catch (e) { return; }
-    for (let i = 0; i < 3; i++) {
-      try {
-        g('-c', 'http.extraheader=' + auth, 'pull', '-q', '--rebase', '-X', 'theirs', 'origin', 'main');
-        g('-c', 'http.extraheader=' + auth, 'push', '-q', 'origin', 'HEAD:main');
-        console.log('  → отправлено на GitHub');
-        return;
-      } catch (e) {
-        try { g('rebase', '--abort'); } catch (e2) {}
-      }
-    }
-    console.log('  publish: не удалось отправить, отправлю в следующий раз');
+    // diff --cached --quiet завершается с ошибкой, если есть что коммитить
+    try { g('diff', '--cached', '--quiet'); }
+    catch { g(...id, 'commit', '-q', '-m', 'Update stream links'); }
+    // нечего отправлять, включая старые коммиты
+    if (g('rev-list', '--count', 'origin/main..HEAD').trim() === '0') return;
   } catch (e) {
-    console.log('  publish:', e.message.split('\n')[0]);
+    console.log('  git: ' + why(e));
+    return;
+  }
+
+  for (let i = 0; i < 3; i++) {
+    try {
+      g(...id, ...auth, 'pull', '-q', '--rebase', '--autostash', '-X', 'theirs', 'origin', 'main');
+      g(...auth, 'push', '-q', 'origin', 'HEAD:main');
+      console.log('  → отправлено на GitHub');
+      return;
+    } catch (e) {
+      try { g('rebase', '--abort'); } catch {}
+      if (i === 2) console.log('  не удалось отправить: ' + why(e));
+    }
   }
 }
 
@@ -230,7 +268,13 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     }
     fs.mkdirSync(profile, { recursive: true });
     if (!fs.existsSync(targetState)) fs.copyFileSync(sourceState, targetState);
-    if (!fs.existsSync(targetProfile)) fs.cpSync(sourceProfile, targetProfile, { recursive: true });
+    if (!fs.existsSync(targetProfile)) {
+      // сначала во временную папку, чтобы не осталась неполная копия
+      const tmp = targetProfile + '.tmp';
+      fs.rmSync(tmp, { recursive: true, force: true });
+      fs.cpSync(sourceProfile, tmp, { recursive: true });
+      fs.renameSync(tmp, targetProfile);
+    }
   }
   const optsFor = () => ({
     headless: !headed,
@@ -256,15 +300,24 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     } catch (err) {
       throw new Error('Не удалось открыть Chrome с копией ' + profileArg + '. Закройте Chrome и проверьте папку профиля. Причина: ' + err.message);
     }
-    page = context.pages()[0] || await context.newPage();
-    await page.addInitScript(() => {
-      Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
-      if (!window.chrome) window.chrome = { runtime: {} };
-    }).catch(() => {});
-    page.on('response', r => {
-      if (r.url().includes('/api/c/')) apiCount++;
+    const opened = context;
+    opened.on('close', () => {
+      if (context === opened) { context = null; page = null; }
     });
-    await page.goto(SITE + '/', { waitUntil: 'domcontentloaded', timeout: 45000 });
+    try {
+      page = context.pages()[0] || await context.newPage();
+      await page.addInitScript(() => {
+        Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
+        if (!window.chrome) window.chrome = { runtime: {} };
+      }).catch(() => {});
+      page.on('response', r => {
+        if (r.url().includes('/api/c/')) apiCount++;
+      });
+      await page.goto(SITE + '/', { waitUntil: 'domcontentloaded', timeout: 45000 });
+    } catch (e) {
+      await closeBrowser();
+      throw e;
+    }
     console.log('  (браузер открыт: ' + (headed ? 'видимый' : 'невидимый') + ', копия ' + profileDirectory + ', данные ' + profile + ')');
   }
 
@@ -276,12 +329,12 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     console.log('  (браузер закрыт)');
   }
 
-  const decode = s => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').trim();
+  const decode = s => s.replace(/<[^>]+>/g, '').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').trim();
 
   async function fetchLive() {
     const r = await fetch(SITE + '/', { headers: { 'User-Agent': UA, 'Accept-Language': 'ru-RU,ru;q=0.9' }, signal: AbortSignal.timeout(25000) });
     const h = await r.text();
-    if (r.status === 200) lbPending = pushLiveballJson(h).catch(e => console.log('  liveball.json:', e.message));
+    if (r.status === 200 && !lbBusy) lbPending = pushLiveballJson(h).catch(e => console.log('  liveball.json:', e.message));
     const all = [];
     for (const m of h.matchAll(/<a class="lb-fixture" href="([^"]+)" data-st="(\w+)"(?: data-ts="(\d+)")?([\s\S]*?)<\/a>/g)) {
       const home = decode((m[4].match(/lb-fixture__home"><span>([\s\S]*?)<\/span>/) || [])[1] || '');
@@ -295,6 +348,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
 
   async function browserLive() {
     await openBrowser();
+    await page.goto(SITE + '/', { waitUntil: 'domcontentloaded', timeout: 45000 });
     const ok = await page.waitForSelector('a.lb-fixture', { timeout: 20000 }).then(() => true).catch(() => false);
     if (!ok && !headed) {
       console.log('  главная: невидимый браузер не пустили — перехожу на Chrome');
@@ -302,7 +356,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       headed = true;
       return browserLive();
     }
-    lbPending = pushLiveballJson(await page.content()).catch(e => console.log('  liveball.json:', e.message));
+    if (!lbBusy) lbPending = pushLiveballJson(await page.content()).catch(e => console.log('  liveball.json:', e.message));
     nextKick = Math.min(Infinity, ...(await page.$$eval('a.lb-fixture:not([data-st="live"])', ls => ls.map(a => +a.getAttribute('data-ts') * 1000).filter(Boolean))).filter(t => t > Date.now() - 5 * 60e3));
     const l = await page.$$eval('a.lb-fixture[data-st="live"]', links => links.map(a => {
       const t = s => (a.querySelector(s)?.textContent || '').trim();
@@ -496,7 +550,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       }
     }
 
-    if (streamUrl) await page.waitForTimeout(2500);
+    if (streamUrl && page) await page.waitForTimeout(2500);
     if (await hasStreamError()) {
       if (streamUrl) ignoredStreamUrls.add(streamUrl);
       streamUrl = '';
@@ -603,6 +657,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       const url = await search(m, 1);
       if (url) {
         found.push({ ...m, url });
+        known[m.id] = url;
         delete noLink[m.id];
         console.log(`  ${m.id} ${m.title}: ссылка найдена — ${m.via || 'способ не определён'}`);
         if (writeOut(false)) publish();
@@ -621,6 +676,6 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     await closeBrowser();
   }
 
-  writeOut(true);
+  if (writeOut(true)) publish();
   console.log(`Готово: ${found.length} из ${live.length} матчей.`);
 })();
