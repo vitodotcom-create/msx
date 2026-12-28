@@ -9,28 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 13:14",
+   "titleFooter": "Все матчи · обновлено 20:21",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Сидней — Макартур",
-   "titleHeader": "A-Лига",
-   "titleFooter": "● LIVE 56′ · 1 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/188.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1593729#player_block"
-  },
-  {
-   "title": "Ирак (U-20) — Иран (U-20)",
-   "titleHeader": "Товарищеский матч",
-   "titleFooter": "28.12 · 16:00",
-   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1667368#player_block"
   },
   {
    "title": "Некакса — Monarcas",
