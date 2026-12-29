@@ -81,6 +81,7 @@ a.card.next:focus,a.card.next:hover{border-color:#fff}
 <a class="card folder" href="#f=setanta"><div class="fimg logoimg bg-setanta" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/5/51/Setanta_Sports_black.svg')"></div><div class="info"><div class="t">Setanta</div><div class="f">8 каналов · прямой эфир</div></div></a>
 <a class="card folder" id="ytt" href="#" style="display:none"><div class="fimg" id="ytimg"><span class="badge">● LIVE</span></div><div class="info"><div class="t">Парламент Армении</div><div class="f" id="ytsub">прямая трансляция</div></div></a>
 </div>
+<div id="pin" class="row"></div>
 <div id="sec-series" style="display:none"><h2>Сериалы</h2><div id="series" class="row"></div>
 <h2>Просмотренные <small id="wcount"></small></h2><div id="watched" class="row"></div>
 <div class="row" style="margin-top:22px"><a class="card big" href="login.html"><div class="t">Вход в seasonvar</div><div class="f">крупная форма для пульта</div></a></div></div>
@@ -101,7 +102,7 @@ function tile(i){var img=i.image?'<div class="poster" style="height:'+(i.title.i
  return '<a class="card'+(i.image?'':' big')+mark(i)+'" href="'+esc(href(i.action))+'">'+img+'<div class="info"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';}
 function route(){var h=location.hash,m=h.match(/^#v=(.+)$/),f=(h.match(/^#f=(\w+)/)||[])[1]||'';
  function sh(id,on){document.getElementById(id).style.display=on?'':'none';}
- sh('home',!m&&!f);sh('sec-series',f=='series');sh('sec-fast',f=='fast');sh('sec-match',f=='match');sh('sec-setanta',f=='setanta');sh('sec-foot',!m&&!f);sh('view',!!m);
+ sh('home',!m&&!f);sh('pin',!m&&!f);sh('sec-series',f=='series');sh('sec-fast',f=='fast');sh('sec-match',f=='match');sh('sec-setanta',f=='setanta');sh('sec-foot',!m&&!f);sh('view',!!m);
  document.getElementById('ttl').innerHTML=f=='series'?'Мои <span>сериалы</span>':f=='fast'?'Fast <span>TV</span>':f=='match'?'Матч <span>ТВ</span>':f=='setanta'?'Setanta <span>Sports</span>':'Моё <span>ТВ</span>';
  window.scrollTo(0,0);
  if(!m){var fc=document.querySelector(f=='series'?'#series a.card':f=='fast'?'#sec-fast a.card':f=='match'?'#sec-match a.card':f=='setanta'?'#sec-setanta a.card':'#home a.card');if(fc)fc.focus();return;}
@@ -199,7 +200,13 @@ function mid(i){return +(((i.action||'').match(/\/match\/(?:[a-z0-9-]*-)?(\d+)/i
 function sortMatches(items){var head=items.filter(function(i){return !i.image;}),rest=items.filter(function(i){return i.image;});
  rest.sort(function(a,b){var la=(a.titleFooter||'').indexOf('LIVE')>=0?0:1,lb=(b.titleFooter||'').indexOf('LIVE')>=0?0:1;
   return la-lb||lgRank(a)-lgRank(b)||kickoff(a)-kickoff(b)||mid(a)-mid(b);});return head.concat(rest);}
-function matches(d,el){var h='';sortMatches(d.items).forEach(function(i,n){
+// Закреплённые матчи (номера с liveball) — отдельный ряд сразу под большими плитками, в этом порядке.
+// Когда матч закончился и пропал из данных, плитка исчезает сама.
+var PIN=[1557546,1557542];
+function matches(d,el){var h='';
+ if(el=='lb'){var pinned=d.items.filter(function(i){return PIN.indexOf(mid(i))>=0;}).sort(function(a,b){return PIN.indexOf(mid(a))-PIN.indexOf(mid(b));});
+  matches({items:pinned},'pin');d={items:d.items.filter(function(i){return PIN.indexOf(mid(i))<0;})};}
+ (el=='pin'?d.items:sortMatches(d.items)).forEach(function(i,n){
  if(!i.image){h+='<a class="card big" href="'+esc(url(i.action))+'"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></a>';if(el=='lb')document.getElementById('lbtime').textContent=i.titleFooter.replace('Все матчи · ','');return;}
  var live=(i.titleFooter||'').indexOf('LIVE')>=0;
  var card='<a class="card match'+(live?' live':'')+'" href="'+esc(watchHref(url(i.action)))+'"><img src="'+esc(i.image)+'"><div><div class="h">'+esc(i.titleHeader)+'</div><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';
