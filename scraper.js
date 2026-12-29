@@ -394,7 +394,21 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       }
       return false;
     };
+    const clickAccessibleButton = async (name, label) => {
+      for (const frame of page.frames()) {
+        try {
+          const item = frame.getByRole('button', { name }).first();
+          if (await item.count() && await item.isVisible()) {
+            await item.click({ timeout: 4000 });
+            console.log(`    (клик: ${label}, фрейм ${frame.url().slice(0, 100)})`);
+            return true;
+          }
+        } catch (e) {}
+      }
+      return false;
+    };
     const clickPlay = async (label = 'Play') => {
+      if (await clickAccessibleButton(/воспроизвести|play/i, label)) return true;
       const selectors = [
         '#player .lb-play', '.lb-play', '[class~="lb-play"]',
         'button[aria-label*="play" i]', '[role="button"][aria-label*="play" i]',
@@ -413,6 +427,19 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
             }
           } catch (e) {}
         }
+      }
+      return false;
+    };
+    const clickSkip = async () => {
+      if (await clickAccessibleButton(/пропустить|skip/i, 'Пропустить')) return true;
+      for (const frame of page.frames()) {
+        try {
+          const item = frame.locator("button:has-text('Пропустить'), button:has-text('Skip'), [role='button']:has-text('Пропустить'), [class*=skip], [class*=Skip]").first();
+          if (await item.count() && await item.isVisible()) {
+            await item.click({ timeout: 3000 });
+            return true;
+          }
+        } catch (e) {}
       }
       return false;
     };
@@ -479,14 +506,10 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
           takeDownloadedStream();
           await scanHiddenM3u8();
           await page.waitForTimeout(500);
-          try {
-            const skip = await page.$("button:has-text('Пропустить'), button:has-text('Skip'), [role='button']:has-text('Пропустить'), [class*=skip], [class*=Skip]");
-            if (skip) {
-              await skip.click({ timeout: 2000 });
-              skipClicked = true;
-              console.log('    (нажал «Пропустить»)');
-            }
-          } catch (e) {}
+          if (await clickSkip()) {
+            skipClicked = true;
+            console.log('    (нажал «Пропустить»)');
+          }
         }
         if (!skipClicked) console.log('    («Пропустить» не появилась)');
 
@@ -639,3 +662,4 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   writeOut(true);
   console.log(`Готово: ${found.length} из ${live.length} матчей.`);
 })();
+
