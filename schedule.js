@@ -7,12 +7,13 @@ const YEREVAN = 'Asia/Yerevan';
 const WINDOW_MS = 5 * 60 * 1000;
 
 function localDate(ms) {
-  return new Intl.DateTimeFormat('en-CA', {
+  const parts = Object.fromEntries(new Intl.DateTimeFormat('en-US', {
     timeZone: YEREVAN,
     year: 'numeric',
     month: '2-digit',
     day: '2-digit',
-  }).format(new Date(ms));
+  }).formatToParts(new Date(ms)).map(p => [p.type, p.value]));
+  return `${parts.year}-${parts.month}-${parts.day}`;
 }
 
 function writeOutput(values) {
