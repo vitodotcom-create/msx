@@ -174,6 +174,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         viewport: { width: 390, height: 844 },
         isMobile: true,
         hasTouch: true,
+        ignoreHTTPSErrors: true,
         extraHTTPHeaders: { Referer: 'https://liveball.sx/' },
       }
     );
