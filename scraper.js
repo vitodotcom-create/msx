@@ -1,67 +1,22 @@
 const { execFileSync } = require('child_process');
-let chromium;
-try {
-  ({ chromium, devices } = require('playwright'));
-} catch (firstError) {
-  try {
-    ({ chromium, devices } = require(require.resolve('playwright', { paths: [process.cwd()] })));
-  } catch (err) {
-    throw new Error('Playwright не найден. Запустите файл из папки репозитория, где он установлен, или установите пакет командой npm install playwright.');
-  }
-}
+const { webkit } = require('playwright');
 const fs = require('fs');
 const path = require('path');
 
-const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36';
+const UA_IPHONE = 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1';
 const SITE = 'https://liveball.sx';
 const OUT_DIR = 'streams';
 const MAX_MATCHES = 20;
-const WAIT_SEC = +process.env.WAIT_SEC || 45;
 
-const requested = process.argv.slice(2).join(',') || process.env.MATCH_ID || '';
-const wanted = requested.split(/[\s,]+/).filter(Boolean);
-const SEARCH = process.env.SEARCH === '1' || wanted.length > 0;
+const SEARCH = process.env.SEARCH === '1';
+const wanted = (process.argv.slice(2).join(',') || process.env.MATCH_ID || '')
+  .split(/[\s,]+/).filter(Boolean);
 
 let known = {};
 try { known = JSON.parse(fs.readFileSync(path.join(OUT_DIR, 'list.json'), 'utf8')); if (Array.isArray(known)) known = {}; } catch (e) {}
 let noLink = {};
 try { noLink = JSON.parse(fs.readFileSync(path.join(OUT_DIR, 'none.json'), 'utf8')); } catch (e) {}
-const stillValid = url => { const m = url.match(/\.(\d{10})\.(\d{10})\./); return m3u8Rank(url) > 0 && (!m || +m[2] * 1000 - Date.now() > 30 * 60 * 1000); };
-const DOWNLOAD_DIR = path.join(process.env.USERPROFILE || 'C:/Users/Vito0', 'Downloads');
-const m3u8Rank = u => /none\.m3u8|liveball\.sx\/video\/hls\/live\/index\.m3u8/i.test(u) ? 0 : /\/live\/[^/?]+\/play\.m3u8/i.test(u) ? 4 : /play\.m3u8/i.test(u) ? 3 : /index\.m3u8/i.test(u) ? 2 : /\.m3u8/i.test(u) ? 1 : 0;
-function snapshotDownloadCSVs() {
-  const snapshot = new Map();
-  try {
-    for (const name of fs.readdirSync(DOWNLOAD_DIR)) {
-      if (!/^download(?: \(\d+\))?\.csv$/i.test(name)) continue;
-      const file = path.join(DOWNLOAD_DIR, name);
-      const stat = fs.statSync(file);
-      snapshot.set(name, `${stat.size}:${stat.mtimeMs}`);
-    }
-  } catch (e) {}
-  return snapshot;
-}
-function findNewDownloadedStream(snapshot) {
-  const candidates = [];
-  try {
-    for (const name of fs.readdirSync(DOWNLOAD_DIR)) {
-      if (!/^download(?: \(\d+\))?\.csv$/i.test(name)) continue;
-      const file = path.join(DOWNLOAD_DIR, name);
-      const stat = fs.statSync(file);
-      if (snapshot.get(name) === `${stat.size}:${stat.mtimeMs}`) continue;
-      candidates.push({ file, mtimeMs: stat.mtimeMs });
-    }
-  } catch (e) {}
-  candidates.sort((a, b) => b.mtimeMs - a.mtimeMs);
-  for (const candidate of candidates) {
-    try {
-      const urls = fs.readFileSync(candidate.file, 'utf8').match(/https?:\/\/[^\s,;"'<>]+/g) || [];
-      const stream = urls.map(u => u.trim()).find(u => m3u8Rank(u) >= 3);
-      if (stream) return stream;
-    } catch (e) {}
-  }
-  return '';
-}
+const stillValid = url => { const m = url.match(/\.(\d{10})\.(\d{10})\./); return !m || +m[2] * 1000 - Date.now() > 30 * 60 * 1000; };
 
 let ctx = null;
 function writeOut(final) {
@@ -93,7 +48,7 @@ function writeOut(final) {
 }
 
 const PAGES_BRANCH = 'claude/focused-ritchie-npbods';
-let lbSha = null, lbLastItems = '', lbLastPush = 0, lbPending = null;
+let lbSha = null, lbLastItems = '', lbLastPush = 0;
 function buildLiveball(h) {
   const text = x => x.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ').trim();
   const pad = n => String(n).padStart(2, '0');
@@ -130,13 +85,8 @@ function buildLiveball(h) {
 async function pushLiveballJson(h) {
   const tok = process.env.GH_TOKEN, repo = process.env.GITHUB_REPOSITORY;
   if (!tok || !repo) return;
-  let items = buildLiveball(h);
-  if (!items.length) {
-    // матчей для плиток нет (все завершены / сегодня не играют) — показываем это, а не старый список.
-    // Но только если это настоящая главная со списком матчей, а не страница-заглушка сайта.
-    if (!/class="lb-fixture"/.test(h)) return;
-    items = [{ title: 'Сейчас матчей нет', titleFooter: 'Новые появятся, когда сайт их выставит', icon: 'event-busy', color: 'msx-glass', action: 'link:' + SITE + '/' }];
-  }
+  const items = buildLiveball(h);
+  if (!items.length) return;
   const key = JSON.stringify(items);
   if (key === lbLastItems && Date.now() - lbLastPush < 10 * 60e3) return;
   if (Date.now() - lbLastPush < 60e3) return;
@@ -210,74 +160,28 @@ function publish() {
 const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`;
 
 (async () => {
-  let headed = process.env.HEADED !== '0';
-  const argsHeaded = ['--mute-audio', '--window-position=80,80',
-    '--disable-background-timer-throttling',
-    '--disable-renderer-backgrounding',
-    '--disable-backgrounding-occluded-windows',
-    '--no-first-run', '--no-default-browser-check'];
-  const chromeExe = 'C:/Program Files/Google/Chrome/Application/chrome.exe';
-  const profile = 'C:/Users/Vito0/AppData/Local/ChromeIPhone';
-  const profileDirectory = 'Default';
-  const profileArg = '--profile-directory=' + profileDirectory;
-  const iphone = devices['iPhone 13'];
-  const optsFor = () => ({
-    userAgent: iphone.userAgent,
-    viewport: iphone.viewport,
-    screen: iphone.screen,
-    deviceScaleFactor: iphone.deviceScaleFactor,
-    isMobile: iphone.isMobile,
-    hasTouch: iphone.hasTouch,
-    headless: !headed,
-    args: [...(headed ? argsHeaded : ['--mute-audio']), profileArg],
-    locale: 'ru-RU',
-    extraHTTPHeaders: { Referer: 'https://liveball.sx/' },
-  });
+  const headed = process.env.HEADED !== '0';
+  let context = null, page = null, apiCount = 0;
 
-  let context = null, page = null, apiCount = 0, nextKick = Infinity;
-  let hlsProbe = null;
   async function openBrowser() {
     if (context) return;
-    const opts = optsFor();
-    try {
-      context = await chromium.launchPersistentContext(profile, {
-        ignoreDefaultArgs: ['--disable-extensions'],
-        ...opts,
-        executablePath: chromeExe,
-        chromiumSandbox: true,
-      });
-    } catch (err) {
-      throw new Error('Не удалось открыть Chrome с профилем ' + profile + ' (' + profileArg + '). Если этот профиль уже открыт в Chrome, закройте его и запустите скрипт ещё раз. Причина: ' + err.message);
-    }
+    context = await webkit.launchPersistentContext(
+      path.join(process.cwd(), 'webkit-iphone-profile'),
+      {
+        headless: !headed,
+        userAgent: UA_IPHONE,
+        locale: 'ru-RU',
+        viewport: { width: 390, height: 844 },
+        isMobile: true,
+        hasTouch: true,
+        extraHTTPHeaders: { Referer: 'https://liveball.sx/' },
+      }
+    );
     page = context.pages()[0] || await context.newPage();
-    await page.addInitScript(() => {
-      Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
-      if (!window.chrome) window.chrome = { runtime: {} };
-
-      // Diagnostic P1 mode: make Chromium take the native-HLS branch used when MSE is absent.
-      if (new URL(location.href).searchParams.has('__native_hls')) {
-        for (const name of ['MediaSource', 'ManagedMediaSource']) {
-          try { Object.defineProperty(window, name, { configurable: true, value: undefined }); } catch (e) {}
-        }
-        const nativeCanPlayType = HTMLMediaElement.prototype.canPlayType;
-        HTMLMediaElement.prototype.canPlayType = function (type) {
-          if (/mpegurl/i.test(type)) return 'probably';
-          return nativeCanPlayType.call(this, type);
-        };
-      }
-    }).catch(() => {});
     page.on('response', r => {
-      const url = r.url();
-      if (url.includes('/api/c/')) apiCount++;
-      if (/\/live\/[^/?]+\/play\.m3u8(?:\?|$)/i.test(url)) {
-        const status = r.status();
-        const contentType = r.headers()['content-type'] || '(content-type отсутствует)';
-        console.log(`    [HLS] HTTP ${status} ${contentType} ${url.split('?')[0]}`);
-        if (hlsProbe && status === 200 && /mpegurl/i.test(contentType)) hlsProbe.ok = true;
-      }
+      if (r.url().includes('/api/c/')) apiCount++;
     });
-    await page.goto(SITE + '/', { waitUntil: 'domcontentloaded', timeout: 45000 });
-    console.log('  (браузер открыт: ' + (headed ? 'видимый' : 'невидимый') + ', профиль ' + profileDirectory + ', данные ' + profile + ')');
+    console.log(`  (браузер открыт: ${headed ? 'видимый' : 'невидимый'}, iPhone/Safari UA, профиль webkit-iphone-profile)`);
   }
 
   async function closeBrowser() {
@@ -291,9 +195,9 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   const decode = s => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').trim();
 
   async function fetchLive() {
-    const r = await fetch(SITE + '/', { headers: { 'User-Agent': UA, 'Accept-Language': 'ru-RU,ru;q=0.9' }, signal: AbortSignal.timeout(25000) });
+    const r = await fetch(SITE + '/', { headers: { 'User-Agent': UA_IPHONE, 'Accept-Language': 'ru-RU,ru;q=0.9' }, signal: AbortSignal.timeout(25000) });
     const h = await r.text();
-    if (r.status === 200) lbPending = pushLiveballJson(h).catch(e => console.log('  liveball.json:', e.message));
+    if (r.status === 200) pushLiveballJson(h).catch(e => console.log('  liveball.json:', e.message));
     const all = [];
     for (const m of h.matchAll(/<a class="lb-fixture" href="([^"]+)" data-st="(\w+)"(?: data-ts="(\d+)")?([\s\S]*?)<\/a>/g)) {
       const home = decode((m[4].match(/lb-fixture__home"><span>([\s\S]*?)<\/span>/) || [])[1] || '');
@@ -301,21 +205,15 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       all.push({ id: m[1].split('/').pop(), st: m[2], ts: +m[3] || 0, title: home && away ? `${home} — ${away}` : '' });
     }
     if (!all.length) throw new Error(`на главной нет матчей (HTTP ${r.status}, ${h.length} байт)`);
-    nextKick = Math.min(...all.filter(m => m.st !== 'live' && m.ts * 1000 > Date.now() - 5 * 60e3).map(m => m.ts * 1000), Infinity);
     return all.filter((m, i, a) => m.id && m.st === 'live' && a.findIndex(x => x.id === m.id) === i).slice(0, MAX_MATCHES);
   }
 
   async function browserLive() {
     await openBrowser();
+    await page.goto(SITE + '/', { waitUntil: 'domcontentloaded', timeout: 45000 });
     const ok = await page.waitForSelector('a.lb-fixture', { timeout: 20000 }).then(() => true).catch(() => false);
-    if (!ok && !headed) {
-      console.log('  главная: невидимый браузер не пустили — перехожу на Chrome');
-      await closeBrowser();
-      headed = true;
-      return browserLive();
-    }
-    lbPending = pushLiveballJson(await page.content()).catch(e => console.log('  liveball.json:', e.message));
-    nextKick = Math.min(Infinity, ...(await page.$$eval('a.lb-fixture:not([data-st="live"])', ls => ls.map(a => +a.getAttribute('data-ts') * 1000).filter(Boolean))).filter(t => t > Date.now() - 5 * 60e3));
+    if (!ok) console.log('  главная: WebKit не пустили / нет разметки');
+    pushLiveballJson(await page.content()).catch(e => console.log('  liveball.json:', e.message));
     const l = await page.$$eval('a.lb-fixture[data-st="live"]', links => links.map(a => {
       const t = s => (a.querySelector(s)?.textContent || '').trim();
       const home = t('.lb-fixture__home span');
@@ -345,216 +243,51 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   const search = async (m, attempts) => {
     await openBrowser();
     let streamUrl = '';
-    const hlsProbeState = { ok: false };
-    hlsProbe = hlsProbeState;
-    const ignoredStreamUrls = new Set();
-    let activePlayer = 'P1';
-    let downloadSnapshot = snapshotDownloadCSVs();
-    const takeDownloadedStream = () => {
-      if (streamUrl && m3u8Rank(streamUrl) >= 3) return;
-      const downloaded = findNewDownloadedStream(downloadSnapshot);
-      if (downloaded && !ignoredStreamUrls.has(downloaded) && (!streamUrl || m3u8Rank(downloaded) > m3u8Rank(streamUrl))) { streamUrl = downloaded; m.via = "ссылка из CSV для матча " + m.id; console.log("    (CSV ссылка привязана к ID " + m.id + ")"); }
-    };
-    let lastHiddenScan = 0;
-    const scanHiddenM3u8 = async (force = false) => {
-      if (!force && Date.now() - lastHiddenScan < 2500) return;
-      lastHiddenScan = Date.now();
-      try {
-        const sources = [];
-        for (const frame of page.frames()) {
-          try {
-            const text = await frame.evaluate(() => {
-              const attrs = [...document.querySelectorAll('[href], [src], [data-src], [data-url], [data-stream]')]
-                .flatMap(el => ['href', 'src', 'data-src', 'data-url', 'data-stream'].map(k => el.getAttribute(k)).filter(Boolean));
-              const resources = performance.getEntriesByType('resource').map(x => x.name);
-              return [document.documentElement?.outerHTML || '', ...attrs, ...resources].join('\n');
-            });
-            sources.push({ base: frame.url(), text });
-          } catch (e) {}
-        }
-        const links = new Set();
-        for (const source of sources) {
-          const normalized = source.text.replace(/\\u0026/gi, '&').replace(/\\u003a/gi, ':').replace(/\\u002f/gi, '/').replace(/\\\//g, '/').replace(/&amp;/gi, '&');
-          const raw = normalized.match(/(?:https?:\/\/|\/)[^\s"'<>\\]*?\.m3u8(?:\?[^\s"'<>\\]*)?/gi) || [];
-          for (const item of raw) {
-            try {
-              const url = new URL(item, source.base).href;
-              if (m3u8Rank(url) > 0 && !ignoredStreamUrls.has(url)) links.add(url);
-            } catch (e) {}
-          }
-        }
-        const candidate = [...links].sort((a, b) => m3u8Rank(b) - m3u8Rank(a))[0];
-        if (candidate && (!streamUrl || m3u8Rank(candidate) > m3u8Rank(streamUrl))) {
-          streamUrl = candidate;
-          m.via = 'm3u8 из скрытых данных страницы или iframe';
-          console.log('    (найдена m3u8 в странице/iframe)');
-        }
-      } catch (e) {}
-    };
-    let hasPlayer = false;
     const api0 = apiCount;
 
     const onRequest = r => {
       const u = r.url();
-      if (/p2p|pugovka|\/api\/c\/|m3u8|skibid/.test(u)) console.log('    [req] ' + u.slice(0, 160));
-      if (/p2p|pugovka|\/api\/c\//.test(u)) hasPlayer = true;
-      if (m3u8Rank(u) > 0 && !ignoredStreamUrls.has(u)) {
-        if (!streamUrl || m3u8Rank(u) > m3u8Rank(streamUrl)) { streamUrl = u; m.via = activePlayer === 'P2' ? 'резервный «Плеер 2»' : 'ссылка m3u8 из сетевого запроса'; }
+      if (/m3u8|pugovka|\/api\/c\//.test(u)) console.log('    [req] ' + u.slice(0, 160));
+      if (/\.m3u8/.test(u) && u.includes('sha=1')) {
+        if (!streamUrl || u.includes('play.m3u8')) streamUrl = u;
       }
-    };
-    const clickPlayerSelector = async selectors => {
-      for (const frame of page.frames()) {
-        for (const selector of selectors) {
-          try {
-            const item = frame.locator(selector).first();
-            if (await item.count() && await item.isVisible()) {
-              await item.click({ timeout: 2000 });
-              return true;
-            }
-          } catch (e) {}
-        }
-      }
-      return false;
-    };
-    const clickAccessibleButton = async (name, label) => {
-      for (const frame of page.frames()) {
-        try {
-          const item = frame.getByRole('button', { name }).first();
-          if (await item.count() && await item.isVisible()) {
-            await item.click({ timeout: 4000 });
-            console.log(`    (клик: ${label}, фрейм ${frame.url().slice(0, 100)})`);
-            return true;
-          }
-        } catch (e) {}
-      }
-      return false;
-    };
-    const clickPlay = async (label = 'Play') => {
-      if (await clickAccessibleButton(/воспроизвести|play/i, label)) return true;
-      const selectors = [
-        '#player .lb-play', '.lb-play', '[class~="lb-play"]',
-        'button[aria-label*="play" i]', '[role="button"][aria-label*="play" i]',
-        'button[title*="play" i]', '[role="button"][title*="play" i]',
-        'button:has-text("Play")', '[role="button"]:has-text("Play")',
-        'button:has-text("Воспроизвести")', '[role="button"]:has-text("Воспроизвести")',
-      ];
-      for (const frame of page.frames()) {
-        for (const selector of selectors) {
-          try {
-            const item = frame.locator(selector).first();
-            if (await item.count() && await item.isVisible()) {
-              await item.click({ timeout: 3000 });
-              console.log(`    (клик: ${label}, фрейм ${frame.url().slice(0, 100)})`);
-              return true;
-            }
-          } catch (e) {}
-        }
-      }
-      return false;
-    };
-    const clickSkip = async () => {
-      if (await clickAccessibleButton(/пропустить|skip/i, 'Пропустить')) return true;
-      for (const frame of page.frames()) {
-        try {
-          const item = frame.locator("button:has-text('Пропустить'), button:has-text('Skip'), [role='button']:has-text('Пропустить'), [class*=skip], [class*=Skip]").first();
-          if (await item.count() && await item.isVisible()) {
-            await item.click({ timeout: 3000 });
-            return true;
-          }
-        } catch (e) {}
-      }
-      return false;
-    };
-    const pickPlayer2 = async () => {
-      activePlayer = 'P2';
-      const clicked = await clickPlayerSelector([
-        '[data-p2o="1"]', '[p2o="1"]',
-        'button:has-text("Плеер 2")', 'button:has-text("Player 2")',
-      ]);
-      if (clicked) console.log('    (переключился на «Плеер 2»)');
-      else console.log('    (кнопка «Плеер 2» не найдена)');
-      return clicked;
-    };
-    const hasStreamError = async () => {
-      try {
-        const text = await page.locator('body').innerText({ timeout: 2000 });
-        return /Трансляция не загрузилась|Источник не ответил или прервался/i.test(text);
-      } catch (e) { return false; }
     };
     context.on('request', onRequest);
 
     try {
       for (let attempt = 1; attempt <= attempts && !streamUrl; attempt++) {
-        activePlayer = 'P1';
         if (attempt > 1) console.log(`  ${m.id}: повторная попытка`);
-        // Request the P1 player directly. The site otherwise redirects this profile to ?p2o=1.
-        await page.goto(`${SITE}/match/${m.id}?p1o=1&__native_hls=1`, { waitUntil: 'domcontentloaded', timeout: 45000 });
+        await page.goto(`${SITE}/match/${m.id}`, { waitUntil: 'domcontentloaded', timeout: 45000 });
+
+        // Play (если есть)
         try {
-          await page.locator('#player_block').scrollIntoViewIfNeeded({ timeout: 10000 });
-          console.log('    (прокрутил к блоку плеера)');
+          const play = await page.$('#player .lb-play') || await page.$('#player');
+          if (play) {
+            await play.click({ timeout: 2000 });
+            console.log('    (клик: play)');
+          }
         } catch (e) {}
-        await page.waitForTimeout(1000);
-        takeDownloadedStream();
-        await scanHiddenM3u8(true);
 
-        // 0) «Плеер 1» — обычный поток со ссылкой index.m3u8. «Плеер 2» — P2P (запросы /k/… без ссылки),
-        //    и профиль браузера может запомнить его выбор, поэтому явно выбираем «Плеер 1».
-        const pickPlayer1 = async () => {
-          activePlayer = 'P1';
-          const clicked = await clickPlayerSelector([
-            '[data-p1o="1"]', '[p1o="1"]',
-            '[data-p2o="0"]', '[p2o="0"]',
-            'button:has-text("Плеер 1")', 'button:has-text("Player 1")',
-          ]);
-          if (clicked) console.log('    (выбран «Плеер 1»)');
-          else console.log('    (кнопка «Плеер 1» не найдена в доступных фреймах)');
-          return clicked;
-        };
-        if (await pickPlayer1()) { await page.waitForTimeout(1500); await scanHiddenM3u8(true); }
-
-        // Play control can appear late and can live inside a player iframe.
-        let playClicked = false;
-        const playDeadline = Date.now() + 15000;
-        while (Date.now() < playDeadline && !playClicked && !streamUrl) {
-          playClicked = await clickPlay();
-          if (!playClicked) await page.waitForTimeout(500);
-        }
-        if (!playClicked) {
-          const frameInfo = page.frames().map(f => f.url().slice(0, 100)).join(' | ');
-          console.log(`    (кнопка Play не найдена; фреймы: ${frameInfo || 'нет'})`);
-        }
-
-        await scanHiddenM3u8(true);
-        // 2) Ждём появления «Пропустить» до 30 сек, клик один раз
+        // Ждём «Пропустить» до 30 сек, клик один раз
         let skipClicked = false;
         const skipDeadline = Date.now() + 30000;
         while (Date.now() < skipDeadline && !streamUrl && !skipClicked) {
-          if (await hasStreamError()) break;
-          takeDownloadedStream();
-          await scanHiddenM3u8();
           await page.waitForTimeout(500);
-          if (await clickSkip()) {
-            skipClicked = true;
-            console.log('    (нажал «Пропустить»)');
-          }
+          try {
+            const skip = await page.$("button:has-text('Пропустить'), button:has-text('Skip'), [role='button']:has-text('Пропустить'), [class*=skip], [class*=Skip]");
+            if (skip) {
+              await skip.click({ timeout: 2000 });
+              skipClicked = true;
+              console.log('    (нажал «Пропустить»)');
+            }
+          } catch (e) {}
         }
         if (!skipClicked) console.log('    («Пропустить» не появилась)');
 
-        // 3) Ждём m3u8 до 60 сек; через 15 сек без ссылки ещё раз «Плеер 1» и Play
+        // Ждём m3u8 до 60 сек
         const deadline = Date.now() + 60000;
-        let replayed = false;
         while (Date.now() < deadline && !streamUrl) {
-          if (await hasStreamError()) break;
-          takeDownloadedStream();
-          await scanHiddenM3u8();
           await page.waitForTimeout(500);
-          if (!replayed && deadline - Date.now() < 45000) {
-            replayed = true;
-            if (await pickPlayer1()) {
-              await page.waitForTimeout(1500);
-              await clickPlay('Play после «Плеер 1»');
-            }
-          }
         }
       }
     } catch (err) {
@@ -564,39 +297,8 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       }
     }
 
-    if (streamUrl) await page.waitForTimeout(2500);
-    if (await hasStreamError() && !hlsProbeState.ok) {
-      if (streamUrl) ignoredStreamUrls.add(streamUrl);
-      streamUrl = '';
-      downloadSnapshot = snapshotDownloadCSVs();
-      console.log('    (P1 показал ошибку; пробую «Плеер 2»)');
-      await page.goto(`${SITE}/match/${m.id}?p2o=1`, { waitUntil: 'domcontentloaded', timeout: 45000 });
-      try { await page.locator('#player_block').scrollIntoViewIfNeeded({ timeout: 10000 }); } catch (e) {}
-      await page.waitForTimeout(1000);
-      if (await pickPlayer2()) {
-        await page.waitForTimeout(1000);
-        await clickPlay('Play после «Плеер 2»');
-        const fallbackDeadline = Date.now() + 20000;
-        while (Date.now() < fallbackDeadline && !streamUrl) {
-          takeDownloadedStream();
-          await scanHiddenM3u8();
-          await page.waitForTimeout(500);
-        }
-        if (streamUrl) {
-          await page.waitForTimeout(2500);
-          if (await hasStreamError()) {
-            ignoredStreamUrls.add(streamUrl);
-            streamUrl = '';
-            console.log('    (P2 тоже показал ошибку)');
-          }
-        }
-      }
-    }
     if (context) context.off('request', onRequest);
-    hlsProbe = null;
-    takeDownloadedStream();
-    await scanHiddenM3u8(true);
-    m.noPlayer = !streamUrl && !hasPlayer && apiCount === api0;
+    m.noPlayer = !streamUrl && apiCount === api0;
     return streamUrl;
   };
 
@@ -607,7 +309,6 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   const LIMIT = +E.LIMIT_MS || 24 * 60 * 1000;
   const CHECK = +E.CHECK_MS || (SEARCH ? 20000 : 60000);
   const IDLE = +E.IDLE_MS || 10000;
-  const MAX_TRIES = +E.MAX_TRIES || 2;   // за один запуск ищем каждый матч не больше 2 раз
   const runStart = Date.now();
   const found = [], tries = {}, nextTry = {};
   let live = wanted.map(id => ({ id, ts: 0, title: `Матч ${id}` }));
@@ -616,23 +317,17 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   console.log(wanted.length ? `Ищу матчи: ${wanted.join(', ')}` : 'Слежу за матчами в прямом эфире 24 минуты');
 
   try {
-    await openBrowser();
     while (Date.now() - runStart < LIMIT) {
       if (!wanted.length && Date.now() - lastCheck > CHECK) {
         lastCheck = Date.now();
         let l = null;
         try {
-          if (homeByBrowser) throw new Error('skip');   // сайт уже не отдал главную простым запросом — до конца запуска сразу браузер
           l = await fetchLive();
+          homeByBrowser = false;
         } catch (e) {
-          if (!homeByBrowser) console.log('  главная (запрос):', e.message.split('\n')[0], '— дальше беру главную через браузер');
           homeByBrowser = true;
+          console.log('  главная (запрос):', e.message.split('\n')[0]);
           try { l = await browserLive(); } catch (e2) { console.log('  главная (браузер):', e2.message.split('\n')[0]); }
-        }
-        if (l && !wanted.length && !l.length) {
-          // ждём только если ближайший матч начнётся до конца этого запуска, иначе выходим (следующий запуск подхватит)
-          if (nextKick - Date.now() > LIMIT - (Date.now() - runStart)) { console.log('  в эфире сейчас нет матчей — завершаю запуск'); break; }
-          if (!global.__waitMsg) { global.__waitMsg = 1; console.log(`  в эфире нет матчей, ближайший начнётся через ${Math.max(0, Math.round((nextKick - Date.now()) / 60e3))} мин — жду`); }
         }
         await refreshKnown();
         if (l) {
@@ -648,7 +343,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
 
       for (const m of live) {
         if (found.some(f => String(f.id) === String(m.id))) continue;
-        if (known[m.id] && stillValid(known[m.id]) && !wanted.includes(String(m.id))) {
+        if (known[m.id] && stillValid(known[m.id])) {
           found.push({ ...m, url: known[m.id] });
           console.log(`  ${m.id} ${m.title}: ссылка уже есть, не трогаю`);
         }
@@ -658,39 +353,37 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       if (wanted.length && !pending.length) break;
 
       const ready = !SEARCH ? [] : pending
-        .filter(m => (tries[m.id] || 0) < MAX_TRIES && (nextTry[m.id] || 0) <= Date.now())
+        .filter(m => (nextTry[m.id] || 0) <= Date.now())
         .sort((a, b) => (tries[a.id] || 0) - (tries[b.id] || 0) || b.ts - a.ts);
 
       if (!ready.length) {
-        if ((!pending.length || !SEARCH) && !homeByBrowser && process.env.HEADED === '0') await closeBrowser();
+        if ((!pending.length || !SEARCH) && !homeByBrowser) await closeBrowser();
         await new Promise(r => setTimeout(r, IDLE));
         continue;
       }
 
       const m = ready[0];
       const n = tries[m.id] = (tries[m.id] || 0) + 1;
-      const url = await search(m, 1);
+      const url = await search(m, n <= 2 ? 2 : 1);
       if (url) {
         found.push({ ...m, url });
         delete noLink[m.id];
-        console.log(`  ${m.id} ${m.title}: ссылка найдена — ${m.via || 'способ не определён'}`);
+        console.log(`  ${m.id} ${m.title}: ссылка найдена`);
         if (writeOut(false)) publish();
       } else {
         nextTry[m.id] = Date.now() + RETRY;
         const nl = noLink[m.id] = noLink[m.id] || { first: Date.now() };
         if (Date.now() - nl.first >= GIVE_UP) nl.gaveUp = true;
         if (m.noPlayer) nl.noPlayer = true; else delete nl.noPlayer;
-        console.log(`  ${m.id} ${m.title}: ссылки нет${m.noPlayer ? ' (на сайте нет плеера)' : ''} (попытка ${n}), ${n < MAX_TRIES ? 'повторю через 2 минуты' : 'больше в этом запуске не ищу'}`);
+        console.log(`  ${m.id} ${m.title}: ссылки нет${m.noPlayer ? ' (на сайте нет плеера)' : ''} (попытка ${n}), повторю через 2 минуты`);
       }
     }
   } catch (err) {
     console.error('Ошибка:', err);
   } finally {
-    try { await lbPending; } catch (e) {}   // плитки успевают отправиться до выхода
     await closeBrowser();
   }
 
   writeOut(true);
   console.log(`Готово: ${found.length} из ${live.length} матчей.`);
 })();
-
