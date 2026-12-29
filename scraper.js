@@ -235,6 +235,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   });
 
   let context = null, page = null, apiCount = 0, nextKick = Infinity;
+  let hlsProbe = null;
   async function openBrowser() {
     if (context) return;
     const opts = optsFor();
@@ -252,9 +253,28 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     await page.addInitScript(() => {
       Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
       if (!window.chrome) window.chrome = { runtime: {} };
+
+      // Diagnostic P1 mode: make Chromium take the native-HLS branch used when MSE is absent.
+      if (new URL(location.href).searchParams.has('__native_hls')) {
+        for (const name of ['MediaSource', 'ManagedMediaSource']) {
+          try { Object.defineProperty(window, name, { configurable: true, value: undefined }); } catch (e) {}
+        }
+        const nativeCanPlayType = HTMLMediaElement.prototype.canPlayType;
+        HTMLMediaElement.prototype.canPlayType = function (type) {
+          if (/mpegurl/i.test(type)) return 'probably';
+          return nativeCanPlayType.call(this, type);
+        };
+      }
     }).catch(() => {});
     page.on('response', r => {
-      if (r.url().includes('/api/c/')) apiCount++;
+      const url = r.url();
+      if (url.includes('/api/c/')) apiCount++;
+      if (/\\/live\\/[^/?]+\\/play\\.m3u8(?:\\?|$)/i.test(url)) {
+        const status = r.status();
+        const contentType = r.headers()['content-type'] || '(content-type отсутствует)';
+        console.log(`    [HLS] HTTP ${status} ${contentType} ${url.split('?')[0]}`);
+        if (hlsProbe && status === 200 && /mpegurl/i.test(contentType)) hlsProbe.ok = true;
+      }
     });
     await page.goto(SITE + '/', { waitUntil: 'domcontentloaded', timeout: 45000 });
     console.log('  (браузер открыт: ' + (headed ? 'видимый' : 'невидимый') + ', профиль ' + profileDirectory + ', данные ' + profile + ')');
@@ -325,6 +345,8 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   const search = async (m, attempts) => {
     await openBrowser();
     let streamUrl = '';
+    const hlsProbeState = { ok: false };
+    hlsProbe = hlsProbeState;
     const ignoredStreamUrls = new Set();
     let activePlayer = 'P1';
     let downloadSnapshot = snapshotDownloadCSVs();
@@ -466,7 +488,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         activePlayer = 'P1';
         if (attempt > 1) console.log(`  ${m.id}: повторная попытка`);
         // Request the P1 player directly. The site otherwise redirects this profile to ?p2o=1.
-        await page.goto(`${SITE}/match/${m.id}?p1o=1`, { waitUntil: 'domcontentloaded', timeout: 45000 });
+        await page.goto(`${SITE}/match/${m.id}?p1o=1&__native_hls=1`, { waitUntil: 'domcontentloaded', timeout: 45000 });
         takeDownloadedStream();
         await scanHiddenM3u8(true);
 
@@ -538,11 +560,12 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     }
 
     if (streamUrl) await page.waitForTimeout(2500);
-    if (await hasStreamError()) {
+    if (await hasStreamError() && !hlsProbeState.ok) {
       if (streamUrl) ignoredStreamUrls.add(streamUrl);
       streamUrl = '';
       downloadSnapshot = snapshotDownloadCSVs();
       console.log('    (P1 показал ошибку; пробую «Плеер 2»)');
+      await page.goto(`${SITE}/match/${m.id}?p2o=1`, { waitUntil: 'domcontentloaded', timeout: 45000 });
       if (await pickPlayer2()) {
         await page.waitForTimeout(1000);
         await clickPlay('Play после «Плеер 2»');
@@ -563,6 +586,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       }
     }
     if (context) context.off('request', onRequest);
+    hlsProbe = null;
     takeDownloadedStream();
     await scanHiddenM3u8(true);
     m.noPlayer = !streamUrl && !hasPlayer && apiCount === api0;
