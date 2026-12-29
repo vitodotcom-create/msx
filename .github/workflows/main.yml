@@ -80,7 +80,15 @@ jobs:
           auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A index.m3u8 streams match-schedule.json
+          paths=()
+          for path in index.m3u8 streams match-schedule.json; do
+            if [ -e "$path" ] || git ls-files --error-unmatch -- "$path" >/dev/null 2>&1; then
+              paths+=("$path")
+            fi
+          done
+          [ "${#paths[@]}" -gt 0 ] || exit 0
+          git add -A -- "${paths[@]}"
+          git diff --cached --quiet && exit 0
           git commit -q -m "Update match schedule and stream links" || exit 0
           for i in 1 2 3; do
             git -c http.extraheader="$auth" pull -q --rebase -X theirs origin main &&
