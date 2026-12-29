@@ -269,7 +269,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     page.on('response', r => {
       const url = r.url();
       if (url.includes('/api/c/')) apiCount++;
-      if (/\\/live\\/[^/?]+\\/play\\.m3u8(?:\\?|$)/i.test(url)) {
+      if (/\/live\/[^/?]+\/play\.m3u8(?:\?|$)/i.test(url)) {
         const status = r.status();
         const contentType = r.headers()['content-type'] || '(content-type отсутствует)';
         console.log(`    [HLS] HTTP ${status} ${contentType} ${url.split('?')[0]}`);
