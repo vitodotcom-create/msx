@@ -2,8 +2,9 @@ name: Update Stream Link
 
 on:
   schedule:
-    - cron: '*/10 * * * *' # Запуск каждые 10 минут
-  workflow_dispatch: # Позволяет запускать вручную кнопкой
+    - cron: '0 4 * * *' # Ежедневно в 08:00 по Еревану: сохранить расписание
+    - cron: '*/5 * * * *' # Проверять сохранённое расписание, Chrome запускать только в окне матча
+  workflow_dispatch:
     inputs:
       match_id:
         description: 'ID матчей через запятую (пусто = все матчи в прямом эфире)'
@@ -15,22 +16,20 @@ on:
         default: ''
 
 permissions:
-  contents: write # нужно, чтобы бот мог делать git push
+  contents: write
 
 concurrency:
-  group: liveball-tiles # отдельная очередь для плиток, чтобы не тормозить Firecrawl
+  group: liveball-tiles
   cancel-in-progress: false
 
 # Работает на компьютере в Ереване (self-hosted runner).
-# Готовые actions (checkout, setup-node, upload-artifact) не используются:
-# runner не успевает их скачивать. Node.js и Git уже установлены на компьютере.
+# Node.js и Git уже установлены на компьютере.
 jobs:
   build:
     runs-on: self-hosted
     timeout-minutes: 30
     defaults:
       run:
-        # полный путь: служба runner не видит bash в PATH
         shell: C:\PROGRA~1\Git\bin\bash.exe --noprofile --norc -eo pipefail {0}
     env:
       GH_TOKEN: ${{ github.token }}
@@ -39,33 +38,50 @@ jobs:
         run: |
           auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
           [ -d .git ] || { git init -q; git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"; }
-          git rebase --abort 2>/dev/null || true  # если прошлый запуск оборвался посреди отправки
+          git rebase --abort 2>/dev/null || true
           git -c http.extraheader="$auth" fetch -q --depth 1 origin main
           git reset -q --hard FETCH_HEAD
           git clean -qfdx -e node_modules
           git log --oneline -1
 
+      - name: Check match window
+        id: gate
+        if: github.event_name == 'schedule' && github.event.schedule != '0 4 * * *'
+        run: node schedule.js gate
+
       - name: Install dependencies
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 4 * * *' || steps.gate.outputs.run == 'true'
         run: |
           node -v
-          npm install --no-audit --no-fund playwright
+          if [ ! -d node_modules/playwright ]; then
+            npm install --no-audit --no-fund playwright
+          fi
           npx playwright install chromium
 
+      - name: Scan today's schedule
+        if: github.event_name == 'schedule' && github.event.schedule == '0 4 * * *'
+        run: node schedule.js scan
+        env:
+          HEADED: '0'
+
       - name: Run Scraper
+        if: github.event_name == 'workflow_dispatch' || steps.gate.outputs.run == 'true'
         run: node scraper.js
         env:
           MATCH_ID: ${{ github.event.inputs.match_id }}
           HEADED: ${{ github.event.inputs.headed }}
           SEARCH: "1"
+          LIMIT_MS: ${{ steps.gate.outputs.limit_ms || '1440000' }}
 
       - name: Commit and Push changes
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 4 * * *' || steps.gate.outputs.run == 'true'
         run: |
-          [ -f index.m3u8 ] || exit 0  # ссылок не найдено — коммитить нечего
+          [ -f match-schedule.json ] || [ -f index.m3u8 ] || exit 0
           auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A index.m3u8 streams
-          git commit -q -m "Update stream links" || exit 0
+          git add -A index.m3u8 streams match-schedule.json
+          git commit -q -m "Update match schedule and stream links" || exit 0
           for i in 1 2 3; do
             git -c http.extraheader="$auth" pull -q --rebase -X theirs origin main &&
             git -c http.extraheader="$auth" push -q origin HEAD:main && break
