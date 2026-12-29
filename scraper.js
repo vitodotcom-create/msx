@@ -1,10 +1,10 @@
 const { execFileSync } = require('child_process');
 let chromium;
 try {
-  ({ chromium } = require('playwright'));
+  ({ chromium, devices } = require('playwright'));
 } catch (firstError) {
   try {
-    ({ chromium } = require(require.resolve('playwright', { paths: [process.cwd()] })));
+    ({ chromium, devices } = require(require.resolve('playwright', { paths: [process.cwd()] })));
   } catch (err) {
     throw new Error('Playwright не найден. Запустите файл из папки репозитория, где он установлен, или установите пакет командой npm install playwright.');
   }
@@ -220,13 +220,18 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   const profile = 'C:/Users/Vito0/AppData/Local/ChromeIPhone';
   const profileDirectory = 'Default';
   const profileArg = '--profile-directory=' + profileDirectory;
+  const iphone = devices['iPhone 13'];
   const optsFor = () => ({
+    userAgent: iphone.userAgent,
+    viewport: iphone.viewport,
+    screen: iphone.screen,
+    deviceScaleFactor: iphone.deviceScaleFactor,
+    isMobile: iphone.isMobile,
+    hasTouch: iphone.hasTouch,
     headless: !headed,
     args: [...(headed ? argsHeaded : ['--mute-audio']), profileArg],
     locale: 'ru-RU',
-    viewport: null,                       // как в stream_links.py: без фиксированного viewport
     extraHTTPHeaders: { Referer: 'https://liveball.sx/' },
-    ...(headed ? {} : { userAgent: UA }),
   });
 
   let context = null, page = null, apiCount = 0, nextKick = Infinity;
