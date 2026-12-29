@@ -217,22 +217,9 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
     '--disable-backgrounding-occluded-windows',
     '--no-first-run', '--no-default-browser-check'];
   const chromeExe = 'C:/Program Files/Google/Chrome/Application/chrome.exe';
-  const sourceUserDataDir = 'C:/Users/Vito0/AppData/Local/ChromeIPhone';
+  const profile = 'C:/Users/Vito0/AppData/Local/ChromeIPhone';
   const profileDirectory = 'Default';
-  const profile = path.join(process.env.LOCALAPPDATA || 'C:/Users/Vito0/AppData/Local', 'LiveballPlaywright', 'Chrome User Data');
   const profileArg = '--profile-directory=' + profileDirectory;
-  function prepareProfileCopy() {
-    const sourceProfile = path.join(sourceUserDataDir, profileDirectory);
-    const targetProfile = path.join(profile, profileDirectory);
-    const sourceState = path.join(sourceUserDataDir, 'Local State');
-    const targetState = path.join(profile, 'Local State');
-    if (!fs.existsSync(sourceState) || !fs.existsSync(sourceProfile)) {
-      throw new Error('Не найдена папка исходного профиля Chrome: ' + sourceProfile);
-    }
-    fs.mkdirSync(profile, { recursive: true });
-    if (!fs.existsSync(targetState)) fs.copyFileSync(sourceState, targetState);
-    if (!fs.existsSync(targetProfile)) fs.cpSync(sourceProfile, targetProfile, { recursive: true });
-  }
   const optsFor = () => ({
     headless: !headed,
     args: [...(headed ? argsHeaded : ['--mute-audio']), profileArg],
@@ -245,7 +232,6 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
   let context = null, page = null, apiCount = 0, nextKick = Infinity;
   async function openBrowser() {
     if (context) return;
-    prepareProfileCopy();
     const opts = optsFor();
     try {
       context = await chromium.launchPersistentContext(profile, {
@@ -255,7 +241,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         chromiumSandbox: true,
       });
     } catch (err) {
-      throw new Error('Не удалось открыть Chrome с копией ' + profileArg + '. Закройте Chrome и проверьте папку профиля. Причина: ' + err.message);
+      throw new Error('Не удалось открыть Chrome с профилем ' + profile + ' (' + profileArg + '). Если этот профиль уже открыт в Chrome, закройте его и запустите скрипт ещё раз. Причина: ' + err.message);
     }
     page = context.pages()[0] || await context.newPage();
     await page.addInitScript(() => {
@@ -266,7 +252,7 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       if (r.url().includes('/api/c/')) apiCount++;
     });
     await page.goto(SITE + '/', { waitUntil: 'domcontentloaded', timeout: 45000 });
-    console.log('  (браузер открыт: ' + (headed ? 'видимый' : 'невидимый') + ', копия ' + profileDirectory + ', данные ' + profile + ')');
+    console.log('  (браузер открыт: ' + (headed ? 'видимый' : 'невидимый') + ', профиль ' + profileDirectory + ', данные ' + profile + ')');
   }
 
   async function closeBrowser() {
