@@ -489,6 +489,11 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
         if (attempt > 1) console.log(`  ${m.id}: повторная попытка`);
         // Request the P1 player directly. The site otherwise redirects this profile to ?p2o=1.
         await page.goto(`${SITE}/match/${m.id}?p1o=1&__native_hls=1`, { waitUntil: 'domcontentloaded', timeout: 45000 });
+        try {
+          await page.locator('#player_block').scrollIntoViewIfNeeded({ timeout: 10000 });
+          console.log('    (прокрутил к блоку плеера)');
+        } catch (e) {}
+        await page.waitForTimeout(1000);
         takeDownloadedStream();
         await scanHiddenM3u8(true);
 
@@ -566,6 +571,8 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       downloadSnapshot = snapshotDownloadCSVs();
       console.log('    (P1 показал ошибку; пробую «Плеер 2»)');
       await page.goto(`${SITE}/match/${m.id}?p2o=1`, { waitUntil: 'domcontentloaded', timeout: 45000 });
+      try { await page.locator('#player_block').scrollIntoViewIfNeeded({ timeout: 10000 }); } catch (e) {}
+      await page.waitForTimeout(1000);
       if (await pickPlayer2()) {
         await page.waitForTimeout(1000);
         await clickPlay('Play после «Плеер 2»');
