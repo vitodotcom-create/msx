@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:00",
+   "titleFooter": "Все матчи · обновлено 22:01",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Ирони Тверия — Маккаби Петах-Тиква",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 28′ · 0 : 0",
+   "titleFooter": "● LIVE 31′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -26,7 +26,7 @@
   {
    "title": "Хапоэль Кирьят-Шмона — Хапоэль Иерусалим",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 28′ · 0 : 0",
+   "titleFooter": "● LIVE 31′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -35,7 +35,7 @@
   {
    "title": "Хапоэль Петах-Тиква — Маккаби Хайфа",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE 14′ · 1 : 0",
+   "titleFooter": "● LIVE 16′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,19 +44,19 @@
   {
    "title": "Рексем — Блэкберн Роверс",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "29.12 · 22:00",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1563370#player_block"
   },
   {
    "title": "Пенафиел — Амаранте",
    "titleHeader": "Сегунда лига",
-   "titleFooter": "29.12 · 22:00",
+   "titleFooter": "● LIVE 2′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1576581#player_block"
   },
   {
