@@ -9,63 +9,36 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 00:41",
+   "titleFooter": "Все матчи · обновлено 22:00",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Порту — Насьонал",
-   "titleHeader": "Примейра Лига",
-   "titleFooter": "29.12 · 00:45",
-   "image": "https://cdn.lbnet.top/football/leagues/94.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1575584#player_block"
-  },
-  {
-   "title": "Тихуана — Пуэбла",
-   "titleHeader": "Товарищеский матч",
-   "titleFooter": "29.12 · 01:00",
-   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1660707#player_block"
-  },
-  {
-   "title": "Мельбурн Виктори — Веллингтон Феникс",
-   "titleHeader": "A-Лига",
-   "titleFooter": "29.12 · 12:45",
-   "image": "https://cdn.lbnet.top/football/leagues/188.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1593730#player_block"
-  },
-  {
    "title": "Ирони Тверия — Маккаби Петах-Тиква",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "29.12 · 21:30",
+   "titleFooter": "● LIVE 28′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1555588#player_block"
   },
   {
    "title": "Хапоэль Кирьят-Шмона — Хапоэль Иерусалим",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "29.12 · 21:30",
+   "titleFooter": "● LIVE 28′ · 0 : 0",
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1555589#player_block"
   },
   {
    "title": "Хапоэль Петах-Тиква — Маккаби Хайфа",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "29.12 · 21:45",
+   "titleFooter": "● LIVE 14′ · 1 : 0",
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1555586#player_block"
   },
   {
