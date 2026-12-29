@@ -433,7 +433,8 @@ const playlist = url => `#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1280000\n${url}\n`
       for (let attempt = 1; attempt <= attempts && !streamUrl; attempt++) {
         activePlayer = 'P1';
         if (attempt > 1) console.log(`  ${m.id}: повторная попытка`);
-        await page.goto(`${SITE}/match/${m.id}`, { waitUntil: 'domcontentloaded', timeout: 45000 });
+        // Request the P1 player directly. The site otherwise redirects this profile to ?p2o=1.
+        await page.goto(`${SITE}/match/${m.id}?p1o=1`, { waitUntil: 'domcontentloaded', timeout: 45000 });
         takeDownloadedStream();
         await scanHiddenM3u8(true);
 
