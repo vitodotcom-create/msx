@@ -9,33 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:18",
+   "titleFooter": "Все матчи · обновлено 01:28",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Тоттенхэм — Брайтон",
-   "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 90′ · 1 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/39.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1557546#player_block"
-  },
-  {
-   "title": "Халл Сити — Лидс Юнайтед",
-   "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 87′ · 0 : 4",
-   "image": "https://cdn.lbnet.top/football/leagues/39.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1557542#player_block"
-  },
-  {
    "title": "Мидлсбро — Болтон",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 75′ · 3 : 1",
+   "titleFooter": "● LIVE 85′ · 3 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -44,7 +26,7 @@
   {
    "title": "Норвич — Чарльтон",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 74′ · 1 : 0",
+   "titleFooter": "● LIVE 84′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -53,7 +35,7 @@
   {
    "title": "Бернли — Линкольн Сити",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 73′ · 1 : 0",
+   "titleFooter": "● LIVE 83′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -62,7 +44,7 @@
   {
    "title": "Уотфорд — Вулверхэмптон",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 73′ · 0 : 0",
+   "titleFooter": "● LIVE 83′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -71,7 +53,7 @@
   {
    "title": "Вест Бромвич — Престон",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 73′ · 0 : 5",
+   "titleFooter": "● LIVE 83′ · 0 : 6",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -80,7 +62,7 @@
   {
    "title": "Дерби Каунти — Шеффилд Юнайтед",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 72′ · 2 : 1",
+   "titleFooter": "● LIVE 82′ · 2 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -89,7 +71,7 @@
   {
    "title": "Суонси — КПР",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 72′ · 1 : 1",
+   "titleFooter": "● LIVE 82′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -98,7 +80,7 @@
   {
    "title": "Миллуолл — Портсмут",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 71′ · 1 : 2",
+   "titleFooter": "● LIVE 81′ · 2 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,7 +89,7 @@
   {
    "title": "Бристоль Сити — Сток Сити",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 70′ · 0 : 2",
+   "titleFooter": "● LIVE 80′ · 0 : 3",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -116,7 +98,7 @@
   {
    "title": "Плимут Аргайл — Милтон Кинс Донс",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 76′ · 0 : 2",
+   "titleFooter": "● LIVE 86′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -125,7 +107,7 @@
   {
    "title": "Уиган Атлетик — Ноттс Каунти",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 76′ · 0 : 1",
+   "titleFooter": "● LIVE 86′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -134,7 +116,7 @@
   {
    "title": "Кембридж Юнайтед — Донкастер Роверс",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 75′ · 1 : 0",
+   "titleFooter": "● LIVE 85′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -143,7 +125,7 @@
   {
    "title": "Уиком Уондерерс — Стивенидж",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 75′ · 2 : 0",
+   "titleFooter": "● LIVE 85′ · 4 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -152,7 +134,7 @@
   {
    "title": "Уимблдон — Лутон",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 73′ · 1 : 3",
+   "titleFooter": "● LIVE 83′ · 1 : 3",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -161,7 +143,7 @@
   {
    "title": "Бромли — Оксфорд Юнайтед",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 73′ · 0 : 1",
+   "titleFooter": "● LIVE 83′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -170,7 +152,7 @@
   {
    "title": "Блэкпул — Брэдфорд",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 72′ · 0 : 3",
+   "titleFooter": "● LIVE 82′ · 0 : 3",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -179,7 +161,7 @@
   {
    "title": "Барнсли — Бертон Альбион",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 71′ · 2 : 1",
+   "titleFooter": "● LIVE 81′ · 3 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -188,7 +170,7 @@
   {
    "title": "Стокпорт Каунти — Хаддерсфилд",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 71′ · 1 : 0",
+   "titleFooter": "● LIVE 81′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -197,7 +179,7 @@
   {
    "title": "Лейтон Ориент — Лестер",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 69′ · 1 : 0",
+   "titleFooter": "● LIVE 79′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -206,7 +188,7 @@
   {
    "title": "Шеффилд Уэнсдей — Мансфилд Таун",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 69′ · 4 : 0",
+   "titleFooter": "● LIVE 79′ · 5 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -215,7 +197,7 @@
   {
    "title": "Бирмингем Сити — Кардифф",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 57′ · 2 : 2",
+   "titleFooter": "● LIVE 67′ · 2 : 3",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -224,7 +206,7 @@
   {
    "title": "Рединг — Питерборо Юнайтед",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 57′ · 1 : 0",
+   "titleFooter": "● LIVE 67′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -233,7 +215,7 @@
   {
    "title": "Эвертон — Манчестер Сити",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE Перерыв · 0 : 0",
+   "titleFooter": "● LIVE 52′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -242,7 +224,7 @@
   {
    "title": "Саутгемптон — Вест Хэм",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE Перерыв · 0 : 0",
+   "titleFooter": "● LIVE 54′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -251,7 +233,7 @@
   {
    "title": "Бенфика — Спортинг",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 27′ · 1 : 1",
+   "titleFooter": "● LIVE 37′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
