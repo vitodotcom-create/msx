@@ -9,20 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 17:02",
+   "titleFooter": "Все матчи · обновлено 19:32",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Понте-Прета — Uniao Barbarense",
-   "titleHeader": "Товарищеский матч",
-   "titleFooter": "● LIVE",
-   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1659605#player_block",
-   "ts": 1798635600
   },
   {
    "title": "Хапоэль Хайфа — Маккаби Нетания",
