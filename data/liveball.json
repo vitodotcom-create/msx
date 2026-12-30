@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:37",
+   "titleFooter": "Все матчи · обновлено 23:40",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -55,6 +55,16 @@
    "ts": 1798653600
   },
   {
+   "title": "Тихуана — Хуарес",
+   "titleHeader": "Товарищеский матч",
+   "titleFooter": "● LIVE",
+   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1660708#player_block",
+   "ts": 1798653600
+  },
+  {
    "title": "Маккаби Тель-Авив — Хапоэль Беэр-Шева",
    "titleHeader": "Премьер-лига",
    "titleFooter": "● LIVE",
@@ -65,9 +75,19 @@
    "ts": 1798655400
   },
   {
+   "title": "Ботафого ПБ — Santa Cruz RN",
+   "titleHeader": "Товарищеский матч",
+   "titleFooter": "● LIVE",
+   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1659606#player_block",
+   "ts": 1798655400
+  },
+  {
    "title": "Ковентри Сити — Брентфорд",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 7′ · 0 : 1",
+   "titleFooter": "● LIVE 10′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -77,7 +97,7 @@
   {
    "title": "Кристал Пэлас — Борнмут",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 7′ · 0 : 0",
+   "titleFooter": "● LIVE 11′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -87,7 +107,7 @@
   {
    "title": "Фулхэм — Арсенал",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 7′ · 0 : 0",
+   "titleFooter": "● LIVE 10′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -97,7 +117,7 @@
   {
    "title": "Манчестер Юнайтед — Сандерленд",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 7′ · 1 : 0",
+   "titleFooter": "● LIVE 10′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,32 +127,12 @@
   {
    "title": "Ньюкасл — Ноттингем Форест",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 7′ · 0 : 0",
+   "titleFooter": "● LIVE 10′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
    "action": "link:https://liveball.sx/match/1557545#player_block",
    "ts": 1798659000
-  },
-  {
-   "title": "Тихуана — Хуарес",
-   "titleHeader": "Товарищеский матч",
-   "titleFooter": "30.12 · 22:00",
-   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1660708#player_block",
-   "ts": 1798653600
-  },
-  {
-   "title": "Ботафого ПБ — Santa Cruz RN",
-   "titleHeader": "Товарищеский матч",
-   "titleFooter": "30.12 · 22:30",
-   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1659606#player_block",
-   "ts": 1798655400
   },
   {
    "title": "Абердин — Мотеруэлл",
