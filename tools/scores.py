@@ -181,7 +181,8 @@ def update(data, ev, now, listed):
             i["titleFooter"] = footer(e)
             i["color"] = "msx-red"
             log.append(f"{i['title']}: {i['titleFooter']}  ({e['home']} — {e['away']})")
-        elif i.get("ts") and now.timestamp() >= i["ts"] and "LIVE" not in i["titleFooter"] and not e:
+        elif (i.get("ts") and "LIVE" not in i["titleFooter"] and now.timestamp() >= i["ts"] + (600 if e else 0)
+              and (not e or e["name"] == "STATUS_SCHEDULED")):   # ESPN бывает не ведёт матч: он так и висит «не начался»
             i["titleFooter"], i["color"] = "● LIVE", "msx-red"   # начался, но счёта у ESPN нет
             log.append(f"{i['title']}: идёт, счёта нет")
         out.append(i)
