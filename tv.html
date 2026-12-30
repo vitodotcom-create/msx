@@ -203,18 +203,21 @@ function sortMatches(items){var head=items.filter(function(i){return !i.image;})
  rest.sort(function(a,b){var la=(a.titleFooter||'').indexOf('LIVE')>=0?0:1,lb=(b.titleFooter||'').indexOf('LIVE')>=0?0:1;
   return la-lb||lgRank(a)-lgRank(b)||kickoff(a)-kickoff(b)||mid(a)-mid(b);});return head.concat(rest);}
 var LBT=null; // когда плитки последний раз получены с сервера
-function matches(d,el){var shown={},h='',chk=LBT?'проверено '+('0'+LBT.getHours()).slice(-2)+':'+('0'+LBT.getMinutes()).slice(-2):'загружаю…';sortMatches(d.items).forEach(function(i,n){
+function matches(d,el){var shown={},h='',chk=LBT?'проверено '+('0'+LBT.getHours()).slice(-2)+':'+('0'+LBT.getMinutes()).slice(-2):'загружаю…',extraDone=0;
+ d.items.forEach(function(i){var k=mid(i);if(k)shown[k]=1;});
+ function extra(){if(extraDone)return;extraDone=1;
+ if(el=='lb')Object.keys(SL).forEach(function(k){var m=String(SL[k]).match(/\.(\d{10})\.(\d{10})\./);if(shown[k]||!m||+m[2]*1000<Date.now()||Date.now()-m[1]*1000>9e6)return;
+  PM[SL[k]]='https://liveball.sx/match/'+k;h+='<a class="card match live ready" href="'+esc('#play='+encodeURIComponent(SL[k]))+'"><div><div class="h">по ссылке из заметки</div><div class="t">Матч '+esc(k)+'</div><div class="f">● есть ссылка</div></div><span class="haslink">▶</span></a>';});}
+ sortMatches(d.items).forEach(function(i,n){
  if(!i.image){h+='<a class="card big" href="'+esc(url(i.action))+'"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter.replace('обновлено','изменения'))+'</div></a>';
   // «проверено» — когда страница последний раз получила данные, «изменения» — когда плитки последний раз менялись
   if(el=='lb')document.getElementById('lbtime').textContent=chk+' · '+i.titleFooter.replace('Все матчи · ','').replace('обновлено','изменения');return;}
- var live=(i.titleFooter||'').indexOf('LIVE')>=0;
+ var live=(i.titleFooter||'').indexOf('LIVE')>=0;if(!live)extra();
  var card='<a class="card match'+(live?' live':'')+'" href="'+esc(watchHref(url(i.action)))+'"><img src="'+esc(i.image)+'"><div><div class="h">'+esc(i.titleHeader)+'</div><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';
  var id=((i.action||'').match(/\/match\/(?:[a-z0-9-]*-)?(\d+)/i)||[])[1];
  if(id&&!SL[id]&&live&&NL[id]&&(NL[id].noPlayer||NL[id].gaveUp))card=card.replace('<div class="f">','<div class="f"><span class="nolink">'+(NL[id].noPlayer?'нет трансляции на сайте':'⏳ ищу ссылку')+' · </span>');
  if(id&&SL[id]){PM[SL[id]]=url(i.action);card=card.replace(/href="[^"]*"/,'href="'+esc('#play='+encodeURIComponent(SL[id]))+'"').replace('class="card match','class="card match ready').replace(/<\/a>$/,'<span class="haslink">▶</span></a>');} // ▶ — ссылка на поток есть
- if(id)shown[id]=1;h+=card;});
- if(el=='lb')Object.keys(SL).forEach(function(k){var m=String(SL[k]).match(/\.(\d{10})\.(\d{10})\./);if(shown[k]||!m||+m[2]*1000<Date.now()||Date.now()-m[1]*1000>9e6)return;
-  PM[SL[k]]='https://liveball.sx/match/'+k;h+='<a class="card match live ready" href="'+esc('#play='+encodeURIComponent(SL[k]))+'"><div><div class="h">по ссылке из заметки</div><div class="t">Матч '+esc(k)+'</div><div class="f">● есть ссылка</div></div><span class="haslink">▶</span></a>';});
+ h+=card;});extra();
  lbPaint(el,h);}
 // Без «прыжков»: если набор и порядок плиток тот же — меняем только содержимое плиток (счёт, минута, ссылка),
 // сами плитки остаются на месте; если набор изменился — перерисовываем, сохранив прокрутку и выбранную плитку.
