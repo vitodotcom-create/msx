@@ -19,24 +19,24 @@
    "image": "https://cdn.svstat.net/oblojka/31288.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 10 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w64915-s1.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-31288-Dom_drakona_psibclu.html"
   },
   {
    "title": "2 сезон",
    "image": "https://cdn.svstat.net/oblojka/38722.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 8 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w64915-s2.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-38722-Dom_drakona_psztoag-2-season_psgarqf.html"
   },
   {
    "title": "3 сезон",
    "image": "https://cdn.svstat.net/oblojka/48070.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 8 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w64915-s3.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-48070-Dom_drakona-3-season.html"
   }
  ]
 }

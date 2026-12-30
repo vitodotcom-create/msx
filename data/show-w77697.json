@@ -19,16 +19,16 @@
    "image": "https://cdn.svstat.net/oblojka/35700.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 10 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w77697-s1.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-35700-Gryznya_pstogyl.html"
   },
   {
    "title": "2 сезон",
    "image": "https://cdn.svstat.net/oblojka/48068.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 8 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w77697-s2.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-48068-Gryznya-2-season.html"
   }
  ]
 }

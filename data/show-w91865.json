@@ -19,8 +19,8 @@
    "image": "https://cdn.svstat.net/oblojka/1362.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 4 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w91865-s1.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-1362--Perehodnij_vozrast_psjgdbh.html"
   }
  ]
 }

@@ -19,8 +19,8 @@
    "image": "https://cdn.svstat.net/oblojka/41263.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 6 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w74333-s1.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-41263-Rytcar__Semi_Korolevstv_Mezhevoj_rytcar__psojxwc.html"
   },
   {
    "title": "2 сезон",

@@ -19,8 +19,8 @@
    "image": "https://cdn.svstat.net/oblojka/31203.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "✓ 4 серий",
-   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w75474-s1.json"
+   "titleFooter": "открыть на seasonvar",
+   "action": "link:https://seasonvar.ru/serial-31203-Kod_na_milliard_dollarov_psbpnfo.html"
   }
  ]
 }
