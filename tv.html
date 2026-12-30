@@ -207,7 +207,7 @@ function matches(d,el){var shown={},h='',chk=LBT?'проверено '+('0'+LBT.
  d.items.forEach(function(i){var k=mid(i);if(k)shown[k]=1;});
  function extra(){if(extraDone)return;extraDone=1;
  if(el=='lb')Object.keys(SL).forEach(function(k){var m=String(SL[k]).match(/\.(\d{10})\.(\d{10})\./);if(shown[k]||!m||+m[2]*1000<Date.now()||Date.now()-m[1]*1000>9e6)return;
-  PM[SL[k]]='https://liveball.sx/match/'+k;h+='<a class="card match live ready" href="'+esc('#play='+encodeURIComponent(SL[k]))+'"><div><div class="h">по ссылке из заметки</div><div class="t">Матч '+esc(k)+'</div><div class="f">● есть ссылка</div></div><span class="haslink">▶</span></a>';});}
+  PM[SL[k]]='https://liveball.sx/match/'+k;h+='<a class="card match live ready" href="'+esc('#play='+encodeURIComponent(SL[k]))+'"><div><div class="h">по ссылке из заметки</div><div class="t">'+esc(NM[k]||'Матч '+k)+'</div><div class="f">● есть ссылка</div></div><span class="haslink">▶</span></a>';});}
  sortMatches(d.items).forEach(function(i,n){
  if(!i.image){h+='<a class="card big" href="'+esc(url(i.action))+'"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter.replace('обновлено','изменения'))+'</div></a>';
   // «проверено» — когда страница последний раз получила данные, «изменения» — когда плитки последний раз менялись
@@ -249,11 +249,23 @@ function slLoad(cb){var x=new XMLHttpRequest();x.open('GET',SRAW+'list.json?t='+
 function nlLoad(cb){var x=new XMLHttpRequest();x.open('GET',SRAW+'none.json?t='+Date.now(),true);x.timeout=10000;
  x.onload=function(){try{NL=JSON.parse(x.responseText)||{};}catch(e){}cb();};x.onerror=x.ontimeout=function(){cb();};x.send();}
 // Плитки и ссылки грузятся одновременно; плитки видны сразу (сначала — сохранённые с прошлого раза), ссылки добавляются, как придут.
-var LBD=null;
-function lbDraw(){if(LBD)matches(LBD,'lb');}
+var LBD=null,NM={}; // NM: номер матча → «Команда — Команда» из заметки
+function nmLoad(cb){var x=new XMLHttpRequest();x.open('GET',SRAW+'names.json?t='+Date.now(),true);x.timeout=10000;
+ x.onload=function(){try{if(x.status==200)NM=JSON.parse(x.responseText)||{};}catch(e){}cb();};x.send();}
+// Плитка из ESPN не знает номера матча: находим его по названиям команд (обе должны быть похожи, и второй кандидат заметно хуже).
+var TR={'а':'a','б':'b','в':'v','г':'g','д':'d','е':'e','ё':'e','ж':'zh','з':'z','и':'i','й':'i','к':'k','л':'l','м':'m','н':'n','о':'o','п':'p','р':'r','с':'s','т':'t','у':'u','ф':'f','х':'h','ц':'ts','ч':'ch','ш':'sh','щ':'sh','ъ':'','ы':'i','ь':'','э':'e','ю':'yu','я':'ya'};
+function tmNorm(t){return String(t).toLowerCase().replace(/[а-яё]/g,function(c){return TR[c];}).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/y/g,'i').replace(/[^a-z0-9]+/g,' ').replace(/(^| )(fc|fk|afc|cf|sc)(?= |$)/g,' ').trim();}
+function tmLike(a,b){var y=/\((?:б|ж)\)|\bu-?\d\d\b|\b(?:ii|b|women)\b/i;if(y.test(a)!=y.test(b))return 0;a=tmNorm(a);b=tmNorm(b);if(!a||!b)return 0;if(a==b)return 1;
+ function g(t){var o=[];t=' '+t+' ';for(var i=0;i<t.length-1;i++)o.push(t.substr(i,2));return o;}var A=g(a),B=g(b),n=A.length+B.length,c=0;
+ A.forEach(function(q){var k=B.indexOf(q);if(k>=0){c++;B.splice(k,1);}});return 2*c/n;}
+function lbLink(items){var have={};items.forEach(function(i){var k=mid(i);if(k)have[k]=1;});
+ Object.keys(SL).forEach(function(id){if(have[id]||!NM[id])return;var n=NM[id].split(' — ');if(n.length<2)return;
+  var c=items.filter(function(i){return i.image&&!mid(i);}).map(function(i){var t=i.title.split(' — ');var h=tmLike(n[0],t[0]),a=tmLike(n[1],t[1]||'');return{i:i,s:Math.min(h,a)<0.5?0:(h+a)/2};}).sort(function(p,q){return q.s-p.s;});
+  if(c[0]&&c[0].s>=0.65&&(!c[1]||c[0].s-c[1].s>=0.1)){c[0].i.action='link:https://liveball.sx/match/'+id+'#player_block';have[id]=1;}});}
+function lbDraw(){if(LBD){lbLink(LBD.items);matches(LBD,'lb');}}
 function lbTiles(){load('liveball.json',function(d){LBD=d;LBT=new Date();lbDraw();try{localStorage.setItem('lbd',JSON.stringify(d));}catch(e){}});}
 function lbLoad(){if(!LBD){try{LBD=JSON.parse(localStorage.getItem('lbd'));var o=JSON.parse(localStorage.getItem('lbsl'));if(o)SL=o;}catch(e){}lbDraw();}
- lbTiles();slLoad(function(){lbDraw();try{localStorage.setItem('lbsl',JSON.stringify(SL));}catch(e){}});nlLoad(lbDraw);}
+ lbTiles();slLoad(function(){lbDraw();try{localStorage.setItem('lbsl',JSON.stringify(SL));}catch(e){}});nlLoad(lbDraw);nmLoad(lbDraw);}
 
 
 function watchedList(d){var h='';d.items.forEach(function(i){h+='<a class="card" href="'+esc(href(i.action))+'"><div class="poster" style="background-image:url(\''+esc(i.image)+'\')"></div><div class="info"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';});
