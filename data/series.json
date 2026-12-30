@@ -10,7 +10,7 @@
  "items": [
   {
    "title": "Шершни",
-   "titleFooter": "Осталось 4 · след. 4×3",
+   "titleFooter": "Осталось 3 · след. 4×4",
    "image": "https://cdn.svstat.net/oblojka/50132.jpg",
    "action": "content:https://vitodotcom-create.github.io/msx/data/show-yellowjackets.json",
    "color": "msx-green"
