@@ -10,16 +10,4 @@ jobs:
       - env:
           KEY: ${{ secrets.APIFOOTBALL_KEY }}
         run: |
-          [ -n "$KEY" ] || { echo "NOKEY"; exit 1; }
-          for d in 2026-12-27 2026-12-30; do
-            curl -s -m 60 -H "x-apisports-key: $KEY" "https://v3.football.api-sports.io/fixtures?date=$d&timezone=Asia/Yerevan" > r.json
-            python3 - <<'P'
-          import json,base64,gzip
-          r=json.load(open('r.json')); print('ERR',r.get('errors'),'N',r.get('results'))
-          rows=[[f['fixture']['id'],f['fixture']['timestamp'],f['fixture']['status']['short'],f['league']['id'],f['league']['name'],f['league']['country'],f['teams']['home']['id'],f['teams']['home']['name'],f['teams']['away']['id'],f['teams']['away']['name'],f['goals']['home'],f['goals']['away']] for f in r['response']]
-          s=base64.b64encode(gzip.compress(json.dumps(rows).encode())).decode()
-          for i in range(0,len(s),3000): print('DATA',s[i:i+3000])
-          print('ENDDATA')
-          P
-          done
-          curl -s -H "x-apisports-key: $KEY" https://v3.football.api-sports.io/status | python3 -c "import json,sys;r=json.load(sys.stdin)['response'];print('QUOTA',r['subscription']['plan'],r['subscription']['active'],r['requests'])"
+          curl -s -H "x-apisports-key: $KEY" https://v3.football.api-sports.io/status | python3 -c "import json,sys;r=json.load(sys.stdin);p=r.get('response') or {};print('RES',r.get('errors'),(p.get('subscription') if p else None),(p.get('requests') if p else None))"
