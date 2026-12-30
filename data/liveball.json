@@ -9,45 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:38",
+   "titleFooter": "Все матчи · обновлено 01:41",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Килмарнок — Фалкирк",
-   "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 90′ · 2 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/179.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1556751#player_block",
-   "ts": 1798659900
-  },
-  {
-   "title": "Рейнджерс — Данди",
-   "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 90′ · 3 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/179.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1556752#player_block",
-   "ts": 1798659900
-  },
-  {
-   "title": "Сент-Джонстон — Хартс",
-   "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 90′ · 0 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/179.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1556753#player_block",
-   "ts": 1798659900
-  },
-  {
    "title": "Астон Вилла — Ливерпуль",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 58′ · 2 : 1",
+   "titleFooter": "● LIVE 61′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -57,7 +27,7 @@
   {
    "title": "Ипсвич Таун — Челси",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 66′ · 0 : 2",
+   "titleFooter": "● LIVE 69′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -67,7 +37,7 @@
   {
    "title": "Эшторил-Прая — Алверка",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 64′ · 1 : 1",
+   "titleFooter": "● LIVE 66′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
