@@ -6,7 +6,6 @@ const BRANCH = 'claude/focused-ritchie-npbods';
 const MIN = 60e3;
 const BEFORE = 5 * MIN;         // включаемся за 5 минут до начала
 const DURATION = 150 * MIN;     // матч с перерывом и добавленным временем
-const STALE = 6 * 60 * MIN;     // список матчей старше 6 часов — его пора обновить
 
 // «30.12 · 21:45» (Ереван, UTC+4) → время; год — ближайший к сейчас (важно на Новый год)
 function kickoff(s, now) {
@@ -18,7 +17,6 @@ function kickoff(s, now) {
 }
 
 function decide(items, updated, now, links = {}) {
-  if (now - updated > STALE) return { run: true, why: 'список матчей старше 6 часов — обновить' };
   const active = items.filter(i => {
     const f = i.titleFooter || '';
     const id = ((i.action || '').match(/\/match\/(\d+)/) || [])[1];
