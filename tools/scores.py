@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Обновляет счёт и время в плитках матчей (data/liveball.json) на серверах GitHub, без компьютера.
-Список матчей и их номера приходят с liveball.sx, когда компьютер ищет ссылки. Здесь только счёт, минута
-и завершение матча — из открытых данных ESPN. Если матч нельзя определить уверенно, его счёт не меняется."""
-import json, re, subprocess, sys, unicodedata, urllib.request
+Счёт, минута, завершение и новые матчи — из открытых данных ESPN. Плитки с liveball.sx (у них есть номер
+матча, под который ставится ссылка) приходят, когда компьютер ищет ссылки, и заменяют такие же плитки ESPN.
+Если матч нельзя определить уверенно, его счёт не меняется. Русские названия — в tools/names.json."""
+import json, os, re, subprocess, sys, unicodedata, urllib.request
 from datetime import datetime, timedelta, timezone
 from difflib import SequenceMatcher
 
@@ -11,6 +12,9 @@ API = "https://site.api.espn.com/apis/site/v2/sports/soccer/all/scoreboard?limit
 TZ = timezone(timedelta(hours=4))   # Ереван
 DURATION = 150 * 60                 # после этого матч точно закончен
 DONE = {"post"}
+AHEAD = 36 * 3600                   # на сколько вперёд показывать матчи
+MAX = 60
+NAMES = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "names.json"), encoding="utf-8"))
 
 RU = dict(zip("абвгдеёжзийклмнопрстуфхцчшщъыьэюя",
               "a b v g d e e zh z i i k l m n o p r s t u f h ts ch sh sh _ i _ e yu ya".replace("_", "").split(" ")))
@@ -69,7 +73,9 @@ def events(days):
                     c = x["competitions"][0]
                     t = {k["homeAway"]: k for k in c["competitors"]}
                     st = c["status"]
-                    ev[x["id"]] = {"ts": datetime.fromisoformat(x["date"].replace("Z", "+00:00")).timestamp(),
+                    ev[x["id"]] = {"id": x["id"], "lid": (re.search(r"~l:(\d+)", x.get("uid", "")) or [0, ""])[1],
+                                   "hid": t["home"]["team"].get("id"), "aid": t["away"]["team"].get("id"),
+                                   "ts": datetime.fromisoformat(x["date"].replace("Z", "+00:00")).timestamp(),
                                    "home": t["home"]["team"]["displayName"], "away": t["away"]["team"]["displayName"],
                                    "hs": t["home"].get("score", "0"), "as": t["away"].get("score", "0"),
                                    "state": st["type"]["state"], "name": st["type"]["name"], "clock": st.get("displayClock", "")}
@@ -107,10 +113,44 @@ def find(item, ev, now):
     return best[0][1]
 
 
+def footer(e):
+    if e["state"] == "in":
+        minute = "Перерыв" if e["name"] == "STATUS_HALFTIME" else re.sub(r"['’].*", "", e["clock"]) + "′"
+        return f"● LIVE {minute} · {e['hs']} : {e['as']}"
+    return datetime.fromtimestamp(e["ts"], TZ).strftime("%d.%m · %H:%M")
+
+
+def fresh(ev, tiles, used, now):
+    """плитки для матчей ESPN, которых нет среди плиток с сайта"""
+    out = []
+    for e in sorted(ev, key=lambda e: e["ts"]):
+        lg = NAMES["leagues"].get(e["lid"])
+        t = now.timestamp()
+        if not lg or e["id"] in used or e["state"] not in ("pre", "in") or e["name"] in ("STATUS_POSTPONED", "STATUS_CANCELED"):
+            continue
+        if e["ts"] > t + AHEAD or (e["state"] == "pre" and e["ts"] < t - 1800):
+            continue
+        same = False
+        for i in tiles:   # тот же матч под непохожим названием: хватает времени и одной команды
+            if i.get("ts") and abs(i["ts"] - e["ts"]) <= 15 * 60:
+                h, _, a = i["title"].partition(" — ")
+                same = same or max(like(h, e["home"]), like(a, e["away"])) >= 0.8
+        if same:
+            continue
+        name = lambda k, n: NAMES["teams"].get(str(k)) or n.strip()
+        live = e["state"] == "in"
+        out.append({"title": f"{name(e['hid'], e['home'])} — {name(e['aid'], e['away'])}", "titleHeader": lg[0], "titleFooter": footer(e),
+                    "image": lg[1], "imageFiller": "smart", "color": "msx-red" if live else "msx-glass",
+                    "action": "link:https://liveball.sx/", "ts": int(e["ts"]), "src": "espn"})
+    return out
+
+
 def update(data, ev, now, listed):
     """новые плитки; listed — когда список матчей последний раз пришёл с сайта"""
-    out, log = [], []
+    out, log, used = [], [], set()
     for i in data["items"][1:]:
+        if i.get("src") == "espn" or i.get("icon") == "event-busy":   # эти плитки собираем заново
+            continue
         if "/match/" not in i.get("action", ""):
             out.append(i)
             continue
@@ -120,6 +160,8 @@ def update(data, ev, now, listed):
             if k:
                 i["ts"] = int(k)
         e = find(i, ev, now)
+        if e:
+            used.add(e["id"])
         if e and not i.get("ts"):
             i["ts"] = int(e["ts"])
         started = i.get("ts") or listed   # для LIVE без времени отсчитываем от списка
@@ -130,16 +172,19 @@ def update(data, ev, now, listed):
             log.append(f"{i['title']}: время вышло, убираю")
             continue
         if e and e["state"] == "in":
-            half = e["name"] == "STATUS_HALFTIME"
-            minute = "Перерыв" if half else re.sub(r"['’].*", "", e["clock"]) + "′"
-            i["titleFooter"] = f"● LIVE {minute} · {e['hs']} : {e['as']}"
+            i["titleFooter"] = footer(e)
             i["color"] = "msx-red"
             log.append(f"{i['title']}: {i['titleFooter']}  ({e['home']} — {e['away']})")
         elif i.get("ts") and now.timestamp() >= i["ts"] and "LIVE" not in i["titleFooter"] and not e:
             i["titleFooter"], i["color"] = "● LIVE", "msx-red"   # начался, но счёта у ESPN нет
             log.append(f"{i['title']}: идёт, счёта нет")
         out.append(i)
+    new = fresh(ev, [i for i in out if i.get("ts")], used, now)
+    if new:
+        log.append(f"Из ESPN добавлено матчей: {len(new)}")
+    out += new
     out.sort(key=lambda i: (0 if "LIVE" in i.get("titleFooter", "") else 1, i.get("ts") or 0))
+    out = out[:MAX]
     if not out:
         out = [{"title": "Сейчас матчей нет", "titleFooter": "Новые появятся, когда сайт их выставит", "icon": "event-busy",
                 "color": "msx-glass", "action": "link:https://liveball.sx/"}]
@@ -156,7 +201,7 @@ def main():
         if now.timestamp() - listed < 4 * 60:
             print("Плитки только что обновил компьютер — не мешаю")
             return
-    ev = events({(now + timedelta(days=d)).strftime("%Y%m%d") for d in (-1, 0)})
+    ev = events({(now + timedelta(days=d)).strftime("%Y%m%d") for d in (-1, 0, 1, 2)})
     items, log = update(data, ev, now, listed)
     print("\n".join(log) or "Изменений по матчам нет")
     if items == data["items"][1:] and data.get("listAt"):
