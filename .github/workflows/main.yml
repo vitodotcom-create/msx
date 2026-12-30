@@ -1,9 +1,10 @@
 name: Update Stream Link
 
+# plan и publish работают на серверах GitHub. На домашнем компьютере — только search:
+# он открывает liveball.sx (серверам GitHub сайт отвечает ошибкой 500).
 on:
   schedule:
-    - cron: '0 4 * * *' # Ежедневно в 08:00 по Еревану: сохранить расписание
-    - cron: '*/5 * * * *' # Проверять сохранённое расписание, Chrome запускать только в окне матча
+    - cron: '*/5 * * * *'
   workflow_dispatch:
     inputs:
       match_id:
@@ -18,16 +19,37 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: liveball-tiles
-  cancel-in-progress: false
-
-# Работает на компьютере в Ереване (self-hosted runner).
-# Node.js и Git уже установлены на компьютере.
 jobs:
-  build:
+  # Нужен ли сейчас компьютер + уборка просроченных ссылок
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.plan.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: plan
+        run: node tools/plan.js
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MATCH_ID: ${{ github.event.inputs.match_id }}
+      - name: Clean expired links
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          python3 tools/streams_publish.py
+        env:
+          DRY_RUN: ${{ github.ref != 'refs/heads/main' && '1' || '' }}
+
+  # Домашний компьютер в Ереване: открыть сайт, найти ссылки, прочитать матчи и счёт
+  search:
+    needs: plan
+    if: needs.plan.outputs.run == 'true' && github.ref == 'refs/heads/main'
     runs-on: self-hosted
     timeout-minutes: 30
+    concurrency:
+      group: liveball-tiles
+      cancel-in-progress: false
     defaults:
       run:
         shell: C:\PROGRA~1\Git\bin\bash.exe --noprofile --norc -eo pipefail {0}
@@ -44,13 +66,7 @@ jobs:
           git clean -qfdx -e node_modules
           git log --oneline -1
 
-      - name: Check match window
-        id: gate
-        if: github.event_name == 'schedule' && github.event.schedule != '0 4 * * *'
-        run: node schedule.js gate
-
       - name: Install dependencies
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 4 * * *' || steps.gate.outputs.run == 'true'
         run: |
           node -v
           if [ ! -d node_modules/playwright ]; then
@@ -58,41 +74,37 @@ jobs:
           fi
           npx playwright install chromium
 
-      - name: Scan today's schedule
-        if: github.event_name == 'schedule' && github.event.schedule == '0 4 * * *'
-        run: node schedule.js scan
-        env:
-          HEADED: '0'
-
       - name: Run Scraper
-        if: github.event_name == 'workflow_dispatch' || steps.gate.outputs.run == 'true'
         run: node scraper.js
         env:
           MATCH_ID: ${{ github.event.inputs.match_id }}
           HEADED: ${{ github.event.inputs.headed }}
           SEARCH: "1"
-          LIMIT_MS: ${{ steps.gate.outputs.limit_ms || '1440000' }}
+          LIMIT_MS: '1440000'
 
-      - name: Commit and Push changes
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 4 * * *' || steps.gate.outputs.run == 'true'
-        run: |
-          [ -f match-schedule.json ] || [ -f index.m3u8 ] || exit 0
-          auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+      - name: Hand results to GitHub
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: streams
+          path: streams/
+          retention-days: 1
+
+  # Сохранить найденное в репозиторий
+  publish:
+    needs: search
+    if: always() && needs.search.result != 'skipped' && needs.search.result != 'cancelled'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: streams
+          path: ${{ runner.temp }}/streams
+      - run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          paths=()
-          for path in index.m3u8 streams match-schedule.json; do
-            if [ -e "$path" ] || git ls-files --error-unmatch -- "$path" >/dev/null 2>&1; then
-              paths+=("$path")
-            fi
-          done
-          [ "${#paths[@]}" -gt 0 ] || exit 0
-          git add -A -- "${paths[@]}"
-          git diff --cached --quiet && exit 0
-          git commit -q -m "Update match schedule and stream links" || exit 0
-          for i in 1 2 3; do
-            git -c http.extraheader="$auth" pull -q --rebase -X theirs origin main &&
-            git -c http.extraheader="$auth" push -q origin HEAD:main && break
-            git rebase --abort 2>/dev/null || true
-            sleep 3
-          done
+          python3 tools/streams_publish.py "$RUNNER_TEMP/streams"
