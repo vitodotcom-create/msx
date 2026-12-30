@@ -28,11 +28,6 @@ jobs:
       run: ${{ steps.plan.outputs.run }}
     steps:
       - uses: actions/checkout@v4
-      - id: plan
-        run: node tools/plan.js
-        env:
-          GH_TOKEN: ${{ github.token }}
-          MATCH_ID: ${{ github.event.inputs.match_id }}
       - name: Clean expired links
         run: |
           git config user.name "github-actions[bot]"
@@ -40,6 +35,11 @@ jobs:
           python3 tools/streams_publish.py
         env:
           DRY_RUN: ${{ github.ref != 'refs/heads/main' && '1' || '' }}
+      - id: plan
+        run: node tools/plan.js
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MATCH_ID: ${{ github.event.inputs.match_id }}
 
   # Домашний компьютер в Ереване: открыть сайт, найти ссылки, прочитать матчи и счёт
   search:

@@ -17,17 +17,20 @@ function kickoff(s, now) {
     .sort((a, b) => Math.abs(a - now) - Math.abs(b - now))[0];
 }
 
-function decide(items, updated, now) {
+function decide(items, updated, now, links = {}) {
   if (now - updated > STALE) return { run: true, why: 'список матчей старше 6 часов — обновить' };
   const active = items.filter(i => {
     const f = i.titleFooter || '';
+    const id = ((i.action || '').match(/\/match\/(\d+)/) || [])[1];
+    if (id && links[id]) return false;   // ссылка уже стоит — компьютер для этого матча не нужен
+    if (i.ts) return now >= i.ts * 1000 - BEFORE && now <= i.ts * 1000 + DURATION;
     if (f.includes('LIVE')) return now < updated + DURATION;
     const t = kickoff(f, now);
     return t !== null && now >= t - BEFORE && now <= t + DURATION;
   });
   return active.length
     ? { run: true, why: 'матчи: ' + active.map(i => i.title).join(', ') }
-    : { run: false, why: 'сейчас матчей нет — компьютер не нужен' };
+    : { run: false, why: 'нет матчей без ссылки — компьютер не нужен' };
 }
 
 async function main() {
@@ -44,7 +47,8 @@ async function main() {
     const [c] = await api(`commits?sha=${ref}&path=data/liveball.json&per_page=1`);
     const file = await api(`contents/data/liveball.json?ref=${ref}`);
     const data = JSON.parse(Buffer.from(file.content, 'base64').toString('utf8'));
-    r = decide(data.items || [], Date.parse(c.commit.committer.date), Date.now());
+    r = decide(data.items || [], data.listAt ? data.listAt * 1000 : Date.parse(c.commit.committer.date), Date.now(),
+      JSON.parse(fs.readFileSync('streams/list.json', 'utf8')));
   }
   console.log((r.run ? 'Запускаю компьютер — ' : 'Не запускаю — ') + r.why);
   if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `run=${r.run}\n`);
