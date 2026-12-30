@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:46",
+   "titleFooter": "Все матчи · обновлено 23:50",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -87,7 +87,7 @@
   {
    "title": "Ковентри Сити — Брентфорд",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 16′ · 0 : 1",
+   "titleFooter": "● LIVE 20′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -97,7 +97,7 @@
   {
    "title": "Кристал Пэлас — Борнмут",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 16′ · 0 : 0",
+   "titleFooter": "● LIVE 20′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -107,7 +107,7 @@
   {
    "title": "Фулхэм — Арсенал",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 16′ · 1 : 0",
+   "titleFooter": "● LIVE 20′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -117,7 +117,7 @@
   {
    "title": "Манчестер Юнайтед — Сандерленд",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 16′ · 1 : 0",
+   "titleFooter": "● LIVE 20′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -127,7 +127,7 @@
   {
    "title": "Ньюкасл — Ноттингем Форест",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 16′ · 1 : 0",
+   "titleFooter": "● LIVE 20′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -137,7 +137,7 @@
   {
    "title": "Абердин — Мотеруэлл",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "titleFooter": "● LIVE 4′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -147,7 +147,7 @@
   {
    "title": "Хиберниан — Сент-Миррен",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "titleFooter": "● LIVE 5′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -157,7 +157,7 @@
   {
    "title": "Килмарнок — Фалкирк",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 1′ · 0 : 0",
+   "titleFooter": "● LIVE 5′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -167,30 +167,30 @@
   {
    "title": "Данди Юнайтед — Селтик",
    "titleHeader": "Премьершип",
-   "titleFooter": "30.12 · 23:45",
+   "titleFooter": "● LIVE 3′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1556749#player_block",
    "ts": 1798659900
   },
   {
    "title": "Рейнджерс — Данди",
    "titleHeader": "Премьершип",
-   "titleFooter": "30.12 · 23:45",
+   "titleFooter": "● LIVE 3′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1556752#player_block",
    "ts": 1798659900
   },
   {
    "title": "Сент-Джонстон — Хартс",
    "titleHeader": "Премьершип",
-   "titleFooter": "30.12 · 23:45",
+   "titleFooter": "● LIVE 4′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1556753#player_block",
    "ts": 1798659900
   },
