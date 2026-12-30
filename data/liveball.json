@@ -9,20 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:36",
+   "titleFooter": "Все матчи · обновлено 01:38",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Абердин — Мотеруэлл",
-   "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 90′ · 1 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/179.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1556748#player_block",
-   "ts": 1798659900
   },
   {
    "title": "Килмарнок — Фалкирк",
@@ -35,19 +25,9 @@
    "ts": 1798659900
   },
   {
-   "title": "Данди Юнайтед — Селтик",
-   "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 90′ · 1 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/179.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1556749#player_block",
-   "ts": 1798659900
-  },
-  {
    "title": "Рейнджерс — Данди",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 89′ · 3 : 0",
+   "titleFooter": "● LIVE 90′ · 3 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -67,7 +47,7 @@
   {
    "title": "Астон Вилла — Ливерпуль",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 56′ · 2 : 1",
+   "titleFooter": "● LIVE 58′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -77,7 +57,7 @@
   {
    "title": "Ипсвич Таун — Челси",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 64′ · 0 : 2",
+   "titleFooter": "● LIVE 66′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -87,7 +67,7 @@
   {
    "title": "Эшторил-Прая — Алверка",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 61′ · 1 : 1",
+   "titleFooter": "● LIVE 64′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
