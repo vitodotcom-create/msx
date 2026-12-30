@@ -2,15 +2,11 @@
 "leagues": {
 "18000": [
 "Кубок Конфедерации КАФ",
-"https://img.balllive.icu/football/leagues/20.png"
+"https://cdn.lbnet.top/football/leagues/20.png"
 ],
 "18481": [
 "Трофей футбольной лиги",
-"https://img.balllive.icu/football/leagues/46.png"
-],
-"19834": [
-"Товарищеский матч",
-"https://cdn.lbnet.top/liveball/img/ball.png"
+"https://cdn.lbnet.top/football/leagues/46.png"
 ],
 "20226": [
 "Кубок Англии среди женщин",
@@ -28,17 +24,13 @@
 "Про-лига",
 "https://cdn.lbnet.top/football/leagues/307.png"
 ],
-"22902": [
-"Межконтинентальный кубок ФИФА",
-"https://cdn.lbnet.top/football/leagues/1168.png"
-],
 "2391": [
 "Лига чемпионов КАФ",
-"https://img.balllive.icu/football/leagues/12.png"
+"https://cdn.lbnet.top/football/leagues/12.png"
 ],
 "2466": [
 "Кубок АФК",
-"https://cdn.lbs.pw/football/leagues/18.png"
+"https://cdn.lbnet.top/football/leagues/18.png"
 ],
 "3901": [
 "Жюпилер Про-Лига",
@@ -46,7 +38,7 @@
 ],
 "3902": [
 "Лига чемпионов Азии",
-"https://cdn.lbs.pw/football/leagues/17.png"
+"https://cdn.lbnet.top/football/leagues/17.png"
 ],
 "3906": [
 "A-Лига",
@@ -58,7 +50,7 @@
 ],
 "3913": [
 "Суперлига",
-"https://cdn.lbs.pw/football/leagues/119.png"
+"https://cdn.lbnet.top/football/leagues/119.png"
 ],
 "3914": [
 "Чемпионшип",
@@ -80,13 +72,9 @@
 "Сегунда",
 "https://cdn.lbnet.top/football/leagues/141.png"
 ],
-"3922": [
-"Товарищеский матч",
-"https://cdn.lbs.pw/liveball/img/ball.png"
-],
 "3926": [
 "Лига 2",
-"https://cdn.lbs.pw/football/leagues/62.png"
+"https://cdn.lbnet.top/football/leagues/62.png"
 ],
 "3927": [
 "Вторая Бундеслига",
@@ -98,7 +86,7 @@
 ],
 "3940": [
 "Чемпионшип",
-"https://img.balllive.icu/football/leagues/180.png"
+"https://cdn.lbnet.top/football/leagues/180.png"
 ],
 "3946": [
 "Суперлига",
@@ -110,7 +98,7 @@
 ],
 "3952": [
 "Кубок Франции",
-"https://img.balllive.icu/football/leagues/66.png"
+"https://cdn.lbnet.top/football/leagues/66.png"
 ],
 "3955": [
 "Суперлига",
@@ -122,11 +110,11 @@
 ],
 "3957": [
 "Кубок Нидерландов",
-"https://img.balllive.icu/football/leagues/90.png"
+"https://cdn.lbnet.top/football/leagues/90.png"
 ],
 "3960": [
 "Элитсерия",
-"https://img.balllive.icu/football/leagues/103.png"
+"https://cdn.lbnet.top/football/leagues/103.png"
 ],
 "5330": [
 "Кубок Лиги",
@@ -138,7 +126,7 @@
 ],
 "650": [
 "Примера А",
-"https://media.api-sports.io/football/leagues/239.png"
+"https://cdn.lbnet.top/football/leagues/239.png"
 ],
 "700": [
 "АПЛ",
@@ -178,7 +166,7 @@
 ],
 "750": [
 "J-Лига",
-"https://img.balllive.icu/football/leagues/98.png"
+"https://cdn.lbnet.top/football/leagues/98.png"
 ],
 "760": [
 "Лига МХ",
@@ -190,11 +178,11 @@
 ],
 "775": [
 "Лига Чемпионов",
-"https://cdn.lbs.pw/football/leagues/2.png"
+"https://cdn.lbnet.top/football/leagues/2.png"
 ],
 "776": [
 "Лига Европы",
-"https://cdn.lbs.pw/football/leagues/3.png"
+"https://cdn.lbnet.top/football/leagues/3.png"
 ]
 },
 "teams": {

@@ -24,7 +24,7 @@ SPECIAL = {"бешикташ": "besiktas", "фенербахче": "fenerbahce",
            "манчестер": "manchester", "юнайтед": "united", "сити": "city", "севилья": "sevilla", "вильярреал": "villarreal",
            "хуарес": "juarez", "рейнджерс": "rangers", "ньюкасл": "newcastle", "джонстон": "johnstone", "сент": "st", "уиком": "wycombe",
            "джонстоун": "johnstone", "челси": "chelsea", "лестер": "leicester", "суонси": "swansea", "кпр": "queens park rangers", "стивенидж": "stevenage", "виченца": "vicenza",
-           "лёвен": "leuven", "ауд": "oh", "хеверле": "", "уондерерс": "wanderers", "вулверхэмптон": "wolverhampton", "вестерло": "westerlo", "рединг": "reading"}
+           "лёвен": "leuven", "ауд": "oh", "хеверле": "", "уондерерс": "wanderers", "вулверхэмптон": "wolverhampton", "вестерло": "westerlo", "рединг": "reading", "лацио": "lazio", "интер": "internazionale"}
 DROP = {"fc", "afc", "cf", "sc", "ac", "fk", "sk", "cd", "ud", "club", "de", "the", "и"}
 
 
@@ -62,6 +62,12 @@ def like(a, b):
     if len(A) > len(B):
         A, B = B, A
     return sum(max(SequenceMatcher(None, x, y).ratio() for y in B) for x in A) / len(A)
+
+
+def team(name, e, side):
+    """похожесть названия с плитки на команду события: по-английски или по выученному русскому названию"""
+    ru = NAMES["teams"].get(str(e.get("hid" if side == "home" else "aid")))
+    return max(like(name, e[side]), like(name, ru) if ru else 0)
 
 
 def events(days):
@@ -104,7 +110,7 @@ def find(item, ev, now):
                 continue
         elif not 0 <= now.timestamp() - e["ts"] <= 24 * 3600:   # плитка LIVE без времени начала
             continue
-        a, b = like(home, e["home"]), like(away, e["away"])
+        a, b = team(home, e, "home"), team(away, e, "away")
         if min(a, b) >= 0.6 and (a + b) / 2 >= 0.72:
             best.append(((a + b) / 2, e))
     best.sort(key=lambda x: -x[0])
@@ -134,7 +140,7 @@ def fresh(ev, tiles, used, now):
         for i in tiles:   # тот же матч под непохожим названием: хватает времени и одной команды
             if i.get("ts") and abs(i["ts"] - e["ts"]) <= 15 * 60:
                 h, _, a = i["title"].partition(" — ")
-                same = same or max(like(h, e["home"]), like(a, e["away"])) >= 0.8
+                same = same or max(team(h, e, "home"), team(a, e, "away")) >= 0.75
         if same:
             continue
         name = lambda k, n: NAMES["teams"].get(str(k)) or n.strip()
