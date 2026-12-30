@@ -9,50 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 00:27",
+   "titleFooter": "Все матчи · обновлено 00:30",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Бенфика (Б) — Спортинг (Б)",
-   "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE",
-   "image": "https://cdn.lbnet.top/football/leagues/95.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1576576#player_block",
-   "ts": 1798653600
-  },
-  {
-   "title": "Фейренсе — Тондела",
-   "titleHeader": "Сегунда лига",
-   "titleFooter": "● LIVE",
-   "image": "https://cdn.lbnet.top/football/leagues/95.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1576578#player_block",
-   "ts": 1798653600
-  },
-  {
-   "title": "Хапоэль Рамат-Ган — Хапоэль Тель-Авив",
-   "titleHeader": "Премьер-лига",
-   "titleFooter": "● LIVE",
-   "image": "https://img.balllive.icu/football/leagues/383.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1555587#player_block",
-   "ts": 1798653600
-  },
-  {
-   "title": "Тихуана — Хуарес",
-   "titleHeader": "Товарищеский матч",
-   "titleFooter": "● LIVE",
-   "image": "https://cdn.lbnet.top/liveball/img/ball.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1660708#player_block",
-   "ts": 1798653600
   },
   {
    "title": "Маккаби Тель-Авив — Хапоэль Беэр-Шева",
@@ -127,7 +87,7 @@
   {
    "title": "Абердин — Мотеруэлл",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 41′ · 1 : 1",
+   "titleFooter": "● LIVE 44′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -137,7 +97,7 @@
   {
    "title": "Хиберниан — Сент-Миррен",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 42′ · 1 : 0",
+   "titleFooter": "● LIVE 45′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -147,7 +107,7 @@
   {
    "title": "Килмарнок — Фалкирк",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 42′ · 1 : 0",
+   "titleFooter": "● LIVE 45′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -157,7 +117,7 @@
   {
    "title": "Данди Юнайтед — Селтик",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 39′ · 0 : 1",
+   "titleFooter": "● LIVE 42′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -167,7 +127,7 @@
   {
    "title": "Рейнджерс — Данди",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 40′ · 3 : 0",
+   "titleFooter": "● LIVE 43′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -177,7 +137,7 @@
   {
    "title": "Сент-Джонстон — Хартс",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 41′ · 0 : 0",
+   "titleFooter": "● LIVE 44′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -187,7 +147,7 @@
   {
    "title": "Астон Вилла — Ливерпуль",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 11′ · 0 : 0",
+   "titleFooter": "● LIVE 14′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -198,7 +158,7 @@
   {
    "title": "Ипсвич Таун — Челси",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 12′ · 0 : 0",
+   "titleFooter": "● LIVE 15′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -209,7 +169,7 @@
   {
    "title": "Эшторил-Прая — Алверка",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 10′ · 1 : 0",
+   "titleFooter": "● LIVE 13′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
