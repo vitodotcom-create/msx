@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 13:28",
+   "titleFooter": "Все матчи · обновлено 13:31",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -223,6 +223,94 @@
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1556753#player_block",
    "ts": 1798659900
+  },
+  {
+   "title": "Астон Вилла — Ливерпуль",
+   "titleHeader": "АПЛ",
+   "titleFooter": "31.12 · 00:15",
+   "image": "https://cdn.lbnet.top/football/leagues/39.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798661700,
+   "src": "espn"
+  },
+  {
+   "title": "Ипсвич Таун — Челси",
+   "titleHeader": "АПЛ",
+   "titleFooter": "31.12 · 00:15",
+   "image": "https://cdn.lbnet.top/football/leagues/39.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798661700,
+   "src": "espn"
+  },
+  {
+   "title": "Эшторил-Прая — Алверка",
+   "titleHeader": "Примейра Лига",
+   "titleFooter": "31.12 · 00:15",
+   "image": "https://cdn.lbnet.top/football/leagues/94.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798661700,
+   "src": "espn"
+  },
+  {
+   "title": "Сентрал Кост Маринерс — Мельбурн Сити",
+   "titleHeader": "A-Лига",
+   "titleFooter": "31.12 · 12:00",
+   "image": "https://cdn.lbnet.top/football/leagues/188.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798704000,
+   "src": "espn"
+  },
+  {
+   "title": "Felgueiras 1932 — Эштрела",
+   "titleHeader": "Кубок",
+   "titleFooter": "31.12 · 15:00",
+   "image": "https://cdn.lbnet.top/football/leagues/96.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798714800,
+   "src": "espn"
+  },
+  {
+   "title": "Аль-Иттифак — Аль-Фейха",
+   "titleHeader": "Про-лига",
+   "titleFooter": "31.12 · 17:10",
+   "image": "https://cdn.lbnet.top/football/leagues/307.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798722600,
+   "src": "espn"
+  },
+  {
+   "title": "Аль-Холуд — Аль-Хазм",
+   "titleHeader": "Про-лига",
+   "titleFooter": "31.12 · 19:10",
+   "image": "https://cdn.lbnet.top/football/leagues/307.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798729800,
+   "src": "espn"
+  },
+  {
+   "title": "Аль-Иттихад — Аль-Таавун",
+   "titleHeader": "Про-лига",
+   "titleFooter": "31.12 · 21:00",
+   "image": "https://cdn.lbnet.top/football/leagues/307.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798736400,
+   "src": "espn"
   }
  ],
  "listAt": 1798583071
