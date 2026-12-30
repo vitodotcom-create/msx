@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:46",
+   "titleFooter": "Все матчи · обновлено 22:05",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -25,6 +25,36 @@
    "ts": 1798652700
   },
   {
+   "title": "Бенфика (Б) — Спортинг (Б)",
+   "titleHeader": "Сегунда лига",
+   "titleFooter": "● LIVE",
+   "image": "https://cdn.lbnet.top/football/leagues/95.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1576576#player_block",
+   "ts": 1798653600
+  },
+  {
+   "title": "Фейренсе — Тондела",
+   "titleHeader": "Сегунда лига",
+   "titleFooter": "● LIVE",
+   "image": "https://cdn.lbnet.top/football/leagues/95.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1576578#player_block",
+   "ts": 1798653600
+  },
+  {
+   "title": "Хапоэль Рамат-Ган — Хапоэль Тель-Авив",
+   "titleHeader": "Премьер-лига",
+   "titleFooter": "● LIVE",
+   "image": "https://img.balllive.icu/football/leagues/383.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1555587#player_block",
+   "ts": 1798653600
+  },
+  {
    "title": "Тихуана — Хуарес",
    "titleHeader": "Товарищеский матч",
    "titleFooter": "30.12 · 22:00",
@@ -32,36 +62,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1660708#player_block",
-   "ts": 1798653600
-  },
-  {
-   "title": "Бенфика (Б) — Спортинг (Б)",
-   "titleHeader": "Сегунда лига",
-   "titleFooter": "30.12 · 22:00",
-   "image": "https://cdn.lbnet.top/football/leagues/95.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1576576#player_block",
-   "ts": 1798653600
-  },
-  {
-   "title": "Фейренсе — Тондела",
-   "titleHeader": "Сегунда лига",
-   "titleFooter": "30.12 · 22:00",
-   "image": "https://cdn.lbnet.top/football/leagues/95.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1576578#player_block",
-   "ts": 1798653600
-  },
-  {
-   "title": "Хапоэль Рамат-Ган — Хапоэль Тель-Авив",
-   "titleHeader": "Премьер-лига",
-   "titleFooter": "30.12 · 22:00",
-   "image": "https://img.balllive.icu/football/leagues/383.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1555587#player_block",
    "ts": 1798653600
   },
   {
