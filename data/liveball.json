@@ -9,37 +9,30 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 02:24",
+   "titleFooter": "Все матчи · обновлено 13:25",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Бенфика — Спортинг",
-   "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 73′ · 2 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/94.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/match/1575581#player_block"
-  },
-  {
    "title": "Брисбен Роар — Перт Глори",
    "titleHeader": "A-Лига",
-   "titleFooter": "30.12 · 12:40",
+   "titleFooter": "● LIVE 44′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/188.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1593731#player_block"
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1593731#player_block",
+   "ts": 1798620000
   },
   {
    "title": "Иордания (U-20) — Lebanon U20",
    "titleHeader": "Товарищеский матч",
-   "titleFooter": "30.12 · 13:00",
+   "titleFooter": "● LIVE",
    "image": "https://cdn.lbnet.top/liveball/img/ball.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1667369#player_block"
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1667369#player_block",
+   "ts": 1798621200
   },
   {
    "title": "Понте-Прета — Uniao Barbarense",
@@ -48,7 +41,8 @@
    "image": "https://cdn.lbnet.top/liveball/img/ball.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1659605#player_block"
+   "action": "link:https://liveball.sx/match/1659605#player_block",
+   "ts": 1798635600
   },
   {
    "title": "Хапоэль Хайфа — Маккаби Нетания",
@@ -57,7 +51,8 @@
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1555585#player_block"
+   "action": "link:https://liveball.sx/match/1555585#player_block",
+   "ts": 1798652700
   },
   {
    "title": "Тихуана — Хуарес",
@@ -66,7 +61,8 @@
    "image": "https://cdn.lbnet.top/liveball/img/ball.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1660708#player_block"
+   "action": "link:https://liveball.sx/match/1660708#player_block",
+   "ts": 1798653600
   },
   {
    "title": "Бенфика (Б) — Спортинг (Б)",
@@ -75,7 +71,8 @@
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1576576#player_block"
+   "action": "link:https://liveball.sx/match/1576576#player_block",
+   "ts": 1798653600
   },
   {
    "title": "Фейренсе — Тондела",
@@ -84,7 +81,8 @@
    "image": "https://cdn.lbnet.top/football/leagues/95.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1576578#player_block"
+   "action": "link:https://liveball.sx/match/1576578#player_block",
+   "ts": 1798653600
   },
   {
    "title": "Хапоэль Рамат-Ган — Хапоэль Тель-Авив",
@@ -93,7 +91,8 @@
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1555587#player_block"
+   "action": "link:https://liveball.sx/match/1555587#player_block",
+   "ts": 1798653600
   },
   {
    "title": "Ботафого ПБ — Santa Cruz RN",
@@ -102,7 +101,8 @@
    "image": "https://cdn.lbnet.top/liveball/img/ball.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1659606#player_block"
+   "action": "link:https://liveball.sx/match/1659606#player_block",
+   "ts": 1798655400
   },
   {
    "title": "Маккаби Тель-Авив — Хапоэль Беэр-Шева",
@@ -111,7 +111,8 @@
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1555590#player_block"
+   "action": "link:https://liveball.sx/match/1555590#player_block",
+   "ts": 1798655400
   },
   {
    "title": "Ковентри Сити — Брентфорд",
@@ -120,7 +121,8 @@
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1557538#player_block"
+   "action": "link:https://liveball.sx/match/1557538#player_block",
+   "ts": 1798659000
   },
   {
    "title": "Кристал Пэлас — Борнмут",
@@ -129,7 +131,8 @@
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1557539#player_block"
+   "action": "link:https://liveball.sx/match/1557539#player_block",
+   "ts": 1798659000
   },
   {
    "title": "Фулхэм — Арсенал",
@@ -138,7 +141,8 @@
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1557541#player_block"
+   "action": "link:https://liveball.sx/match/1557541#player_block",
+   "ts": 1798659000
   },
   {
    "title": "Манчестер Юнайтед — Сандерленд",
@@ -147,7 +151,8 @@
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1557544#player_block"
+   "action": "link:https://liveball.sx/match/1557544#player_block",
+   "ts": 1798659000
   },
   {
    "title": "Ньюкасл — Ноттингем Форест",
@@ -156,7 +161,8 @@
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1557545#player_block"
+   "action": "link:https://liveball.sx/match/1557545#player_block",
+   "ts": 1798659000
   },
   {
    "title": "Абердин — Мотеруэлл",
@@ -165,7 +171,8 @@
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1556748#player_block"
+   "action": "link:https://liveball.sx/match/1556748#player_block",
+   "ts": 1798659900
   },
   {
    "title": "Данди Юнайтед — Селтик",
@@ -174,7 +181,8 @@
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1556749#player_block"
+   "action": "link:https://liveball.sx/match/1556749#player_block",
+   "ts": 1798659900
   },
   {
    "title": "Хиберниан — Сент-Миррен",
@@ -183,7 +191,8 @@
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1556750#player_block"
+   "action": "link:https://liveball.sx/match/1556750#player_block",
+   "ts": 1798659900
   },
   {
    "title": "Килмарнок — Фалкирк",
@@ -192,7 +201,8 @@
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1556751#player_block"
+   "action": "link:https://liveball.sx/match/1556751#player_block",
+   "ts": 1798659900
   },
   {
    "title": "Рейнджерс — Данди",
@@ -201,7 +211,8 @@
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1556752#player_block"
+   "action": "link:https://liveball.sx/match/1556752#player_block",
+   "ts": 1798659900
   },
   {
    "title": "Сент-Джонстон — Хартс",
@@ -210,7 +221,9 @@
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1556753#player_block"
+   "action": "link:https://liveball.sx/match/1556753#player_block",
+   "ts": 1798659900
   }
- ]
+ ],
+ "listAt": 1798583071
 }
