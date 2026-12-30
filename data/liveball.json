@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 22:05",
+   "titleFooter": "Все матчи · обновлено 22:31",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -55,6 +55,16 @@
    "ts": 1798653600
   },
   {
+   "title": "Маккаби Тель-Авив — Хапоэль Беэр-Шева",
+   "titleHeader": "Премьер-лига",
+   "titleFooter": "● LIVE",
+   "image": "https://img.balllive.icu/football/leagues/383.png",
+   "imageFiller": "smart",
+   "color": "msx-red",
+   "action": "link:https://liveball.sx/match/1555590#player_block",
+   "ts": 1798655400
+  },
+  {
    "title": "Тихуана — Хуарес",
    "titleHeader": "Товарищеский матч",
    "titleFooter": "30.12 · 22:00",
@@ -72,16 +82,6 @@
    "imageFiller": "smart",
    "color": "msx-glass",
    "action": "link:https://liveball.sx/match/1659606#player_block",
-   "ts": 1798655400
-  },
-  {
-   "title": "Маккаби Тель-Авив — Хапоэль Беэр-Шева",
-   "titleHeader": "Премьер-лига",
-   "titleFooter": "30.12 · 22:30",
-   "image": "https://img.balllive.icu/football/leagues/383.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/match/1555590#player_block",
    "ts": 1798655400
   },
   {
