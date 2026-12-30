@@ -1,0 +1,25 @@
+name: Links from iPhone note
+
+on:
+  repository_dispatch:
+    types: [note]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: iphone-note
+  cancel-in-progress: false
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          python3 tools/from_note.py
