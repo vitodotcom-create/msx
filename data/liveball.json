@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:00",
+   "titleFooter": "Все матчи · обновлено 21:46",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,10 +17,10 @@
   {
    "title": "Хапоэль Хайфа — Маккаби Нетания",
    "titleHeader": "Премьер-лига",
-   "titleFooter": "30.12 · 21:45",
+   "titleFooter": "● LIVE",
    "image": "https://img.balllive.icu/football/leagues/383.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/match/1555585#player_block",
    "ts": 1798652700
   },
