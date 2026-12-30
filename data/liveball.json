@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:57",
+   "titleFooter": "Все матчи · обновлено 02:00",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Астон Вилла — Ливерпуль",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 77′ · 2 : 3",
+   "titleFooter": "● LIVE 80′ · 2 : 3",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -27,7 +27,7 @@
   {
    "title": "Ипсвич Таун — Челси",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 85′ · 0 : 4",
+   "titleFooter": "● LIVE 89′ · 0 : 4",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -37,7 +37,7 @@
   {
    "title": "Эшторил-Прая — Алверка",
    "titleHeader": "Примейра Лига",
-   "titleFooter": "● LIVE 83′ · 1 : 1",
+   "titleFooter": "● LIVE 86′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/94.png",
    "imageFiller": "smart",
    "color": "msx-red",
