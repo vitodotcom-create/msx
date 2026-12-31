@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 06:02",
+   "titleFooter": "Все матчи · обновлено 07:02",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -122,6 +122,215 @@
    "color": "msx-glass",
    "action": "link:https://liveball.sx/",
    "ts": 1798812000,
+   "src": "espn"
+  },
+  {
+   "title": "Бирмингем Сити — Портсмут",
+   "titleHeader": "Чемпионшип",
+   "titleFooter": "01.01 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/40.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798815600,
+   "src": "espn"
+  },
+  {
+   "title": "Бристоль Сити — Вест Хэм",
+   "titleHeader": "Чемпионшип",
+   "titleFooter": "01.01 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/40.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798815600,
+   "src": "espn"
+  },
+  {
+   "title": "Дерби Каунти — Блэкберн Роверс",
+   "titleHeader": "Чемпионшип",
+   "titleFooter": "01.01 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/40.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798815600,
+   "src": "espn"
+  },
+  {
+   "title": "Мидлсбро — Престон",
+   "titleHeader": "Чемпионшип",
+   "titleFooter": "01.01 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/40.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798815600,
+   "src": "espn"
+  },
+  {
+   "title": "Норвич — Линкольн Сити",
+   "titleHeader": "Чемпионшип",
+   "titleFooter": "01.01 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/40.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798815600,
+   "src": "espn"
+  },
+  {
+   "title": "Саутгемптон — Кардифф",
+   "titleHeader": "Чемпионшип",
+   "titleFooter": "01.01 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/40.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798815600,
+   "src": "espn"
+  },
+  {
+   "title": "Суонси — Чарльтон",
+   "titleHeader": "Чемпионшип",
+   "titleFooter": "01.01 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/40.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798815600,
+   "src": "espn"
+  },
+  {
+   "title": "Уотфорд — КПР",
+   "titleHeader": "Чемпионшип",
+   "titleFooter": "01.01 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/40.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798815600,
+   "src": "espn"
+  },
+  {
+   "title": "Вест Бромвич — Сток Сити",
+   "titleHeader": "Чемпионшип",
+   "titleFooter": "01.01 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/40.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798815600,
+   "src": "espn"
+  },
+  {
+   "title": "Рексем — Болтон",
+   "titleHeader": "Чемпионшип",
+   "titleFooter": "01.01 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/40.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798815600,
+   "src": "espn"
+  },
+  {
+   "title": "Уимблдон — Питерборо Юнайтед",
+   "titleHeader": "Первая лига",
+   "titleFooter": "01.01 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/41.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798815600,
+   "src": "espn"
+  },
+  {
+   "title": "Барнсли — Ноттс Каунти",
+   "titleHeader": "Первая лига",
+   "titleFooter": "01.01 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/41.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798815600,
+   "src": "espn"
+  },
+  {
+   "title": "Блэкпул — Донкастер Роверс",
+   "titleHeader": "Первая лига",
+   "titleFooter": "01.01 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/41.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798815600,
+   "src": "espn"
+  },
+  {
+   "title": "Бромли — Стивенидж",
+   "titleHeader": "Первая лига",
+   "titleFooter": "01.01 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/41.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798815600,
+   "src": "espn"
+  },
+  {
+   "title": "Лейтон Ориент — Оксфорд Юнайтед",
+   "titleHeader": "Первая лига",
+   "titleFooter": "01.01 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/41.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798815600,
+   "src": "espn"
+  },
+  {
+   "title": "Рединг — Милтон Кинс Донс",
+   "titleHeader": "Первая лига",
+   "titleFooter": "01.01 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/41.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798815600,
+   "src": "espn"
+  },
+  {
+   "title": "Шеффилд Уэнсдей — Хаддерсфилд",
+   "titleHeader": "Первая лига",
+   "titleFooter": "01.01 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/41.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798815600,
+   "src": "espn"
+  },
+  {
+   "title": "Уиган Атлетик — Брэдфорд",
+   "titleHeader": "Первая лига",
+   "titleFooter": "01.01 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/41.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798815600,
+   "src": "espn"
+  },
+  {
+   "title": "Уиком Уондерерс — Лестер",
+   "titleHeader": "Первая лига",
+   "titleFooter": "01.01 · 19:00",
+   "image": "https://cdn.lbnet.top/football/leagues/41.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798815600,
    "src": "espn"
   }
  ],
