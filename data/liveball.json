@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 16:56",
+   "titleFooter": "Все матчи · обновлено 17:12",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,10 +17,10 @@
   {
    "title": "Аль-Иттифак — Аль-Фейха",
    "titleHeader": "Про-лига",
-   "titleFooter": "31.12 · 17:10",
+   "titleFooter": "● LIVE 3′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/",
    "ts": 1798722600,
    "src": "espn"
