@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 07:02",
+   "titleFooter": "Все матчи · обновлено 08:32",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -331,6 +331,17 @@
    "color": "msx-glass",
    "action": "link:https://liveball.sx/",
    "ts": 1798815600,
+   "src": "espn"
+  },
+  {
+   "title": "Аль-Наср — Аль-Хиляль",
+   "titleHeader": "Про-лига",
+   "titleFooter": "01.01 · 20:30",
+   "image": "https://cdn.lbnet.top/football/leagues/307.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798821000,
    "src": "espn"
   }
  ],
