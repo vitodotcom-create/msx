@@ -9,21 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 13:50",
+   "titleFooter": "Все матчи · обновлено 13:54",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Сентрал Кост Маринерс — Мельбурн Сити",
-   "titleHeader": "A-Лига",
-   "titleFooter": "● LIVE 90′ · 2 : 5",
-   "image": "https://cdn.lbnet.top/football/leagues/188.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/",
-   "ts": 1798704000,
-   "src": "espn"
   },
   {
    "title": "Felgueiras 1932 — Эштрела",
