@@ -9,21 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 16:50",
+   "titleFooter": "Все матчи · обновлено 16:56",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Felgueiras 1932 — Эштрела",
-   "titleHeader": "Кубок",
-   "titleFooter": "● LIVE 90′ · 2 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/96.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/",
-   "ts": 1798714800,
-   "src": "espn"
   },
   {
    "title": "Аль-Иттифак — Аль-Фейха",
