@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:04",
+   "titleFooter": "Все матчи · обновлено 00:40",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -320,6 +320,17 @@
    "color": "msx-glass",
    "action": "link:https://liveball.sx/",
    "ts": 1798862400,
+   "src": "espn"
+  },
+  {
+   "title": "Сидней — Брисбен Роар",
+   "titleHeader": "A-Лига",
+   "titleFooter": "02.01 · 12:40",
+   "image": "https://cdn.lbnet.top/football/leagues/188.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798879200,
    "src": "espn"
   }
  ],
