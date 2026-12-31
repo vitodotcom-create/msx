@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 13:54",
+   "titleFooter": "Все матчи · обновлено 15:04",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,10 +17,10 @@
   {
    "title": "Felgueiras 1932 — Эштрела",
    "titleHeader": "Кубок",
-   "titleFooter": "31.12 · 15:00",
+   "titleFooter": "● LIVE 4′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/96.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/",
    "ts": 1798714800,
    "src": "espn"
