@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 19:56",
+   "titleFooter": "Все матчи · обновлено 20:00",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Аль-Холуд — Аль-Хазм",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 43′ · 0 : 1",
+   "titleFooter": "● LIVE 45′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -331,6 +331,17 @@
    "color": "msx-glass",
    "action": "link:https://liveball.sx/",
    "ts": 1798833600,
+   "src": "espn"
+  },
+  {
+   "title": "Веллингтон Феникс — Ньюкасл Джетс",
+   "titleHeader": "A-Лига",
+   "titleFooter": "02.01 · 08:00",
+   "image": "https://cdn.lbnet.top/football/leagues/188.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798862400,
    "src": "espn"
   }
  ],
