@@ -9,21 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:00",
+   "titleFooter": "Все матчи · обновлено 23:04",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Аль-Иттихад — Аль-Таавун",
-   "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 90′ · 2 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/307.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/",
-   "ts": 1798736400,
-   "src": "espn"
   },
   {
    "title": "Окленд — Аделаида Юнайтед",
