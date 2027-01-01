@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 03:32",
+   "titleFooter": "Все матчи · обновлено 04:30",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -342,6 +342,28 @@
    "color": "msx-glass",
    "action": "link:https://liveball.sx/",
    "ts": 1798889400,
+   "src": "espn"
+  },
+  {
+   "title": "Брайтон — Манчестер Юнайтед",
+   "titleHeader": "АПЛ",
+   "titleFooter": "02.01 · 16:30",
+   "image": "https://cdn.lbnet.top/football/leagues/39.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798893000,
+   "src": "espn"
+  },
+  {
+   "title": "Данди — Данди Юнайтед",
+   "titleHeader": "Премьершип",
+   "titleFooter": "02.01 · 16:30",
+   "image": "https://cdn.lbnet.top/football/leagues/179.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798893000,
    "src": "espn"
   }
  ],
