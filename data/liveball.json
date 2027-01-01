@@ -9,26 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:40",
+   "titleFooter": "Все матчи · обновлено 18:44",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Абха — Аль-Фатех",
-   "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 90′ · 2 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/307.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/",
-   "ts": 1798807800,
-   "src": "espn"
-  },
-  {
    "title": "Неом — Аль-Ахли Джидда",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 40′ · 0 : 1",
+   "titleFooter": "● LIVE 44′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -673,10 +662,22 @@
    "action": "link:https://liveball.sx/",
    "ts": 1798912800,
    "src": "espn"
+  },
+  {
+   "title": "Дижон — Нант",
+   "titleHeader": "Лига 2",
+   "titleFooter": "02.01 · 22:00",
+   "image": "https://cdn.lbnet.top/football/leagues/62.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798912800,
+   "src": "espn"
   }
  ],
  "listAt": 1798583071,
  "ended": [
+  "Абха — Аль-Фатех",
   "Миллуолл — Вулверхэмптон"
  ]
 }
