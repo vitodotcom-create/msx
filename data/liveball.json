@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:08",
+   "titleFooter": "Все матчи · обновлено 01:11",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Лидс Юнайтед — Эвертон",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 48′ · 3 : 0",
+   "titleFooter": "● LIVE 51′ · 3 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
