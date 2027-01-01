@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 19:48",
+   "titleFooter": "Все матчи · обновлено 19:50",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -61,7 +61,7 @@
   {
    "title": "Мидлсбро — Престон",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 45′ · 4 : 0",
+   "titleFooter": "● LIVE Перерыв · 4 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -72,7 +72,7 @@
   {
    "title": "Норвич — Линкольн Сити",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 45′ · 1 : 0",
+   "titleFooter": "● LIVE Перерыв · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -94,7 +94,7 @@
   {
    "title": "Суонси — Чарльтон",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 45′ · 2 : 1",
+   "titleFooter": "● LIVE 45′ · 3 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -105,7 +105,7 @@
   {
    "title": "Уотфорд — КПР",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 45′ · 0 : 1",
+   "titleFooter": "● LIVE Перерыв · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -149,7 +149,7 @@
   {
    "title": "Барнсли — Ноттс Каунти",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 45′ · 1 : 1",
+   "titleFooter": "● LIVE Перерыв · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -160,7 +160,7 @@
   {
    "title": "Блэкпул — Донкастер Роверс",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 38′ · 1 : 1",
+   "titleFooter": "● LIVE 40′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -226,7 +226,7 @@
   {
    "title": "Уиком Уондерерс — Лестер",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 45′ · 0 : 1",
+   "titleFooter": "● LIVE Перерыв · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
