@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:14",
+   "titleFooter": "Все матчи · обновлено 23:18",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Бернли — Шеффилд Юнайтед",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 87′ · 3 : 2",
+   "titleFooter": "● LIVE 90′ · 4 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
