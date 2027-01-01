@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:18",
+   "titleFooter": "Все матчи · обновлено 18:20",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -28,7 +28,7 @@
   {
    "title": "Абха — Аль-Фатех",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 70′ · 2 : 0",
+   "titleFooter": "● LIVE 72′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -39,7 +39,7 @@
   {
    "title": "Неом — Аль-Ахли Джидда",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 18′ · 0 : 1",
+   "titleFooter": "● LIVE 20′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
