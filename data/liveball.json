@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:59",
+   "titleFooter": "Все матчи · обновлено 21:01",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -37,20 +37,9 @@
    "src": "espn"
   },
   {
-   "title": "Бромли — Стивенидж",
-   "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 90′ · 1 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/41.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/",
-   "ts": 1798815600,
-   "src": "espn"
-  },
-  {
    "title": "Аль-Наср — Аль-Хиляль",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 29′ · 0 : 0",
+   "titleFooter": "● LIVE 31′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -625,6 +614,7 @@
   "Абха — Аль-Фатех",
   "Барнсли — Ноттс Каунти",
   "Бристоль Сити — Вест Хэм",
+  "Бромли — Стивенидж",
   "Вест Бромвич — Сток Сити",
   "Дерби Каунти — Блэкберн Роверс",
   "Лейтон Ориент — Оксфорд Юнайтед",
