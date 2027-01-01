@@ -9,21 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:18",
+   "titleFooter": "Все матчи · обновлено 23:26",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Бернли — Шеффилд Юнайтед",
-   "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 90′ · 4 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/40.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/",
-   "ts": 1798824600,
-   "src": "espn"
   },
   {
    "title": "Лидс Юнайтед — Эвертон",
@@ -591,6 +580,7 @@
  "ended": [
   "Аль-Наср — Аль-Хиляль",
   "Барнсли — Ноттс Каунти",
+  "Бернли — Шеффилд Юнайтед",
   "Бирмингем Сити — Портсмут",
   "Блэкпул — Донкастер Роверс",
   "Бристоль Сити — Вест Хэм",
