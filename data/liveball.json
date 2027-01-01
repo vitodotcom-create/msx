@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:59",
+   "titleFooter": "Все матчи · обновлено 22:02",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Аль-Наср — Аль-Хиляль",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 69′ · 0 : 1",
+   "titleFooter": "● LIVE 73′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -28,7 +28,7 @@
   {
    "title": "Бернли — Шеффилд Юнайтед",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 29′ · 0 : 2",
+   "titleFooter": "● LIVE 32′ · 0 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -584,6 +584,17 @@
    "color": "msx-glass",
    "action": "link:https://liveball.sx/",
    "ts": 1798921800,
+   "src": "espn"
+  },
+  {
+   "title": "Мельбурн Виктори — Перт Глори",
+   "titleHeader": "A-Лига",
+   "titleFooter": "03.01 · 10:00",
+   "image": "https://cdn.lbnet.top/football/leagues/188.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798956000,
    "src": "espn"
   }
  ],
