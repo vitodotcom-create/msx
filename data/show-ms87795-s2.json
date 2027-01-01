@@ -27,15 +27,16 @@
    "color": "msx-gray"
   },
   {
-   "title": "▶ Серия 3",
-   "titleFooter": "Следующая",
+   "title": "✓ Серия 3",
+   "titleFooter": "просмотрено",
    "action": "video:https://data08-cdn.11cdn.org/fi2lm/6528dd6db70026ce82c98ec311b81cee/7f_A.Shop.for.Killers.TVShows.s2.ep03.v2a1.01.08.26.mp4",
-   "color": "msx-green"
+   "color": "msx-gray"
   },
   {
-   "title": "Серия 4",
-   "titleFooter": "29.07.2026",
-   "action": "video:https://data01-cdn.11cdn.org/fi2lm/6528dd6db70026ce82c98ec311b81cee/7f_A.Shop.for.Killers.TVShows.s2.ep04.v2a1.01.08.26.mp4"
+   "title": "▶ Серия 4",
+   "titleFooter": "Следующая",
+   "action": "video:https://data01-cdn.11cdn.org/fi2lm/6528dd6db70026ce82c98ec311b81cee/7f_A.Shop.for.Killers.TVShows.s2.ep04.v2a1.01.08.26.mp4",
+   "color": "msx-green"
   },
   {
    "title": "Серия 5",
