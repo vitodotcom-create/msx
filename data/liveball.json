@@ -9,26 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:20",
+   "titleFooter": "Все матчи · обновлено 18:24",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Миллуолл — Вулверхэмптон",
-   "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 90′ · 2 : 0",
-   "image": "https://cdn.lbnet.top/football/leagues/40.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/",
-   "ts": 1798806600,
-   "src": "espn"
-  },
-  {
    "title": "Абха — Аль-Фатех",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 72′ · 2 : 0",
+   "titleFooter": "● LIVE 76′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -39,7 +28,7 @@
   {
    "title": "Неом — Аль-Ахли Джидда",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 20′ · 0 : 1",
+   "titleFooter": "● LIVE 24′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -672,6 +661,17 @@
    "color": "msx-glass",
    "action": "link:https://liveball.sx/",
    "ts": 1798911000,
+   "src": "espn"
+  },
+  {
+   "title": "Клермон — Pau",
+   "titleHeader": "Лига 2",
+   "titleFooter": "02.01 · 22:00",
+   "image": "https://cdn.lbnet.top/football/leagues/62.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798912800,
    "src": "espn"
   }
  ],
