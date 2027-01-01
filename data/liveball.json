@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 09:20",
+   "titleFooter": "Все матчи · обновлено 09:24",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Окленд — Аделаида Юнайтед",
    "titleHeader": "A-Лига",
-   "titleFooter": "● LIVE 62′ · 0 : 2",
+   "titleFooter": "● LIVE 66′ · 1 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/188.png",
    "imageFiller": "smart",
    "color": "msx-red",
