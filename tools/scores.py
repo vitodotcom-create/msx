@@ -2,8 +2,9 @@
 """Обновляет счёт и время в плитках матчей (data/liveball.json) на серверах GitHub, без компьютера.
 Счёт, минута, завершение и новые матчи — из открытых данных ESPN. Плитки с liveball.sx (у них есть номер
 матча, под который ставится ссылка) приходят, когда компьютер ищет ссылки, и заменяют такие же плитки ESPN.
-Если матч нельзя определить уверенно, его счёт не меняется. Русские названия — в tools/names.json."""
-import json, os, re, subprocess, sys, unicodedata, urllib.request
+Если матч нельзя определить уверенно, его счёт не меняется. Русские названия — в tools/names.json.
+Если ESPN не отвечает, счёт крупных лиг берём из football-data.org (официальный API, ключ — секрет FOOTBALL_DATA_TOKEN)."""
+import json, os, re, subprocess, sys, time, unicodedata, urllib.request
 from datetime import datetime, timedelta, timezone
 from difflib import SequenceMatcher
 
@@ -90,6 +91,31 @@ def events(days):
     return list(ev.values())
 
 
+def backup_events(now):
+    """запасной источник: football-data.org, бесплатный тариф — 12 крупных турниров, счёт с задержкой"""
+    key = os.environ.get("FOOTBALL_DATA_TOKEN", "").strip()
+    if not key:
+        raise RuntimeError("ESPN не отвечает, а ключ запасного источника FOOTBALL_DATA_TOKEN не задан")
+    day = lambda d: (now.astimezone(timezone.utc) + timedelta(days=d)).strftime("%Y-%m-%d")
+    q = urllib.request.Request(f"https://api.football-data.org/v4/matches?dateFrom={day(-1)}&dateTo={day(2)}", headers={"X-Auth-Token": key})
+    with urllib.request.urlopen(q, timeout=40) as r:
+        ms = json.loads(r.read().decode())["matches"]
+    state = {"IN_PLAY": "in", "LIVE": "in", "PAUSED": "in", "FINISHED": "post", "AWARDED": "post"}
+    out = []
+    for m in ms:
+        try:
+            ft = (m.get("score") or {}).get("fullTime") or {}
+            out.append({"id": f"fd{m['id']}", "lid": "", "hid": None, "aid": None,   # номера команд здесь свои, не как у ESPN
+                        "ts": datetime.fromisoformat(m["utcDate"].replace("Z", "+00:00")).timestamp(),
+                        "home": m["homeTeam"]["name"], "away": m["awayTeam"]["name"],
+                        "hs": str(ft.get("home") or 0), "as": str(ft.get("away") or 0), "state": state.get(m["status"], "pre"),
+                        "name": {"PAUSED": "STATUS_HALFTIME", "TIMED": "STATUS_SCHEDULED", "SCHEDULED": "STATUS_SCHEDULED"}.get(m["status"], m["status"]),
+                        "clock": str(m.get("minute") or "")})
+        except (KeyError, TypeError, ValueError):
+            continue
+    return out
+
+
 def kickoff(footer, now):
     m = re.search(r"(\d{2})\.(\d{2}) · (\d{2}):(\d{2})", footer or "")
     if not m:
@@ -121,6 +147,8 @@ def find(item, ev, now):
 
 def footer(e):
     if e["state"] == "in":
+        if e["name"] != "STATUS_HALFTIME" and not e["clock"]:   # запасной источник не всегда даёт минуту
+            return f"● LIVE · {e['hs']} : {e['as']}"
         minute = "Перерыв" if e["name"] == "STATUS_HALFTIME" else re.sub(r"['’].*", "", e["clock"]) + "′"
         return f"● LIVE {minute} · {e['hs']} : {e['as']}"
     return datetime.fromtimestamp(e["ts"], TZ).strftime("%d.%m · %H:%M")
@@ -151,13 +179,14 @@ def fresh(ev, tiles, used, now):
     return out
 
 
-def update(data, ev, now, listed):
-    """новые плитки; listed — когда список матчей последний раз пришёл с сайта"""
+def update(data, ev, now, listed, backup=False):
+    """новые плитки; listed — когда список матчей последний раз пришёл с сайта;
+    backup — ESPN не отвечает: его плитки не собираем заново, а обновляем на месте"""
     out, log, used = [], [], set()
     for i in data["items"][1:]:
-        if i.get("src") == "espn" or i.get("icon") == "event-busy":   # эти плитки собираем заново
+        if (i.get("src") == "espn" and not backup) or i.get("icon") == "event-busy":   # эти плитки собираем заново
             continue
-        if "/match/" not in i.get("action", ""):
+        if "/match/" not in i.get("action", "") and i.get("src") != "espn":
             out.append(i)
             continue
         i = dict(i)
@@ -186,7 +215,7 @@ def update(data, ev, now, listed):
             i["titleFooter"], i["color"] = "● LIVE", "msx-red"   # начался, но счёта у ESPN нет
             log.append(f"{i['title']}: идёт, счёта нет")
         out.append(i)
-    new = fresh(ev, [i for i in out if i.get("ts")], used, now)
+    new = [] if backup else fresh(ev, [i for i in out if i.get("ts")], used, now)
     if new:
         log.append(f"Из ESPN добавлено матчей: {len(new)}")
     out += new
@@ -215,10 +244,22 @@ def main():
         if now.timestamp() - listed < 4 * 60:
             print("Плитки только что обновил компьютер — не мешаю")
             return
-    ev = events({(now + timedelta(days=d)).strftime("%Y%m%d") for d in (-1, 0, 1, 2)})
-    items, log = update(data, ev, now, listed)
+    days, backup = {(now + timedelta(days=d)).strftime("%Y%m%d") for d in (-1, 0, 1, 2)}, False
+    try:
+        try:
+            ev = events(days)
+        except Exception:
+            time.sleep(5)
+            ev = events(days)
+        if not ev:
+            raise RuntimeError("пустой ответ")
+    except Exception as x:
+        print(f"ESPN не отвечает ({x}) — беру счёт из запасного источника")
+        ev, backup = backup_events(now), True
+    items, log = update(data, ev, now, listed, backup)
     print("\n".join(log) or "Изменений по матчам нет")
-    over = ended(ev, now)
+    left = {i["title"] for i in items}
+    over = ended(ev, now) if not backup else sorted({*data.get("ended", []), *(i["title"] for i in data["items"][1:] if i["title"] not in left and i.get("ts"))})
     if items == data["items"][1:] and data.get("listAt") and set(over) <= set(data.get("ended", [])):
         return
     data["items"][0]["titleFooter"] = "Все матчи · обновлено " + now.strftime("%H:%M")
