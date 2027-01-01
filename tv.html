@@ -248,6 +248,12 @@ function slLoad(cb){var x=new XMLHttpRequest();x.open('GET',SRAW+'list.json?t='+
  x.onload=function(){try{var a=JSON.parse(x.responseText);if(!Array.isArray(a))SL=a;}catch(e){}cb();};x.onerror=x.ontimeout=function(){cb();};x.send();}
 function nlLoad(cb){var x=new XMLHttpRequest();x.open('GET',SRAW+'none.json?t='+Date.now(),true);x.timeout=10000;
  x.onload=function(){try{NL=JSON.parse(x.responseText)||{};}catch(e){}cb();};x.onerror=x.ontimeout=function(){cb();};x.send();}
+// Телевизор держит страницу открытой сутками. Раз в 3 минуты сверяем её с опубликованной и, если вышла новая, перезагружаем —
+// только на главном экране: не во время видео и не внутри папки.
+var ME=document.currentScript;
+setInterval(function(){if(!ME||location.hash.length>1||playerOpen())return;var x=new XMLHttpRequest();x.open('GET',location.pathname+'?t='+Date.now(),true);x.timeout=20000;
+ x.onload=function(){function n(t){return t.replace(/\r/g,'');}var t=n(x.responseText||'');
+  if(x.status==200&&/<\/html>\s*$/i.test(t)&&t.indexOf(n(ME.textContent))<0&&location.hash.length<2&&!playerOpen())location.replace(location.pathname+'?v='+Date.now());};x.send();},(window.VERT||180)*1000);
 // Плитки и ссылки грузятся одновременно; плитки видны сразу (сначала — сохранённые с прошлого раза), ссылки добавляются, как придут.
 var LBD=null,NM={}; // NM: номер матча → «Команда — Команда» из заметки
 function nmLoad(cb){var x=new XMLHttpRequest();x.open('GET',SRAW+'names.json?t='+Date.now(),true);x.timeout=10000;
