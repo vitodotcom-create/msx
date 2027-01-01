@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 06:02",
+   "titleFooter": "Все матчи · обновлено 06:56",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -419,6 +419,17 @@
    "color": "msx-glass",
    "action": "link:https://liveball.sx/",
    "ts": 1798898400,
+   "src": "espn"
+  },
+  {
+   "title": "Аль-Дирия — Аш-Шабаб",
+   "titleHeader": "Про-лига",
+   "titleFooter": "02.01 · 18:55",
+   "image": "https://cdn.lbnet.top/football/leagues/307.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798901700,
    "src": "espn"
   }
  ],
