@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 07:17",
+   "titleFooter": "Все матчи · обновлено 08:02",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,10 +17,10 @@
   {
    "title": "Окленд — Аделаида Юнайтед",
    "titleHeader": "A-Лига",
-   "titleFooter": "01.01 · 08:00",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/188.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/",
    "ts": 1798776000,
    "src": "espn"
@@ -628,6 +628,17 @@
    "color": "msx-glass",
    "action": "link:https://liveball.sx/",
    "ts": 1798902900,
+   "src": "espn"
+  },
+  {
+   "title": "Брест — Марсель",
+   "titleHeader": "Лига 1",
+   "titleFooter": "02.01 · 20:00",
+   "image": "https://cdn.lbnet.top/football/leagues/61.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798905600,
    "src": "espn"
   }
  ],
