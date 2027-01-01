@@ -1,9 +1,5 @@
 #EXTM3U
 #EXTINF:-1,Матч 1575581
 https://bvv0mimn.pugovka.cc/live/151a553a/playtest.m3u8
-#EXTINF:-1,Аль-Наср — Аль-Хиляль
-https://i6hr2w7d.pugovka.cc/live/56a59e3d/play.m3u8?t=v2.1.8ce67854-1faa-403d-9578-6e524a215a20.1798825883.1798840223.Zan-nTNBNCvCRylndpuFBaC4ivBBDJ6Xm2LOmC35TGs&sha=1
-#EXTINF:-1,Бернли — Шеффилд Юнайтед
-https://gzz6nf75.pugovka.cc:8443/live/9a8b174a/play.m3u8?t=v2.1.8ce67854-1faa-403d-9578-6e524a215a20.1798825891.1798840231.6ztcwTVb8klqDX-XKWUFpOYWMTOVvCKeT0_ilxnU_Qo&sha=1
 #EXTINF:-1,Лидс Юнайтед — Эвертон
 https://gzz6nf75.pugovka.cc:8443/live/c4b39a45/play.m3u8?t=v2.1.8ce67854-1faa-403d-9578-6e524a215a20.1798833821.1798848161.5HQuNqvZdcanNXlTLLjEfrCQT22nhqSt5zlREqju3Hc&sha=1
