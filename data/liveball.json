@@ -9,21 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 01:53",
+   "titleFooter": "Все матчи · обновлено 01:56",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Лидс Юнайтед — Эвертон",
-   "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 90′ · 3 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/39.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/",
-   "ts": 1798833600,
-   "src": "espn"
   },
   {
    "title": "Веллингтон Феникс — Ньюкасл Джетс",
@@ -579,6 +568,7 @@
  "listAt": 1798583071,
  "ended": [
   "Аль-Наср — Аль-Хиляль",
-  "Бернли — Шеффилд Юнайтед"
+  "Бернли — Шеффилд Юнайтед",
+  "Лидс Юнайтед — Эвертон"
  ]
 }
