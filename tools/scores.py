@@ -198,6 +198,13 @@ def update(data, ev, now, listed):
     return out, log
 
 
+def ended(ev, now):
+    """недавно закончившиеся матчи: страница не показывает их снова, пока ссылка на поток ещё действует"""
+    name = lambda k, n: NAMES["teams"].get(str(k)) or n.strip()
+    return sorted(f"{name(e['hid'], e['home'])} — {name(e['aid'], e['away'])}" for e in ev
+                  if e["state"] in DONE and e["lid"] in NAMES["leagues"] and 0 <= now.timestamp() - e["ts"] <= 6 * 3600)
+
+
 def main():
     now = datetime.now(TZ)
     data = json.load(open(FILE, encoding="utf-8"))
@@ -211,11 +218,13 @@ def main():
     ev = events({(now + timedelta(days=d)).strftime("%Y%m%d") for d in (-1, 0, 1, 2)})
     items, log = update(data, ev, now, listed)
     print("\n".join(log) or "Изменений по матчам нет")
-    if items == data["items"][1:] and data.get("listAt"):
+    over = ended(ev, now)
+    if items == data["items"][1:] and data.get("listAt") and set(over) <= set(data.get("ended", [])):
         return
     data["items"][0]["titleFooter"] = "Все матчи · обновлено " + now.strftime("%H:%M")
     data["items"] = [data["items"][0], *items]
     data["listAt"] = listed
+    data["ended"] = over
     json.dump(data, open(FILE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
