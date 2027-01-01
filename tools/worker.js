@@ -3,8 +3,8 @@
 const REPO = "vitodotcom-create/msx";
 const JOBS = [
   { name: "liveball", wf: "liveball.yml", gap: 120 }, // LiveBall: не чаще раза в 2 минуты
-  { name: "shows", wf: "shows.yml", gap: 3600 },
-  { name: "epg", wf: "epg.yml", gap: 21600 },     // программа передач: не чаще раза в 6 часов      // сериалы и отметки MyShows: не чаще раза в час
+  { name: "shows", wf: "shows.yml", gap: 3600 },   // сериалы и отметки MyShows: не чаще раза в час
+  { name: "epg", wf: "epg.yml", gap: 21600 },      // программа передач: не чаще раза в 6 часов
   { name: "streams", wf: "main.yml", gap: 600 },     // ссылки на потоки (компьютер в Ереване): не чаще раза в 10 минут
 ];
 
@@ -46,6 +46,13 @@ export default {
     // 1) страница /live канала; 2) если YouTube отдал не её (например, окно согласия в Европе) —
     //    RSS канала + проверка последних видео через внутренний API плеера YouTube.
     const qs = new URL(req.url).searchParams;
+    // ?s=list|names|none — файлы ссылок на потоки матчей из ветки main (запасной путь, если телевизор не достаёт до GitHub напрямую)
+    const s = qs.get("s");
+    if (s) {
+      if (!/^(list|names|none)$/.test(s)) return new Response("{}", { status: 404, headers: cors });
+      const r = await fetch(`https://raw.githubusercontent.com/${REPO}/main/streams/${s}.json?t=${Date.now()}`, { cf: { cacheTtl: 0 } });
+      return new Response(r.ok ? await r.text() : "{}", { status: r.ok ? 200 : 404, headers: { ...cors, "Cache-Control": "no-store" } });
+    }
     if (qs.get("yt")) {
       const CH = "UCnbiSB0cBe9AngwbcdwWzng";
       const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36";
