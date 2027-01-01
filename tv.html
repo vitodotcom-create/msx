@@ -388,21 +388,54 @@ document.addEventListener('keydown',function(){if(playerOpen())show();});
 #player.tvmode #ptitle,#player.tvmode [data-a=back],#player.tvmode [data-a=fwd],#player.tvmode #ptrack{display:none}
 #player.tvmode #cinfo{display:flex}
 #pbar [data-a=list]{display:none}#player.tvmode #pbar [data-a=list]{display:block}
+#cguide{position:absolute;right:0;top:0;bottom:0;width:640px;background:rgba(8,10,20,.93);z-index:3;display:flex;flex-direction:column;transform:translateX(100%);transition:transform .25s}
+#cguide.on{transform:none}
+#cguide h3{margin:24px 24px 8px;font-size:30px;color:#fff}
+#gitems{flex:1;overflow-y:auto;padding:0 12px 20px}
+#gitems .d{font-size:22px;color:#e50914;font-weight:700;margin:16px 12px 6px;text-transform:uppercase}
+#gitems a{display:flex;padding:10px 12px;border-radius:10px;color:#fff;text-decoration:none;font-size:24px;cursor:pointer}
+#gitems a:hover{background:rgba(255,255,255,.14)}
+#gitems a b{flex:none;width:80px;color:#aab;font-weight:400}
+#gitems a.live{background:rgba(229,9,20,.55)}
+#gitems a.fut{opacity:.45;cursor:default}
+#gitems a.cur{outline:3px solid #ffcc00}
+#pbar [data-a=arch]{display:none}#player.hasarch #pbar [data-a=arch]{display:block}
+#player.archmode #ptrack,#player.archmode [data-a=back],#player.archmode [data-a=fwd]{display:block}
+#player.archmode #ptrack{display:block;flex:1}
 </style>
 <script>
 (function(){
-var p=document.getElementById('player'),v=document.getElementById('pv'),bar=document.getElementById('pbar'),EPG={},tabs=[['sec-fast','Fast TV'],['sec-match','Матч ТВ'],['sec-setanta','Setanta'],['sec-arm','Армянские']],tab=null,hideT=null;
+var ARCH={},p=document.getElementById('player'),v=document.getElementById('pv'),bar=document.getElementById('pbar'),EPG={},tabs=[['sec-fast','Fast TV'],['sec-match','Матч ТВ'],['sec-setanta','Setanta'],['sec-arm','Армянские']],tab=null,hideT=null;
 function norm(s){return String(s||'').toLowerCase().replace(/ё/g,'е').replace(/\b(f?hd|uhd|4k|sd)\b/g,'').replace(/[^a-zа-я0-9+]/g,'');}
 function list(sec){var r=[],a=document.querySelectorAll('#'+sec+' a[href^="#play="]');for(var i=0;i<a.length;i++){var l=a[i].querySelector('.logo'),t=a[i].querySelector('.t');
  r.push({u:decodeURIComponent(a[i].getAttribute('href').slice(6)),t:t?t.textContent:'',img:l&&!l.classList.contains('armlogo')?l.style.backgroundImage:'',arm:l&&l.classList.contains('armlogo'),bg:l?getComputedStyle(l).backgroundColor:''});}return r;}
-function secOf(u){for(var i=0;i<tabs.length;i++){var l=list(tabs[i][0]);for(var j=0;j<l.length;j++)if(l[j].u==u)return {sec:tabs[i][0],ch:l[j]};}return null;}
-function now(c){var m=String(c.u||'').match(/\/(\d+)\/index\.m3u8/),e=m&&EPG[m[1]];if(!e)return null;var s=Date.now()/1000;for(var i=0;i<e.length;i++)if(e[i][0]<=s&&s<e[i][1])return {c:e[i],n:e[i+1]};return null;}
+function secOf(u){if(ARCH[u]){var s0=secOf(ARCH[u].live);if(s0)s0.arch=ARCH[u];return s0;}for(var i=0;i<tabs.length;i++){var l=list(tabs[i][0]);for(var j=0;j<l.length;j++)if(l[j].u==u)return {sec:tabs[i][0],ch:l[j]};}return null;}
+function sid(u){var m=String(u||'').match(/\/(\d+)\/index\.m3u8/);return m&&m[1];}
+function recDays(u){return (EPG._rec||{})[sid(u)]||0;}
+function now(c){var e=EPG[sid(c.u)];if(!e)return null;var s=Date.now()/1000;for(var i=0;i<e.length;i++)if(e[i][0]<=s&&s<e[i][1])return {c:e[i],n:e[i+1]};return null;}
 function hm(x){var d=new Date(x*1000);return d.getHours()+':'+('0'+d.getMinutes()).slice(-2);}
 function logo(el,c){el.className='cl'+(c.arm?' arm':'');el.style.backgroundImage=c.img||'';if(!c.arm&&c.bg&&c.bg!='rgba(0, 0, 0, 0)')el.style.backgroundColor=c.bg;}
 var cl=document.createElement('div');cl.id='clist';cl.innerHTML='<div id="ctabs"></div><div id="citems"></div>';p.appendChild(cl);
 var ci=document.createElement('div');ci.id='cinfo';ci.innerHTML='<div class="cl"></div><div><div class="cn"></div><div class="ce"></div><div class="cp"><i></i></div><div class="cx"></div></div>';p.appendChild(ci);
 var lb=document.createElement('button');lb.setAttribute('data-a','list');lb.title='Каналы';lb.textContent='☰';lb.tabIndex=-1;bar.insertBefore(lb,bar.firstChild);
 lb.addEventListener('click',function(e){e.stopPropagation();cl.classList.contains('on')?closeL():openL();});
+var ab=document.createElement('button');ab.setAttribute('data-a','arch');ab.title='Программа и архив';ab.textContent='📼';ab.tabIndex=-1;bar.insertBefore(ab,lb.nextSibling);
+var cg=document.createElement('div');cg.id='cguide';cg.innerHTML='<h3></h3><div id="gitems"></div>';p.appendChild(cg);
+ab.addEventListener('click',function(e){e.stopPropagation();cg.classList.contains('on')?cg.classList.remove('on'):openG();});
+var DN=['Воскресенье','Понедельник','Вторник','Среда','Четверг','Пятница','Суббота'];
+function openG(){var s=secOf(curUrl());if(!s)return;var live=s.arch?s.arch.live:s.ch.u,e=EPG[sid(live)]||[],T=Date.now()/1000,min=T-recDays(live)*86400,h='',day='';
+ cg.querySelector('h3').textContent=s.ch.t+' · программа';
+ e.forEach(function(x,i){var d=new Date(x[0]*1000),dk=d.toDateString();if(dk!=day){day=dk;h+='<div class="d">'+(dk==new Date().toDateString()?'Сегодня':DN[d.getDay()]+', '+d.getDate()+'.'+('0'+(d.getMonth()+1)).slice(-2))+'</div>';}
+  var cls=x[0]<=T&&T<x[1]?'live':x[0]>T?'fut':x[0]<min?'fut':'';if(s.arch&&s.arch.p[0]==x[0])cls+=' cur';
+  h+='<a data-i="'+i+'" class="'+cls+'"><b>'+hm(x[0])+'</b><span>'+esc(x[2])+(cls.indexOf('live')==0?' · в эфире':'')+'</span></a>';});
+ var it=cg.querySelector('#gitems');it.innerHTML=h||'<div class="d">Программы нет</div>';cg.classList.add('on');var c=it.querySelector('.cur')||it.querySelector('.live');if(c)c.scrollIntoView({block:'center'});
+ cg.onclick=function(ev){ev.stopPropagation();var a=ev.target.closest('a');if(!a||a.classList.contains('fut'))return;var x=e[+a.getAttribute('data-i')];cg.classList.remove('on');
+  if(a.classList.contains('live')){location.replace('#play='+encodeURIComponent(live));return;}playArch(live,x,0);};}
+// Архив: сначала формат index-НАЧАЛО-ДЛИНА.m3u8, если не пошло — ?utc=НАЧАЛО&lutc=СЕЙЧАС
+function archUrl(u,x,k){return k==0?u.replace(/index\.m3u8$/,'index-'+x[0]+'-'+(x[1]-x[0])+'.m3u8'):u+(u.indexOf('?')<0?'?':'&')+'utc='+x[0]+'&lutc='+Math.floor(Date.now()/1000);}
+function playArch(live,x,k){var u=archUrl(live,x,k);ARCH[u]={live:live,p:x,k:k};location.replace('#play='+encodeURIComponent(u));
+ setTimeout(function(){if(curUrl()!=u||v.readyState>=2)return;if(k==0)playArch(live,x,1);else pmsg('Архив этой передачи не открылся');},12000);}
+cg.addEventListener('mousemove',function(e){e.stopPropagation();});
 function render(){var tb='';tabs.forEach(function(x){if(list(x[0]).length)tb+='<a data-s="'+x[0]+'"'+(x[0]==tab?' class="cur"':'')+'>'+x[1]+'</a>';});cl.querySelector('#ctabs').innerHTML=tb;
  var u=curUrl(),h='';list(tab).forEach(function(c,i){var n=now(c);h+='<a data-i="'+i+'"'+(c.u==u?' class="cur"':'')+'><div class="cl"></div><div class="ct"><div class="cn">'+esc(c.t)+'</div><div class="ce">'+(n?esc(hm(n.c[0])+' '+n.c[2]):'')+'</div></div></a>';});
  var it=cl.querySelector('#citems');it.innerHTML=h;var L=list(tab),ls=it.querySelectorAll('.cl');for(var i=0;i<ls.length;i++)logo(ls[i],L[i]);var c=it.querySelector('.cur');if(c)c.scrollIntoView({block:'center'});}
@@ -414,7 +447,8 @@ cl.addEventListener('click',function(e){e.stopPropagation();var a=e.target.close
 cl.addEventListener('mousemove',function(e){e.stopPropagation();keep();});
 function keep(){clearTimeout(hideT);hideT=setTimeout(closeL,12000);}
 p.addEventListener('mousemove',function(e){if(p.classList.contains('tvmode')&&e.clientX<30&&!cl.classList.contains('on')){openL();keep();}});
-function info(){var s=secOf(curUrl());p.classList.toggle('tvmode',!!s);if(!s){closeL();return;}tab=s.sec;
+function info(){var s=secOf(curUrl());p.classList.toggle('tvmode',!!s);p.classList.toggle('archmode',!!(s&&s.arch));p.classList.toggle('hasarch',!!(s&&EPG[sid(s.arch?s.arch.live:s.ch.u)]));if(!s){closeL();cg.classList.remove('on');return;}tab=s.sec;
+ if(s.arch){logo(ci.querySelector('.cl'),s.ch);ci.querySelector('.cn').textContent=s.ch.t+' · архив';ci.querySelector('.ce').textContent=hm(s.arch.p[0])+'–'+hm(s.arch.p[1])+'  '+s.arch.p[2];ci.querySelector('.cp').style.display='none';ci.querySelector('.cx').textContent='📼 — программа и «в эфир»';return;}
  logo(ci.querySelector('.cl'),s.ch);ci.querySelector('.cn').textContent=s.ch.t;var n=now(s.ch);
  ci.querySelector('.ce').textContent=n?hm(n.c[0])+'–'+hm(n.c[1])+'  '+n.c[2]:'';
  ci.querySelector('.cp').style.display=n?'':'none';if(n)ci.querySelector('.cp i').style.width=Math.min(100,(Date.now()/1000-n.c[0])/(n.c[1]-n.c[0])*100)+'%';
