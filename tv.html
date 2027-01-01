@@ -257,10 +257,14 @@ function lbKick(){if(!LBW)return;var x=new XMLHttpRequest();x.open('GET',LBW+'?t
 function shPoll(n){if(n<=0)return;setTimeout(function(){if(!/^#v=/.test(location.hash))load('series.json',series);shPoll(n-1);},30000);}
 // Ссылки на потоки матчей: программа main.yml (компьютер в Ереване) кладёт их в ветку main.
 var SRAW='https://raw.githubusercontent.com/vitodotcom-create/msx/main/streams/',SL={},PM={},NL={}; // NL: матчи, где программа 15 минут не нашла ссылку // PM: поток → страница матча (запасной вариант)
-function slLoad(cb){var x=new XMLHttpRequest();x.open('GET',SRAW+'list.json?t='+Date.now(),true);x.timeout=10000;
- x.onload=function(){try{var a=JSON.parse(x.responseText);if(!Array.isArray(a))SL=a;}catch(e){}cb();};x.onerror=x.ontimeout=function(){cb();};x.send();}
-function nlLoad(cb){var x=new XMLHttpRequest();x.open('GET',SRAW+'none.json?t='+Date.now(),true);x.timeout=10000;
- x.onload=function(){try{NL=JSON.parse(x.responseText)||{};}catch(e){}cb();};x.onerror=x.ontimeout=function(){cb();};x.send();}
+// Файлы ссылок: сначала прямо с GitHub, если не вышло — через помощника на Cloudflare.
+function stJ(n,ok,cb){function via(u,next){var x=new XMLHttpRequest();x.open('GET',u,true);x.timeout=10000;var done=0;
+  function bad(){if(done++)return;next?next():cb();}
+  x.onload=function(){if(done)return;var d=null;try{if(x.status==200)d=JSON.parse(x.responseText);}catch(e){}if(d&&typeof d=='object'){done++;ok(d);cb();}else bad();};
+  x.onerror=x.ontimeout=bad;try{x.send();}catch(e){bad();}}
+ via(SRAW+n+'.json?t='+Date.now(),function(){via(LBW+'?s='+n+'&t='+Date.now());});}
+function slLoad(cb){stJ('list',function(a){if(!Array.isArray(a))SL=a;},cb);}
+function nlLoad(cb){stJ('none',function(a){NL=a||{};},cb);}
 // Телевизор держит страницу открытой сутками. Раз в 3 минуты сверяем её с опубликованной и, если вышла новая, перезагружаем —
 // только на главном экране: не во время видео и не внутри папки.
 var ME=document.currentScript;
@@ -269,8 +273,7 @@ setInterval(function(){if(!ME||location.hash.length>1||playerOpen())return;var x
   if(x.status==200&&/<\/html>\s*$/i.test(t)&&t.indexOf(n(ME.textContent))<0&&location.hash.length<2&&!playerOpen())location.replace(location.pathname+'?v='+Date.now());};x.send();},(window.VERT||180)*1000);
 // Плитки и ссылки грузятся одновременно; плитки видны сразу (сначала — сохранённые с прошлого раза), ссылки добавляются, как придут.
 var LBD=null,NM={}; // NM: номер матча → «Команда — Команда» из заметки
-function nmLoad(cb){var x=new XMLHttpRequest();x.open('GET',SRAW+'names.json?t='+Date.now(),true);x.timeout=10000;
- x.onload=function(){try{if(x.status==200)NM=JSON.parse(x.responseText)||{};}catch(e){}cb();};x.send();}
+function nmLoad(cb){stJ('names',function(a){NM=a||{};},cb);}
 // Плитка из ESPN не знает номера матча: находим его по названиям команд (обе должны быть похожи, и второй кандидат заметно хуже).
 var TR={'а':'a','б':'b','в':'v','г':'g','д':'d','е':'e','ё':'e','ж':'zh','з':'z','и':'i','й':'i','к':'k','л':'l','м':'m','н':'n','о':'o','п':'p','р':'r','с':'s','т':'t','у':'u','ф':'f','х':'h','ц':'ts','ч':'ch','ш':'sh','щ':'sh','ъ':'','ы':'i','ь':'','э':'e','ю':'yu','я':'ya'};
 function tmNorm(t){return String(t).toLowerCase().replace(/[а-яё]/g,function(c){return TR[c];}).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/y/g,'i').replace(/[^a-z0-9]+/g,' ').replace(/(^| )(fc|fk|afc|cf|sc)(?= |$)/g,' ').trim();}
