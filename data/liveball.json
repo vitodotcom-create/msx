@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 17:20",
+   "titleFooter": "Все матчи · обновлено 17:23",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -28,7 +28,7 @@
   {
    "title": "Абха — Аль-Фатех",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 31′ · 2 : 0",
+   "titleFooter": "● LIVE 33′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
