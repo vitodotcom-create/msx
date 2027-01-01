@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 23:26",
+   "titleFooter": "Все матчи · обновлено 00:04",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,10 +17,10 @@
   {
    "title": "Лидс Юнайтед — Эвертон",
    "titleHeader": "АПЛ",
-   "titleFooter": "02.01 · 00:00",
+   "titleFooter": "● LIVE 3′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/",
    "ts": 1798833600,
    "src": "espn"
@@ -589,7 +589,6 @@
   "Дерби Каунти — Блэкберн Роверс",
   "Лейтон Ориент — Оксфорд Юнайтед",
   "Мидлсбро — Престон",
-  "Неом — Аль-Ахли Джидда",
   "Норвич — Линкольн Сити",
   "Рединг — Милтон Кинс Донс",
   "Рексем — Болтон",
