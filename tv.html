@@ -208,7 +208,7 @@ function matches(d,el){var shown={},h='',chk=LBT?'проверено '+('0'+LBT.
  d.items.forEach(function(i){var k=mid(i);if(k)shown[k]=1;});
  function over(k){var n=(NM[k]||'').split(' — ');return n.length>1&&(d.ended||[]).some(function(t){t=t.split(' — ');var h=tmLike(n[0],t[0]),a=tmLike(n[1],t[1]||'');return Math.min(h,a)>=0.5&&(h+a)/2>=0.65;});} // матч уже закончен
  function extra(){if(extraDone)return;extraDone=1;
- if(el=='lb')Object.keys(SL).forEach(function(k){var m=String(SL[k]).match(/\.(\d{10})\.(\d{10})\./);if(shown[k]||!m||over(k)||+m[2]*1000<Date.now()||Date.now()-m[1]*1000>9e6)return;
+ if(el=='lb')Object.keys(SL).forEach(function(k){var m=String(SL[k]).match(/\.(\d{10})\.(\d{10})\./);if(shown[k]||!m||over(k)||+m[2]*1000<Date.now()||Date.now()-m[1]*1000>8.1e6/*2 ч 15 мин: конец матча без ESPN узнать неоткуда*/)return;
   PM[SL[k]]='https://liveball.sx/match/'+k;h+='<a class="card match live ready" href="'+esc('#play='+encodeURIComponent(SL[k]))+'"><div><div class="h">по ссылке из заметки</div><div class="t">'+esc(NM[k]||'Матч '+k)+'</div><div class="f">есть ссылка · счёта нет</div></div><span class="haslink">▶</span></a>';});}
  sortMatches(d.items).forEach(function(i,n){
  if(!i.image){h+='<a class="card big" href="'+esc(url(i.action))+'"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter.replace('обновлено','изменения'))+'</div></a>';
