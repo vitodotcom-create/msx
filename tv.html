@@ -199,9 +199,10 @@ var TOPL=[2,3,848,39,140,135,78,61,94,88,235,342,45,143,137,81,66,48,203,1,4,9];
 function lgRank(i){var m=(i.image||'').match(/leagues\/(\d+)/);var k=m?TOPL.indexOf(+m[1]):-1;return k<0?999:k;}
 function kickoff(i){var m=(i.titleFooter||'').match(/(\d{2})\.(\d{2})\s*·\s*(\d{2}):(\d{2})/);return m?(+m[2])*1e6+(+m[1])*1e4+(+m[3])*100+(+m[4]):0;}
 function mid(i){return +(((i.action||'').match(/\/match\/(?:[a-z0-9-]*-)?(\d+)/i)||[])[1]||0);}
+// порядок: идут и есть ссылка → идут без ссылки → будущие
+function rank(i){return (i.titleFooter||'').indexOf('LIVE')<0?2:SL[mid(i)]?0:1;}
 function sortMatches(items){var head=items.filter(function(i){return !i.image;}),rest=items.filter(function(i){return i.image;});
- rest.sort(function(a,b){var la=(a.titleFooter||'').indexOf('LIVE')>=0?0:1,lb=(b.titleFooter||'').indexOf('LIVE')>=0?0:1;
-  return la-lb||lgRank(a)-lgRank(b)||kickoff(a)-kickoff(b)||mid(a)-mid(b);});return head.concat(rest);}
+ rest.sort(function(a,b){return rank(a)-rank(b)||lgRank(a)-lgRank(b)||kickoff(a)-kickoff(b)||mid(a)-mid(b);});return head.concat(rest);}
 var LBT=null; // когда плитки последний раз получены с сервера
 function matches(d,el){var shown={},h='',chk=LBT?'проверено '+('0'+LBT.getHours()).slice(-2)+':'+('0'+LBT.getMinutes()).slice(-2):'загружаю…',extraDone=0;
  d.items.forEach(function(i){var k=mid(i);if(k)shown[k]=1;});
@@ -213,7 +214,7 @@ function matches(d,el){var shown={},h='',chk=LBT?'проверено '+('0'+LBT.
  if(!i.image){h+='<a class="card big" href="'+esc(url(i.action))+'"><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter.replace('обновлено','изменения'))+'</div></a>';
   // «проверено» — когда страница последний раз получила данные, «изменения» — когда плитки последний раз менялись
   if(el=='lb')document.getElementById('lbtime').textContent=chk+' · '+i.titleFooter.replace('Все матчи · ','').replace('обновлено','изменения');return;}
- var live=(i.titleFooter||'').indexOf('LIVE')>=0;if(!live)extra();
+ var live=(i.titleFooter||'').indexOf('LIVE')>=0;if(rank(i)>0)extra();
  var card='<a class="card match'+(live?' live':'')+'" href="'+esc(watchHref(url(i.action)))+'"><img src="'+esc(i.image)+'"><div><div class="h">'+esc(i.titleHeader)+'</div><div class="t">'+esc(i.title)+'</div><div class="f">'+esc(i.titleFooter)+'</div></div></a>';
  var id=((i.action||'').match(/\/match\/(?:[a-z0-9-]*-)?(\d+)/i)||[])[1];
  if(id&&!SL[id]&&live&&NL[id]&&(NL[id].noPlayer||NL[id].gaveUp))card=card.replace('<div class="f">','<div class="f"><span class="nolink">'+(NL[id].noPlayer?'нет трансляции на сайте':'⏳ ищу ссылку')+' · </span>');
