@@ -28,7 +28,10 @@ def parse(text):
 
 def main():
     event = json.load(open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8"))
-    new, names, skipped = parse(str((event.get("client_payload") or {}).get("text") or ""))
+    text = str((event.get("client_payload") or {}).get("text") or "")
+    # только размеры, без содержимого: журнал открытый. 0 символов — «Команды» не нашли заметку; есть символы, но нет http — взяли не ту
+    print(f"Пришло: символов {len(text)}, строк {len(text.splitlines())}, http {text.count('http')}, m3u8 {text.count('.m3u8')}")
+    new, names, skipped = parse(text)
     print(f"В заметке рабочих ссылок: {len(new)}, пропущено (просрочены или без номера матча): {skipped}")
     if not new:
         return
