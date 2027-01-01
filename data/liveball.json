@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:03",
+   "titleFooter": "Все матчи · обновлено 18:06",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Миллуолл — Вулверхэмптон",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 75′ · 2 : 0",
+   "titleFooter": "● LIVE 78′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/40.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -28,7 +28,7 @@
   {
    "title": "Абха — Аль-Фатех",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 55′ · 2 : 0",
+   "titleFooter": "● LIVE 58′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -39,7 +39,7 @@
   {
    "title": "Неом — Аль-Ахли Джидда",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 3′ · 0 : 0",
+   "titleFooter": "● LIVE 6′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
