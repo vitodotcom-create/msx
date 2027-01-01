@@ -9,37 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 21:04",
+   "titleFooter": "Все матчи · обновлено 21:06",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Бирмингем Сити — Портсмут",
-   "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 90′ · 2 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/40.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/",
-   "ts": 1798815600,
-   "src": "espn"
-  },
-  {
-   "title": "Блэкпул — Донкастер Роверс",
-   "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 90′ · 2 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/41.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/",
-   "ts": 1798815600,
-   "src": "espn"
-  },
-  {
    "title": "Аль-Наср — Аль-Хиляль",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 33′ · 0 : 1",
+   "titleFooter": "● LIVE 36′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -613,6 +591,8 @@
  "ended": [
   "Абха — Аль-Фатех",
   "Барнсли — Ноттс Каунти",
+  "Бирмингем Сити — Портсмут",
+  "Блэкпул — Донкастер Роверс",
   "Бристоль Сити — Вест Хэм",
   "Бромли — Стивенидж",
   "Вест Бромвич — Сток Сити",
