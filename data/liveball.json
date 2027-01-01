@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 20:56",
+   "titleFooter": "Все матчи · обновлено 20:59",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -26,31 +26,9 @@
    "src": "espn"
   },
   {
-   "title": "Дерби Каунти — Блэкберн Роверс",
-   "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 90′ · 1 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/40.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/",
-   "ts": 1798815600,
-   "src": "espn"
-  },
-  {
-   "title": "Рексем — Болтон",
-   "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 90′ · 1 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/40.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/",
-   "ts": 1798815600,
-   "src": "espn"
-  },
-  {
    "title": "Блэкпул — Донкастер Роверс",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 87′ · 2 : 2",
+   "titleFooter": "● LIVE 90′ · 2 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -72,7 +50,7 @@
   {
    "title": "Аль-Наср — Аль-Хиляль",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 26′ · 0 : 0",
+   "titleFooter": "● LIVE 28′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -648,12 +626,14 @@
   "Барнсли — Ноттс Каунти",
   "Бристоль Сити — Вест Хэм",
   "Вест Бромвич — Сток Сити",
+  "Дерби Каунти — Блэкберн Роверс",
   "Лейтон Ориент — Оксфорд Юнайтед",
   "Мидлсбро — Престон",
   "Миллуолл — Вулверхэмптон",
   "Неом — Аль-Ахли Джидда",
   "Норвич — Линкольн Сити",
   "Рединг — Милтон Кинс Донс",
+  "Рексем — Болтон",
   "Саутгемптон — Кардифф",
   "Суонси — Чарльтон",
   "Уиган Атлетик — Брэдфорд",
