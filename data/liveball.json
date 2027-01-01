@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 19:56",
+   "titleFooter": "Все матчи · обновлено 20:00",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -149,7 +149,7 @@
   {
    "title": "Блэкпул — Донкастер Роверс",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 45′ · 2 : 1",
+   "titleFooter": "● LIVE Перерыв · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
