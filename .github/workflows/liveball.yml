@@ -17,6 +17,8 @@ jobs:
           ref: claude/focused-ritchie-npbods
           fetch-depth: 40   # scores.py смотрит, когда плитки обновлял компьютер
       - run: python3 tools/scores.py data/liveball.json || echo "счёт сейчас недоступен — плитки не меняю"
+        env:
+          FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}   # запасной источник счёта, если ESPN не отвечает
       - run: python3 tools/parliament.py data/parliament.json || true  # эфир парламента на YouTube
       - run: |
           git config user.name "msx-bot"
