@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 06:00",
+   "titleFooter": "Все матчи · обновлено 06:32",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -650,6 +650,17 @@
    "color": "msx-glass",
    "action": "link:https://liveball.sx/",
    "ts": 1798984800,
+   "src": "espn"
+  },
+  {
+   "title": "Сент-Миррен — Абердин",
+   "titleHeader": "Премьершип",
+   "titleFooter": "03.01 · 18:30",
+   "image": "https://cdn.lbnet.top/football/leagues/179.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798986600,
    "src": "espn"
   }
  ],
