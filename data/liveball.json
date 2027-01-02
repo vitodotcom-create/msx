@@ -9,26 +9,15 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:54",
+   "titleFooter": "Все матчи · обновлено 18:56",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
   },
   {
-   "title": "Райо Вальекано — Атлетико Мадрид",
-   "titleHeader": "Ла Лига",
-   "titleFooter": "● LIVE 90′ · 1 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/140.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/",
-   "ts": 1798894800,
-   "src": "espn"
-  },
-  {
    "title": "Аль-Фейсали — Аль-Рияд",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 62′ · 2 : 1",
+   "titleFooter": "● LIVE 64′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -673,13 +662,26 @@
    "action": "link:https://liveball.sx/",
    "ts": 1798997400,
    "src": "espn"
+  },
+  {
+   "title": "Лас-Пальмас — Тенерифе",
+   "titleHeader": "Сегунда",
+   "titleFooter": "03.01 · 21:30",
+   "image": "https://cdn.lbnet.top/football/leagues/141.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798997400,
+   "src": "espn"
   }
  ],
  "listAt": 1798583071,
  "ended": [
+  "Аль-Дирия — Аш-Шабаб",
   "Брайтон — Манчестер Юнайтед",
   "Данди — Данди Юнайтед",
   "Кальяри — Genoa",
+  "Райо Вальекано — Атлетико Мадрид",
   "Эйбар — Real Sociedad II"
  ]
 }
