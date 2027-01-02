@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:16",
+   "titleFooter": "Все матчи · обновлено 18:20",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Брайтон — Манчестер Юнайтед",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 89′ · 4 : 2",
+   "titleFooter": "● LIVE 90′ · 4 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -28,7 +28,7 @@
   {
    "title": "Данди — Данди Юнайтед",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 86′ · 2 : 1",
+   "titleFooter": "● LIVE 90′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -39,7 +39,7 @@
   {
    "title": "Райо Вальекано — Атлетико Мадрид",
    "titleHeader": "Ла Лига",
-   "titleFooter": "● LIVE 56′ · 1 : 1",
+   "titleFooter": "● LIVE 60′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/140.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -50,7 +50,7 @@
   {
    "title": "Эйбар — Real Sociedad II",
    "titleHeader": "Сегунда",
-   "titleFooter": "● LIVE 56′ · 0 : 0",
+   "titleFooter": "● LIVE 60′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/141.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -72,7 +72,7 @@
   {
    "title": "Фиорентина — Лацио",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 14′ · 2 : 0",
+   "titleFooter": "● LIVE 18′ · 2 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -83,7 +83,7 @@
   {
    "title": "Торино — Венеция",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 15′ · 1 : 0",
+   "titleFooter": "● LIVE 18′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
