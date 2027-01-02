@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 08:20",
+   "titleFooter": "Все матчи · обновлено 08:24",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Веллингтон Феникс — Ньюкасл Джетс",
    "titleHeader": "A-Лига",
-   "titleFooter": "● LIVE 20′ · 1 : 1",
+   "titleFooter": "● LIVE 23′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/188.png",
    "imageFiller": "smart",
    "color": "msx-red",
