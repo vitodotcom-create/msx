@@ -19,8 +19,8 @@
    "image": "https://cdn.svstat.net/oblojka/32611.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "открыть на seasonvar",
-   "action": "link:https://seasonvar.ru/serial-32611-CHernobyl__2022_psnpylv.html"
+   "titleFooter": "✓ 5 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w60164-s1.json"
   }
  ]
 }

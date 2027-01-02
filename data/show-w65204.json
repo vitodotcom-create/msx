@@ -19,8 +19,8 @@
    "image": "https://cdn.svstat.net/oblojka/24695.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "открыть на seasonvar",
-   "action": "link:https://seasonvar.ru/serial-24695-Uchenitca_Messinga_psdotcp.html"
+   "titleFooter": "✓ 16 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w65204-s1.json"
   }
  ]
 }

@@ -19,8 +19,8 @@
    "image": "https://cdn.svstat.net/oblojka/36424.jpg",
    "imageFiller": "cover",
    "color": "msx-gray",
-   "titleFooter": "открыть на seasonvar",
-   "action": "link:https://seasonvar.ru/serial-36424-Perepolnennaya_komnata_psfbith.html"
+   "titleFooter": "✓ 10 серий",
+   "action": "content:https://vitodotcom-create.github.io/msx/data/show-w73608-s1.json"
   }
  ]
 }
