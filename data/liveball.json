@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 17:56",
+   "titleFooter": "Все матчи · обновлено 18:00",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Брайтон — Манчестер Юнайтед",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 69′ · 2 : 2",
+   "titleFooter": "● LIVE 73′ · 3 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -28,7 +28,7 @@
   {
    "title": "Данди — Данди Юнайтед",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 67′ · 2 : 1",
+   "titleFooter": "● LIVE 71′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -61,7 +61,7 @@
   {
    "title": "Аль-Фейсали — Аль-Рияд",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 26′ · 1 : 0",
+   "titleFooter": "● LIVE 30′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
