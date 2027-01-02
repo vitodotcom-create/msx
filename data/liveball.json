@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:56",
+   "titleFooter": "Все матчи · обновлено 19:00",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Аль-Фейсали — Аль-Рияд",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 64′ · 2 : 1",
+   "titleFooter": "● LIVE 68′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -679,8 +679,10 @@
  "ended": [
   "Аль-Дирия — Аш-Шабаб",
   "Брайтон — Манчестер Юнайтед",
+  "Гринок Мортон — Ливингстон",
   "Данди — Данди Юнайтед",
   "Кальяри — Genoa",
+  "Куинз Парк — Ayr United",
   "Райо Вальекано — Атлетико Мадрид",
   "Эйбар — Real Sociedad II"
  ]
