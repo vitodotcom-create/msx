@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 19:42",
+   "titleFooter": "Все матчи · обновлено 19:46",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Фиорентина — Лацио",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 80′ · 5 : 1",
+   "titleFooter": "● LIVE 84′ · 5 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -28,7 +28,7 @@
   {
    "title": "Торино — Венеция",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 81′ · 1 : 1",
+   "titleFooter": "● LIVE 85′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -39,7 +39,7 @@
   {
    "title": "Арсенал — Ипсвич Таун",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 42′ · 0 : 0",
+   "titleFooter": "● LIVE 45′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -50,7 +50,7 @@
   {
    "title": "Брентфорд — Кристал Пэлас",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 42′ · 1 : 2",
+   "titleFooter": "● LIVE 45′ · 1 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -61,7 +61,7 @@
   {
    "title": "Ливерпуль — Ковентри Сити",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 42′ · 0 : 1",
+   "titleFooter": "● LIVE 45′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -72,7 +72,7 @@
   {
    "title": "Ноттингем Форест — Фулхэм",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 42′ · 0 : 0",
+   "titleFooter": "● LIVE 45′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -83,7 +83,7 @@
   {
    "title": "Сандерленд — Халл Сити",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 40′ · 0 : 0",
+   "titleFooter": "● LIVE 44′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -94,7 +94,7 @@
   {
    "title": "Фалкирк — Хиберниан",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 41′ · 0 : 1",
+   "titleFooter": "● LIVE 45′ · 0 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -105,7 +105,7 @@
   {
    "title": "Хартс — Килмарнок",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 41′ · 1 : 0",
+   "titleFooter": "● LIVE 45′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -116,7 +116,7 @@
   {
    "title": "Мотеруэлл — Сент-Джонстон",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 41′ · 0 : 0",
+   "titleFooter": "● LIVE 45′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -127,7 +127,7 @@
   {
    "title": "Кембридж Юнайтед — Мансфилд Таун",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 41′ · 0 : 0",
+   "titleFooter": "● LIVE 45′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -138,7 +138,7 @@
   {
    "title": "Плимут Аргайл — Лутон",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 42′ · 1 : 0",
+   "titleFooter": "● LIVE 45′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -149,7 +149,7 @@
   {
    "title": "Стокпорт Каунти — Бертон Альбион",
    "titleHeader": "Первая лига",
-   "titleFooter": "● LIVE 41′ · 0 : 0",
+   "titleFooter": "● LIVE 45′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/41.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -160,7 +160,7 @@
   {
    "title": "Инвернесс — Данфермлин Атлетик",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 42′ · 1 : 1",
+   "titleFooter": "● LIVE 45′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/180.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -171,7 +171,7 @@
   {
    "title": "Рэйт Роверс — Арброт",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 41′ · 1 : 0",
+   "titleFooter": "● LIVE 45′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/180.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -182,7 +182,7 @@
   {
    "title": "Стенхаусмюир — Партик Тисл",
    "titleHeader": "Чемпионшип",
-   "titleFooter": "● LIVE 40′ · 1 : 1",
+   "titleFooter": "● LIVE 44′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/180.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -193,7 +193,7 @@
   {
    "title": "Леванте — Валенсия",
    "titleHeader": "Ла Лига",
-   "titleFooter": "● LIVE 27′ · 0 : 0",
+   "titleFooter": "● LIVE 31′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/140.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -204,7 +204,7 @@
   {
    "title": "Жирона — Сабадель",
    "titleHeader": "Сегунда",
-   "titleFooter": "● LIVE 26′ · 0 : 0",
+   "titleFooter": "● LIVE 30′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/141.png",
    "imageFiller": "smart",
    "color": "msx-red",
