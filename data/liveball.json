@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 05:02",
+   "titleFooter": "Все матчи · обновлено 06:00",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -607,10 +607,52 @@
    "action": "link:https://liveball.sx/",
    "ts": 1798981200,
    "src": "espn"
+  },
+  {
+   "title": "Челси — Ньюкасл",
+   "titleHeader": "АПЛ",
+   "titleFooter": "03.01 · 18:00",
+   "image": "https://cdn.lbnet.top/football/leagues/39.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798984800,
+   "src": "espn"
+  },
+  {
+   "title": "Кальчо Комо — Lecce",
+   "titleHeader": "Серия А",
+   "titleFooter": "03.01 · 18:00",
+   "image": "https://cdn.lbnet.top/football/leagues/135.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798984800,
+   "src": "espn"
+  },
+  {
+   "title": "Удинезе — Аталанта",
+   "titleHeader": "Серия А",
+   "titleFooter": "03.01 · 18:00",
+   "image": "https://cdn.lbnet.top/football/leagues/135.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798984800,
+   "src": "espn"
+  },
+  {
+   "title": "Ле-Ман — Лион",
+   "titleHeader": "Лига 1",
+   "titleFooter": "03.01 · 18:00",
+   "image": "https://cdn.lbnet.top/football/leagues/61.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798984800,
+   "src": "espn"
   }
  ],
  "listAt": 1798583071,
- "ended": [
-  "Лидс Юнайтед — Эвертон"
- ]
+ "ended": []
 }
