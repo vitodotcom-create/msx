@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 03:32",
+   "titleFooter": "Все матчи · обновлено 04:02",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -573,6 +573,17 @@
    "color": "msx-glass",
    "action": "link:https://liveball.sx/",
    "ts": 1798975800,
+   "src": "espn"
+  },
+  {
+   "title": "Рейнджерс — Селтик",
+   "titleHeader": "Премьершип",
+   "titleFooter": "03.01 · 16:00",
+   "image": "https://cdn.lbnet.top/football/leagues/179.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798977600,
    "src": "espn"
   }
  ],
