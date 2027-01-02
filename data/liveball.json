@@ -9,21 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 14:36",
+   "titleFooter": "Все матчи · обновлено 14:39",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Сидней — Брисбен Роар",
-   "titleHeader": "A-Лига",
-   "titleFooter": "● LIVE 90′ · 1 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/188.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/",
-   "ts": 1798879200,
-   "src": "espn"
   },
   {
    "title": "Кальяри — Genoa",
@@ -673,8 +662,21 @@
    "action": "link:https://liveball.sx/",
    "ts": 1798989300,
    "src": "espn"
+  },
+  {
+   "title": "Морейренсе — Академико Визеу",
+   "titleHeader": "Примейра Лига",
+   "titleFooter": "03.01 · 19:30",
+   "image": "https://cdn.lbnet.top/football/leagues/94.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798990200,
+   "src": "espn"
   }
  ],
  "listAt": 1798583071,
- "ended": []
+ "ended": [
+  "Сидней — Брисбен Роар"
+ ]
 }
