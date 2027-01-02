@@ -9,32 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 19:54",
+   "titleFooter": "Все матчи · обновлено 19:58",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Фиорентина — Лацио",
-   "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 90′ · 5 : 2",
-   "image": "https://cdn.lbnet.top/football/leagues/135.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/",
-   "ts": 1798898400,
-   "src": "espn"
-  },
-  {
-   "title": "Торино — Венеция",
-   "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 90′ · 2 : 1",
-   "image": "https://cdn.lbnet.top/football/leagues/135.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/",
-   "ts": 1798898400,
-   "src": "espn"
   },
   {
    "title": "Арсенал — Ипсвич Таун",
@@ -193,7 +171,7 @@
   {
    "title": "Леванте — Валенсия",
    "titleHeader": "Ла Лига",
-   "titleFooter": "● LIVE 38′ · 0 : 0",
+   "titleFooter": "● LIVE 42′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/140.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -204,7 +182,7 @@
   {
    "title": "Жирона — Сабадель",
    "titleHeader": "Сегунда",
-   "titleFooter": "● LIVE 38′ · 0 : 0",
+   "titleFooter": "● LIVE 42′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/141.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -673,6 +651,28 @@
    "action": "link:https://liveball.sx/",
    "ts": 1798999200,
    "src": "espn"
+  },
+  {
+   "title": "Болонья — Ювентус",
+   "titleHeader": "Серия А",
+   "titleFooter": "03.01 · 23:45",
+   "image": "https://cdn.lbnet.top/football/leagues/135.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1799005500,
+   "src": "espn"
+  },
+  {
+   "title": "Ланс — ПСЖ",
+   "titleHeader": "Лига 1",
+   "titleFooter": "03.01 · 23:45",
+   "image": "https://cdn.lbnet.top/football/leagues/61.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1799005500,
+   "src": "espn"
   }
  ],
  "listAt": 1798583071,
@@ -685,6 +685,8 @@
   "Кальяри — Genoa",
   "Куинз Парк — Ayr United",
   "Райо Вальекано — Атлетико Мадрид",
+  "Торино — Венеция",
+  "Фиорентина — Лацио",
   "Эйбар — Real Sociedad II"
  ]
 }
