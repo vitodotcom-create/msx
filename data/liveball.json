@@ -9,21 +9,10 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 09:48",
+   "titleFooter": "Все матчи · обновлено 09:56",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
-  },
-  {
-   "title": "Веллингтон Феникс — Ньюкасл Джетс",
-   "titleHeader": "A-Лига",
-   "titleFooter": "● LIVE 90′ · 2 : 3",
-   "image": "https://cdn.lbnet.top/football/leagues/188.png",
-   "imageFiller": "smart",
-   "color": "msx-red",
-   "action": "link:https://liveball.sx/",
-   "ts": 1798862400,
-   "src": "espn"
   },
   {
    "title": "Сидней — Брисбен Роар",
@@ -673,8 +662,21 @@
    "action": "link:https://liveball.sx/",
    "ts": 1798989300,
    "src": "espn"
+  },
+  {
+   "title": "Кадис — Альбасете",
+   "titleHeader": "Сегунда",
+   "titleFooter": "03.01 · 19:15",
+   "image": "https://cdn.lbnet.top/football/leagues/141.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798989300,
+   "src": "espn"
   }
  ],
  "listAt": 1798583071,
- "ended": []
+ "ended": [
+  "Веллингтон Феникс — Ньюкасл Джетс"
+ ]
 }
