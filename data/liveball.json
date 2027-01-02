@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 15:56",
+   "titleFooter": "Все матчи · обновлено 16:00",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Кальяри — Genoa",
    "titleHeader": "Серия А",
-   "titleFooter": "● LIVE 25′ · 0 : 1",
+   "titleFooter": "● LIVE 29′ · 1 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
    "color": "msx-red",
