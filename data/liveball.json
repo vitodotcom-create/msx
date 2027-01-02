@@ -9,7 +9,7 @@
  "items": [
   {
    "title": "LiveBall",
-   "titleFooter": "Все матчи · обновлено 18:00",
+   "titleFooter": "Все матчи · обновлено 18:02",
    "icon": "sports-soccer",
    "color": "msx-blue",
    "action": "link:https://liveball.sx/"
@@ -17,7 +17,7 @@
   {
    "title": "Брайтон — Манчестер Юнайтед",
    "titleHeader": "АПЛ",
-   "titleFooter": "● LIVE 73′ · 3 : 2",
+   "titleFooter": "● LIVE 75′ · 3 : 2",
    "image": "https://cdn.lbnet.top/football/leagues/39.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -28,7 +28,7 @@
   {
    "title": "Данди — Данди Юнайтед",
    "titleHeader": "Премьершип",
-   "titleFooter": "● LIVE 71′ · 2 : 1",
+   "titleFooter": "● LIVE 73′ · 2 : 1",
    "image": "https://cdn.lbnet.top/football/leagues/179.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -61,7 +61,7 @@
   {
    "title": "Аль-Фейсали — Аль-Рияд",
    "titleHeader": "Про-лига",
-   "titleFooter": "● LIVE 30′ · 1 : 0",
+   "titleFooter": "● LIVE 32′ · 1 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/307.png",
    "imageFiller": "smart",
    "color": "msx-red",
@@ -72,10 +72,10 @@
   {
    "title": "Фиорентина — Лацио",
    "titleHeader": "Серия А",
-   "titleFooter": "02.01 · 18:00",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/",
    "ts": 1798898400,
    "src": "espn"
@@ -83,10 +83,10 @@
   {
    "title": "Торино — Венеция",
    "titleHeader": "Серия А",
-   "titleFooter": "02.01 · 18:00",
+   "titleFooter": "● LIVE 1′ · 0 : 0",
    "image": "https://cdn.lbnet.top/football/leagues/135.png",
    "imageFiller": "smart",
-   "color": "msx-glass",
+   "color": "msx-red",
    "action": "link:https://liveball.sx/",
    "ts": 1798898400,
    "src": "espn"
@@ -213,29 +213,7 @@
    "src": "espn"
   },
   {
-   "title": "Гринок Мортон — Ливингстон",
-   "titleHeader": "Чемпионшип",
-   "titleFooter": "02.01 · 19:00",
-   "image": "https://cdn.lbnet.top/football/leagues/180.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/",
-   "ts": 1798902000,
-   "src": "espn"
-  },
-  {
    "title": "Инвернесс — Данфермлин Атлетик",
-   "titleHeader": "Чемпионшип",
-   "titleFooter": "02.01 · 19:00",
-   "image": "https://cdn.lbnet.top/football/leagues/180.png",
-   "imageFiller": "smart",
-   "color": "msx-glass",
-   "action": "link:https://liveball.sx/",
-   "ts": 1798902000,
-   "src": "espn"
-  },
-  {
-   "title": "Куинз Парк — Ayr United",
    "titleHeader": "Чемпионшип",
    "titleFooter": "02.01 · 19:00",
    "image": "https://cdn.lbnet.top/football/leagues/180.png",
@@ -672,6 +650,28 @@
    "color": "msx-glass",
    "action": "link:https://liveball.sx/",
    "ts": 1798992900,
+   "src": "espn"
+  },
+  {
+   "title": "Париж — Гавр",
+   "titleHeader": "Лига 1",
+   "titleFooter": "03.01 · 20:15",
+   "image": "https://cdn.lbnet.top/football/leagues/61.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798992900,
+   "src": "espn"
+  },
+  {
+   "title": "Манчестер Сити — Тоттенхэм",
+   "titleHeader": "АПЛ",
+   "titleFooter": "03.01 · 20:30",
+   "image": "https://cdn.lbnet.top/football/leagues/39.png",
+   "imageFiller": "smart",
+   "color": "msx-glass",
+   "action": "link:https://liveball.sx/",
+   "ts": 1798993800,
    "src": "espn"
   }
  ],
